@@ -65,16 +65,13 @@ jobs:
           git pull --rebase
           git push
 
-      - name: Add browse page
-        run: cp site/index.html _site/index.html
-
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: _site
 
-  # Publishes the minified sources, recent.json, the category sources,
-  # status.json, and the browse page. Needs Settings > Pages > Source set to
-  # "GitHub Actions". A failure here does not affect the commit above.
+  # Publishes the minified sources, recent.json, the category sources, and
+  # status.json. Needs Settings > Pages > Source set to "GitHub Actions". A
+  # failure here does not affect the commit above.
   deploy:
     needs: update
     runs-on: ubuntu-latest

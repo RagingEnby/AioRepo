@@ -1,4 +1,4 @@
-package main
+package aiorepo
 
 import (
 	"bufio"
@@ -6,11 +6,14 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"net/url"
 	"os"
 	"regexp"
 	"sort"
 	"strings"
 	"time"
+
+	"github.com/RagingEnby/AioRepo/internal/fetch"
 )
 
 // Source tiers. A lower tier wins a bundle ID collision. See mergeApps.
@@ -35,13 +38,13 @@ type sourceURL struct {
 type urlList struct {
 	origin string
 	tier   int
-	fetch  func(context.Context, *fetcher) ([]string, error)
+	fetch  func(context.Context, *fetch.Client) ([]string, error)
 	local  bool // a local file, so a failure is fatal
 }
 
 func urlLists() []urlList {
 	return []urlList{
-		{"urls.txt", tierManual, func(context.Context, *fetcher) ([]string, error) { return readURLFile(manualFile) }, true},
+		{"urls.txt", tierManual, func(context.Context, *fetch.Client) ([]string, error) { return readURLFile(manualFile) }, true},
 		{"choco", tierChoco, chocoRepos, false},
 		{"appdb", tierFound, appdbRepos, false},
 	}
@@ -50,7 +53,7 @@ func urlLists() []urlList {
 // repoURLs gathers source URLs from every list, drops dead ones, and removes
 // duplicates. When a URL is in more than one list, the lowest tier is kept.
 // The result is sorted by tier and then URL so runs are reproducible.
-func repoURLs(ctx context.Context, f *fetcher) ([]sourceURL, error) {
+func repoURLs(ctx context.Context, f *fetch.Client) ([]sourceURL, error) {
 	dead, err := readURLFileOptional(deadFile)
 	if err != nil {
 		return nil, err
@@ -120,8 +123,8 @@ func sortSourceURLs(s []sourceURL) {
 	})
 }
 
-func appdbRepos(ctx context.Context, f *fetcher) ([]string, error) {
-	resp, err := f.get(ctx, "https://api.dbservices.to/v1.7/get_repos/?lang=en&lt=&st=&is_public=1&brand=appdb", getOptions{})
+func appdbRepos(ctx context.Context, f *fetch.Client) ([]string, error) {
+	resp, err := f.Get(ctx, "https://api.dbservices.to/v1.7/get_repos/?lang=en&lt=&st=&is_public=1&brand=appdb", fetch.Options{})
 	if err != nil {
 		return nil, err
 	}
@@ -145,9 +148,9 @@ var (
 	looseURLRe   = regexp.MustCompile(`https?://[^\s"'\]]+`)
 )
 
-func chocoRepos(ctx context.Context, f *fetcher) ([]string, error) {
+func chocoRepos(ctx context.Context, f *fetch.Client) ([]string, error) {
 	// The page is on a free host that can take a minute to wake up.
-	resp, err := f.get(ctx, "https://choco-ipa-library-v2.onrender.com/", getOptions{timeout: 90 * time.Second})
+	resp, err := f.Get(ctx, "https://choco-ipa-library-v2.onrender.com/", fetch.Options{Timeout: 90 * time.Second})
 	if err != nil {
 		return nil, err
 	}
@@ -240,4 +243,24 @@ func appendURLFile(path, comment string, urls []string) error {
 		return err
 	}
 	return f.Close()
+}
+
+// normalizeURL returns the key used to spot duplicate source URLs: https,
+// lowercase host, no default port, no fragment, and no trailing slash.
+func normalizeURL(raw string) string {
+	u, err := url.Parse(strings.TrimSpace(raw))
+	if err != nil || u.Host == "" {
+		return strings.TrimSpace(raw)
+	}
+	u.Scheme = "https"
+	host := strings.ToLower(u.Hostname())
+	if p := u.Port(); p != "" && p != "80" && p != "443" {
+		host += ":" + p
+	}
+	u.Host = host
+	u.Fragment = ""
+	u.RawFragment = ""
+	u.Path = strings.TrimRight(u.Path, "/")
+	u.RawPath = ""
+	return u.String()
 }

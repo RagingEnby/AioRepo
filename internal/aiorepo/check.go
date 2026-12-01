@@ -1,4 +1,4 @@
-package main
+package aiorepo
 
 import (
 	"context"
@@ -10,6 +10,8 @@ import (
 	"strings"
 	"sync"
 	"time"
+
+	"github.com/RagingEnby/AioRepo/internal/fetch"
 )
 
 // rejectedFile lists sources a security audit turned down, so later
@@ -89,7 +91,7 @@ func runCheck(ctx context.Context, args []string) error {
 		return err
 	}
 
-	f := newFetcher()
+	f := fetch.New()
 	p := newParser(time.Now(), nil)
 	reports := make([]checkReport, len(urls))
 	var wg sync.WaitGroup
@@ -108,9 +110,9 @@ func runCheck(ctx context.Context, args []string) error {
 	return enc.Encode(reports)
 }
 
-func checkOne(ctx context.Context, f *fetcher, p *parser, u, known string, have map[string]bool, spam ruleSet) checkReport {
+func checkOne(ctx context.Context, f *fetch.Client, p *parser, u, known string, have map[string]bool, spam ruleSet) checkReport {
 	r := checkReport{URL: u, Known: known}
-	resp, err := f.get(ctx, u, getOptions{attempts: 2})
+	resp, err := f.Get(ctx, u, fetch.Options{Attempts: 2})
 	if err != nil {
 		r.Error = err.Error()
 		return r

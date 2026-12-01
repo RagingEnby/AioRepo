@@ -1,4 +1,4 @@
-package main
+package aiorepo
 
 import (
 	"context"
@@ -10,6 +10,8 @@ import (
 	"strings"
 	"sync"
 	"time"
+
+	"github.com/RagingEnby/AioRepo/internal/fetch"
 )
 
 // Discovery searches GitHub for source files, keeps the ones that parse with
@@ -46,7 +48,7 @@ func (g *githubClient) wait(ctx context.Context) error {
 	g.mu.Lock()
 	defer g.mu.Unlock()
 	if wait := g.pause - time.Since(g.last); wait > 0 {
-		if err := sleepCtx(ctx, wait); err != nil {
+		if err := fetch.Wait(ctx, wait); err != nil {
 			return err
 		}
 	}
@@ -75,7 +77,7 @@ func (g *githubClient) get(ctx context.Context, path string, params url.Values, 
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode >= 400 {
-		return &httpError{resp.StatusCode}
+		return &fetch.HTTPError{Status: resp.StatusCode}
 	}
 	return json.NewDecoder(resp.Body).Decode(out)
 }
@@ -247,7 +249,7 @@ func runDiscover(ctx context.Context) error {
 			fresh = append(fresh, c)
 		}
 	}
-	valid := validateSources(ctx, newFetcher(), fresh)
+	valid := validateSources(ctx, fetch.New(), fresh)
 	fmt.Println("NEW AND VALID:", len(valid))
 	all := append(valid, again...)
 	repoFacts(ctx, token, all)
@@ -261,7 +263,7 @@ func runDiscover(ctx context.Context) error {
 
 // validateSources returns the candidates that parse and have at least one
 // installable, non-PAL app.
-func validateSources(ctx context.Context, f *fetcher, cs []candidate) []candidate {
+func validateSources(ctx context.Context, f *fetch.Client, cs []candidate) []candidate {
 	p := newParser(time.Now(), nil)
 	ok := make([]bool, len(cs))
 	var wg sync.WaitGroup
@@ -269,7 +271,7 @@ func validateSources(ctx context.Context, f *fetcher, cs []candidate) []candidat
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			resp, err := f.get(ctx, c.URL, getOptions{attempts: 2})
+			resp, err := f.Get(ctx, c.URL, fetch.Options{Attempts: 2})
 			if err != nil {
 				return
 			}

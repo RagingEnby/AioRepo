@@ -1,4 +1,4 @@
-package main
+package aiorepo
 
 import (
 	"context"
@@ -12,6 +12,8 @@ import (
 	"sync/atomic"
 	"testing"
 	"time"
+
+	"github.com/RagingEnby/AioRepo/internal/fetch"
 )
 
 func TestNormalizeURL(t *testing.T) {
@@ -269,40 +271,6 @@ func TestWriteIfChanged(t *testing.T) {
 	}
 }
 
-func noSleep(context.Context, time.Duration) error { return nil }
-
-func TestFetcherRetries(t *testing.T) {
-	var calls atomic.Int32
-	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if calls.Add(1) < 3 {
-			w.WriteHeader(http.StatusBadGateway)
-			return
-		}
-		w.Header().Set("ETag", `"v1"`)
-		w.Write([]byte("ok"))
-	}))
-	defer srv.Close()
-	f := newFetcher()
-	f.sleep = noSleep
-	resp, err := f.get(context.Background(), srv.URL, getOptions{})
-	if err != nil || string(resp.Body) != "ok" || resp.ETag != `"v1"` {
-		t.Fatalf("get = %+v, %v", resp, err)
-	}
-	if calls.Load() != 3 {
-		t.Errorf("calls = %d, want 3", calls.Load())
-	}
-
-	calls.Store(0)
-	notFound := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		calls.Add(1)
-		http.NotFound(w, r)
-	}))
-	defer notFound.Close()
-	if _, err := f.get(context.Background(), notFound.URL, getOptions{}); err == nil || calls.Load() != 1 {
-		t.Errorf("404 retried or accepted: calls=%d err=%v", calls.Load(), err)
-	}
-}
-
 func TestScraperCacheAndStaleFallback(t *testing.T) {
 	const body = `{"name": "S", "apps": [{"name": "A", "bundleIdentifier": "com.a", "versions": [{"version": "1", "date": "2024-01-01", "downloadURL": "https://a.com/a.ipa"}]}]}`
 	var mode atomic.Value
@@ -327,8 +295,7 @@ func TestScraperCacheAndStaleFallback(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	f := newFetcher()
-	f.sleep = noSleep
+	f := fetch.New()
 	s := newScraper(f, cache, testParser, testNow)
 	u := sourceURL{URL: srv.URL + "/s.json", Origin: "test"}
 

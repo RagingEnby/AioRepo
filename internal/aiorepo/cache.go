@@ -1,4 +1,4 @@
-package main
+package aiorepo
 
 import (
 	"crypto/sha256"

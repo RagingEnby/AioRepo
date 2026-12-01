@@ -1,4 +1,4 @@
-package main
+package aiorepo
 
 import (
 	"context"
@@ -6,6 +6,8 @@ import (
 	"fmt"
 	"sync"
 	"time"
+
+	"github.com/RagingEnby/AioRepo/internal/fetch"
 )
 
 // Fetch status of one source in a run.
@@ -34,13 +36,13 @@ func (r *sourceResult) usable() bool {
 }
 
 type scraper struct {
-	f     *fetcher
+	f     *fetch.Client
 	cache *diskCache
 	p     *parser
 	now   time.Time
 }
 
-func newScraper(f *fetcher, cache *diskCache, p *parser, now time.Time) *scraper {
+func newScraper(f *fetch.Client, cache *diskCache, p *parser, now time.Time) *scraper {
 	return &scraper{f: f, cache: cache, p: p, now: now}
 }
 
@@ -98,13 +100,13 @@ func (s *scraper) scrapeOne(ctx context.Context, u sourceURL) *sourceResult {
 	r := &sourceResult{sourceURL: u}
 	key := normalizeURL(u.URL)
 	entry := s.cache.entry(key)
-	var cond *validators
+	var cond *fetch.Validators
 	if entry.HasBody {
-		cond = &validators{ETag: entry.ETag, LastModified: entry.LastModified}
+		cond = &fetch.Validators{ETag: entry.ETag, LastModified: entry.LastModified}
 	}
 
 	start := time.Now()
-	resp, err := s.f.getUpgrading(ctx, u.URL, getOptions{cond: cond})
+	resp, err := s.f.GetUpgrading(ctx, u.URL, fetch.Options{Conditional: cond})
 	r.Latency = time.Since(start)
 
 	var body []byte

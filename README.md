@@ -8,6 +8,13 @@ I scrape the following sources to get a list of AltSources:
 - https://choco-ipa-library-v2.onrender.com/
 - https://appdb.to/
 All of these are used to gather a collection of AltSources which are then scraped to export their apps into one json file, `repo.json`.
+
+## Development
+
+Run `go run .` from the repository root to rebuild the feeds. Run `go test ./...` to test all packages.
+
+`main.go` is the command entry point. `internal/aiorepo` contains the feed builder, source discovery, and audit commands. `internal/fetch` handles HTTP requests, retries, and conditional requests.
+
 # Installation
 The spam repo contains only apps made by spam authors such as Nabzclan. The main repo includes none of these.
 ## Main Repo

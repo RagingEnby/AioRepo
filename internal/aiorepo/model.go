@@ -1,4 +1,4 @@
-package main
+package aiorepo
 
 // Output types. Field names and value types follow the AltStore classic
 // source format (the sideload build, not AltStore PAL). AltStore rejects a

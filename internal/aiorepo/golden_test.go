@@ -1,4 +1,4 @@
-package main
+package aiorepo
 
 import (
 	"bytes"
@@ -13,7 +13,7 @@ var update = flag.Bool("update", false, "rewrite testdata/golden from the curren
 
 // TestGolden parses trimmed copies of real sources in testdata/sources and
 // compares the output with testdata/golden. After an intended change, run
-// go test -run TestGolden -update and review the diff.
+// go test ./internal/aiorepo -run TestGolden -update and review the diff.
 func TestGolden(t *testing.T) {
 	files, err := filepath.Glob("testdata/sources/*.json")
 	if err != nil || len(files) == 0 {
@@ -57,7 +57,7 @@ func TestGolden(t *testing.T) {
 				t.Fatalf("%v (run with -update to create it)", err)
 			}
 			if !bytes.Equal(got, want) {
-				t.Errorf("output differs from %s; run go test -run TestGolden -update and review the diff", path)
+				t.Errorf("output differs from %s. Run go test ./internal/aiorepo -run TestGolden -update and review the diff", path)
 			}
 		})
 	}

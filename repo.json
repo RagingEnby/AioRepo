@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[11/30/26 18:25] Every single repo I could find, united.",
+  "subtitle": "[11/30/26 20:14] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 150 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -25,7 +25,7 @@
       "versions": [
         {
           "version": "5.35",
-          "date": "2026-11-30T18:25:41-05:00",
+          "date": "2026-11-30T20:14:52-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Shapeyard_5.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 100005137
@@ -36,7 +36,7 @@
         "privacy": {}
       },
       "version": "5.35",
-      "versionDate": "2026-11-30T18:25:41-05:00",
+      "versionDate": "2026-11-30T20:14:52-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Shapeyard_5.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 100005137
@@ -50,7 +50,7 @@
       "versions": [
         {
           "version": "16.15",
-          "date": "2026-11-30T18:25:41-05:00",
+          "date": "2026-11-30T20:14:52-05:00",
           "localizedDescription": "Injected with Pro",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Notability_16.15_Pro_%40thisismanpreets_apptesters.org.ipa",
           "size": 309349646
@@ -61,7 +61,7 @@
         "privacy": {}
       },
       "version": "16.15",
-      "versionDate": "2026-11-30T18:25:41-05:00",
+      "versionDate": "2026-11-30T20:14:52-05:00",
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Notability_16.15_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 309349646
@@ -78,7 +78,7 @@
         {
           "version": "1.8.36",
           "buildVersion": "74",
-          "date": "2026-11-30T18:25:41-05:00",
+          "date": "2026-11-30T20:14:52-05:00",
           "localizedDescription": "• 在其他来源中搜索\n• 直播间的刷新和画质按钮\n• 播放器更顺手\n• 订阅启动时更新\n• Telegram 频道：夸克线路和推广过滤\n• 小说搜索：当前书源、按作者\n• 设置重新整理\n• 弹幕改进\n• 更多修复\n\n• Search Other Sources\n• Refresh and Quality for live rooms\n• Player controls your way\n• Subscriptions update on launch\n• Telegram channels: Quark lines and a promo filter\n• Novel search: this source, or by author\n• Settings, reorganized\n• Better danmaku\n• More fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.36/Yingxia-1.8.36-ios.ipa",
           "size": 190102249,
@@ -135,10 +135,95 @@
         }
       },
       "version": "1.8.36",
-      "versionDate": "2026-11-30T18:25:41-05:00",
+      "versionDate": "2026-11-30T20:14:52-05:00",
       "versionDescription": "• 在其他来源中搜索\n• 直播间的刷新和画质按钮\n• 播放器更顺手\n• 订阅启动时更新\n• Telegram 频道：夸克线路和推广过滤\n• 小说搜索：当前书源、按作者\n• 设置重新整理\n• 弹幕改进\n• 更多修复\n\n• Search Other Sources\n• Refresh and Quality for live rooms\n• Player controls your way\n• Subscriptions update on launch\n• Telegram channels: Quark lines and a promo filter\n• Novel search: this source, or by author\n• Settings, reorganized\n• Better danmaku\n• More fixes",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.36/Yingxia-1.8.36-ios.ipa",
       "size": 190102249
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0-beta9-ios",
+          "buildVersion": "1.0.0-beta9-ios",
+          "date": "2026-11-30T20:14:52-05:00",
+          "localizedDescription": "iCube 1.0.0-beta9-ios Beta 9 for iOS",
+          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta9/iCube.ipa",
+          "size": 82799373,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.0-beta8-ios",
+          "buildVersion": "1.0.0-beta8-ios",
+          "date": "2026-11-30T20:14:52-05:00",
+          "localizedDescription": "iCube 1.0.0-beta8-ios Beta 8 for iOS",
+          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta8/iCube.ipa",
+          "size": 82893911,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.0-beta7-ios",
+          "buildVersion": "1.0.0-beta7-ios",
+          "date": "2026-11-30T20:14:52-05:00",
+          "localizedDescription": "iCube 1.0.0-beta7-ios Beta 7 for iOS",
+          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta7/iCube.ipa",
+          "size": 82893502,
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "837",
+          "date": "2026-11-30T19:21:10-05:00",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-837/Non-Jailbroken.ipa",
+          "size": 142273049,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0-beta9-ios",
+      "versionDate": "2026-11-30T20:14:52-05:00",
+      "versionDescription": "iCube 1.0.0-beta9-ios Beta 9 for iOS",
+      "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta9/iCube.ipa",
+      "size": 82799373
     },
     {
       "name": "Calendars",
@@ -149,7 +234,7 @@
       "versions": [
         {
           "version": "5.41.5",
-          "date": "2026-11-30T18:25:41-05:00",
+          "date": "2026-11-30T20:14:52-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Calendars_5.41.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 331744593
@@ -160,7 +245,7 @@
         "privacy": {}
       },
       "version": "5.41.5",
-      "versionDate": "2026-11-30T18:25:41-05:00",
+      "versionDate": "2026-11-30T20:14:52-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Calendars_5.41.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 331744593
@@ -174,7 +259,7 @@
       "versions": [
         {
           "version": "8.1.3",
-          "date": "2026-11-30T18:25:41-05:00",
+          "date": "2026-11-30T20:14:52-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/rPlayer_8.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 62592678
@@ -185,7 +270,7 @@
         "privacy": {}
       },
       "version": "8.1.3",
-      "versionDate": "2026-11-30T18:25:41-05:00",
+      "versionDate": "2026-11-30T20:14:52-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/rPlayer_8.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 62592678
@@ -199,7 +284,7 @@
       "versions": [
         {
           "version": "5.0.1",
-          "date": "2026-11-30T18:25:41-05:00",
+          "date": "2026-11-30T20:14:52-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/VDIT_5.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 235577111
@@ -210,7 +295,7 @@
         "privacy": {}
       },
       "version": "5.0.1",
-      "versionDate": "2026-11-30T18:25:41-05:00",
+      "versionDate": "2026-11-30T20:14:52-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/VDIT_5.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 235577111
@@ -458,91 +543,6 @@
       "versionDescription": "## Faster people and albums\n\n- **People** (#70): a person with thousands of photos used to load everything before showing anything (10+ seconds). The first photos now appear right away and the rest loads in the background. The header shows the full count from the start.\n- **Albums**: large albums load the same way.",
       "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
       "size": 3214174
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "809",
-          "date": "2026-11-30T10:27:16-05:00",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-809/Non-Jailbroken.ipa",
-          "size": 142258156,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0-beta9-ios",
-          "buildVersion": "1.0.0-beta9-ios",
-          "date": "2026-11-30T00:00:00-05:00",
-          "localizedDescription": "iCube 1.0.0-beta9-ios Beta 9 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta9/iCube.ipa",
-          "size": 82799373,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.0-beta8-ios",
-          "buildVersion": "1.0.0-beta8-ios",
-          "date": "2026-11-30T00:00:00-05:00",
-          "localizedDescription": "iCube 1.0.0-beta8-ios Beta 8 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta8/iCube.ipa",
-          "size": 82893911,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.0-beta7-ios",
-          "buildVersion": "1.0.0-beta7-ios",
-          "date": "2026-11-30T00:00:00-05:00",
-          "localizedDescription": "iCube 1.0.0-beta7-ios Beta 7 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta7/iCube.ipa",
-          "size": 82893502,
-          "minOSVersion": "15.6"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-11-30T10:27:16-05:00",
-      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-809/Non-Jailbroken.ipa",
-      "size": 142258156
     },
     {
       "name": "NekoSurf",

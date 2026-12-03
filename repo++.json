@@ -1,12 +1,37 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/1/26 20:24] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/3/26 01:24] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "UHF",
+      "bundleIdentifier": "com.nakiostudio.uhf.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.nakiostudio.uhf.ios.png",
+      "versions": [
+        {
+          "version": "2.11.0",
+          "date": "2026-12-03T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-12-2026/UHF_2.11.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 86144997
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.11.0",
+      "versionDate": "2026-12-03T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-12-2026/UHF_2.11.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 86144997
+    },
     {
       "name": "Tripsy",
       "bundleIdentifier": "app.tripsy.ios",
@@ -16,7 +41,7 @@
       "versions": [
         {
           "version": "3.10.12",
-          "date": "2026-12-01T20:24:22-05:00",
+          "date": "2026-12-02T00:00:00-05:00",
           "localizedDescription": "Injected with Premium",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Tripsy_3.10.12_Premium_%40thisismanpreets_apptesters.org.ipa",
           "size": 92862459
@@ -27,7 +52,7 @@
         "privacy": {}
       },
       "version": "3.10.12",
-      "versionDate": "2026-12-01T20:24:22-05:00",
+      "versionDate": "2026-12-02T00:00:00-05:00",
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Tripsy_3.10.12_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 92862459
@@ -41,7 +66,7 @@
       "versions": [
         {
           "version": "8.2.0",
-          "date": "2026-12-01T20:24:22-05:00",
+          "date": "2026-12-02T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/AdobeFresco_8.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 847708147
@@ -52,10 +77,35 @@
         "privacy": {}
       },
       "version": "8.2.0",
-      "versionDate": "2026-12-01T20:24:22-05:00",
+      "versionDate": "2026-12-02T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/AdobeFresco_8.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 847708147
+    },
+    {
+      "name": "ColoringBook",
+      "bundleIdentifier": "com.apalonapps.clrbook",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
+      "versions": [
+        {
+          "version": "1.5.9",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ColoringBook_1.5.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 182062347
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.5.9",
+      "versionDate": "2026-12-02T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ColoringBook_1.5.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 182062347
     },
     {
       "name": "PlanesLiveFree",
@@ -66,7 +116,7 @@
       "versions": [
         {
           "version": "3.10.60",
-          "date": "2026-12-01T20:24:22-05:00",
+          "date": "2026-12-02T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/PlanesLiveFree_3.10.60_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 125554272
@@ -77,10 +127,60 @@
         "privacy": {}
       },
       "version": "3.10.60",
-      "versionDate": "2026-12-01T20:24:22-05:00",
+      "versionDate": "2026-12-02T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/PlanesLiveFree_3.10.60_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 125554272
+    },
+    {
+      "name": "MobileScanner",
+      "bundleIdentifier": "com.glority.everlens",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.glority.everlens.png",
+      "versions": [
+        {
+          "version": "2.27.0",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/MobileScanner_2.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 127032445
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.27.0",
+      "versionDate": "2026-12-02T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/MobileScanner_2.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 127032445
+    },
+    {
+      "name": "FitnessAI",
+      "bundleIdentifier": "com.jakemor.firness-ai",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
+      "versions": [
+        {
+          "version": "26.1",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/FitnessAI_26.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 107938770
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "26.1",
+      "versionDate": "2026-12-02T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/FitnessAI_26.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 107938770
     },
     {
       "name": "SimplySing",
@@ -91,7 +191,7 @@
       "versions": [
         {
           "version": "3.2.7",
-          "date": "2026-12-01T20:24:22-05:00",
+          "date": "2026-12-02T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/SimplySing_3.2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 120438104
@@ -102,7 +202,7 @@
         "privacy": {}
       },
       "version": "3.2.7",
-      "versionDate": "2026-12-01T20:24:22-05:00",
+      "versionDate": "2026-12-02T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/SimplySing_3.2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 120438104
@@ -116,7 +216,7 @@
       "versions": [
         {
           "version": "7.2.2",
-          "date": "2026-12-01T20:24:22-05:00",
+          "date": "2026-12-02T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ProCCD_7.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 253894494
@@ -127,7 +227,7 @@
         "privacy": {}
       },
       "version": "7.2.2",
-      "versionDate": "2026-12-01T20:24:22-05:00",
+      "versionDate": "2026-12-02T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ProCCD_7.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 253894494
@@ -141,7 +241,7 @@
       "versions": [
         {
           "version": "3.6.3",
-          "date": "2026-12-01T20:24:22-05:00",
+          "date": "2026-12-02T00:00:00-05:00",
           "localizedDescription": "Injected with Premium",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ShutEye_3.6.3_Premium_%40thisismanpreets_apptesters.org.ipa",
           "size": 611997234
@@ -152,10 +252,35 @@
         "privacy": {}
       },
       "version": "3.6.3",
-      "versionDate": "2026-12-01T20:24:22-05:00",
+      "versionDate": "2026-12-02T00:00:00-05:00",
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ShutEye_3.6.3_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 611997234
+    },
+    {
+      "name": "Pinterest",
+      "bundleIdentifier": "pinterest",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png",
+      "versions": [
+        {
+          "version": "14.46",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Pinterest_14.46_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 188656976
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "14.46",
+      "versionDate": "2026-12-02T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Pinterest_14.46_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 188656976
     },
     {
       "name": "MDClock",
@@ -166,7 +291,7 @@
       "versions": [
         {
           "version": "2.78",
-          "date": "2026-12-01T20:24:22-05:00",
+          "date": "2026-12-02T00:00:00-05:00",
           "localizedDescription": "Injected with Pro",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/MDClock_2.78_Pro_%40thisismanpreets_apptesters.org.ipa",
           "size": 346530503
@@ -177,7 +302,7 @@
         "privacy": {}
       },
       "version": "2.78",
-      "versionDate": "2026-12-01T20:24:22-05:00",
+      "versionDate": "2026-12-02T00:00:00-05:00",
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/MDClock_2.78_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 346530503
@@ -2545,31 +2670,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Hevy_3.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 147684210
-    },
-    {
-      "name": "FitnessAI",
-      "bundleIdentifier": "com.jakemor.firness-ai",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
-      "versions": [
-        {
-          "version": "26.0",
-          "date": "2026-11-29T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/FitnessAI_26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 107918687
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "26.0",
-      "versionDate": "2026-11-29T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/FitnessAI_26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 107918687
     },
     {
       "name": "JSCodePad",
@@ -6858,65 +6958,6 @@
       "size": 43194820
     },
     {
-      "name": "YouTube plus (Hacked)",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "PoomSmart",
-      "subtitle": "Features: • no ads • 120Hz screen recording trail • YTPiP 1.12.15 Picture-in-Picture • YTKACE 1.1.8 • YTHUD 2.",
-      "localizedDescription": "Features: • no ads • 120Hz screen recording trail • YTPiP 1.12.15 Picture-in-Picture • YTKACE 1.1.8 • YTHUD 2.7.0 Unlocks high-quality video; settings - video preferences - quality • YTLite 6.0 Cracked by Zarzel • Mute 1.4.1 | Quality 1.3.6 | Speed 1.7.3 The player interface displays quality/mute buttons; settings - video overlay - enable manually. The YTKACE and YTLite plugins have overlapping functionality and may conflict. Choose to disable one of them.\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.nabzclan.vip/images/1795758003_9285.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17957580033359325.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17957580032839609.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17957580035879173.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17957580039585841.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17957580035901508.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "21.46.3",
-          "buildVersion": "21.46.3",
-          "date": "2026-11-27T00:40:03-05:00",
-          "localizedDescription": "YouTube plus (Hacked) v21.46.3 (160.20 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/7/app_7_nabzclan_sidelix.ipa",
-          "size": 168439116,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
-        }
-      },
-      "version": "21.46.3",
-      "versionDate": "2026-11-27T00:40:03-05:00",
-      "versionDescription": "YouTube plus (Hacked) v21.46.3 (160.20 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/7/app_7_nabzclan_sidelix.ipa",
-      "size": 168439116
-    },
-    {
       "name": "Parking Jam 3D (Hacked)",
       "bundleIdentifier": "com.uqxuwtxbbu.parkingjam",
       "developerName": "NabzClan",
@@ -8204,31 +8245,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Crsel_1.6.8_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 116749802
-    },
-    {
-      "name": "MobileScanner",
-      "bundleIdentifier": "com.glority.everlens",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.glority.everlens.png",
-      "versions": [
-        {
-          "version": "2.26.6",
-          "date": "2026-11-24T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/MobileScanner_2.26.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 126980849
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.26.6",
-      "versionDate": "2026-11-24T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/MobileScanner_2.26.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 126980849
     },
     {
       "name": "SimplyGuitar",
@@ -15519,72 +15535,6 @@
       "size": 60867845
     },
     {
-      "name": "Pinterest (Hacked)",
-      "bundleIdentifier": "pinterest",
-      "developerName": "NabzClan",
-      "subtitle": "Hack feature: Download Videos",
-      "localizedDescription": "Hack feature: Download Videos\n\nAbout Pinterest\n\nPinterest is a place of endless possibilities. You can:\n\n- Discover everyday inspiration\n\n- Shop styles you love\n\n- Try and learn something new\n\nCreate boards, save Pins and make collages of all your inspiration. Unlock billions of ideas, from fashion tips and easy recipes to DIY projects and fresh ways to redo your space. Creating the life you love?\n\nIt's Possible.\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.nabzclan.vip/images/1795363440_4840.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17953634404964306.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17953634406812765.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17953634409170579.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17953634406886397.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17953634405596251.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17953634406989641.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "14.45",
-          "buildVersion": "3",
-          "date": "2026-11-22T11:04:00-05:00",
-          "localizedDescription": "Tweak: Download Videos",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/51/app_51_nabzclan_sidelix.ipa",
-          "size": 168222112,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCalendarsUsageDescription": "Pinterest uses your calendar to add classes you booked.",
-          "NSCameraUsageDescription": "Pinterest can use your camera to make new Pins or find ideas inspired by what's around you.",
-          "NSContactsUsageDescription": "This only helps you look people up, it will not upload your contacts.",
-          "NSFocusStatusUsageDescription": "Pinterest uses your Focus status to send fewer notifications when you're busy.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "Pinterest uses your location to provide better experiences like sending push notifications about the best\n    ideas nearby and showing more relevant Pins and ads.",
-          "NSLocationAlwaysUsageDescription": "Pinterest uses your location to provide better experiences like sending push notifications about the best ideas nearby and showing more relevant Pins and ads.",
-          "NSLocationWhenInUseUsageDescription": "Pinterest uses your location to provide better experiences like sending push notifications about the best\n    ideas nearby and showing more relevant Pins and ads.",
-          "NSMicrophoneUsageDescription": "Pinterest can use your microphone to record audio while using your camera to make new Pins.",
-          "NSPhotoLibraryAddUsageDescription": "Pinterest can find you ideas inspired by your photos, or use them to make new Pins.",
-          "NSPhotoLibraryUsageDescription": "Pinterest can find you ideas inspired by your photos, or use them to make new Pins.",
-          "NSSiriUsageDescription": "Pinterest uses Siri to allow you to search for Pins.",
-          "NSSpeechRecognitionUsageDescription": "You can use speech recognition to record your voice to help you search on Pinterest.",
-          "NSUserTrackingUsageDescription": "This allows Pinterest to provide you with a more personalized ads experience."
-        }
-      },
-      "version": "14.45",
-      "versionDate": "2026-11-22T11:04:00-05:00",
-      "versionDescription": "Tweak: Download Videos",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/51/app_51_nabzclan_sidelix.ipa",
-      "size": 168222112
-    },
-    {
       "name": "Speak4Me (Hacked)",
       "bundleIdentifier": "com.yadux.Speak4Me",
       "developerName": "NabzClan",
@@ -20631,31 +20581,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/Labbet_2.69_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 82936911
-    },
-    {
-      "name": "ColoringBook",
-      "bundleIdentifier": "com.apalonapps.clrbook",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
-      "versions": [
-        {
-          "version": "1.5.8",
-          "date": "2026-09-22T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/ColoringBook_1.5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 180100483
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.5.8",
-      "versionDate": "2026-09-22T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/ColoringBook_1.5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 180100483
     },
     {
       "name": "Peachy",

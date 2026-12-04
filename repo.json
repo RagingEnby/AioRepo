@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/4/26 02:34] Every single repo I could find, united.",
+  "subtitle": "[12/4/26 15:24] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -25,6 +25,16 @@
       "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.8.41",
+          "buildVersion": "80",
+          "date": "2026-12-04T15:24:06-05:00",
+          "localizedDescription": "• 全新“现在观看”\n• 双指缩放画面\n• 进度预览与片头片尾标记\n• 播放器内的节目单\n• 始终显示时间和电量\n• 继续观看已缓存的剧集\n• 评分更全，图片更快\n• 受 Cloudflare 保护的 Python 源\n• 逐字歌词\n• 更多改进\n\n• New Watch Now Look\n• Pinch to Zoom\n• Scrub Preview and Intro Marks\n• Program Guide in the Player\n• Always Show Time and Battery\n• Continue Cached Shows\n• More Ratings, Faster Pictures\n• Python Sources Behind Cloudflare\n• Word-by-Word Lyrics\n• More Improvements",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.41/Yingxia-1.8.41-ios.ipa",
+          "size": 200604450,
+          "sha256": "abe70e3181b379fb0ae2aee36c5e5d5f7b6248b2d9badc8a203a6a0bef0144ee",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.8.40",
           "buildVersion": "79",
@@ -64,16 +74,6 @@
           "size": 190386947,
           "sha256": "7aac5597ec5d2cb3a6a21e05335fda6a6c935cead8309d8276c0f9401564ae70",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.36",
-          "buildVersion": "74",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "• 在其他来源中搜索\n• 直播间的刷新和画质按钮\n• 播放器更顺手\n• 订阅启动时更新\n• Telegram 频道：夸克线路和推广过滤\n• 小说搜索：当前书源、按作者\n• 设置重新整理\n• 弹幕改进\n• 更多修复\n\n• Search Other Sources\n• Refresh and Quality for live rooms\n• Player controls your way\n• Subscriptions update on launch\n• Telegram channels: Quark lines and a promo filter\n• Novel search: this source, or by author\n• Settings, reorganized\n• Better danmaku\n• More fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.36/Yingxia-1.8.36-ios.ipa",
-          "size": 190102249,
-          "sha256": "902ab4501801178bf8427ee5e92fd001a4d35214a5a4deb6dd216a140c93b85a",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -86,11 +86,249 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
         }
       },
-      "version": "1.8.40",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "• Anime4K 与 Waifu2x 超分\n• 小组件和 Apple TV 顶部推荐\n• 漫画：离线阅读与更多\n• 本机翻译字幕\n• Plex 登录与进度同步\n• 从其他设备添加\n• 按你的方式安排“现在观看”\n• 检测并整理点播源\n• 更多改进\n\n• Anime4K and Waifu2x Upscaling\n• Widgets and Top Shelf\n• Comics: Offline Reading and More\n• Translate Subtitles on Your Device\n• Plex Sign-In and Synced Progress\n• Add from Another Device\n• Watch Now Your Way\n• Check and Tidy Your Sources\n• More Improvements",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.40/Yingxia-1.8.40-ios.ipa",
-      "size": 199924893
+      "version": "1.8.41",
+      "versionDate": "2026-12-04T15:24:06-05:00",
+      "versionDescription": "• 全新“现在观看”\n• 双指缩放画面\n• 进度预览与片头片尾标记\n• 播放器内的节目单\n• 始终显示时间和电量\n• 继续观看已缓存的剧集\n• 评分更全，图片更快\n• 受 Cloudflare 保护的 Python 源\n• 逐字歌词\n• 更多改进\n\n• New Watch Now Look\n• Pinch to Zoom\n• Scrub Preview and Intro Marks\n• Program Guide in the Player\n• Always Show Time and Battery\n• Continue Cached Shows\n• More Ratings, Faster Pictures\n• Python Sources Behind Cloudflare\n• Word-by-Word Lyrics\n• More Improvements",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.41/Yingxia-1.8.41-ios.ipa",
+      "size": 200604450
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "搜书快一点，读书舒服一点。",
+      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。\n\nSource: 小浣熊阅读",
+      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#315C50",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/bookshelf.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/search.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/reader.png",
+            "width": 1206,
+            "height": 2622
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.20",
+          "buildVersion": "35",
+          "date": "2026-12-04T13:30:48-05:00",
+          "localizedDescription": "小浣熊阅读 0.1.20（构建 35），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 长按书架中的书可更换封面，支持相册、文件、已有书源和搜源结果，也可恢复默认封面。\n- 搜索结果可选择「仅按来源数降序」，切换后立即重排并记住设置。\n- EPUB 文字阅读模式支持多级目录的展开和折叠。减少动画翻页时的闪烁和字重变化，改进自动翻页及朗读暂停、恢复。\n- 修复 MeloTTS 离线语音下载，支持镜像切换和断点续传，并显示下载进度。\n- 修复阅读进度回写与 WebDAV 同步、书源网页登录后的章节缓存刷新，以及 iOS 15 部分菜单跳转和中文显示问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。同页的 SHA256SUMS 可用于校验文件。封面功能已通过模拟器回归，本安装包尚未进行真机安装验证。在线阅读请自行导入书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.20/legado-ios-v0.1.20-build35-unsigned.ipa",
+          "size": 30442486,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描书源和净化规则的导入二维码。",
+          "NSPhotoLibraryAddUsageDescription": "用于保存阅读页面中的图片到照片图库。"
+        }
+      },
+      "version": "0.1.20",
+      "versionDate": "2026-12-04T13:30:48-05:00",
+      "versionDescription": "小浣熊阅读 0.1.20（构建 35），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 长按书架中的书可更换封面，支持相册、文件、已有书源和搜源结果，也可恢复默认封面。\n- 搜索结果可选择「仅按来源数降序」，切换后立即重排并记住设置。\n- EPUB 文字阅读模式支持多级目录的展开和折叠。减少动画翻页时的闪烁和字重变化，改进自动翻页及朗读暂停、恢复。\n- 修复 MeloTTS 离线语音下载，支持镜像切换和断点续传，并显示下载进度。\n- 修复阅读进度回写与 WebDAV 同步、书源网页登录后的章节缓存刷新，以及 iOS 15 部分菜单跳转和中文显示问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。同页的 SHA256SUMS 可用于校验文件。封面功能已通过模拟器回归，本安装包尚未进行真机安装验证。在线阅读请自行导入书源。",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.20/legado-ios-v0.1.20-build35-unsigned.ipa",
+      "size": 30442486
+    },
+    {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.84",
+          "buildVersion": "455",
+          "date": "2026-12-04T08:01:37-05:00",
+          "localizedDescription": "- Bug reports signed with your Twitch account are now linked to it: they come back in \"My reports\" after a reinstall, on another device or from the website\n- Player: double-tapping the middle of the video shows or hides the chat in landscape again when double-tap seeking is on, on VODs too\n- Search: clearing the field (✕ or erasing the text) goes back to the start screen",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-455/TwitchUnblock.ipa",
+          "size": 5113030
+        },
+        {
+          "version": "1.7.83",
+          "buildVersion": "454",
+          "date": "2026-12-02T15:31:16-05:00",
+          "localizedDescription": "- iPad: opening the chat keyboard in portrait no longer makes the keyboard flicker and the chat go blank\n- Multi-live: typing in the chat on a small iPhone in portrait no longer closes the keyboard",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-454/TwitchUnblock.ipa",
+          "size": 5102144
+        },
+        {
+          "version": "1.7.82",
+          "buildVersion": "453",
+          "date": "2026-12-02T14:43:06-05:00",
+          "localizedDescription": "- Chat: when the last message slips off screen, the chat scrolls back to the bottom before rebuilding its list, so it no longer blinks or jumps to older messages (iPad in portrait).",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-453/TwitchUnblock.ipa",
+          "size": 5099254
+        },
+        {
+          "version": "1.7.81",
+          "buildVersion": "452",
+          "date": "2026-12-02T13:42:03-05:00",
+          "localizedDescription": "- Coming back from Picture in Picture no longer makes the screen flicker: the chat stays connected meanwhile, like in fullscreen.\n- Recent VODs with muted parts no longer freeze the app when they start or change quality.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-452/TwitchUnblock.ipa",
+          "size": 5097066
+        },
+        {
+          "version": "1.7.80",
+          "buildVersion": "451",
+          "date": "2026-12-02T13:32:36-05:00",
+          "localizedDescription": "- Recent VODs with muted parts no longer freeze the app when they start or change quality.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-451/TwitchUnblock.ipa",
+          "size": 5096815
+        },
+        {
+          "version": "1.7.79",
+          "buildVersion": "450",
+          "date": "2026-12-02T12:29:21-05:00",
+          "localizedDescription": "- Chat: opening the emote panel, the keyboard or coming back from Picture in Picture no longer empties the chat for a second or makes the screen jump (iPad in portrait).",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-450/TwitchUnblock.ipa",
+          "size": 5096199
+        },
+        {
+          "version": "1.7.78",
+          "buildVersion": "449",
+          "date": "2026-12-02T11:46:43-05:00",
+          "localizedDescription": "- Switching quality on the Bulgaria source no longer freezes the app: each quality now gets an address of its own, like official Twitch.\n- Detailed log: images (badges, emotes) no longer fill the network lines, and \"Main thread blocked\" names the player step it was waiting on.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-449/TwitchUnblock.ipa",
+          "size": 5093200
+        },
+        {
+          "version": "1.7.77",
+          "buildVersion": "448",
+          "date": "2026-12-02T10:41:27-05:00",
+          "localizedDescription": "- New setting \"Detailed log\" at the top of the log screen (off by default): the app records much more (each playback and quality change step, network requests, what iOS says of the stream, audio, chat rate, memory) to understand a bug, kept apart from the normal log.\n- With \"Detailed log\" on, a bug report or a reply carries its last 400 lines (without tokens or signatures), and the form says so before sending.\n- \"Main thread blocked\" now says what the app was doing when it froze.\n- Apple TV: Settings → Recent errors has the \"Detailed log\" switch and \"Send the log to the developer\".",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-448/TwitchUnblock.ipa",
+          "size": 5092205
+        },
+        {
+          "version": "1.7.76",
+          "buildVersion": "446",
+          "date": "2026-12-01T15:57:03-05:00",
+          "localizedDescription": "- Settings → Player: add up to five \"My source\" and five \"My proxy\" entries, each with its own place in the source order.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-446/TwitchUnblock.ipa",
+          "size": 5059617
+        },
+        {
+          "version": "1.7.75",
+          "buildVersion": "445",
+          "date": "2026-12-01T14:35:31-05:00",
+          "localizedDescription": "- Announcements can now show \"Report a bug\" and \"Suggest an idea\" buttons that open the report form directly.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-445/TwitchUnblock.ipa",
+          "size": 5046081
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.84",
+      "versionDate": "2026-12-04T08:01:37-05:00",
+      "versionDescription": "- Bug reports signed with your Twitch account are now linked to it: they come back in \"My reports\" after a reinstall, on another device or from the website\n- Player: double-tapping the middle of the video shows or hides the chat in landscape again when double-tap seeking is on, on VODs too\n- Search: clearing the field (✕ or erasing the text) goes back to the start screen",
+      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-455/TwitchUnblock.ipa",
+      "size": 5113030
+    },
+    {
+      "name": "NekoSurf",
+      "bundleIdentifier": "com.wrngwrld.Chanyan",
+      "developerName": "wrngwrld",
+      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
+      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
+      "iconURL": "https://i.imgur.com/QvADqxl.png",
+      "tintColor": "#6DD4EC",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://i.imgur.com/B40QWPl.png"
+          },
+          {
+            "imageURL": "https://i.imgur.com/IAfnXoA.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "buildVersion": "331",
+          "date": "2026-12-04T05:30:06-05:00",
+          "localizedDescription": "Threads with many videos keep the phone cooler while you scroll, with solid bars and buttons instead of frosted ones.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B331/Runner.ipa",
+          "size": 32622042,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "308",
+          "date": "2026-11-13T11:12:46-05:00",
+          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
+          "size": 34224809,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.1",
+          "buildVersion": "300",
+          "date": "2026-11-09T15:33:00-05:00",
+          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
+          "size": 33419927,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.0",
+          "buildVersion": "293",
+          "date": "2026-10-29T06:38:10-04:00",
+          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
+          "size": 33123987,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.11.5",
+          "buildVersion": "286",
+          "date": "2026-10-16T18:13:00-04:00",
+          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
+          "size": 32500000,
+          "minOSVersion": "17.6"
+        },
+        {
+          "version": "0.11.4",
+          "buildVersion": "64",
+          "date": "2026-05-27T14:00:00-04:00",
+          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
+          "size": 42600000,
+          "minOSVersion": "17.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.13.1",
+      "versionDate": "2026-12-04T05:30:06-05:00",
+      "versionDescription": "Threads with many videos keep the phone cooler while you scroll, with solid bars and buttons instead of frosted ones.",
+      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B331/Runner.ipa",
+      "size": 32622042
     },
     {
       "name": "TwinDesk",
@@ -160,6 +398,116 @@
       "versionDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
       "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
       "size": 4315769
+    },
+    {
+      "name": "Venera",
+      "bundleIdentifier": "io.github.kyosee.venera",
+      "developerName": "Kyosee",
+      "subtitle": "A cross-platform manga/comic reader",
+      "localizedDescription": "Venera is a cross-platform manga/comic reader.\n\nSource: Venera",
+      "iconURL": "https://raw.githubusercontent.com/Kyosee/venera/master/assets/app_icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "buildVersion": "270",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- The reader's new image menu lets you collect or uncollect an image, save it, favorite the comic, or download its chapter. Under Reading settings → Long press action, Image actions is the default; you can also choose Zoom image or Not enable. Desktop users can right-click to open the menu and copy the image. (#395)\n- Retranslate just the current page from the top-bar More menu or by holding the original/translated image toggle. (#396)\n- Choose how each source checks for updates: expand the source on the Comic Source page, then set Update detection method to By update time (the default) or By new chapters. Each source uses only the selected method. Chapter comparison detects newly added chapters and works with complete catalogs and stable chapter IDs even when update dates are unreliable, without changing source scripts. The first check after switching methods records a starting point without reporting existing chapters as new. (#400)\n- When a downloaded chapter cannot be read, download it again directly from the reader. The reader refreshes after a successful download and keeps your reading position. (#402)\n\n### Changed\n- Settings → Sync & data is now organized into WebDAV Sync, Sync preferences, and Data import & export. Sync Local Comic Images has moved to Sync preferences and is off by default; enable Sync Local Comics first to choose whether to sync image files. WebDAV connection status, sync progress, and results are also clearer.\n- Unified dialog and message styles for more consistent feedback when managing favorites, reading, and changing settings.\n- Simplified and Traditional Chinese conversion now runs locally, with improved Traditional-to-Simplified word conversion and better preservation of the original lines and columns. (#401)\n- When a data check fails during import, export, or WebDAV sync, the message identifies the affected data and explains the reason. (#398)\n\n### Fixed\n- Fixed source ID conflicts when importing or syncing some backups across devices, and added checks before import to reduce the risk of invalid data affecting local records. (#398)\n- Fixed backups sometimes missing recently saved records, improving automatic backups while reading. (#398)\n- Fixed the progress indicator remaining on screen after a manual export fails. The reason for the failure is now shown. (#398)\n- Fixed WebDAV uploads failing because custom covers were missing after syncing with older devices, and prevented incomplete covers from replacing existing originals.\n- Fixed favorites lists jumping to a different scroll position after a refresh or when returning to the list. (#394)\n- Improved wrapping of long comic titles and fixed text overflowing some lists and cards. (#397)\n- Fixed home-page covers occasionally losing their rounded corners after refreshing or changing images. (#399)\n- Fixed some vertical text, neighboring speech bubbles, and captions being mixed together or overlapping during translation. Areas with incomplete recognition or translations that do not fit keep their original text. (#401)\n- Fixed some downloads being marked complete despite missing pages, incomplete images, or invalid covers, and improved reliability when resuming paused downloads. (#402)\n- Fixed some completed actions accidentally closing another dialog or page.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.3...v3.0.4",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.4/VeneraX-ios-3.0.4%2B270.ipa",
+          "size": 41036114,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.3",
+          "buildVersion": "267",
+          "date": "2026-11-28T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n\n- Added support for AVIF comic images in online and offline reading, local folders, and CBZ archives. Animated AVIF images display only their first frame on some devices. (#393)\n- AVIF images are also supported in custom covers, reading widgets, and AI translation. (#393)\n- Added a desktop reader shortcut for AI translation. Press F8 by default to turn translation on or off for the current comic, with options to change or clear the binding in Settings. (#389)\n- Added a few little surprises for you to discover.\n\n### Changed\n\n- Improved text recognition performance for AI translation on Android, HarmonyOS, iOS, Windows, macOS, and Linux by reducing image processing time before recognition.\n\n### Fixed\n\n- Fixed Android incorrectly reporting \"Invalid comic\" when importing some local comic folders with similar names. (#387)\n- Fixed the number of comics available in Draw One's \"Local comics · All\" pool not matching the local library count. (#390)\n- Fixed vertical dialogue being laid out horizontally or shifted away from its original columns in cases such as Traditional-to-Simplified Chinese conversion. (#388)\n- Fixed Japanese long vowel marks being drawn in the wrong orientation in vertical dialogue. (#388)\n- Fixed small punctuation marks, such as ellipsis dots, remaining on plain speech bubble backgrounds after AI translation. (#388)\n- Fixed incomplete removal of dialogue near page edges while preserving panel borders. (#388)\n- Fixed Windows being unable to extract app update packages in some system environments.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.2...v3.0.3",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.3/VeneraX-ios-3.0.3%2B267.ipa",
+          "size": 40925901,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.2",
+          "buildVersion": "266",
+          "date": "2026-11-24T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n\n- The AI translation guide lets you compare an original page with its translation and walks you through any setup still needed for a comic.\n- See which blocking rules match a comic on its details page. (#383)\n- Random Comic Draw can now pick from your local library, including comics you haven’t added to favorites. (#384)\n- Choose a custom cover for an individual comic or a collection from its details page, and restore the default cover at any time. (#361)\n- Include custom covers in app backups and exported comic archives, with incremental WebDAV syncing to reduce repeated transfers. (#361)\n- Added a mobile \"Return to Home before exiting\" option, enabled by default. Back from another main tab returns to Home first; this can be turned off in Settings. (#243)\n- AI translation now offers \"All text\" and \"Dialogue only\" scopes, including separate settings for individual comics. (#365)\n- \"Dialogue only\" mode offers an optional dialogue detection model to help distinguish speech inside bubbles from text outside them. (#365)\n- When the current page has a translation and the reader is displaying the translated page, open More → View page translation to read or copy the text. (#365)\n- View model sources and license information offline in the app before downloading translation models. (#365)\n\n### Changed\n\n- Find downloaded models, custom source languages and the model library under Settings → AI Translation → Model Management. The library groups downloads into text detection, text recognition and optional enhancements, with the download source selector above the tabs.\n- All languages share one text detector. PP-OCRv5 mobile is still the default, and PP-OCRv6 small is available as an alternative. To read the detected text, choose the recognition model and dictionary for the source language.\n- \"Update Comics Info\" for a favorites folder can continue after its progress dialog is closed. View progress and results, or cancel the task, from the task center.\n- In-app update downloads now show the amount downloaded and the total package size for clearer progress.\n- Downloads of updates, models, and comic images now slow down when the device takes longer to write the data, reducing memory use.\n- Improved text removal during translation by repairing the original lettering more precisely, reducing damage to bubble outlines, background patterns, and artwork. (#365)\n- Switching between \"All text\" and \"Dialogue only\" reuses matching saved translations where possible to reduce repeated translation requests. (#365)\n\n### Fixed\n\n- Fixed batch comic archive imports sometimes failing after selecting a folder with the Android system file picker. (#386)\n- Fixed saving files to some cloud storage providers through the Android file picker.\n- Fixed comics with the same displayed author being separated when sorting the local library or search results by author. (#385)\n- Fixed single draws showing multiple card backs in Random Comic Draw.\n- Fixed the Recent Reading widget sometimes keeping a blank cover after the app went into the background. (#374)\n- Fixed reopening the app triggering another automatic update check too soon after a comic source failed. (#374)\n- Fixed a late translation service test result appearing after its dialog had been closed.\n- Fixed reinstalling a removed detector overriding the current detector selection.\n- Fixed quick horizontal swipes not reliably saving or unsaving the current image in vertical scrolling mode when swipe collection is enabled. (#349)\n- Fixed a possible crash when canceling network requests. (#349)\n- Fixed a possible Android crash when accessing authorized folders after a background task finishes. (#349)\n- Fixed Search, History, and Downloads continuing to show old comic titles after the source updates them. (#367)\n- Fixed favorites sometimes displaying a numeric ID instead of the correct title after opening a comic by its ID. (#375)\n- Fixed extra blank space at the bottom of the reader settings sidebar that prevented content from extending behind the gesture bar. (#349, #374)\n- Fixed some dense dialogue and vertical text being missed during recognition or translation. (#365)\n- Fixed translations overlapping between neighboring bubbles and long sentences not displaying fully. (#365)\n- Fixed an existing page translation being lost when a retry recognizes no text. (#365)\n- Fixed automatic comic update checks restarting shortly after cancellation. Canceling now defers them until the next check interval, while manual checks remain available. (#374)\n- Fixed scheduled comic update checks on HarmonyOS sometimes waiting until the app was reopened. Actual timing remains subject to the system's background management. (#374)\n- Fixed frequent notification sounds during real-time WebDAV syncing on HarmonyOS. (#349, #374)\n- Fixed pending reading progress not promptly attempting to sync when HarmonyOS moves the app to the background or locks the screen. (#374)\n- Fixed successful responses from some WebDAV servers being treated as failures and preventing sync from continuing. (#361)\n\n### Removed\n\n- Removed the unofficial PP-OCRv4 detector and Chinese / Latin recognition preset from the model library. Previously downloaded files can still be viewed or deleted under My models → Legacy model files.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.1...v3.0.2",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.2/VeneraX-ios-3.0.2%2B266.ipa",
+          "size": 40285175,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.1",
+          "buildVersion": "260",
+          "date": "2026-11-20T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n\n- Android can now schedule update checks in the background without opening the app; timing depends on the system's background restrictions. (#359)\n- Android and Windows now support smaller downloads for future updates when a matching incremental package is available. Updating from 3.0.0 to this version still requires a full package.\n- Re-translate an individual page while reading without re-translating the entire chapter. (#174)\n- Comic exports can now include translation data so saved translations can be used on another device.\n- The Tasks page now shows the download queue, including the current comic, progress and speed, with a shortcut to download management.\n- Manually importing a full app backup can restore WebDAV account details, followed folders and translation performance settings that have not been configured on this device. Sync backups continue to keep these settings separate on each device. (#349)\n- After an abnormal exit, preview, copy, save or share a diagnostic report to help report crashes and freezes. The report automatically masks recognized sensitive information, such as URLs, email addresses, WebDAV account details, passwords, cookies, access tokens, API keys, comic source names and personal details in file paths.\n- Repeated launch failures now open a recovery screen with options to start in safe mode, view a diagnostic report or try a normal launch.\n\n### Changed\n\n- Pre-translation and the translation library now share a chapter management page with search, status filters, progress and batch actions to start, pause, resume, cancel, re-translate or delete translations.\n- Translation chapters show known page totals and let you fetch missing totals. Page counts are retained when the corresponding translations are synced, imported or exported.\n- Local comics on the home page now follow the sort order selected in the local library. (#351)\n- Reading statistics now remember the last selected tab. (#350)\n- Download completion notifications on Android and HarmonyOS now open the local library so finished comics are easier to find.\n- Saved favorite images now show their chapter and can be viewed one chapter at a time. (#349)\n- Smoother local comic reading with two-page layouts, wide-page splitting and rapid page turns, with less stuttering during sync and home-screen widget updates. (#352, #355)\n- WebDAV real-time sync now groups reading progress from consecutive page turns into one upload. It tries to sync after about 15 seconds without further changes, or about 30 seconds after the first unsynced change if page turns continue. Leaving the reader saves the latest progress and attempts to sync it, reducing stuttering and data usage from frequent backup uploads.\n\n### Fixed\n\n- Fixed temporary image stretching, layout jumps and unstable reading positions when rotating the device. (#349)\n- Fixed tapping the page edge failing to open the previous chapter from the first page or the next chapter from the last page. (#349)\n- Fixed per-comic reading settings saved for the same local comic on another device not taking effect. Enabled settings on the current device still take priority. (#353)\n- Fixed unfinished pre-translation tasks losing their paused state or being unavailable to resume after restarting the app. (#189)\n- Fixed pages with incomplete translation replies being treated as finished. Missing translations can now be retried. (#155)\n- Fixed update checks and pre-translation being interrupted too soon after switching HarmonyOS to the background. (#349)\n- Fixed an earlier check causing a scheduled check at the configured daily time to be skipped. (#349)\n- Fixed long stalls when opening or returning to the app, or entering from a home-screen widget, while local comic folders were being read. (#349)\n- Fixed home-screen update widgets confusing unread comic counts with the results of the last check. (#349)\n- Fixed HarmonyOS home-screen widgets failing to show updated page numbers, chapters or covers. (#349)\n- Fixed repeated entries from widgets, launcher shortcuts or notifications stacking duplicate pages, and update-check shortcuts opening an incomplete version of the page. (#349)\n- Fixed image favorites failing after chapters were inserted, reordered or replaced. A prompt lets you view or manage images saved from an older chapter version. (#349)\n- Fixed Windows in-app updates potentially leaving an incomplete installation when files were locked.\n- Fixed card sizes and button positions jumping when switching modes in the random comic draw dialog. (#354)\n- Fixed the HarmonyOS startup icon shrinking unexpectedly and losing its rounded corners. (#349)\n- Fixed iOS home-screen widgets potentially failing to read app data after the app was re-signed. (#349)\n- Fixed network error logs including response cookies, reducing the risk of exposing login information in exported logs.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.0...v3.0.1",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.1/VeneraX-ios-3.0.1%2B260.ipa",
+          "size": 39632748,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "258",
+          "date": "2026-11-15T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- Added a HarmonyOS version with two packages: ARM64 for phones and x64 for the emulator. The packages are unsigned, so you need to sign them yourself before installing (#296).\n- Added Recent reading, Following, New updates and Local comics widgets for Android, HarmonyOS (service cards), iOS and macOS; whether they work on Apple platforms depends on how the app is signed and sideloaded (#338).\n- Long-press the app icon to jump to Favorites, Following, History or Search on Android, iOS and HarmonyOS; on Android and iOS, open the app once after updating for the shortcuts to appear (#346).\n- Added an optional adaptive reading mode that tells vertical-scroll comics from paged comics by their images and picks a suitable reading mode (#333).\n- Added a first-use guide that helps new users set up language, permissions, backup restore and WebDAV; existing users skip it.\n- Added a \"Clear reading progress when deleting a single history entry\" option; when enabled, deleting one history entry also clears its reading progress, while reading time statistics are kept (#341).\n\n### Changed\n- Redesigned reading statistics with recent, monthly, all-time and custom date ranges, a reading calendar and trends, and total reading time per comic (#332, #342).\n- Random picks now offer Single draw and Choose from three, with no duplicate comics in the same round.\n- Local comics can now open to details or start reading on tap, sort by file size, and let you choose separately whether deleting removes the comic files, favorites and history (#321).\n- The favorites dialog now lets you add to or remove from several folders in a row without closing after each change (#345).\n- The Auto Language Filters switch is replaced by choosing which comic sources the search language filter applies to, so sources that do not support the filter are not affected.\n- Importing comics now shows the current step, a progress bar and the comic being processed; if the import fails partway, comics already copied are still added to the library (#347).\n- Downloads now continue past individual unavailable pages, and you can retry the missing pages or keep what was downloaded.\n- Turning back from the first page of a chapter now goes to the previous chapter's comments page first, then its last page (#343).\n- The chapter comments page now supports the tap-to-turn areas.\n- Redesigned the update dialog for clearer release notes and download progress.\n- The Windows update window now uses the app's colors and shows installation progress.\n- The log page now supports search, filtering by level and tag, export, and keeps the previous run's logs to help troubleshoot problems.\n- Covers stay cached longer (90 days after they were last viewed), and pull-to-refresh on a comic's details page updates its cover (#332).\n- Translation model downloads can resume after an interruption when the server allows it, and failed downloads can be retried (#335).\n- Improved the settings layout: the sidebar search box stays visible, groups use a single column on wide screens, and history settings moved to Browsing & filters.\n- On desktop, Esc and the mouse Back button now go back one level at a time instead of jumping to the home page.\n- Improved browsing performance in large libraries, with less lag when opening lists and switching pages.\n- Backups leave out unnecessary content, so they take less space while keeping all personal data.\n- Updated the user agreement and disclaimer.\n\n### Fixed\n- Fixed tapping Previous chapter in continuous reading changing the title but still showing the current chapter (#340).\n- Fixed page turns and the saved reading position getting out of sync in right-to-left continuous reading.\n- Fixed duplicated, misplaced or briefly unsplit images when turning pages quickly with wide page splitting or two images in landscape (#337).\n- Fixed quick repeated right swipes, or a right swipe during the page-turn animation, accidentally going back in right-to-left reading (#344).\n- Fixed downloads getting stuck after request or cache errors.\n- Fixed duplicated chapters in local comics after downloading more chapters.\n- Fixed missing or duplicated chapters and pages after exporting and re-importing comic archives and CBZ files.\n- Fixed comic archive import and export paths when using an external directory on Android.\n- Fixed incorrect task states after a PDF export failed or was canceled.\n- Fixed favorite tags containing commas or quotes being split or altered.\n- Fixed cleared reading progress being written back by refreshes and similar actions.\n- Fixed history entries for local comics read on another device having no cover and failing to open (#348).\n- Fixed updates already read on another device being marked as new again (#336).\n- Fixed saving WebDAV settings running the initial sync twice (#335).\n- Fixed the app lock not staying locked when device authentication is unavailable.\n- Fixed Esc closing the app lock screen on desktop.\n- Fixed titles and covers being squeezed and cut off in Brief mode on phones; the action button next to the title has been removed (#331).\n\n### Removed\n- No features were removed in this release.\n\n**HarmonyOS installation and signing**: https://github.com/Kyosee/VeneraX/blob/v3.0.0/doc/harmonyos-testing.en.md\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.12...v3.0.0",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.0/VeneraX-ios-3.0.0%2B258.ipa",
+          "size": 39423677,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "2.3.12",
+          "buildVersion": "257",
+          "date": "2026-11-08T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- Added a Multi-Select button to the local favorites toolbar for organizing comics in bulk.\n- Added Read and Continue reading actions to comic menus so you can start reading or resume your last position directly.\n- Added an Actions button to detailed comic lists on mobile for opening a comic's menu with a tap.\n\n### Changed\n- Improved compatibility with iOS 27 and iPhone Duo, including full-screen layouts on the unfolded inner display.\n- Organized settings into 10 categories, with category navigation on the left on desktop and a category list on mobile.\n- Settings pages now show common options first, with further options such as page layout and gestures under More settings.\n- Improved settings layouts on large screens, made single options fill their row, and tightened mobile header spacing to reduce empty space and duplicate titles.\n- Settings now switch between one and two panes based on the available width, improving layouts on foldables, split-screen views and smaller desktop windows.\n- Enlarged desktop comic menu text and click targets, and grouped actions such as favorites and collections more clearly.\n- Mobile comic menus now open as bottom sheets that emphasize reading and show shortcuts and current states for favorites, read later and downloads.\n- Updated the English and Chinese guides with the new settings paths, search, reader sidebar and menu controls.\n\n### Fixed\n- Fixed overlapping and overflowing text in the reading settings sidebar on high-resolution windows.\n- Fixed secondary settings opening full screen from the reader sidebar; navigation and Back now stay inside the sidebar.\n- Fixed duplicate spacing along screen edges on some devices and cramped settings content in narrow windows.\n- Fixed keyboard navigation not becoming available immediately after opening a desktop menu.\n- Fixed some guide contents entries failing to jump to their sections.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.11...v2.3.12",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.12/VeneraX-ios-2.3.12%2B257.ipa",
+          "size": 39009856,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "2.3.11",
+          "buildVersion": "254",
+          "date": "2026-11-07T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- The reading settings sidebar now has a search box at the top. Search in your display language or English, then select a result to jump to the setting, including options inside collapsed groups.\n- Long-press the night mode button to adjust its intensity in a compact popup. Changes appear immediately and are saved automatically.\n- Long-press the auto page turning button to choose between turning pages and scrolling. Scrolling is available in continuous reading modes; a short press still starts or stops automatic reading.\n- Linux users can now download AppImage packages for x86_64 and ARM64, alongside the existing installation packages.\n\n### Changed\n- Settings sliders and the reading progress bar now use rounded handles and gradient tracks that follow the app's theme color.\n\n### Fixed\n- Fixed the reading progress slider occasionally jumping to the page before the one selected.\n- Fixed chapter comments not appearing at the end of chapters in continuous reading modes when Show Chapter Comments is enabled.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.10...v2.3.11",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.11/VeneraX-ios-2.3.11%2B254.ipa",
+          "size": 39064421,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "2.3.10",
+          "buildVersion": "253",
+          "date": "2026-11-06T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- \"Split wide pages\" now works in gallery modes too: a landscape page (usually two pages scanned as one) is cut down the middle and each half gets a screen of its own. Choose \"Right half first\" or \"Left half first\"; pick \"Right half first\" for comics read right to left. It applies only with one image per screen.\n- With two or more images per screen in gallery modes, a new \"Shift pages by one\" button in the reader's bottom bar helps when an extra single page in a chapter, such as a color page or an ad, throws every later two-page spread out of line. Tap it and the current screen shows only its first image, and the pages after it are paired again from the next screen. Tap \"Undo page shift\" on the same screen to undo it. Shifts are saved per chapter and synced with your other reading settings.\n- Added \"Export Translation Results\" under Data & Sync. The file holds only translated pages; open it with \"Import App Data\" on another device to add them without changing anything else there.\n- \"Skip Sync Items\" has a new \"Translation Results\" entry that keeps translations on this device only, out of WebDAV sync.\n\n### Changed\n- When translations sync over WebDAV, translations you delete on one device (a chapter's, a whole comic's, or all of them with \"Clear translation results\") are now deleted on your other devices too, instead of being synced back.\n- With WebDAV sync on, translations are uploaded automatically when a pre-translation finishes.\n\n### Fixed\n- Fixed re-translated pages not reaching other devices over WebDAV sync. When two devices both have a page's translation, the newer one is now kept.\n- Fixed some pages failing AI translation over and over while still spending API tokens: replies that took a long time were cut off midway.\n- Fixed image enhancement not applying in gallery modes with one image per screen, and \"Copy Image\" and \"Save Image\" in the right-click menu reporting \"No Image\" there.\n- Fixed comics matching a block rule missing from the Local and Translation Library pages (while still showing on the home page), so they couldn't be opened or deleted.\n- Fixed tapping a follow-updates, sync, import/export or download notification on Android sometimes only bringing the app forward without opening the matching page. Tapping one while reading now closes the reader first, keeping your progress.\n- Fixed the Linux deb and Arch packages failing to start because of missing libraries.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.9...v2.3.10",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.10/VeneraX-ios-2.3.10%2B253.ipa",
+          "size": 39013148,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "2.3.9",
+          "buildVersion": "252",
+          "date": "2026-10-28T00:00:00-04:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- Local favorites can now have subfolders. Long-press or right-click a folder to create a subfolder, rename, move, sort its subfolders or delete it; when you delete a folder, you can move its subfolders up a level or delete them too.\n- Opening a folder shows its path, its subfolders and then its comics. A switch also shows the comics in its subfolders, and Back goes up one folder at a time.\n- Added a Keyboard shortcuts page on desktop (App settings > Window): change, clear or reset any shortcut, with a warning when two actions share one.\n- The reader's shortcuts can be changed: next/previous page, next/previous chapter, menu, auto page turning, night mode and collect image.\n- Windows: you can set a shortcut that hides the window to the tray and brings it back, even when \"Minimize to tray\" is off. It has no key by default.\n- Added \"Split wide pages\" for continuous top-to-bottom reading, set per comic: a landscape page (usually two pages scanned as one) is cut down the middle and the halves are stacked, each filling the screen width. Choose which half goes on top.\n\n### Changed\n- Fullscreen now toggles anywhere in the app with F11 (Ctrl+Cmd+F on macOS), replacing F12, which worked only in the reader.\n- Leaving the reader restores the fullscreen state you had before opening it.\n- With several images per page in gallery modes, a landscape image now gets a page of its own instead of sharing one with a portrait image.\n- In a narrow window, the favorites folder list opens as a side panel instead of squeezing the comics into a single column. Where it sits beside the comics, you can hide and show it.\n- With no folder selected, the favorites page shows all folders and network favorites as cards.\n\n### Fixed\n- Fixed right-to-left gallery pages with several images showing each image's translation on its neighbor. Pages translated before this update may need to be translated again.\n- Fixed the collect heart and translation status in the reader toolbar pointing at the wrong image when several images are shown per page. Collecting now acts on the image you picked.\n- Fixed newly imported local comics sometimes showing the author and links of a deleted comic. Comics already affected correct themselves when opened.\n- Fixed the cover of some local comics not showing in History.\n- Fixed creating or renaming a favorites folder silently failing when another folder's name differs only in letter case. It now says \"Folder already exists\", and renaming a folder to change only its letter case works.\n- Fixed a new favorites folder taking over the network favorites link of a deleted folder with the same name.\n- Fixed the favorites page still showing a folder after a sync or restore removed it.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.8...v2.3.9",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.9/VeneraX-ios-2.3.9%2B252.ipa",
+          "size": 38992132,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "2.3.8",
+          "buildVersion": "251",
+          "date": "2026-10-26T00:00:00-04:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- Added a full refresh on page turn for e-ink screens: after a page turn the screen briefly flashes a solid color to clear ghosting. Color, interval and duration are adjustable. Gallery modes only.\n- Added a ripple page turn for iReader e-readers: tap and key page turns in gallery modes use the device's own ripple effect, with adjustable speed. The option only appears on supported devices.\n- Auto page turning can now scroll continuously in continuous reading modes, at an adjustable speed. Touching or scrolling takes over, and auto scrolling picks up again shortly after you let go.\n- While auto page turning is running, speed / interval controls and a stop button appear above the bottom bar.\n- Added \"Keep screen on while reading\" to the reader settings, which keeps the screen on for the whole reading session (mobile only).\n\n### Changed\n- Auto page turning now pauses while the menu, a popup or another page is open, or the app is in the background, and continues when you return.\n- Auto page turning now keeps the screen on while it runs (mobile only).\n- Auto page turning now waits for a page that is still loading, and restarts its countdown after you turn a page yourself.\n- The app now runs on iOS 15.1 and later; it previously required iOS 16.\n\n### Fixed\n- Fixed the app crashing on launch on iOS 15 devices.\n- Fixed auto page turning sometimes stopping on its own, with no notice, while the next chapter was loading. It now stops only at the end or when a chapter fails to load, and shows a notice.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.7...v2.3.8",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.8/VeneraX-ios-2.3.8%2B251.ipa",
+          "size": 38931594,
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.4",
+      "versionDate": "2026-12-04T00:00:00-05:00",
+      "versionDescription": "## What's Changed\n\n### Added\n- The reader's new image menu lets you collect or uncollect an image, save it, favorite the comic, or download its chapter. Under Reading settings → Long press action, Image actions is the default; you can also choose Zoom image or Not enable. Desktop users can right-click to open the menu and copy the image. (#395)\n- Retranslate just the current page from the top-bar More menu or by holding the original/translated image toggle. (#396)\n- Choose how each source checks for updates: expand the source on the Comic Source page, then set Update detection method to By update time (the default) or By new chapters. Each source uses only the selected method. Chapter comparison detects newly added chapters and works with complete catalogs and stable chapter IDs even when update dates are unreliable, without changing source scripts. The first check after switching methods records a starting point without reporting existing chapters as new. (#400)\n- When a downloaded chapter cannot be read, download it again directly from the reader. The reader refreshes after a successful download and keeps your reading position. (#402)\n\n### Changed\n- Settings → Sync & data is now organized into WebDAV Sync, Sync preferences, and Data import & export. Sync Local Comic Images has moved to Sync preferences and is off by default; enable Sync Local Comics first to choose whether to sync image files. WebDAV connection status, sync progress, and results are also clearer.\n- Unified dialog and message styles for more consistent feedback when managing favorites, reading, and changing settings.\n- Simplified and Traditional Chinese conversion now runs locally, with improved Traditional-to-Simplified word conversion and better preservation of the original lines and columns. (#401)\n- When a data check fails during import, export, or WebDAV sync, the message identifies the affected data and explains the reason. (#398)\n\n### Fixed\n- Fixed source ID conflicts when importing or syncing some backups across devices, and added checks before import to reduce the risk of invalid data affecting local records. (#398)\n- Fixed backups sometimes missing recently saved records, improving automatic backups while reading. (#398)\n- Fixed the progress indicator remaining on screen after a manual export fails. The reason for the failure is now shown. (#398)\n- Fixed WebDAV uploads failing because custom covers were missing after syncing with older devices, and prevented incomplete covers from replacing existing originals.\n- Fixed favorites lists jumping to a different scroll position after a refresh or when returning to the list. (#394)\n- Improved wrapping of long comic titles and fixed text overflowing some lists and cards. (#397)\n- Fixed home-page covers occasionally losing their rounded corners after refreshing or changing images. (#399)\n- Fixed some vertical text, neighboring speech bubbles, and captions being mixed together or overlapping during translation. Areas with incomplete recognition or translations that do not fit keep their original text. (#401)\n- Fixed some downloads being marked complete despite missing pages, incomplete images, or invalid covers, and improved reliability when resuming paused downloads. (#402)\n- Fixed some completed actions accidentally closing another dialog or page.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.3...v3.0.4",
+      "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.4/VeneraX-ios-3.0.4%2B270.ipa",
+      "size": 41036114
     },
     {
       "name": "Reticulum",
@@ -274,91 +622,6 @@
       "versionDescription": "See the GitHub release notes for ios-v1.0.120.",
       "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.120/Reticulum-iOS-1.0.120-unsigned.ipa",
       "size": 4127783
-    },
-    {
-      "name": "NekoSurf",
-      "bundleIdentifier": "com.wrngwrld.Chanyan",
-      "developerName": "wrngwrld",
-      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
-      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
-      "iconURL": "https://i.imgur.com/QvADqxl.png",
-      "tintColor": "#6DD4EC",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://i.imgur.com/B40QWPl.png"
-          },
-          {
-            "imageURL": "https://i.imgur.com/IAfnXoA.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.13.1",
-          "buildVersion": "330",
-          "date": "2026-12-03T17:34:30-05:00",
-          "localizedDescription": "Threads open where you left them without jumping, new replies stay together below the thread until you've read them, and only threads saved for offline are kept on the phone.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B330/Runner.ipa",
-          "size": 32624514,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.13.0",
-          "buildVersion": "308",
-          "date": "2026-11-13T11:12:46-05:00",
-          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
-          "size": 34224809,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.1",
-          "buildVersion": "300",
-          "date": "2026-11-09T15:33:00-05:00",
-          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
-          "size": 33419927,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.0",
-          "buildVersion": "293",
-          "date": "2026-10-29T06:38:10-04:00",
-          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
-          "size": 33123987,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.11.5",
-          "buildVersion": "286",
-          "date": "2026-10-16T18:13:00-04:00",
-          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
-          "size": 32500000,
-          "minOSVersion": "17.6"
-        },
-        {
-          "version": "0.11.4",
-          "buildVersion": "64",
-          "date": "2026-05-27T14:00:00-04:00",
-          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
-          "size": 42600000,
-          "minOSVersion": "17.6"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.13.1",
-      "versionDate": "2026-12-03T17:34:30-05:00",
-      "versionDescription": "Threads open where you left them without jumping, new replies stay together below the thread until you've read them, and only threads saved for offline are kept on the phone.",
-      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B330/Runner.ipa",
-      "size": 32624514
     },
     {
       "name": "DouDuo",
@@ -846,107 +1109,6 @@
       "size": 790090535
     },
     {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.83",
-          "buildVersion": "454",
-          "date": "2026-12-02T15:31:16-05:00",
-          "localizedDescription": "- iPad: opening the chat keyboard in portrait no longer makes the keyboard flicker and the chat go blank\n- Multi-live: typing in the chat on a small iPhone in portrait no longer closes the keyboard",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-454/TwitchUnblock.ipa",
-          "size": 5102144
-        },
-        {
-          "version": "1.7.82",
-          "buildVersion": "453",
-          "date": "2026-12-02T14:43:06-05:00",
-          "localizedDescription": "- Chat: when the last message slips off screen, the chat scrolls back to the bottom before rebuilding its list, so it no longer blinks or jumps to older messages (iPad in portrait).",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-453/TwitchUnblock.ipa",
-          "size": 5099254
-        },
-        {
-          "version": "1.7.81",
-          "buildVersion": "452",
-          "date": "2026-12-02T13:42:03-05:00",
-          "localizedDescription": "- Coming back from Picture in Picture no longer makes the screen flicker: the chat stays connected meanwhile, like in fullscreen.\n- Recent VODs with muted parts no longer freeze the app when they start or change quality.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-452/TwitchUnblock.ipa",
-          "size": 5097066
-        },
-        {
-          "version": "1.7.80",
-          "buildVersion": "451",
-          "date": "2026-12-02T13:32:36-05:00",
-          "localizedDescription": "- Recent VODs with muted parts no longer freeze the app when they start or change quality.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-451/TwitchUnblock.ipa",
-          "size": 5096815
-        },
-        {
-          "version": "1.7.79",
-          "buildVersion": "450",
-          "date": "2026-12-02T12:29:21-05:00",
-          "localizedDescription": "- Chat: opening the emote panel, the keyboard or coming back from Picture in Picture no longer empties the chat for a second or makes the screen jump (iPad in portrait).",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-450/TwitchUnblock.ipa",
-          "size": 5096199
-        },
-        {
-          "version": "1.7.78",
-          "buildVersion": "449",
-          "date": "2026-12-02T11:46:43-05:00",
-          "localizedDescription": "- Switching quality on the Bulgaria source no longer freezes the app: each quality now gets an address of its own, like official Twitch.\n- Detailed log: images (badges, emotes) no longer fill the network lines, and \"Main thread blocked\" names the player step it was waiting on.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-449/TwitchUnblock.ipa",
-          "size": 5093200
-        },
-        {
-          "version": "1.7.77",
-          "buildVersion": "448",
-          "date": "2026-12-02T10:41:27-05:00",
-          "localizedDescription": "- New setting \"Detailed log\" at the top of the log screen (off by default): the app records much more (each playback and quality change step, network requests, what iOS says of the stream, audio, chat rate, memory) to understand a bug, kept apart from the normal log.\n- With \"Detailed log\" on, a bug report or a reply carries its last 400 lines (without tokens or signatures), and the form says so before sending.\n- \"Main thread blocked\" now says what the app was doing when it froze.\n- Apple TV: Settings → Recent errors has the \"Detailed log\" switch and \"Send the log to the developer\".",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-448/TwitchUnblock.ipa",
-          "size": 5092205
-        },
-        {
-          "version": "1.7.76",
-          "buildVersion": "446",
-          "date": "2026-12-01T15:57:03-05:00",
-          "localizedDescription": "- Settings → Player: add up to five \"My source\" and five \"My proxy\" entries, each with its own place in the source order.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-446/TwitchUnblock.ipa",
-          "size": 5059617
-        },
-        {
-          "version": "1.7.75",
-          "buildVersion": "445",
-          "date": "2026-12-01T14:35:31-05:00",
-          "localizedDescription": "- Announcements can now show \"Report a bug\" and \"Suggest an idea\" buttons that open the report form directly.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-445/TwitchUnblock.ipa",
-          "size": 5046081
-        },
-        {
-          "version": "1.7.74",
-          "buildVersion": "444",
-          "date": "2026-11-30T15:09:33-05:00",
-          "localizedDescription": "- Player: in portrait, a VOD's bottom bar stays on one line again, so the progress bar no longer sits on the play button.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-444/TwitchUnblock.ipa",
-          "size": 5037204
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.83",
-      "versionDate": "2026-12-02T15:31:16-05:00",
-      "versionDescription": "- iPad: opening the chat keyboard in portrait no longer makes the keyboard flicker and the chat go blank\n- Multi-live: typing in the chat on a small iPhone in portrait no longer closes the keyboard",
-      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-454/TwitchUnblock.ipa",
-      "size": 5102144
-    },
-    {
       "name": "Bangumi",
       "bundleIdentifier": "tv.bangumi.czy0729",
       "developerName": "czy0729",
@@ -1241,58 +1403,6 @@
       "versionDate": "2026-12-01T22:07:32-05:00",
       "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
       "size": 22479916
-    },
-    {
-      "name": "小浣熊阅读",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "subtitle": "搜书快一点，读书舒服一点。",
-      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。\n\nSource: 小浣熊阅读",
-      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#315C50",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/bookshelf.png",
-            "width": 1206,
-            "height": 2622
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/search.png",
-            "width": 1206,
-            "height": 2622
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/reader.png",
-            "width": 1206,
-            "height": 2622
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.1.19",
-          "buildVersion": "34",
-          "date": "2026-12-01T21:22:30-05:00",
-          "localizedDescription": "小浣熊阅读 0.1.19（构建 34），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复本地 TTS 读完一章后停播的问题。系统语音和 MeloTTS 离线语音均可在后台继续读下一章，按页朗读也能自动跨章。\n- 改进书源搜索与换源预览，降低批量测源时的内存占用。\n- 支持返回跳转前的阅读位置、按书调整净化规则、补齐离线插图，以及通过 WebDAV 与安卓阅读同步单本进度。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。同页的 SHA256SUMS 可用于校验下载文件。朗读跨章已通过模拟器验证，尚未进行真机安装验证。在线阅读请自行导入书源。",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.19/legado-ios-v0.1.19-build34-unsigned.ipa",
-          "size": 30192620,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "用于扫描书源和净化规则的导入二维码。",
-          "NSPhotoLibraryAddUsageDescription": "用于保存阅读页面中的图片到照片图库。"
-        }
-      },
-      "version": "0.1.19",
-      "versionDate": "2026-12-01T21:22:30-05:00",
-      "versionDescription": "小浣熊阅读 0.1.19（构建 34），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复本地 TTS 读完一章后停播的问题。系统语音和 MeloTTS 离线语音均可在后台继续读下一章，按页朗读也能自动跨章。\n- 改进书源搜索与换源预览，降低批量测源时的内存占用。\n- 支持返回跳转前的阅读位置、按书调整净化规则、补齐离线插图，以及通过 WebDAV 与安卓阅读同步单本进度。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。同页的 SHA256SUMS 可用于校验下载文件。朗读跨章已通过模拟器验证，尚未进行真机安装验证。在线阅读请自行导入书源。",
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.19/legado-ios-v0.1.19-build34-unsigned.ipa",
-      "size": 30192620
     },
     {
       "name": "NuvioTVOS",
@@ -2963,116 +3073,6 @@
       "versionDescription": "• TendieMaker updated to v1.1.1",
       "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
       "size": 108570045
-    },
-    {
-      "name": "Venera",
-      "bundleIdentifier": "io.github.kyosee.venera",
-      "developerName": "Kyosee",
-      "subtitle": "A cross-platform manga/comic reader",
-      "localizedDescription": "Venera is a cross-platform manga/comic reader.\n\nSource: Venera",
-      "iconURL": "https://raw.githubusercontent.com/Kyosee/venera/master/assets/app_icon.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "3.0.3",
-          "buildVersion": "267",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n\n- Added support for AVIF comic images in online and offline reading, local folders, and CBZ archives. Animated AVIF images display only their first frame on some devices. (#393)\n- AVIF images are also supported in custom covers, reading widgets, and AI translation. (#393)\n- Added a desktop reader shortcut for AI translation. Press F8 by default to turn translation on or off for the current comic, with options to change or clear the binding in Settings. (#389)\n- Added a few little surprises for you to discover.\n\n### Changed\n\n- Improved text recognition performance for AI translation on Android, HarmonyOS, iOS, Windows, macOS, and Linux by reducing image processing time before recognition.\n\n### Fixed\n\n- Fixed Android incorrectly reporting \"Invalid comic\" when importing some local comic folders with similar names. (#387)\n- Fixed the number of comics available in Draw One's \"Local comics · All\" pool not matching the local library count. (#390)\n- Fixed vertical dialogue being laid out horizontally or shifted away from its original columns in cases such as Traditional-to-Simplified Chinese conversion. (#388)\n- Fixed Japanese long vowel marks being drawn in the wrong orientation in vertical dialogue. (#388)\n- Fixed small punctuation marks, such as ellipsis dots, remaining on plain speech bubble backgrounds after AI translation. (#388)\n- Fixed incomplete removal of dialogue near page edges while preserving panel borders. (#388)\n- Fixed Windows being unable to extract app update packages in some system environments.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.2...v3.0.3",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.3/VeneraX-ios-3.0.3%2B267.ipa",
-          "size": 40925901,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.2",
-          "buildVersion": "266",
-          "date": "2026-11-24T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n\n- The AI translation guide lets you compare an original page with its translation and walks you through any setup still needed for a comic.\n- See which blocking rules match a comic on its details page. (#383)\n- Random Comic Draw can now pick from your local library, including comics you haven’t added to favorites. (#384)\n- Choose a custom cover for an individual comic or a collection from its details page, and restore the default cover at any time. (#361)\n- Include custom covers in app backups and exported comic archives, with incremental WebDAV syncing to reduce repeated transfers. (#361)\n- Added a mobile \"Return to Home before exiting\" option, enabled by default. Back from another main tab returns to Home first; this can be turned off in Settings. (#243)\n- AI translation now offers \"All text\" and \"Dialogue only\" scopes, including separate settings for individual comics. (#365)\n- \"Dialogue only\" mode offers an optional dialogue detection model to help distinguish speech inside bubbles from text outside them. (#365)\n- When the current page has a translation and the reader is displaying the translated page, open More → View page translation to read or copy the text. (#365)\n- View model sources and license information offline in the app before downloading translation models. (#365)\n\n### Changed\n\n- Find downloaded models, custom source languages and the model library under Settings → AI Translation → Model Management. The library groups downloads into text detection, text recognition and optional enhancements, with the download source selector above the tabs.\n- All languages share one text detector. PP-OCRv5 mobile is still the default, and PP-OCRv6 small is available as an alternative. To read the detected text, choose the recognition model and dictionary for the source language.\n- \"Update Comics Info\" for a favorites folder can continue after its progress dialog is closed. View progress and results, or cancel the task, from the task center.\n- In-app update downloads now show the amount downloaded and the total package size for clearer progress.\n- Downloads of updates, models, and comic images now slow down when the device takes longer to write the data, reducing memory use.\n- Improved text removal during translation by repairing the original lettering more precisely, reducing damage to bubble outlines, background patterns, and artwork. (#365)\n- Switching between \"All text\" and \"Dialogue only\" reuses matching saved translations where possible to reduce repeated translation requests. (#365)\n\n### Fixed\n\n- Fixed batch comic archive imports sometimes failing after selecting a folder with the Android system file picker. (#386)\n- Fixed saving files to some cloud storage providers through the Android file picker.\n- Fixed comics with the same displayed author being separated when sorting the local library or search results by author. (#385)\n- Fixed single draws showing multiple card backs in Random Comic Draw.\n- Fixed the Recent Reading widget sometimes keeping a blank cover after the app went into the background. (#374)\n- Fixed reopening the app triggering another automatic update check too soon after a comic source failed. (#374)\n- Fixed a late translation service test result appearing after its dialog had been closed.\n- Fixed reinstalling a removed detector overriding the current detector selection.\n- Fixed quick horizontal swipes not reliably saving or unsaving the current image in vertical scrolling mode when swipe collection is enabled. (#349)\n- Fixed a possible crash when canceling network requests. (#349)\n- Fixed a possible Android crash when accessing authorized folders after a background task finishes. (#349)\n- Fixed Search, History, and Downloads continuing to show old comic titles after the source updates them. (#367)\n- Fixed favorites sometimes displaying a numeric ID instead of the correct title after opening a comic by its ID. (#375)\n- Fixed extra blank space at the bottom of the reader settings sidebar that prevented content from extending behind the gesture bar. (#349, #374)\n- Fixed some dense dialogue and vertical text being missed during recognition or translation. (#365)\n- Fixed translations overlapping between neighboring bubbles and long sentences not displaying fully. (#365)\n- Fixed an existing page translation being lost when a retry recognizes no text. (#365)\n- Fixed automatic comic update checks restarting shortly after cancellation. Canceling now defers them until the next check interval, while manual checks remain available. (#374)\n- Fixed scheduled comic update checks on HarmonyOS sometimes waiting until the app was reopened. Actual timing remains subject to the system's background management. (#374)\n- Fixed frequent notification sounds during real-time WebDAV syncing on HarmonyOS. (#349, #374)\n- Fixed pending reading progress not promptly attempting to sync when HarmonyOS moves the app to the background or locks the screen. (#374)\n- Fixed successful responses from some WebDAV servers being treated as failures and preventing sync from continuing. (#361)\n\n### Removed\n\n- Removed the unofficial PP-OCRv4 detector and Chinese / Latin recognition preset from the model library. Previously downloaded files can still be viewed or deleted under My models → Legacy model files.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.1...v3.0.2",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.2/VeneraX-ios-3.0.2%2B266.ipa",
-          "size": 40285175,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.1",
-          "buildVersion": "260",
-          "date": "2026-11-20T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n\n- Android can now schedule update checks in the background without opening the app; timing depends on the system's background restrictions. (#359)\n- Android and Windows now support smaller downloads for future updates when a matching incremental package is available. Updating from 3.0.0 to this version still requires a full package.\n- Re-translate an individual page while reading without re-translating the entire chapter. (#174)\n- Comic exports can now include translation data so saved translations can be used on another device.\n- The Tasks page now shows the download queue, including the current comic, progress and speed, with a shortcut to download management.\n- Manually importing a full app backup can restore WebDAV account details, followed folders and translation performance settings that have not been configured on this device. Sync backups continue to keep these settings separate on each device. (#349)\n- After an abnormal exit, preview, copy, save or share a diagnostic report to help report crashes and freezes. The report automatically masks recognized sensitive information, such as URLs, email addresses, WebDAV account details, passwords, cookies, access tokens, API keys, comic source names and personal details in file paths.\n- Repeated launch failures now open a recovery screen with options to start in safe mode, view a diagnostic report or try a normal launch.\n\n### Changed\n\n- Pre-translation and the translation library now share a chapter management page with search, status filters, progress and batch actions to start, pause, resume, cancel, re-translate or delete translations.\n- Translation chapters show known page totals and let you fetch missing totals. Page counts are retained when the corresponding translations are synced, imported or exported.\n- Local comics on the home page now follow the sort order selected in the local library. (#351)\n- Reading statistics now remember the last selected tab. (#350)\n- Download completion notifications on Android and HarmonyOS now open the local library so finished comics are easier to find.\n- Saved favorite images now show their chapter and can be viewed one chapter at a time. (#349)\n- Smoother local comic reading with two-page layouts, wide-page splitting and rapid page turns, with less stuttering during sync and home-screen widget updates. (#352, #355)\n- WebDAV real-time sync now groups reading progress from consecutive page turns into one upload. It tries to sync after about 15 seconds without further changes, or about 30 seconds after the first unsynced change if page turns continue. Leaving the reader saves the latest progress and attempts to sync it, reducing stuttering and data usage from frequent backup uploads.\n\n### Fixed\n\n- Fixed temporary image stretching, layout jumps and unstable reading positions when rotating the device. (#349)\n- Fixed tapping the page edge failing to open the previous chapter from the first page or the next chapter from the last page. (#349)\n- Fixed per-comic reading settings saved for the same local comic on another device not taking effect. Enabled settings on the current device still take priority. (#353)\n- Fixed unfinished pre-translation tasks losing their paused state or being unavailable to resume after restarting the app. (#189)\n- Fixed pages with incomplete translation replies being treated as finished. Missing translations can now be retried. (#155)\n- Fixed update checks and pre-translation being interrupted too soon after switching HarmonyOS to the background. (#349)\n- Fixed an earlier check causing a scheduled check at the configured daily time to be skipped. (#349)\n- Fixed long stalls when opening or returning to the app, or entering from a home-screen widget, while local comic folders were being read. (#349)\n- Fixed home-screen update widgets confusing unread comic counts with the results of the last check. (#349)\n- Fixed HarmonyOS home-screen widgets failing to show updated page numbers, chapters or covers. (#349)\n- Fixed repeated entries from widgets, launcher shortcuts or notifications stacking duplicate pages, and update-check shortcuts opening an incomplete version of the page. (#349)\n- Fixed image favorites failing after chapters were inserted, reordered or replaced. A prompt lets you view or manage images saved from an older chapter version. (#349)\n- Fixed Windows in-app updates potentially leaving an incomplete installation when files were locked.\n- Fixed card sizes and button positions jumping when switching modes in the random comic draw dialog. (#354)\n- Fixed the HarmonyOS startup icon shrinking unexpectedly and losing its rounded corners. (#349)\n- Fixed iOS home-screen widgets potentially failing to read app data after the app was re-signed. (#349)\n- Fixed network error logs including response cookies, reducing the risk of exposing login information in exported logs.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.0...v3.0.1",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.1/VeneraX-ios-3.0.1%2B260.ipa",
-          "size": 39632748,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.0",
-          "buildVersion": "258",
-          "date": "2026-11-15T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- Added a HarmonyOS version with two packages: ARM64 for phones and x64 for the emulator. The packages are unsigned, so you need to sign them yourself before installing (#296).\n- Added Recent reading, Following, New updates and Local comics widgets for Android, HarmonyOS (service cards), iOS and macOS; whether they work on Apple platforms depends on how the app is signed and sideloaded (#338).\n- Long-press the app icon to jump to Favorites, Following, History or Search on Android, iOS and HarmonyOS; on Android and iOS, open the app once after updating for the shortcuts to appear (#346).\n- Added an optional adaptive reading mode that tells vertical-scroll comics from paged comics by their images and picks a suitable reading mode (#333).\n- Added a first-use guide that helps new users set up language, permissions, backup restore and WebDAV; existing users skip it.\n- Added a \"Clear reading progress when deleting a single history entry\" option; when enabled, deleting one history entry also clears its reading progress, while reading time statistics are kept (#341).\n\n### Changed\n- Redesigned reading statistics with recent, monthly, all-time and custom date ranges, a reading calendar and trends, and total reading time per comic (#332, #342).\n- Random picks now offer Single draw and Choose from three, with no duplicate comics in the same round.\n- Local comics can now open to details or start reading on tap, sort by file size, and let you choose separately whether deleting removes the comic files, favorites and history (#321).\n- The favorites dialog now lets you add to or remove from several folders in a row without closing after each change (#345).\n- The Auto Language Filters switch is replaced by choosing which comic sources the search language filter applies to, so sources that do not support the filter are not affected.\n- Importing comics now shows the current step, a progress bar and the comic being processed; if the import fails partway, comics already copied are still added to the library (#347).\n- Downloads now continue past individual unavailable pages, and you can retry the missing pages or keep what was downloaded.\n- Turning back from the first page of a chapter now goes to the previous chapter's comments page first, then its last page (#343).\n- The chapter comments page now supports the tap-to-turn areas.\n- Redesigned the update dialog for clearer release notes and download progress.\n- The Windows update window now uses the app's colors and shows installation progress.\n- The log page now supports search, filtering by level and tag, export, and keeps the previous run's logs to help troubleshoot problems.\n- Covers stay cached longer (90 days after they were last viewed), and pull-to-refresh on a comic's details page updates its cover (#332).\n- Translation model downloads can resume after an interruption when the server allows it, and failed downloads can be retried (#335).\n- Improved the settings layout: the sidebar search box stays visible, groups use a single column on wide screens, and history settings moved to Browsing & filters.\n- On desktop, Esc and the mouse Back button now go back one level at a time instead of jumping to the home page.\n- Improved browsing performance in large libraries, with less lag when opening lists and switching pages.\n- Backups leave out unnecessary content, so they take less space while keeping all personal data.\n- Updated the user agreement and disclaimer.\n\n### Fixed\n- Fixed tapping Previous chapter in continuous reading changing the title but still showing the current chapter (#340).\n- Fixed page turns and the saved reading position getting out of sync in right-to-left continuous reading.\n- Fixed duplicated, misplaced or briefly unsplit images when turning pages quickly with wide page splitting or two images in landscape (#337).\n- Fixed quick repeated right swipes, or a right swipe during the page-turn animation, accidentally going back in right-to-left reading (#344).\n- Fixed downloads getting stuck after request or cache errors.\n- Fixed duplicated chapters in local comics after downloading more chapters.\n- Fixed missing or duplicated chapters and pages after exporting and re-importing comic archives and CBZ files.\n- Fixed comic archive import and export paths when using an external directory on Android.\n- Fixed incorrect task states after a PDF export failed or was canceled.\n- Fixed favorite tags containing commas or quotes being split or altered.\n- Fixed cleared reading progress being written back by refreshes and similar actions.\n- Fixed history entries for local comics read on another device having no cover and failing to open (#348).\n- Fixed updates already read on another device being marked as new again (#336).\n- Fixed saving WebDAV settings running the initial sync twice (#335).\n- Fixed the app lock not staying locked when device authentication is unavailable.\n- Fixed Esc closing the app lock screen on desktop.\n- Fixed titles and covers being squeezed and cut off in Brief mode on phones; the action button next to the title has been removed (#331).\n\n### Removed\n- No features were removed in this release.\n\n**HarmonyOS installation and signing**: https://github.com/Kyosee/VeneraX/blob/v3.0.0/doc/harmonyos-testing.en.md\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.12...v3.0.0",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.0/VeneraX-ios-3.0.0%2B258.ipa",
-          "size": 39423677,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.12",
-          "buildVersion": "257",
-          "date": "2026-11-08T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- Added a Multi-Select button to the local favorites toolbar for organizing comics in bulk.\n- Added Read and Continue reading actions to comic menus so you can start reading or resume your last position directly.\n- Added an Actions button to detailed comic lists on mobile for opening a comic's menu with a tap.\n\n### Changed\n- Improved compatibility with iOS 27 and iPhone Duo, including full-screen layouts on the unfolded inner display.\n- Organized settings into 10 categories, with category navigation on the left on desktop and a category list on mobile.\n- Settings pages now show common options first, with further options such as page layout and gestures under More settings.\n- Improved settings layouts on large screens, made single options fill their row, and tightened mobile header spacing to reduce empty space and duplicate titles.\n- Settings now switch between one and two panes based on the available width, improving layouts on foldables, split-screen views and smaller desktop windows.\n- Enlarged desktop comic menu text and click targets, and grouped actions such as favorites and collections more clearly.\n- Mobile comic menus now open as bottom sheets that emphasize reading and show shortcuts and current states for favorites, read later and downloads.\n- Updated the English and Chinese guides with the new settings paths, search, reader sidebar and menu controls.\n\n### Fixed\n- Fixed overlapping and overflowing text in the reading settings sidebar on high-resolution windows.\n- Fixed secondary settings opening full screen from the reader sidebar; navigation and Back now stay inside the sidebar.\n- Fixed duplicate spacing along screen edges on some devices and cramped settings content in narrow windows.\n- Fixed keyboard navigation not becoming available immediately after opening a desktop menu.\n- Fixed some guide contents entries failing to jump to their sections.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.11...v2.3.12",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.12/VeneraX-ios-2.3.12%2B257.ipa",
-          "size": 39009856,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.11",
-          "buildVersion": "254",
-          "date": "2026-11-07T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- The reading settings sidebar now has a search box at the top. Search in your display language or English, then select a result to jump to the setting, including options inside collapsed groups.\n- Long-press the night mode button to adjust its intensity in a compact popup. Changes appear immediately and are saved automatically.\n- Long-press the auto page turning button to choose between turning pages and scrolling. Scrolling is available in continuous reading modes; a short press still starts or stops automatic reading.\n- Linux users can now download AppImage packages for x86_64 and ARM64, alongside the existing installation packages.\n\n### Changed\n- Settings sliders and the reading progress bar now use rounded handles and gradient tracks that follow the app's theme color.\n\n### Fixed\n- Fixed the reading progress slider occasionally jumping to the page before the one selected.\n- Fixed chapter comments not appearing at the end of chapters in continuous reading modes when Show Chapter Comments is enabled.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.10...v2.3.11",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.11/VeneraX-ios-2.3.11%2B254.ipa",
-          "size": 39064421,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.10",
-          "buildVersion": "253",
-          "date": "2026-11-06T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- \"Split wide pages\" now works in gallery modes too: a landscape page (usually two pages scanned as one) is cut down the middle and each half gets a screen of its own. Choose \"Right half first\" or \"Left half first\"; pick \"Right half first\" for comics read right to left. It applies only with one image per screen.\n- With two or more images per screen in gallery modes, a new \"Shift pages by one\" button in the reader's bottom bar helps when an extra single page in a chapter, such as a color page or an ad, throws every later two-page spread out of line. Tap it and the current screen shows only its first image, and the pages after it are paired again from the next screen. Tap \"Undo page shift\" on the same screen to undo it. Shifts are saved per chapter and synced with your other reading settings.\n- Added \"Export Translation Results\" under Data & Sync. The file holds only translated pages; open it with \"Import App Data\" on another device to add them without changing anything else there.\n- \"Skip Sync Items\" has a new \"Translation Results\" entry that keeps translations on this device only, out of WebDAV sync.\n\n### Changed\n- When translations sync over WebDAV, translations you delete on one device (a chapter's, a whole comic's, or all of them with \"Clear translation results\") are now deleted on your other devices too, instead of being synced back.\n- With WebDAV sync on, translations are uploaded automatically when a pre-translation finishes.\n\n### Fixed\n- Fixed re-translated pages not reaching other devices over WebDAV sync. When two devices both have a page's translation, the newer one is now kept.\n- Fixed some pages failing AI translation over and over while still spending API tokens: replies that took a long time were cut off midway.\n- Fixed image enhancement not applying in gallery modes with one image per screen, and \"Copy Image\" and \"Save Image\" in the right-click menu reporting \"No Image\" there.\n- Fixed comics matching a block rule missing from the Local and Translation Library pages (while still showing on the home page), so they couldn't be opened or deleted.\n- Fixed tapping a follow-updates, sync, import/export or download notification on Android sometimes only bringing the app forward without opening the matching page. Tapping one while reading now closes the reader first, keeping your progress.\n- Fixed the Linux deb and Arch packages failing to start because of missing libraries.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.9...v2.3.10",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.10/VeneraX-ios-2.3.10%2B253.ipa",
-          "size": 39013148,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.9",
-          "buildVersion": "252",
-          "date": "2026-10-28T00:00:00-04:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- Local favorites can now have subfolders. Long-press or right-click a folder to create a subfolder, rename, move, sort its subfolders or delete it; when you delete a folder, you can move its subfolders up a level or delete them too.\n- Opening a folder shows its path, its subfolders and then its comics. A switch also shows the comics in its subfolders, and Back goes up one folder at a time.\n- Added a Keyboard shortcuts page on desktop (App settings > Window): change, clear or reset any shortcut, with a warning when two actions share one.\n- The reader's shortcuts can be changed: next/previous page, next/previous chapter, menu, auto page turning, night mode and collect image.\n- Windows: you can set a shortcut that hides the window to the tray and brings it back, even when \"Minimize to tray\" is off. It has no key by default.\n- Added \"Split wide pages\" for continuous top-to-bottom reading, set per comic: a landscape page (usually two pages scanned as one) is cut down the middle and the halves are stacked, each filling the screen width. Choose which half goes on top.\n\n### Changed\n- Fullscreen now toggles anywhere in the app with F11 (Ctrl+Cmd+F on macOS), replacing F12, which worked only in the reader.\n- Leaving the reader restores the fullscreen state you had before opening it.\n- With several images per page in gallery modes, a landscape image now gets a page of its own instead of sharing one with a portrait image.\n- In a narrow window, the favorites folder list opens as a side panel instead of squeezing the comics into a single column. Where it sits beside the comics, you can hide and show it.\n- With no folder selected, the favorites page shows all folders and network favorites as cards.\n\n### Fixed\n- Fixed right-to-left gallery pages with several images showing each image's translation on its neighbor. Pages translated before this update may need to be translated again.\n- Fixed the collect heart and translation status in the reader toolbar pointing at the wrong image when several images are shown per page. Collecting now acts on the image you picked.\n- Fixed newly imported local comics sometimes showing the author and links of a deleted comic. Comics already affected correct themselves when opened.\n- Fixed the cover of some local comics not showing in History.\n- Fixed creating or renaming a favorites folder silently failing when another folder's name differs only in letter case. It now says \"Folder already exists\", and renaming a folder to change only its letter case works.\n- Fixed a new favorites folder taking over the network favorites link of a deleted folder with the same name.\n- Fixed the favorites page still showing a folder after a sync or restore removed it.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.8...v2.3.9",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.9/VeneraX-ios-2.3.9%2B252.ipa",
-          "size": 38992132,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.8",
-          "buildVersion": "251",
-          "date": "2026-10-26T00:00:00-04:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- Added a full refresh on page turn for e-ink screens: after a page turn the screen briefly flashes a solid color to clear ghosting. Color, interval and duration are adjustable. Gallery modes only.\n- Added a ripple page turn for iReader e-readers: tap and key page turns in gallery modes use the device's own ripple effect, with adjustable speed. The option only appears on supported devices.\n- Auto page turning can now scroll continuously in continuous reading modes, at an adjustable speed. Touching or scrolling takes over, and auto scrolling picks up again shortly after you let go.\n- While auto page turning is running, speed / interval controls and a stop button appear above the bottom bar.\n- Added \"Keep screen on while reading\" to the reader settings, which keeps the screen on for the whole reading session (mobile only).\n\n### Changed\n- Auto page turning now pauses while the menu, a popup or another page is open, or the app is in the background, and continues when you return.\n- Auto page turning now keeps the screen on while it runs (mobile only).\n- Auto page turning now waits for a page that is still loading, and restarts its countdown after you turn a page yourself.\n- The app now runs on iOS 15.1 and later; it previously required iOS 16.\n\n### Fixed\n- Fixed the app crashing on launch on iOS 15 devices.\n- Fixed auto page turning sometimes stopping on its own, with no notice, while the next chapter was loading. It now stops only at the end or when a chapter fails to load, and shows a notice.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.7...v2.3.8",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.8/VeneraX-ios-2.3.8%2B251.ipa",
-          "size": 38931594,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.7",
-          "buildVersion": "250",
-          "date": "2026-10-24T00:00:00-04:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- Image translation can now translate Traditional Chinese comics, including vertical text; choose Traditional Chinese as the source language or let auto-detect pick it.\n- Added a new Chinese text recognition model that reads both Traditional and Simplified Chinese; once downloaded it replaces the old one.\n- You can now add your own source languages and replace the text detector with your own models; their size is shown before download and they are checked after it.\n- Added Vietnamese as a translation target language.\n- You can now add translation target languages that are not in the built-in list, under Custom languages.\n- Image enhancement settings now show a live before/after preview; drag the divider to compare, and when opened from the reader it previews the current page.\n- Each local favorites folder can now keep its own sort order; \"Apply to All Folders\" sets the default for every folder.\n\n### Changed\n- No other feature changes in this release.\n\n### Fixed\n- Fixed Traditional Chinese pages coming back untranslated or with wrong characters; pages that failed before can be fixed with \"Re-translate\".\n- Fixed the download button disappearing for comics with only some chapters downloaded.\n- Fixed the comic description appearing twice at the top of the details page.\n- Fixed dragging a zoomed-in image to the right on iOS sliding the whole reader page away.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.6...v2.3.7",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.7/VeneraX-ios-2.3.7%2B250.ipa",
-          "size": 38892754,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.3",
-      "versionDate": "2026-11-28T00:00:00-05:00",
-      "versionDescription": "## What's Changed\n\n### Added\n\n- Added support for AVIF comic images in online and offline reading, local folders, and CBZ archives. Animated AVIF images display only their first frame on some devices. (#393)\n- AVIF images are also supported in custom covers, reading widgets, and AI translation. (#393)\n- Added a desktop reader shortcut for AI translation. Press F8 by default to turn translation on or off for the current comic, with options to change or clear the binding in Settings. (#389)\n- Added a few little surprises for you to discover.\n\n### Changed\n\n- Improved text recognition performance for AI translation on Android, HarmonyOS, iOS, Windows, macOS, and Linux by reducing image processing time before recognition.\n\n### Fixed\n\n- Fixed Android incorrectly reporting \"Invalid comic\" when importing some local comic folders with similar names. (#387)\n- Fixed the number of comics available in Draw One's \"Local comics · All\" pool not matching the local library count. (#390)\n- Fixed vertical dialogue being laid out horizontally or shifted away from its original columns in cases such as Traditional-to-Simplified Chinese conversion. (#388)\n- Fixed Japanese long vowel marks being drawn in the wrong orientation in vertical dialogue. (#388)\n- Fixed small punctuation marks, such as ellipsis dots, remaining on plain speech bubble backgrounds after AI translation. (#388)\n- Fixed incomplete removal of dialogue near page edges while preserving panel borders. (#388)\n- Fixed Windows being unable to extract app update packages in some system environments.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.2...v3.0.3",
-      "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.3/VeneraX-ios-3.0.3%2B267.ipa",
-      "size": 40925901
     },
     {
       "name": "Empo",

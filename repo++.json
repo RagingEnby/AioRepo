@@ -1,12 +1,87 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/5/26 01:20] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/5/26 14:56] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Overdrop",
+      "bundleIdentifier": "com.weather.overdrop",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-05T14:56:45-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 232721505
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.4.0",
+      "versionDate": "2026-12-05T14:56:45-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 232721505
+    },
+    {
+      "name": "CuteWeather",
+      "bundleIdentifier": "at.stefanstangl.CuteWeather",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
+      "versions": [
+        {
+          "version": "6.0",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CuteWeather_6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 785613211
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.0",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CuteWeather_6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 785613211
+    },
+    {
+      "name": "Bazaart",
+      "bundleIdentifier": "co.bazaart.app",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bazaart.app.png",
+      "versions": [
+        {
+          "version": "27.1.1",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bazaart_27.1.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 116317244
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "27.1.1",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bazaart_27.1.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 116317244
+    },
     {
       "name": "Bearable",
       "bundleIdentifier": "co.codeleap.bearable",
@@ -158,6 +233,31 @@
       "size": 160418114
     },
     {
+      "name": "Action",
+      "bundleIdentifier": "com.future.kapi",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
+      "versions": [
+        {
+          "version": "4.49.0",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Action_4.49.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 111913563
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.49.0",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Action_4.49.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 111913563
+    },
+    {
       "name": "Hevy",
       "bundleIdentifier": "com.hevyapp.hevy",
       "developerName": "Unknown",
@@ -208,6 +308,31 @@
       "size": 100988684
     },
     {
+      "name": "Mori",
+      "bundleIdentifier": "com.mori.downloader",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.mori.downloader.png",
+      "versions": [
+        {
+          "version": "5.5.0-custom.1",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/Mori_5.5.0-custom.1/Mori_5.5.0-custom.1_Nothing_%40repo.owo.network.ipa",
+          "size": 1301785
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.5.0-custom.1",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/Mori_5.5.0-custom.1/Mori_5.5.0-custom.1_Nothing_%40repo.owo.network.ipa",
+      "size": 1301785
+    },
+    {
       "name": "BreakZero",
       "bundleIdentifier": "com.noah.breakzero",
       "developerName": "Unknown",
@@ -233,6 +358,31 @@
       "size": 161607753
     },
     {
+      "name": "Documents",
+      "bundleIdentifier": "com.readdle.ReaddleDocsIPad",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.ReaddleDocsIPad.png",
+      "versions": [
+        {
+          "version": "8.23.2",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Documents_8.23.2_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 350014628
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.23.2",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Documents_8.23.2_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 350014628
+    },
+    {
       "name": "RiseSleep",
       "bundleIdentifier": "com.risesci.nyx",
       "developerName": "Unknown",
@@ -256,6 +406,31 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/RiseSleep_0.1.658_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 136677847
+    },
+    {
+      "name": "Fitia",
+      "bundleIdentifier": "com.ulisesolave.Fitia",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+      "versions": [
+        {
+          "version": "25.4.3",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Fitia_25.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 123374815
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "25.4.3",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Fitia_25.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 123374815
     },
     {
       "name": "ProCCD",
@@ -2091,6 +2266,31 @@
       "size": 107938770
     },
     {
+      "name": "JavDB",
+      "bundleIdentifier": "com.javdb.com",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.javdb.com.png",
+      "versions": [
+        {
+          "version": "1.9.43",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.43/JavDB_1.9.43_Nothing_%40repo.owo.network.ipa",
+          "size": 14525898
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.9.43",
+      "versionDate": "2026-12-02T00:00:00-05:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.43/JavDB_1.9.43_Nothing_%40repo.owo.network.ipa",
+      "size": 14525898
+    },
+    {
       "name": "SimplySing",
       "bundleIdentifier": "com.joytunes.Sing",
       "developerName": "Unknown",
@@ -2389,31 +2589,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Calendars_5.41.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 331744593
-    },
-    {
-      "name": "Fitia",
-      "bundleIdentifier": "com.ulisesolave.Fitia",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
-      "versions": [
-        {
-          "version": "25.4.2",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Fitia_25.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 123263624
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "25.4.2",
-      "versionDate": "2026-12-01T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Fitia_25.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 123263624
     },
     {
       "name": "VideoLite",
@@ -4103,31 +4278,6 @@
       "versionDescription": "In-app purchases unlocked.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/248/app_252_nabzclan_sidelix.ipa",
       "size": 98346393
-    },
-    {
-      "name": "Bazaart",
-      "bundleIdentifier": "co.bazaart.app",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bazaart.app.png",
-      "versions": [
-        {
-          "version": "27.1.0",
-          "date": "2026-11-29T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Bazaart_27.1.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 116317904
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "27.1.0",
-      "versionDate": "2026-11-29T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Bazaart_27.1.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 116317904
     },
     {
       "name": "JSCodePad",
@@ -8008,31 +8158,6 @@
       "size": 198096432
     },
     {
-      "name": "Action",
-      "bundleIdentifier": "com.future.kapi",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
-      "versions": [
-        {
-          "version": "4.48.0",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Action_4.48.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 160742436
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.48.0",
-      "versionDate": "2026-11-28T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Action_4.48.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 160742436
-    },
-    {
       "name": "MapleReadCX",
       "bundleIdentifier": "com.maplepop.bmcx",
       "developerName": "Unknown",
@@ -8884,31 +9009,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/Animock_7.1_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 185894328
-    },
-    {
-      "name": "Documents",
-      "bundleIdentifier": "com.readdle.ReaddleDocsIPad",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.ReaddleDocsIPad.png",
-      "versions": [
-        {
-          "version": "8.23.1",
-          "date": "2026-11-25T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/Documents_8.23.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 298518153
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "8.23.1",
-      "versionDate": "2026-11-25T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/Documents_8.23.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 298518153
     },
     {
       "name": "Lifesum",
@@ -18920,6 +19020,31 @@
       "size": 17701140
     },
     {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.example.piliplus.png",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14T00:00:00-05:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.1/PiliPlus_2.2.1_Nothing_%40repo.owo.network.ipa",
+          "size": 25053075
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2.1",
+      "versionDate": "2026-11-14T00:00:00-05:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.1/PiliPlus_2.2.1_Nothing_%40repo.owo.network.ipa",
+      "size": 25053075
+    },
+    {
       "name": "Tachimanga",
       "bundleIdentifier": "com.mangacrush.ios",
       "developerName": "Unknown",
@@ -20095,6 +20220,31 @@
       "size": 128834217
     },
     {
+      "name": "真果鉴",
+      "bundleIdentifier": "com.duanju.duanjuApp",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.duanju.duanjuApp.png",
+      "versions": [
+        {
+          "version": "0.2.64+71",
+          "date": "2026-10-22T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/_0.2.64-71/_0.2.64%2B71_Nothing_%40repo.owo.network.ipa",
+          "size": 30436576
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.64+71",
+      "versionDate": "2026-10-22T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/_0.2.64-71/_0.2.64%2B71_Nothing_%40repo.owo.network.ipa",
+      "size": 30436576
+    },
+    {
       "name": "Ketoapp",
       "bundleIdentifier": "com.lappir.keto",
       "developerName": "Unknown",
@@ -20744,6 +20894,31 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-09-2026/Runestone_1.6.2_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 28052123
+    },
+    {
+      "name": "AIFengYue",
+      "bundleIdentifier": "com.aiporn.aichat",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.aiporn.aichat.png",
+      "versions": [
+        {
+          "version": "1.2.8",
+          "date": "2026-09-08T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/AIFengYue_1.2.8/AIFengYue_1.2.8_Nothing_%40repo.owo.network.ipa",
+          "size": 71675169
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.8",
+      "versionDate": "2026-09-08T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/AIFengYue_1.2.8/AIFengYue_1.2.8_Nothing_%40repo.owo.network.ipa",
+      "size": 71675169
     },
     {
       "name": "FilmicPro",
@@ -21619,31 +21794,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-07-2026/NCv184007_18.400.7_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 461276778
-    },
-    {
-      "name": "Overdrop",
-      "bundleIdentifier": "com.weather.overdrop",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-06-27T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-06-2026/Overdrop_2.3.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 222534887
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.3.0",
-      "versionDate": "2026-06-27T00:00:00-04:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-06-2026/Overdrop_2.3.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 222534887
     },
     {
       "name": "Remini",
@@ -25096,31 +25246,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/WABusiness_26.9.75_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 142795991
-    },
-    {
-      "name": "CuteWeather",
-      "bundleIdentifier": "at.stefanstangl.CuteWeather",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
-      "versions": [
-        {
-          "version": "5.2.31",
-          "date": "2026-03-18T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-03-2026/CuteWeather_5.2.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 540691853
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.2.31",
-      "versionDate": "2026-03-18T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-03-2026/CuteWeather_5.2.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 540691853
     },
     {
       "name": "Cure",
@@ -29848,6 +29973,31 @@
       "size": 31508495
     },
     {
+      "name": "Asspp",
+      "bundleIdentifier": "wiki.qaq.Asspp",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/wiki.qaq.Asspp.png",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2025-09-15T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-09-15/Asspp_2.2_Nothing_%40repo.owo.network.ipa",
+          "size": 7032503
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2",
+      "versionDate": "2025-09-15T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-09-15/Asspp_2.2_Nothing_%40repo.owo.network.ipa",
+      "size": 7032503
+    },
+    {
       "name": "FishingPoints",
       "bundleIdentifier": "com.gregacucnik.FishingPoints",
       "developerName": "Unknown",
@@ -30824,6 +30974,31 @@
       "size": 172474689
     },
     {
+      "name": "DYDL",
+      "bundleIdentifier": "nz.owo.DYDL",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/nz.owo.DYDL.png",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2025-08-18T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-08-18/DYDL_1.0.0_Nothing_%40repo.owo.network.ipa",
+          "size": 928970
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2025-08-18T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-08-18/DYDL_1.0.0_Nothing_%40repo.owo.network.ipa",
+      "size": 928970
+    },
+    {
       "name": "hianime",
       "bundleIdentifier": "com.pyanime.anime.search",
       "developerName": "Unknown",
@@ -31024,6 +31199,32 @@
       "size": 37340833
     },
     {
+      "name": "WeChat",
+      "bundleIdentifier": "com.tencent.xin",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with PKC 0.7.8 MiYou 3.8.7 XNSP 2.2.5 WCElite 1.3.4 HBWechatHelper 1.9.0 wx\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "8.0.62",
+          "date": "2025-08-11T00:00:00-04:00",
+          "localizedDescription": "Injected with PKC 0.7.8 MiYou 3.8.7 XNSP 2.2.5 WCElite 1.3.4 HBWechatHelper 1.9.0 wx",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-08-11/WeChat_8.0.62_PKC_0.7.8_MiYou_3.8.7_XNSP_2.2.5_WCElite_1.3.4_HBWechatHelper_1.9.0_wx_%40repo.owo.network.ipa",
+          "size": 357967048
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.0.62",
+      "versionDate": "2025-08-11T00:00:00-04:00",
+      "versionDescription": "Injected with PKC 0.7.8 MiYou 3.8.7 XNSP 2.2.5 WCElite 1.3.4 HBWechatHelper 1.9.0 wx",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-08-11/WeChat_8.0.62_PKC_0.7.8_MiYou_3.8.7_XNSP_2.2.5_WCElite_1.3.4_HBWechatHelper_1.9.0_wx_%40repo.owo.network.ipa",
+      "size": 357967048
+    },
+    {
       "name": "Amie",
       "bundleIdentifier": "so.amie.ios-app",
       "developerName": "Unknown",
@@ -31122,6 +31323,106 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2025/OurPact_9.16.0_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 16545653
+    },
+    {
+      "name": "BilibiliIntl",
+      "bundleIdentifier": "com.bilibili.inter",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.bilibili.inter.png",
+      "versions": [
+        {
+          "version": "3.20.1",
+          "date": "2025-07-04T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-07-04/BilibiliIntl_3.20.1_Nothing_%40repo.owo.network.ipa",
+          "size": 186959725
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.20.1",
+      "versionDate": "2025-07-04T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-07-04/BilibiliIntl_3.20.1_Nothing_%40repo.owo.network.ipa",
+      "size": 186959725
+    },
+    {
+      "name": "Douyin",
+      "bundleIdentifier": "com.ss.iphone.ugc.Aweme",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with DYYY 2.2-7\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
+      "versions": [
+        {
+          "version": "34.2.0",
+          "date": "2025-05-14T00:00:00-04:00",
+          "localizedDescription": "Injected with DYYY 2.2-7",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-05-14/Douyin_34.2.0_DYYY_2.2-7_%40repo.owo.network.ipa",
+          "size": 756876088
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "34.2.0",
+      "versionDate": "2025-05-14T00:00:00-04:00",
+      "versionDescription": "Injected with DYYY 2.2-7",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-05-14/Douyin_34.2.0_DYYY_2.2-7_%40repo.owo.network.ipa",
+      "size": 756876088
+    },
+    {
+      "name": "HotTub",
+      "bundleIdentifier": "com.c1d3r.Hot-Tub",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.c1d3r.Hot-Tub.png",
+      "versions": [
+        {
+          "version": "2.1.0.2",
+          "date": "2025-02-04T00:00:00-05:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-02-04/HotTub_2.1.0.2_Nothing_%40repo.owo.network.ipa",
+          "size": 21719175
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.1.0.2",
+      "versionDate": "2025-02-04T00:00:00-05:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-02-04/HotTub_2.1.0.2_Nothing_%40repo.owo.network.ipa",
+      "size": 21719175
+    },
+    {
+      "name": "Weibo",
+      "bundleIdentifier": "com.sina.weibo",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with NoAds\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.sina.weibo.png",
+      "versions": [
+        {
+          "version": "15.1.2",
+          "date": "2025-01-26T00:00:00-05:00",
+          "localizedDescription": "Injected with NoAds",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-01-26/Weibo_15.1.2_NoAds_%40repo.owo.network.ipa",
+          "size": 176153497
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "15.1.2",
+      "versionDate": "2025-01-26T00:00:00-05:00",
+      "versionDescription": "Injected with NoAds",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-01-26/Weibo_15.1.2_NoAds_%40repo.owo.network.ipa",
+      "size": 176153497
     },
     {
       "name": "Filza",
@@ -31790,6 +32091,31 @@
       "size": 1917334
     },
     {
+      "name": "NOMORAW",
+      "bundleIdentifier": "com.blink.academy.nomoraw",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Crack\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.blink.academy.nomoraw.png",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "date": "2024-10-07T00:00:00-04:00",
+          "localizedDescription": "Injected with Crack",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-10-07/NOMORAW_3.0.8_Crack_%40repo.owo.network.ipa",
+          "size": 16623269
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.8",
+      "versionDate": "2024-10-07T00:00:00-04:00",
+      "versionDescription": "Injected with Crack",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-10-07/NOMORAW_3.0.8_Crack_%40repo.owo.network.ipa",
+      "size": 16623269
+    },
+    {
       "name": "FineReaderPDFPro",
       "bundleIdentifier": "com.abbyy.finescanner-pro",
       "developerName": "CyPwn IPA Library",
@@ -32013,6 +32339,181 @@
       "size": 4814295
     },
     {
+      "name": "LINE",
+      "bundleIdentifier": "jp.naver.line",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/jp.naver.line.png",
+      "versions": [
+        {
+          "version": "14.14.0",
+          "date": "2024-09-02T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-09-02/LINE_14.14.0_Nothing_%40repo.owo.network.ipa",
+          "size": 141374807
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "14.14.0",
+      "versionDate": "2024-09-02T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-09-02/LINE_14.14.0_Nothing_%40repo.owo.network.ipa",
+      "size": 141374807
+    },
+    {
+      "name": "AppInfo",
+      "bundleIdentifier": "uclort.com.AppInfo",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing By uclort\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/uclort.com.AppInfo.png",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2024-08-21T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing By uclort",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-21/AppInfo_2.0.5_Nothing_By_uclort_%40repo.owo.network.ipa",
+          "size": 4790996
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.5",
+      "versionDate": "2024-08-21T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing By uclort",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-21/AppInfo_2.0.5_Nothing_By_uclort_%40repo.owo.network.ipa",
+      "size": 4790996
+    },
+    {
+      "name": "BigBrotherMovies",
+      "bundleIdentifier": "com.yunti.zzm.dxiao",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.yunti.zzm.dxiao.png",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "date": "2024-08-05T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-05/BigBrotherMovies_4.1.0_Nothing_%40repo.owo.network.ipa",
+          "size": 97558090
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.1.0",
+      "versionDate": "2024-08-05T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-05/BigBrotherMovies_4.1.0_Nothing_%40repo.owo.network.ipa",
+      "size": 97558090
+    },
+    {
+      "name": "Asspp+",
+      "bundleIdentifier": "com.hdnwbtb.uixnoe",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.hdnwbtb.uixnoe.png",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2024-07-31T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-07-31/Asspp%2B_2.0.2_Nothing_%40repo.owo.network.ipa",
+          "size": 7084357
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.2",
+      "versionDate": "2024-07-31T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-07-31/Asspp%2B_2.0.2_Nothing_%40repo.owo.network.ipa",
+      "size": 7084357
+    },
+    {
+      "name": "AMap",
+      "bundleIdentifier": "com.autonavi.amap",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with TuCeng 1.0.4\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.autonavi.amap.png",
+      "versions": [
+        {
+          "version": "13.13.0",
+          "date": "2024-07-10T00:00:00-04:00",
+          "localizedDescription": "Injected with TuCeng 1.0.4",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-07-10/AMap_13.13.0_TuCeng_1.0.4_%40repo.owo.network.ipa",
+          "size": 271373403
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "13.13.0",
+      "versionDate": "2024-07-10T00:00:00-04:00",
+      "versionDescription": "Injected with TuCeng 1.0.4",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-07-10/AMap_13.13.0_TuCeng_1.0.4_%40repo.owo.network.ipa",
+      "size": 271373403
+    },
+    {
+      "name": "BaiduMap",
+      "bundleIdentifier": "com.baidu.map.watchkitapp",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.baidu.map.watchkitapp.png",
+      "versions": [
+        {
+          "version": "20.0.0",
+          "date": "2024-05-14T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-05-14/BaiduMap_20.0.0_Nothing_%40repo.owo.network.ipa",
+          "size": 299257453
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "20.0.0",
+      "versionDate": "2024-05-14T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-05-14/BaiduMap_20.0.0_Nothing_%40repo.owo.network.ipa",
+      "size": 299257453
+    },
+    {
+      "name": "XianYu",
+      "bundleIdentifier": "com.taobao.fleamarket",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.taobao.fleamarket.png",
+      "versions": [
+        {
+          "version": "7.15.40",
+          "date": "2024-05-14T00:00:00-04:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-05-15/XianYu_7.15.40_Nothing_%40repo.owo.network.ipa",
+          "size": 114745054
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.15.40",
+      "versionDate": "2024-05-14T00:00:00-04:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-05-15/XianYu_7.15.40_Nothing_%40repo.owo.network.ipa",
+      "size": 114745054
+    },
+    {
       "name": "Snapchat",
       "bundleIdentifier": "com.snapchat.ipa-happymod0292836",
       "developerName": "Starfiles.co",
@@ -32037,6 +32538,56 @@
       "versionDate": "2024-02-24T01:30:30-05:00",
       "downloadURL": "https://sts.st/d/mopmZzW8R4Rq",
       "size": 258017817
+    },
+    {
+      "name": "NOMOCAM",
+      "bundleIdentifier": "com.blink.academy.nomo",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.blink.academy.nomo.png",
+      "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2023-10-15T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-15/NOMOCAM_1.6.6_Pro_%40repo.owo.network.ipa",
+          "size": 35950593
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.6.6",
+      "versionDate": "2023-10-15T00:00:00-04:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-15/NOMOCAM_1.6.6_Pro_%40repo.owo.network.ipa",
+      "size": 35950593
+    },
+    {
+      "name": "MailMasterPro",
+      "bundleIdentifier": "com.netease.mailmasterpro",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with NoAds\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.netease.mailmasterpro.png",
+      "versions": [
+        {
+          "version": "7.12.1",
+          "date": "2023-10-06T00:00:00-04:00",
+          "localizedDescription": "Injected with NoAds",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-06/MailMasterPro_7.12.1_NoAds_%40repo.owo.network.ipa",
+          "size": 42788470
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.12.1",
+      "versionDate": "2023-10-06T00:00:00-04:00",
+      "versionDescription": "Injected with NoAds",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-06/MailMasterPro_7.12.1_NoAds_%40repo.owo.network.ipa",
+      "size": 42788470
     },
     {
       "name": "CyPwnStore",

@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/5/26 01:20] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[12/5/26 14:56] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 150 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -16,6 +16,362 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "Your iPhone is the computer now.",
+      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
+      "tintColor": "#4C8DFF",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-05T12:07:26-05:00",
+          "localizedDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A nightly install shows as the nightly in Your Apps and on the Install screen. Picking Nightly over the regular build, or the other way round, offers Install instead of Refresh.\n- **\"Couldn't read the pairing file: io on plist\".** Pairing files made on a computer without a Wi-Fi address work, a file that can't be used says why, and imported files are checked before they replace a good one.\n- **Codes by text message.** When Apple won't send a text, sign-in starts once more and asks for the code from one of your devices instead of failing.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
+          "size": 12394782,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-30T03:15:15-05:00",
+          "localizedDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is signed without it.\n- **Sources from .json files**, and `altload://source?url=…` links.\n- **Links** that open AltLoad's tools, such as `altload://pair` and `altload://certificates`.\n- **Routes from KML, GeoJSON, CSV and text files.**\n- **Turkish**, and a language picker in Settings.\n- **Developer Mode.** Settings shows whether it's on, and can show its switch in iOS Settings or turn it on.\n- **Report a Problem** opens the GitHub form with your versions and the error filled in, and copies the log.\n- **Release Notes** in About.\n\n### Changed\n- **Network Extensions** is marked as needing a paid developer account.\n- **The simulated location** stays while AltLoad is in the background.\n- **License 6.0**, with clearer sections.\n\n### Fixed\n- **SideStore's 503 at sign-in.** AltLoad gives SideStore settings Apple accepts when it installs it. For one you already have, use Tools › Pairing Files › Place › Fix SideStore Sign-In.\n- **Pairing port.** When the known ports refuse the connection, AltLoad asks for the advertised one again before giving up.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
+          "size": 13689198,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.9.0",
+          "date": "2026-11-29T04:06:01-05:00",
+          "localizedDescription": "## AltLoad 1.9.0\n\nRefreshes that take seconds, a simpler app, and more ways to connect.\n\n### New\n- **Renew in place.** A refresh now gets a new profile instead of downloading and reinstalling the app. Pick how apps are refreshed in Settings › Refreshing, including from the copy AltLoad already has ([#20](https://github.com/mirazbakis/AltLoad/issues/20)).\n- **Mobile data (beta).** Without Wi-Fi, AltLoad connects in Airplane Mode, then goes on with mobile data.\n- **Another iPhone.** Pair a friend's iPhone and install on it from yours.\n- **Install from a link.** Paste a link to an IPA, or open `altload://install?url=…`.\n- **My Apps.** Every sideloaded app and when it expires.\n- **Export your certificate** as a password-protected .p12.\n- **Location:** saved places and GPX routes.\n- **Paid developer accounts.** A paid team is picked by itself, apps stay on the team that signed them, and reminders fit a one-year signing.\n\n### Changed\n- **Simpler Install and Tools screens.**\n- **Faster installs.** Sign-in and the device link run at the same time, files are uploaded over four connections, and AltLoad no longer waits for slow servers and lookups.\n- **Works from iOS 17.4.** Before iOS 27, import a pairing file made once on a computer. From iOS 26.4 it has to be a remote pairing file. Earlier versions of AltLoad needed iOS 18.\n- **Real icons** for UTM, MeloNX and LiveContainer.\n- **altpair runs in one app.** rootshell isn't needed any more, and there is a build for iSH. Pairing no longer uses multicast, which failed with ENETUNREACH ([#21](https://github.com/mirazbakis/AltLoad/issues/21)).\n- **Apple ID Install is off for now**, because Open Minis was removed from the App Store.\n\n### Fixed\n- **Pairing can be cancelled**, and gives up by itself when the device stalls.\n- **The pairing file goes into StikDebug** under the name it reads.\n- **Sign-in prefers anisette servers Apple accepts.**\n- **Apps with ExtensionKit extensions install.** Those extensions are left out.\n- **Pairing survives calls and AirPods connecting**, and Local Network turned off is noticed in seconds.\n- **An internal error shows a message** instead of closing AltLoad.\n\n### Thanks\nRenewing in place was inspired by hsallyyy's Reloader, and the combined pairing file by nab138's iloader.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
+          "size": 13338108,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-11-25T11:11:37-05:00",
+          "localizedDescription": "## AltLoad 1.8.1\n\nA fix release for AltLoad crashing when LocalDevVPN is on.\n\n### Fixed\n- **AltLoad crashed a few seconds after opening, or during an install, while LocalDevVPN was on.** Setting up the connection to the iPhone ran out of stack space in 1.8.0. It now runs on a thread with a larger stack. If you installed 1.6.1 to work around this, you can update now.\n- **Clearer connection errors.** When AltLoad can't connect to the iPhone, the error now lists what to try, in order: turn LocalDevVPN off and on, turn off other VPN or proxy apps, use Wi-Fi instead of mobile data, check Developer Mode, reopen AltLoad, and create a new pairing file. When the iPhone rejects the pairing file, it lists how to make a new one.\n\nIf something still fails, open Settings › Logs, tap Copy and paste it into an issue.\n\n### Changed\n- **altpair has its own repository.** Its source is now at [mirazbakis/AltPair](https://github.com/mirazbakis/AltPair), and AltLoad includes it as a submodule. The tools and the install line are unchanged, and their downloads stay on AltLoad's releases. Its readme has a new troubleshooting section with fixes to try in order.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.1/AltLoad.ipa",
+          "size": 12840783,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-11-23T12:20:50-05:00",
+          "localizedDescription": "## AltLoad 1.8.0 [BUG FOUND, UPDATE TO LATEST RELEASE]\r\n\r\nSources, Korean, a name for your certificate, and fixes for installs that timed out while connecting and for the Apple ID install tools.\r\n\r\n### New\r\n- **Sources.** Add AltStore and SideStore sources from the Install tab's **…** menu, then browse their apps, read release notes and install them. Apps from a source show **Update** when a newer version is out, in Sources and in Your Apps, and an app's page lists older versions too. Paste an https link or an `altstore://` / `sidestore://` source link; AltStore, SideStore and Husk are one tap away.\r\n- **Korean.** AltLoad and its readme are now in Korean.\r\n- **Certificate name.** Settings › Certificate Name sets the name AltLoad gives the development certificate it requests, which your Apple ID's certificate list shows. Changing it makes AltLoad request a new certificate on the next install or refresh.\r\n\r\n### Fixed\r\n- **\"Couldn't open a tunnel to this device\" during installs.** When an install and the JIT tab connected to the iPhone at the same moment, both could stall. AltLoad now sets up one connection at a time, and gives up on a setup that hangs instead of blocking the next one. The JIT tab also waits for a running install to finish before it lists apps.\r\n- **Pairing tool stuck at \"Reading ifconfig from stdin...\".** rootshell doesn't always finish sending `if.txt`, so the tool waited forever. It now reads `if.txt` by itself. Download it again with the `curl` line.\r\n- **\"Protocol not available (os error 92)\" in Open Minis.** The installer used socket options that Open Minis doesn't support when it fetched the pairing file and checked LocalDevVPN. It no longer does. Run the install line again to get the new installer.\r\n- Spanish, Japanese and Portuguese (Brazil) are now listed as the app's languages, so iOS offers them in Settings › AltLoad › Language.\r\n\r\n### Changed\r\n- **Logs moved to Settings.** Open them from the gear at the top right, under Logs. They now read like a terminal, oldest at the top and scrolled to the newest line.\r\n- The log no longer repeats the pairing port before every device call, only when it changes.\r\n\r\nIf something still fails, open Settings › Logs, tap Copy and paste it into an issue.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.0/AltLoad.ipa",
+          "size": 12739509,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-11-19T06:27:13-05:00",
+          "localizedDescription": "## AltLoad 1.6.1\n\nA fix release for installs, JIT and device tools that stopped with \"Connection refused\" or \"tunnel connect timed out\".\n\n### Fixed\n- **\"Connection refused\" on 10.7.0.1:49152.** AltLoad always connected to port 49152, but iOS doesn't keep its pairing service on a fixed port. It usually gets 49152, but after a restart it can move, and every install then failed. AltLoad now looks up the real port over Bonjour. If that doesn't lead to it, AltLoad checks the iPhone's other ports, which takes a few seconds, and remembers the one it finds.\n- **Installs on iOS 27.2.** Since iOS 27.2, the iPhone closes a tunnel's services when a new connection to it identifies itself differently. AltLoad now uses the same identity every time, so installs, refreshes, JIT and AltServer no longer cut each other off.\n- **Tunnel packet size.** AltLoad now caps the tunnel's packet size, which could make the connection stall on recent iOS versions.\n- **A port that never answers** no longer makes an install hang. AltLoad gives up on it after a few seconds and tries the next one.\n\nThe iOS 27.2 and packet-size fixes come from the latest version of idevice by jkcoxson. altpair uses the same update.\n\nAltLoad may ask for Local Network access again so it can find the pairing service. If installing still fails, open Tools › Support › Logs, tap Copy and paste it into an issue.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.1/AltLoad.ipa",
+          "size": 12517789,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-11-18T14:04:04-05:00",
+          "localizedDescription": "## AltLoad 1.6.0\n\nLogs, a choice of developer team, more control over entitlements and JIT, and three new languages.\n\n### New\n- **Logs.** Tools › Support › Logs shows what AltLoad did: installs, refreshes, sign-ins, pairing, JIT, AltServer and LocalDevVPN. Filter by category, show errors only, search, copy, share as a file or clear it. Apple ID emails are masked, and passwords, codes, tokens and pairing files are never logged.\n- **Copy Log.** When an install fails, tap Copy Log to copy the error, your AltLoad and iOS versions and the last lines of the log, ready to paste into an issue.\n- **Developer team.** If your Apple ID belongs to more than one team, pick which one signs your apps in Tools › Certificates. Automatic keeps using the first team. The choice is used for installs, refreshes and certificate actions.\n- **Entitlements per app.** Each installed app can use the shared set or its own. There are presets for emulators and JIT apps and for VPN and network tools, plus search. Capabilities that need a paid team are marked, and are skipped on a free team. A new card shows what the last signed profile actually granted.\n- **JIT.** Pin apps and see recent ones at the top of the JIT screen. A new Shortcuts and Siri action, Open App with JIT, lets you pick the app from a list. Long-press AltLoad on the Home Screen to start JIT for your most recent or pinned apps.\n- **Languages.** AltLoad is now in Spanish, Brazilian Portuguese and Japanese, as well as English, German, French, Italian, Russian and Chinese.\n- **Welcome screen.** A short welcome on first launch, with the official download site.\n\n### Fixed\n- **\"Tunnel connect timed out\" when installing.** AltLoad now retries the connection through LocalDevVPN up to three times. If it still fails, the error says what to try: turn LocalDevVPN off and on, turn off other VPN or proxy apps, and check Developer Mode.\n\n### altpair\n- **Team choice.** `--team <ID>`, or pick from a list when your Apple ID has more than one team. altpair remembers the pick.\n- **More reliable.** Downloads retry and resume, network steps retry, and altpair checks that LocalDevVPN is connected before starting.\n- **Clearer.** Numbered steps, a longer `--help`, `--verbose`, a summary at the end, and errors that say what to do next.\n\nOfficial downloads are only on GitHub and mirazbakis.github.io/AltLoad.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.0/AltLoad.ipa",
+          "size": 12454821,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.5.1",
+          "date": "2026-11-14T00:37:20-05:00",
+          "localizedDescription": "## AltLoad 1.5.1\n\nA fix release for altpair. The AltLoad app itself is unchanged apart from the version number.\n\n### Fixed\n- **altpair two-factor sign-in.** If Apple couldn't send the code to your devices, altpair kept asking for a code that Apple would never accept, and the only way out was to stop. Now it asks where to get a new code. At the code question you can also type `r` to resend the code, `s` to get it by text message (`s1`, `s2`… to pick a number), or `d` to send it to your devices.\n- **altpair sign-in messages.** When Apple turns down a sign-in, altpair now points to its own `--anisette <url>` option instead of a Settings screen that only exists in the app.\n- **altpair anisette servers.** A server given with `--anisette` and a trailing slash or capital letters is no longer tried twice.\n\n### Changed\n- **Troubleshooting for `wasm: command not found`.** The website and altpair's README now explain this rootshell error: that copy of rootshell can't run `.wasm` programs, so update it from the App Store. The pairing tool also needs rootshell 1.0.16-177 or later.\n\nI haven't tested the new two-factor options on a real iPhone yet. If something doesn't work, please open an issue.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.5.1/AltLoad.ipa",
+          "size": 11992467,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-11-13T10:34:23-05:00",
+          "localizedDescription": "## AltLoad 1.5.0\n\n### New\n- **altpair.** Install AltLoad with your own Apple ID, on the iPhone, with no computer, no DNS profile and no shared certificate. It uses three free App Store apps: rootshell, Open Minis and LocalDevVPN. I wrote it from scratch; the steps are on the [website](https://mirazbakis.github.io/AltLoad/) and the source is in [altpair](https://github.com/mirazbakis/AltLoad/tree/main/altpair).\n- **AltStore without AltServer.** After installing AltStore, AltLoad leaves this iPhone's pairing file where AltStore 2.3.1 and later look for it. Open AltStore › Settings › Set up Remote AltServer once, and it skips pairing; from then on AltStore installs and refreshes apps by itself, with AltLoad closed.\n- **JIT that stays.** AltLoad now stays with the app while it asks for JIT memory, which emulators need on newer iPhones, and lets go when the app is done.\n- **JIT scripts.** A script decides how AltLoad answers the app. AltLoad's own handles the usual requests, apps can send their own, and you can import .js scripts and pick one per app in Tools › JIT › Scripts.\n- **JIT from links and Shortcuts.** Other apps can open themselves with JIT through `altload://enable-jit?bundle-id=…`, and Shortcuts has an Enable JIT action. AltLoad asks before it follows a link.\n- **Automatic refresh.** AltLoad refreshes apps that expire within two days by itself, when you open it and in the background. If a certificate is revoked, it signs the affected apps again with a new certificate and provisioning profile. It finds revoked certificates through your Apple ID's developer account, not Apple's OCSP servers, which DNS profiles often block. It needs LocalDevVPN on and the Apple ID's password saved; turn it off in Settings › Automatic Refresh.\n- **Several Apple IDs.** Save more than one in Settings and switch in the sign-in form. Each app remembers the Apple ID that signed it, so a refresh uses the same one.\n- **UTM, MeloNX and Madeira.** Install them from the store list. Madeira gets this iPhone's pairing file for its built-in JIT; UTM and MeloNX get an **Open with JIT** button right after installing.\n- **Install time.** The success screen shows how long the install took.\n\n### Changed\n- **Faster installs.** The app unpacks while you sign in instead of after.\n- **New website.** A cleaner black and white design, with clearer install steps.\n\naltpair, the new JIT sessions, automatic refresh and AltStore's Remote AltServer setup are new and haven't had wide testing yet. If something doesn't work, please open an issue.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.5.0/AltLoad.ipa",
+          "size": 11992455,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-11-01T04:56:00-05:00",
+          "localizedDescription": "## AltLoad 1.4.0\n\n### New\n- **Husk.** Install Husk from the store list, with this iPhone's pairing file already inside it for its built-in JIT.\n- **French, German, Italian, Chinese and Russian.** AltLoad follows your iPhone's language.\n- **Update notices.** AltLoad tells you when a newer version is out.\n\n### Fixed\n- **Pairing files for SideStore and SideStore + LiveContainer.** They now include this iPhone's UDID and go everywhere SideStore looks, along with the settings newer builds need.\n- **\"Apple ID or password incorrect\" with Anisette on Automatic.** Apple gives that answer for anisette data it won't accept too, so AltLoad now tries the next server instead of stopping, and keeps your saved password.\n- Fixed potential issues with Apple IDs",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.4.0/AltLoad.ipa",
+          "size": 11794981,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
+          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
+        }
+      },
+      "version": "2.1.0",
+      "versionDate": "2026-12-05T12:07:26-05:00",
+      "versionDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A nightly install shows as the nightly in Your Apps and on the Install screen. Picking Nightly over the regular build, or the other way round, offers Install instead of Refresh.\n- **\"Couldn't read the pairing file: io on plist\".** Pairing files made on a computer without a Wi-Fi address work, a file that can't be used says why, and imported files are checked before they replace a good one.\n- **Codes by text message.** When Apple won't send a text, sign-in starts once more and asks for the code from one of your devices instead of failing.",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
+      "size": 12394782
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "Unknown",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: DouDuo 官方源（国内）",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "date": "2026-12-05T11:44:19-05:00",
+          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
+          "size": 22084386
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.9",
+      "versionDate": "2026-12-05T11:44:19-05:00",
+      "versionDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
+      "size": 22084386
+    },
+    {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.90",
+          "buildVersion": "461",
+          "date": "2026-12-05T10:15:26-05:00",
+          "localizedDescription": "- Discord and Ko-fi header buttons now ask before opening, so a stray tap opens nothing.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-461/TwitchUnblock.ipa",
+          "size": 5141300
+        },
+        {
+          "version": "1.7.89",
+          "buildVersion": "460",
+          "date": "2026-12-05T09:14:24-05:00",
+          "localizedDescription": "- Chat of an offline channel: when the channel goes live, a banner tells you, with a Watch button that starts the live.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-460/TwitchUnblock.ipa",
+          "size": 5137700
+        },
+        {
+          "version": "1.7.88",
+          "buildVersion": "459",
+          "date": "2026-12-05T08:08:20-05:00",
+          "localizedDescription": "- Discord and Ko-fi buttons in the header, next to the bug report button.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-459/TwitchUnblock.ipa",
+          "size": 5131713
+        },
+        {
+          "version": "1.7.87",
+          "buildVersion": "458",
+          "date": "2026-12-05T07:48:17-05:00",
+          "localizedDescription": "- Settings → About: a \"Support me on Ko-fi\" link under the Discord one.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-458/TwitchUnblock.ipa",
+          "size": 5126843
+        },
+        {
+          "version": "1.7.86",
+          "buildVersion": "457",
+          "date": "2026-12-05T07:08:11-05:00",
+          "localizedDescription": "- Picture in Picture: the player now fades out where it is while the picture flies into the window, instead of sliding down as a big black box.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-457/TwitchUnblock.ipa",
+          "size": 5126566
+        },
+        {
+          "version": "1.7.85",
+          "buildVersion": "456",
+          "date": "2026-12-05T06:10:56-05:00",
+          "localizedDescription": "- Chat: alternating line background (Settings → Chat, off by default), every other line tinted in gray or a color, synced with the website and Android\n- Update alert: \"Later\" now keeps that version quiet for 3 days, and a new \"Update alerts\" setting (Settings → About) turns the alert off",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-456/TwitchUnblock.ipa",
+          "size": 5121951
+        },
+        {
+          "version": "1.7.84",
+          "buildVersion": "455",
+          "date": "2026-12-04T08:01:37-05:00",
+          "localizedDescription": "- Bug reports signed with your Twitch account are now linked to it: they come back in \"My reports\" after a reinstall, on another device or from the website\n- Player: double-tapping the middle of the video shows or hides the chat in landscape again when double-tap seeking is on, on VODs too\n- Search: clearing the field (✕ or erasing the text) goes back to the start screen",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-455/TwitchUnblock.ipa",
+          "size": 5113030
+        },
+        {
+          "version": "1.7.83",
+          "buildVersion": "454",
+          "date": "2026-12-02T15:31:16-05:00",
+          "localizedDescription": "- iPad: opening the chat keyboard in portrait no longer makes the keyboard flicker and the chat go blank\n- Multi-live: typing in the chat on a small iPhone in portrait no longer closes the keyboard",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-454/TwitchUnblock.ipa",
+          "size": 5102144
+        },
+        {
+          "version": "1.7.82",
+          "buildVersion": "453",
+          "date": "2026-12-02T14:43:06-05:00",
+          "localizedDescription": "- Chat: when the last message slips off screen, the chat scrolls back to the bottom before rebuilding its list, so it no longer blinks or jumps to older messages (iPad in portrait).",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-453/TwitchUnblock.ipa",
+          "size": 5099254
+        },
+        {
+          "version": "1.7.81",
+          "buildVersion": "452",
+          "date": "2026-12-02T13:42:03-05:00",
+          "localizedDescription": "- Coming back from Picture in Picture no longer makes the screen flicker: the chat stays connected meanwhile, like in fullscreen.\n- Recent VODs with muted parts no longer freeze the app when they start or change quality.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-452/TwitchUnblock.ipa",
+          "size": 5097066
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.90",
+      "versionDate": "2026-12-05T10:15:26-05:00",
+      "versionDescription": "- Discord and Ko-fi header buttons now ask before opening, so a stray tap opens nothing.",
+      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-461/TwitchUnblock.ipa",
+      "size": 5141300
+    },
+    {
+      "name": "Venera Prime",
+      "bundleIdentifier": "com.github.wgh136.venera.prime",
+      "developerName": "Venera Prime contributors",
+      "subtitle": "A comic reader that supports reading local and network comics",
+      "localizedDescription": "A comic reader that supports reading local and network comics\n\nSource: Venera Prime",
+      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/master/assets/app_icon.png",
+      "tintColor": "#0784FC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.8.4",
+          "buildVersion": "284",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Venera Prime 2.8.4\n\n本次更新\n\n- 本地收藏夹标题与重命名 #66（@suppermanzero）：简洁模式的漫画标题可显示两行。进入收藏夹后，顶栏也能显示两行，长按可查看完整名称。重命名时会选中原名，便于直接替换。\n- 备份下载漫画 #65（@suppermanzero）：在「设置 → 应用 → 导出应用数据」可选择仅导出账号与配置，或同时备份由应用管理的下载漫画。导入后可继续离线阅读，已有同一来源、同一编号的漫画会跳过。WebDAV 同步仍只传配置及用户数据。\n- 阅读时点击截停 #64（@suppermanzero）：惯性滑动中点一下只截停，停稳后再点中央才打开工具栏。请特别复查翻页模式和章节边缘。\n- Android 在线下载写盘 #63（@JieZhiF）：下载到系统文件选择器授权的目录（SAF）时，在新建漫画目录写入普通页面可复用章节目录句柄，并发保存，减少逐页查找文件。实际速度取决于设备与存储提供方。\n- Android 下载目录迁移 #62（@JieZhiF）：迁移到 SAF 目录时并发复制文件，可查看进度、切到后台或取消。复制成功后才切换目录。感谢 @JieZhiF 提供实现。\n- Windows 下载目录保护 #61（@libai4hao）：恢复下载队列后，即使任务路径和目录列表使用不同的分隔符，「清理已放弃的下载」也会保留任务正在使用的目录。\n- 本地分类布局 #52（@suppermanzero）：「本地」页顶部的分类默认自动换行。通过布局按钮可选一至四列或单行横滑，下次打开会沿用所选布局。\n- 禁漫源偶发黑图 #49（@sakana155）：针对 Android 在线阅读超长图片，增加了解码尺寸限制并保留宽高比。尚未复现报告中的偶发黑图，请用之前出现问题的漫画和页码复查。\n\n验证范围\n\n本地针对性回归覆盖下载备份的恢复、重复导入和失败回滚，下载目录保护、图片刷新以及瀑布流截停。SAF 真机吞吐、Windows 原机复现、禁漫源真实黑图和 Android 真机覆盖升级仍待验证。\n\n请更新后验证并反馈\n\n请相关 issue 的提出者安装 2.8.4，按原步骤复查。若已解决，请在原 issue 确认并关闭。若仍能复现，请附版本、设备与系统、漫画源、步骤，以及必要的日志或录屏；已关闭的问题也可留言或重新打开。请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 不会自动关闭，测试覆盖范围见上文。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.4/venera-prime-ios-2.8.4%2B284.ipa",
+          "size": 16744578,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.8.3",
+          "buildVersion": "283",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Venera Prime 2.8.3\n\n库迁移测试包",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.3/venera-prime-ios-2.8.3%2B283.ipa",
+          "size": 16739226,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.8.2",
+          "buildVersion": "282",
+          "date": "2026-11-28T00:00:00-05:00",
+          "localizedDescription": "Venera Prime 2.8.2\n\n本次更新\n\n- 取消下载后清理残留 #60（@JieZhiF）：取消时会等正在写入的文件结束，清理本次任务创建的内容，保留原有页面。刷新本地库时会跳过带有未完成下载标记的目录。此前留下的目录可在「设置 → 应用 → 清理已放弃的下载」中选择并确认清理。\n- Android 授权目录续传 #59（@JieZhiF）：使用系统文件选择器授权的目录时，恢复下载会在后台按章节批量读取文件名和大小，减少逐页查询造成的界面停顿。空文件和标记为失败的页面会重新下载。\n- 阅读页边距实时预览 #57（@suppermanzero）：拖动页边距滑块即可看到当前页面宽度变化，瀑布流也会应用新边距。高度较小的横屏下，页边距与进度控件并排显示。\n\n请更新后验证并反馈\n\n请以上问题的提出者安装 2.8.2，按原步骤复查。已解决请在原 issue 留言确认并关闭；仍可复现请附版本、系统与设备、漫画源、步骤和必要的日志或录屏。已关闭的问题也可继续留言或重新打开。请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 将保持开放，等待原设备、漫画源及服务端的实际反馈。\n\n历史待确认问题\n\n以下为此前版本已有改动的复查项。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #45 | @Arteiimis | 在原 Windows 环境导入约 674.7 MiB 的 ZIP/CBZ，检查能否完成解压。 |\n\n验证范围\n\n下载取消和续传、阅读页边距和瀑布流已做本地自动化回归。Android 真机此前使用测试存储提供程序批量读取了 1,327 张模拟图片，并检查了零字节文件识别。反馈者设备上整本漫画暂停后续传的表现，以及取消下载和调整边距的实际手势操作，仍待复查。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.2/venera-prime-ios-2.8.2%2B282.ipa",
+          "size": 16738680,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.8.1",
+          "buildVersion": "281",
+          "date": "2026-11-10T00:00:00-05:00",
+          "localizedDescription": "Venera Prime 2.8.1\n\n本次更新\n\n- 网络请求取消时闪退 #55（@fanhua2006）：修复请求超时或取消后，延迟返回的网络回调触发原生库 abort 的问题；同时处理无效请求方法、缺失上传流、自定义 DNS 异常等相似错误路径。已复现并消除与反馈相同的原生崩溃堆栈，仍请在原设备、不挂 VPN 的启动场景复查。\n- 非默认目录刷新与恢复 #53（@lzx377z）：补齐 Android 授权目录的属性查询和文本读写。“设置 → 应用 → 刷新本地库”与“导入 → 恢复本地下载”可读取漫画元数据，不再因缺少 stat/readAsString 实现抛出 UnimplementedError；未知修改时间不会覆盖已有漫画的创建时间。\n- 通用 SAF 存储目录 #54（@GalahadVi）：保留 DocumentsProvider 的完整目录标识，按真实文档 ID 读写、创建和扫描，不再假定所有授权目录都是系统本地存储。兼容旧目录配置；服务暂时离线时保留用户所选目录，写入失败如实报告，兼容仅支持 wt 的 Provider。下载、阅读、导出与目录迁移共用修正后的文件访问链路。\n- 阅读图片刷新与长按 #49（@sakana155）：刷新时清除实际图片缓存，防止此前的下载晚返回后覆盖刷新结果；长按缩放等待控制器就绪，退出阅读器后取消延迟手势。JM 偶发纯黑图本身仍未稳定复现，不能据此认定所有黑图已解决。\n- 更多主题色与自选颜色：在“设置 → 外观 → 主题颜色”选择系统色、18 种预设色或自定义色；支持 RGB 滑块和六位 HEX 输入、错误提示与取消编辑，重启后保留选择。\n- 外部链接冷启动与页码跳转：等待漫画源、首页导航和启动解锁完成后再处理外部链接，避免应用未启动时丢失跳转。识别 nhentai 与 e-hentai/exhentai 已知链接结构中的末尾页码，详情加载成功后进入指定页；未知链接不盲目删除末尾数字。阅读器打开时收到普通漫画链接，详情现在显示在阅读器上方。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.8.1，按原来的复现步骤复查。已解决时，请在原 issue 确认，并及时关闭尚未关闭的 issue；仍存在时，请提供版本号、系统与设备、漫画源、复现步骤及必要的日志或录屏。已关闭的问题也可继续留言或重新打开。\n\n日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。闪退请尽可能附系统 crash/logcat，应用内日志可能记录不到原生崩溃。关联 issue 不代表所有设备、漫画源与服务端均已验证，本次发布不会自动关闭 issue。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联用于收集升级后的验证结果，并非本次新增功能。发布前已重新核对开放状态及最新评论。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #45 | @Arteiimis | 导入原约 674.7 MiB 的 ZIP/CBZ，检查大压缩包读取与内存限制表现。 |\n\n验证范围\n\n- Flutter 3.41.4/Linux：发布前全量自动化测试 404 项通过、2 项跳过（启用原生库回归）；静态分析无 error/warning，仅有 about.dart 原有参数排序提示。版本一致性与 diff 空白检查通过。\n- HUAWEI TAS-AN00 / Android 12 独立测试包：真实原生网络库的响应/错误回调取消竞态回归通过；修复后的 Release 诊断包空闲 60 秒仍存活。回环服务测试不等同于原用户网络环境。\n- 同一设备的测试 DocumentsProvider 覆盖不透明文档 ID、未知时间、文本元数据、管道读取、写入失败、权限持久化、重启、下载、EPUB、复制删除、普通目录与 Provider 间迁移、离线保留配置。完整应用界面中刷新正常，恢复成功导入 1 本测试漫画。未连接真实 WebDAV 服务，尚未覆盖反馈者 ColorOS 17 和荣耀 90 GT 环境。\n- 完整应用 ADB 调试验证冷启动及运行中带页码跳转、阅读器上方打开普通链接；主题预设、HEX 校验、RGB 滑块、取消编辑、深色模式及强制停止后设置保留均通过。正式应用未被测试包覆盖或卸载。\n- 本轮实际界面调试未观察到应用崩溃；现有 comic_walker 源脚本仍有 response is not defined 报错，本版未修复该源脚本。其他平台真机、原设备正式包覆盖升级及所有第三方源/Provider 未完整验证。\n\n六平台构建与机器人发布结果以本次 GitHub Actions 为准；构建成功不等于对应平台真机功能验证。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.1/venera-prime-ios-2.8.1%2B281.ipa",
+          "size": 16730617,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.8.0",
+          "buildVersion": "280",
+          "date": "2026-11-06T00:00:00-05:00",
+          "localizedDescription": "Venera Prime 2.8.0\n\n本次更新\n\n- 搜索记录新旧切换 #51（@suppermanzero）：搜索页“清空”左侧新增切换按钮。旧版仅显示去重关键词，点击后按当前选择的漫画源及筛选条件重新搜索；新版保留来源、筛选和页码恢复。切换选择在重启后保留，两种记录同时保存，多个来源／筛选组合不再挤掉关键词模式中的其他历史词。默认仍为新版。\n- 自定义本地目录的 EPUB 与大小统计 #43（@lzx377z）：修正 Android 授权目录扫描返回的文件句柄，导出 EPUB 时在工作线程内重新打开文件，修复已有漫画重新加载后导出失败及大小显示为 0 B 的问题。请在原存储目录中重启应用后复查已有漫画，并检查导出图片完整性。\n- 目录扫描与线程生命周期 #43（@lzx377z）：扫描句柄数组改为显式复制和释放，修正压力测试中 384 个文件仅返回 64 个的遗漏；补齐 JNI 线程附着／解除的作用域管理。用户报告的启动一段时间后闪退仍未复现，尚未确认根因，不能视为已修复。\n- 连续音量键翻页：翻页动画尚未结束时，下一次按键从待到达页继续计算，避免快速按两三次只翻一页，并修正快速反向操作。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.8.0，按原复现步骤检查。已解决时，请在原 issue 确认，并及时关闭尚未关闭的问题；仍存在时，请提供版本号、系统与设备、漫画源、复现步骤及必要的日志或录屏。已关闭的问题也可继续留言或重新打开。\n\n请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。关联 issue 不代表所有设备、漫画源与服务端均已验证，本次发布不会自动关闭 issue。闪退请尽可能提供系统 crash/logcat 或进程退出记录，应用内错误日志可能不包含原生崩溃。\n\n历史待确认问题\n\n以下改动已包含在此前版本，本次再次关联用于收集新版复查结果，并非本次新增功能。发布前重新核对，仅保留仍开放且需要复查的条目。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #34 | @MisakaTukasa | 首页单张时前后移动一张图片，检查首页与第二组的配对是否符合预期，复查后续回归反馈。 |\n| #45 | @Arteiimis | 导入原约 674.7 MiB 的 ZIP/CBZ，检查大压缩包读取与内存限制表现。 |\n| #49 | @sakana155 | 原手机与 JM 源出现黑图时检查重新加载表现；最新反馈仍称需要重启应用，本次未确认解决黑图根因。 |\n\n验证范围\n\n- Flutter 3.41.4/Linux：发布前全量自动化测试 392 项通过、2 项跳过（启用原生压缩测试）；C++ SAF 短读、零长度管道、EOF 与读取错误回归通过。全仓静态分析无 error/warning，仅有 about.dart 原有的组件参数排序提示。版本一致性与 git diff --check 通过。\n- Android HUAWEI TAS-AN00 / Android 12，独立测试包：已验证授权目录同步／异步扫描、大小统计、本地数据库重新打开后的实际 EPUB 导出，导出封面和页图与测试输入逐字节一致。扫描数组改动的两次 Release 压测共检查 18,432 个文件条目，均完整且无读取错误；撤回该改动后再次出现目录遗漏。新版搜索切换已构建并经 ADB 安装，搜索记录保存／恢复和结果列表相关 11 项自动化测试通过。\n- 闪退对照包括旧版 JNI 的 32 并发 worker、最长 180 秒空闲、目录并发压力，以及去敏备份的 2.6.3 → 2.7.2 覆盖升级（保留 2,158 条历史，心跳观察 6 分钟），均未捕获 Venera 崩溃。这些测试用于本轮修复排查，不能替代 2.8.0 正式包在原设备上的升级验证。\n- 三份用户备份的 ZIP 与数据库完整性检查通过，但不含本地漫画文件和 local.db，未完整还原原漫画库；未导入账号／Cookie／WebDAV 或执行备份内漫画源脚本。荣耀 90 GT / MagicOS 7.2、真实第三方源及其他平台真机仍待复查。\n\n六平台构建与机器人发布结果以本次 GitHub Actions 为准；构建成功不等于对应平台真机功能验证。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.0/venera-prime-ios-2.8.0%2B280.ipa",
+          "size": 16717141,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.7.2",
+          "buildVersion": "272",
+          "date": "2026-11-04T00:00:00-05:00",
+          "localizedDescription": "Venera Prime 2.7.2\n\n本次更新\n\n- WebDAV 自动同步触发：补齐稍后阅读、阅读历史删除、阅读统计删除与图片收藏增删后的自动上传通知。关闭自动同步时仍不会自动上传，恢复备份不会再次触发上传；阅读进度继续在退出阅读器时保存同步。\n- WebDAV 最新备份选择：优先按数据修订号选择和保留备份，避免两端日期不一致或设备时钟回退时把较新的数据当作旧备份。恢复不含详细搜索记录字段的旧版备份时保留本地记录，明确为空的记录仍可清空。\n- 同步卡住与网络超时：为 WebDAV 设置连接、发送与接收超时，并补齐网络适配器对请求取消、上传停滞、等待响应和接收停滞的处理；单次请求超时后仍可继续发起请求。慢速但持续传输的上传不会被响应等待计时提前中断。\n- 首页收藏卡片界面：添加收藏夹改用应用统一的弹出面板、文件夹图标和列表样式，首页自定义页与设置弹窗沿用公共组件，并修正窄屏长标题溢出。\n- 首页收藏夹返回：从首页卡片进入收藏夹后显示返回按钮，正常浏览时点击返回或使用系统返回可直接回到首页，不再先返回收藏夹主页。搜索和多选模式仍先退出当前模式。\n\n请更新后验证并反馈\n\n请相关 issue 的提出者更新至 2.7.2，按原复现步骤复查。已解决时，请在原 issue 确认并及时关闭尚未关闭的问题；仍存在时，请提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏。已关闭的问题也可继续留言或重新打开。\n\n请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。关联 issue 不代表所有设备、漫画源或服务端均已验证，本次发布不会自动关闭 issue。\n\n历史待确认问题\n\n以下相关改动已包含在此前版本，本次列出是为了收集新版复查结果，并非本次新增功能。发布前已重新核对，表内 issue 当前均为开放状态。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #34 | @MisakaTukasa | 首张单页时前后调整双页配对，检查 P1/P2 等配对是否符合预期，复查后续回归反馈。 |\n| #43 | @lzx377z | 在原荣耀设备及漫画上导出 EPUB，检查图片是否完整、是否仍出现 Empty image data。 |\n| #45 | @Arteiimis | 打开原约 674.7 MiB 的 ZIP/CBZ，检查大压缩包读取与内存限制表现。 |\n| #47 | @zklall | 检查双页等高显示、宽图跨页、手动配对保存与双击定位。 |\n| #48 | @zklall | 检查数字、中文与英文章节标签混合时是否按实际章节号排序。 |\n| #49 | @sakana155 | 移动端 JM 源遇到黑图时尝试重新加载并反馈；原始偶发黑图原因尚未在原环境复现。 |\n| #50 | @lzx377z | 在 Windows 图片收藏页检查横向滚动操作。 |\n\n验证范围\n\n- Linux 环境、Flutter 3.41.4：完整自动化测试 392 项通过、2 项跳过，启用原生压缩与传输测试。覆盖同步触发、备份选择／恢复、上传与接收超时、取消后继续请求、首页收藏卡片添加及窄屏／宽屏返回。\n- 本次修改涉及的 20 个 Dart 文件静态分析通过；全仓分析存在 1 条原有提示（about.dart 的组件参数排序），无新增问题。\n- 版本一致性检查与 git diff --check 通过。\n\nWebDAV 测试使用本地服务与模拟数据，未连接用户实际 WebDAV 账户；未完成各平台真机升级、侧边返回手势及原 issue 设备／漫画源验证。同步仍为整份快照，不支持多端同时修改的自动合并；系统挂起或终止应用时不保证后台上传完成。本地下载文件及下载分类不在同步范围内。平台构建状态以本次 GitHub Actions 发布工作流结果为准，构建成功不等于真机功能验证。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.7.2/venera-prime-ios-2.7.2%2B272.ipa",
+          "size": 16716650,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.7.1",
+          "buildVersion": "271",
+          "date": "2026-11-04T00:00:00-05:00",
+          "localizedDescription": "Venera Prime 2.7.1\n\n本次更新\n\n- 瀑布流跨章节阅读：在阅读设置中选择“连续（从上到下）”，再开启“瀑布流阅读（跨章节）”，即可沿同一滚动列表继续阅读同组的前后章节；章节之间显示分隔线和章节名。向上加载时保留可见位置，阅读记录随实际可见章节和页码更新；遵循章节阅读方向，加载失败可在边界重试。横向连续及画廊模式仍沿用原有行为。\n- 收藏夹首页模块：从现有“自定义首页”入口进入，点击右上角加号选择本地收藏夹，以横向封面列表展示；可排序、隐藏或删除模块，点击标题进入对应收藏夹。删除模块不会删除收藏内容；收藏夹被删除或重命名时会提示重新添加。\n- 紧凑首页：在“自定义首页”右上角设置中开启“紧凑首页”，压缩控件高度和模块留白；历史、待读、本地及收藏夹预览的封面宽高同比缩小，并计入内边距，避免仅压缩高度造成额外裁切。继续使用原有自定义入口，不增加重复按钮。\n- 漫画源页面白屏：修复源设置的下拉选项文字过长时占满整行、触发布局异常并使整页无法显示的问题。选择框移到标题下方，闭合状态的长文字按可用宽度省略，展开菜单仍能查看完整选项。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.7.1，按原来的复现步骤复查。\n\n- 已解决时，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 仍存在时，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n历史待确认问题\n\n以下相关改动已包含在 2.7.0，本次仅收集升级验证结果，不作为本次新增功能。表内仅列发布前重新核实仍开放且需要复查的问题；已关闭问题不再列入。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #34 | @MisakaTukasa | 首页单张开启时，前后移一张能否正确调整首页配对 |\n| #38 | @suppermanzero | 本地下载的体积、来源、分类排序、批量移动及直接选章阅读 |\n| #43 | @lzx377z | 原荣耀设备与原漫画的 EPUB 导出缺图、本地阅读空图片问题 |\n| #45 | @Arteiimis | 原大 ZIP／CBZ 归档能否在现有展开大小限制内完成导入或解压 |\n| #46 | @GalahadVi | 连续阅读按约一屏翻动，长图中途不直接跳过整张图片 |\n| #47 | @zklall | 双页统一页高、宽图独占、手动配对及双击聚焦后的还原 |\n| #48 | @zklall | 纯数字、中英文前缀等混合章名按实际话号排列 |\n| #49 | @sakana155 | 阅读页重新加载操作及原禁漫黑图场景；原始黑图根因尚未复现 |\n| #50 | @lzx377z | 原 Windows 环境下图片收藏列表的横向滑动和滚动条拖动 |\n\n验证范围\n\n- 本次使用 Flutter 3.41.4 / Linux 执行全量自动化回归：376 项通过、13 项跳过；配置本机原生库并开启原生测试后，对 ZIP、备份、更新下载、HTTP 连接池、网络缓存与 WebDAV 补测，12 项通过、1 项外部更新源测试跳过（补齐全量中 11 项原生用例）。最终仍有 2 项外部配置用例未执行：真实更新源与 TLS 探测地址。静态分析无错误或警告，仅保留原有一条属性顺序信息提示。\n- 新增回归覆盖瀑布流向上插入章节、双向跨章、倒序阅读和阅读记录，以及首页模块配置保存、紧凑开关、窄屏漫画源长选项布局及菜单展开。章节与漫画源布局用例包含本地生成图片和模拟漫画源，不代表所有第三方源均已验证。\n- 开发调试包通过 ADB 覆盖安装到华为 TAS-AN00，保留应用数据；实机复现漫画源白屏的布局断言，修正后再次进入漫画源页面正常显示。此为开发构建验证，不是正式附件的真机升级验证；瀑布流与各漫画源、桌面及 iOS 环境仍需用户复查。\n- 正式发布采用 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台及十四个标准附件的机器人流程，以六平台及 Release 任务全部成功作为发布完成条件。iOS 为未签名 IPA；构建成功不等于平台真机验证。不额外下载或核验线上附件及签名。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.7.1/venera-prime-ios-2.7.1%2B271.ipa",
+          "size": 16708609,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.7.0",
+          "buildVersion": "270",
+          "date": "2026-11-03T00:00:00-05:00",
+          "localizedDescription": "Venera Prime 2.7.0\n\n本次更新\n\n- 搜索历史与页码恢复：历史条目显示搜索词、漫画源胶囊、源定义的筛选属性和上次浏览页码；同词不同源或不同筛选分别记录。点击条目恢复来源、筛选及对应页顶部。聚合搜索单独记录，从聚合进入单源列表也会建立记录。连续模式记录实际可见结果所属页，预加载不会提前推进历史，回滚也会更新页码；页与页之间增加细虚线和小号页码。只能使用游标翻页的源逐页恢复并显示进度，可取消；来源失效时提示重新选择，选项变化时回退到当前默认值及第一页。保留旧历史及复制、删除、清空功能，翻页合并本地保存，离开搜索时再同步。\n- 本地下载管理 #38（@suppermanzero）：本地列表显示漫画体积和来源，操作菜单可进入详情、继续阅读或直接选择已下载章节；新增漫画及分类排序、新建／重命名／删除分类、批量移动。分类为应用内虚拟分类，不移动实际文件；删除分类不会删除漫画。离线进度指向未下载章节时回退到已下载章节。\n- 双页排版与跨页 #47（@zklall）：双页保持各自比例并统一页高，宽图可独占展开页；支持手动固定配对、逐图调整和恢复自动排版，按漫画及章节保存。双击可聚焦单页，再次双击还原；保留阅读方向、封面单页、尾页空位及切换后的原图位置。参考并整合提出者提供的实现。\n- 首页单张时的图片移位 #34（@MisakaTukasa）：开启首页单张后，“后移一张图片”可将下一张并入首页；从第二组前移到首页时也会调整首组配对。\n- 连续阅读按屏幕翻页 #46（@GalahadVi）：连续阅读的点击、按键等翻页操作每次移动约 90% 视口，保留少量重叠，长图不会整张跳过；只有到达章节实际滚动边界后才进入相邻章节。\n- 章节混合名称排序 #48（@zklall）：统一按卷号、话号比较纯数字及中英文前缀章名，支持中文数字、全角数字和小数话数；同话号保持原顺序，章节 ID 与阅读记录映射不变。本地导入及扫描同时接入，“源默认排序”仍保留源顺序。整合提出者提供的修复。\n- 大 ZIP／CBZ 导入 #45（@Arteiimis）：归档预检和解压改用文件后备流，压缩文件上限从 512 MiB 调整为 2 GiB，避免将整包读入内存；继续保留总展开量 1 GiB、单条 256 MiB、条目数量、压缩比和路径等安全限制。\n- EPUB 导出与 Android 文件读写 #43（@lzx377z）：修正 EPUB 图片引用、XML 转义和并发导出临时目录冲突；Android 系统文档目录读写处理短读、短写和长度未知的文件，并收紧并发句柄及 JNI 引用生命周期。请在原荣耀设备及原漫画上复查导出缺图与本地空图片。\n- 阅读页重新加载与图片处理 #49（@sakana155）：顶部新增重新加载入口，清理当前可见页缓存后重载并保留位置；修正异步图片处理失败后等待不结束、旧取消流干扰新加载、像素通道及编码偏移等问题。原始禁漫黑图未复现，不能据此保证其根因已解决。\n- 图片收藏横向滚动 #50（@lzx377z）：每条图片收藏列表使用独立滚动控制器，支持桌面鼠标拖动及可拖动滚动条；仍需在原 Windows 环境复查。\n- 更新检查期间的 WebDAV 上传：检查收藏更新时，漫画源保存数据产生的自动上传请求合并，在最后一批检查结束后触发一次；异常和取消也会释放批处理。手动上传仍可执行，关闭自动同步会阻止最终自动上传。\n- Windows 代理与存储路径切换：修正系统代理读取失败、协议代理列表解析及原生内存释放；迁移存储目录改为分块复制，完整复制并持久化后再切换路径，旧目录因文件占用清理失败时保留旧文件并记录错误。仍须选择空目录、完成或取消排队下载；Windows WebDAV 原环境尚未验证。\n- 下载暂停／继续及完成入库：同一任务的异步运行串行化，旧任务回调不再调度新章节；完成入库和队列保存可等待，入库失败保留可重试任务。结合 Android 文件读写修正降低竞争与资源泄漏风险；尚未取得原始拷贝漫画闪退任务，仍需原环境复查。\n- 项目说明与交流入口：增加仅在本机首次确认前展示的项目说明，老用户升级后也会看到；说明非官方分支、LLM 辅助维护、个人本地／NAS 漫画阅读用途及通过 Fork + Issue 请求合并的贡献方式。“设置 → 关于”可重看说明，提供独立 Telegram 群及标明归属的上游群入口。README 同步更新英文说明。\n- 历史界面：移除常驻的“尚未检查”等更新状态文字，相关任务信息仍在后台任务中查看。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.7.0，按原来的复现步骤复查。\n\n- 如果问题已解决，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 如果问题仍存在，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n- #44 的沉浸阅读锁定仍未实现，不属于本版新增功能。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联是为了收集升级验证结果。已重新读取这些 issue 的正文、最新评论及状态；没有发现提出者明确确认升级验证通过的文字反馈，已关闭的条目仍列出需要复查的行为。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #26（已关闭） | @tkp206093 | 双页阅读方向、单双页切换后的阅读位置；此前反馈仅有截图，本版也进一步调整了双页布局 |\n| #33（已关闭） | @suppermanzero | 阅读页底部页边距按钮的实时预览、拖动及精确输入 |\n| #35（已关闭） | @suppermanzero | 收藏夹顶部无常驻检测文字，进度和结果可在后台任务查看 |\n| #36（已关闭） | @zklall | 连续阅读在章节实际边界通过滑动、点击、滚轮、触控板和方向键跨章 |\n| #37（已关闭） | @h0stg | AltStore 客户端能显示 Prime 新版并更新 |\n| #39（已关闭） | @lzx377z | 关闭自动同步后仍可手动上传／下载，WebDAV 配置页“继续”执行所选操作 |\n| #40（已关闭） | @zklall | 折叠屏设置入口、悬浮球完整显示、倒序目录下的实际跨章方向和返回上一章末尾的位置 |\n\n验证范围\n\n- 本地使用 Flutter 3.41.4 / Linux 执行全量自动化回归，覆盖搜索恢复、本地分类、双页布局、下载串行恢复、EPUB、大 ZIP、存储迁移、图片处理和 WebDAV 批处理；本次全量结果为 384 项通过、2 项外部配置测试跳过；静态分析无错误或警告，仅原有一条属性顺序信息提示。\n- 搜索来源、图片及旧备份用例包含合成数据；WebDAV 使用本地 HTTP 测试服务，不能视为验证了用户的坚果云／NAS 账户、代理或证书。\n- 本轮开发期间曾在华为 TAS-AN00 / Android 12 的独立测试包完成 16 项 ZIP、下载、EPUB、本地 WebDAV、图片处理及分类集成回归；首次通知和搜索改造后的调试预览包通过 ADB 安装并启动。这些是开发构建记录，不是 2.7.0 正式附件的真机升级验证。\n- 未完成 Windows／macOS／iOS 原环境功能验证，也没有原始拷贝漫画闪退任务或禁漫黑图样本；Windows WebDAV、原始导出缺图、折叠屏硬件及第三方服务仍需用户复查。\n- 正式发布采用 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台及十四个标准附件的机器人流程，以六平台及 Release 任务全部成功作为发布完成条件。iOS 生成未签名 IPA；构建成功不等于各平台真机功能验证。不额外下载或核验线上附件及签名。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.7.0/venera-prime-ios-2.7.0%2B270.ipa",
+          "size": 16692937,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.6.3",
+          "buildVersion": "263",
+          "date": "2026-10-17T00:00:00-04:00",
+          "localizedDescription": "Venera Prime 2.6.3\n\n本次更新\n\n- 旧备份导入后重启白屏：部分旧版 \".venera\" 备份的“稍后阅读”数据库使用旧字段，导入后首页读取失败，即使稍后阅读列表为空也会触发白屏。本版补齐数据库迁移，恢复后可正常进入首页，并继续添加、删除稍后阅读条目；已有条目、来源和加入时间会保留。已在受影响手机上覆盖安装修复构建，保留原有数据后正常启动。\n- 数据库迁移失败时保留数据：旧表转换使用事务，失败时回滚；不支持的表结构会报告初始化或导入失败，避免将结构不兼容的完整数据库误当成损坏文件而重建。\n\n请更新后验证并反馈\n\n请遇到导入后白屏的用户安装 2.6.3 后重新启动应用，无须先卸载或清除数据。关联 issue 的提出者也请按原来的复现步骤复查。\n\n- 如果问题已解决，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 如果问题仍存在，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联仅为收集新版验证结果。已核对当前正文及评论，尚未发现提出者明确确认升级后验证通过的文字反馈；已关闭的条目仍请按下表复查。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #26（已关闭） | @tkp206093 | 双页布局、阅读方向和切换后的阅读位置；最近反馈为截图，尚无明确文字结论 |\n| #33（已关闭） | @suppermanzero | 阅读页底部页边距按钮的实时预览、拖动和精确输入 |\n| #35（已关闭） | @suppermanzero | 收藏夹顶部不再常驻检测信息，进度和结果仍可在后台任务查看 |\n| #36（已关闭） | @zklall | 连续阅读在章节实际边界通过滑动、边缘点击、滚轮、触控板及方向键进入相邻章节 |\n| #37（已关闭） | @h0stg | AltStore 源能显示 Prime 新版并用于更新；源已由上一版机器人流程更新，仍需客户端复查 |\n| #39 | @lzx377z | 关闭自动同步后仍可手动上传、下载；WebDAV 配置页点击“继续”执行选中的操作 |\n| #40（已关闭） | @zklall | 折叠屏设置入口、悬浮球完整显示、目录排序与实际跨章方向，以及返回上一章章末的位置 |\n\n验证范围\n\n- 本次修复的 Linux 定向回归 7 项通过，覆盖旧表空数据及有数据的迁移、时间保留、条目读写、重开数据库、备份导入，以及原生 ZIP 和 WAL 快照。相关 Dart 静态分析无问题。\n- 华为 TAS-AN00 独立测试包 6 项通过、1 项仅供主机执行的 WAL 导出测试跳过，覆盖数据库迁移及导入后重新初始化。\n- 受影响手机已覆盖安装包含本次修复的 2.6.2 临时构建，未卸载、未清除应用数据；首页可见原有 291 条历史记录及阅读统计，再次冷启动成功，日志不再出现缺字段或相应渲染错误。这是实际受影响数据的升级恢复验证，不是 2.6.3 正式附件的真机安装验证。\n- 自动化用例采用与旧备份相同表结构的合成数据；未在手机上重新完整导入两份原始备份。部分导入漫画源脚本仍有独立的解析或配置错误，不属于本次数据库修复范围；未验证全部第三方漫画源、WebDAV 服务和其他设备。\n- 本版按 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台及十四个标准附件发布，以六平台构建及机器人 Release 任务全部成功作为发布完成条件。不额外下载核验线上附件；iOS 工作流生成未签名 IPA，构建成功不表示各平台真机验证完成。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.6.3/venera-prime-ios-2.6.3%2B263.ipa",
+          "size": 16597545,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.6.2",
+          "buildVersion": "262",
+          "date": "2026-10-17T00:00:00-04:00",
+          "localizedDescription": "Venera Prime 2.6.2\n\n本次更新\n\n- 收藏夹导入与导出入口：在收藏夹概览和本地“全部”页面的右上角菜单增加“从文件导入”和“导出”，导出时可选择一个本地收藏夹，沿用原有 JSON 格式。具体收藏夹原有的重命名、排序、导出、更新漫画信息和删除操作继续保留；补充导入导出失败提示，并修正菜单长文本溢出。\n- WebDAV 手动同步 #39（@lzx377z）：配置 WebDAV 后，即使关闭“自动同步数据”，主页仍可手动上传、下载；配置页点击“继续”会执行选中的上传或下载，“保存”只保存配置。自动同步仍受各设备独立开关控制，排队的自动上传在执行前重新检查开关。\n- 备份内容停留在旧数据：修复 SQLite WAL 模式下直接复制主数据库、遗漏日志中已提交记录的问题。自动同步和手动导出的历史、收藏、稍后阅读、阅读统计及 Cookie 数据库均改为生成完整快照。旧备份无法补回原先未打包的记录；升级后请先从数据最完整的设备重新上传，再让其他设备下载。\n- 多设备 WebDAV 备份识别：上传版本会递增到本地及远端已知版本之后，并使用独立文件名，避免多个设备从同一备份开始使用时生成同名文件。备份日期和版本按数字排序，下载根据实际备份标识判断是否已同步，避免相同版本号的不同内容被跳过；兼容旧格式的 ETag、修改时间及缺少元数据的服务端。上传失败不再空增版本，恢复数据产生的通知不再立即触发回传。同步仍采用整包快照，不会自动合并多台设备同时产生的不同修改。\n- 折叠屏侧栏和后台任务悬浮球 #40（@zklall）：扩大侧栏设置入口的有效点击区域，并避开底部系统导航安全区；悬浮球贴边后完整保留在可见区域内，继续支持拖动和窗口尺寸变化。\n- 倒序目录与跨章阅读 #40（@zklall）：将目录显示排序与实际阅读顺序分开，分组目录同样提供排序入口。自动模式优先复用已缓存页面中的明确章节链接，无法识别时可独立指定实际阅读顺序；目录正序或倒序不再直接决定上一章、下一章的方向。连续模式返回上一章时，等待可见图片解码后对齐章末。该问题与悬浮球问题统一在 #40 跟踪，原 #41、#42 已由提出者合并到该 issue。\n- AltStore 源 #37（@h0stg）：修正源中继承的旧应用包名和版本信息，使用 Venera Prime 实际 IPA 的版本、构建号、下载地址和大小。加入正式 Release 成功后由机器人更新源的工作流，跳过草稿和预发布版本，缺少完整 IPA 元数据时保留原源文件。\n\n感谢 @zklall 提供 #40 的修复分支和回归测试。本版不包含 #38 的下载管理新功能提案。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.6.2 后，按原来的复现步骤复查；遇到备份内容停留在旧数据的用户，也请重新上传并在其他设备下载检查。\n\n- 如果问题已解决，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 如果问题仍存在，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联仅为收集新版验证结果。表中 issue 虽已关闭，但当前没有提出者明确确认验证通过的文字反馈；#34 已由提出者确认符合预期，不再列为待确认。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #26 | @tkp206093 | 双页布局、阅读方向和切换后的阅读位置；最新反馈只有截图，尚无明确验证结论 |\n| #33 | @suppermanzero | 阅读页底部页边距按钮的实时预览、拖动和精确输入 |\n| #35 | @suppermanzero | 收藏夹顶部不再常驻检测信息，进度和结果仍可在后台任务查看 |\n| #36 | @zklall | 连续阅读在章节实际边界通过滑动、边缘点击、滚轮、触控板及方向键进入相邻章节；本版对倒序目录的进一步修正在 #40 跟踪 |\n\n验证范围\n\n- Linux、Flutter 3.41.4 环境下，完整 Flutter 回归 334 项通过、2 项需要外部配置的测试跳过。已启用本地原生 ZIP 库，覆盖收藏夹导入导出、WebDAV 同步、多设备备份、WAL 快照、章节顺序、六种阅读模式、折叠屏布局和后台任务。\n- AltStore 脚本测试 3 项、发布身份规则测试 6 项通过；版本一致性、工作流 YAML 及差异检查通过。Dart 静态分析无错误和警告，仅有关于页一处既有的组件参数排序提示。Linux x64 本地 Release 构建通过。\n- 跳过项分别需要外部 TLS 探测地址和真实更新 Feed 配置；原生更新下载模拟回归已执行，不能据此宣称真实升级成功。\n- 备份回归使用合成数据、本地原生 ZIP 库和 SQLite WAL 数据库；WebDAV 使用本地 HTTP 服务模拟多设备和失败场景。用户提供的原始备份仅检查了 ZIP、数据库完整性和 WAL 格式，未完整导入运行其中的图源脚本，未连接用户的 WebDAV 服务。\n- 阅读器使用模拟图源、缓存 HTML 和本地图片验证，未验证真实漫画网站上的整套流程、折叠屏真机和系统权限交互。\n- 本版按 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台及十四个标准附件发布，以六平台构建及机器人 Release 任务全部成功作为发布完成条件。未验证本版正式包真机安装及从上一版本的应用内升级；iOS 工作流生成未签名 IPA，构建成功不表示真机验证完成。",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.6.2/venera-prime-ios-2.6.2%2B262.ipa",
+          "size": 16596993,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.healthkit.background-delivery"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Face ID or Touch ID is used to protect your privacy when opening the app, ensuring secure access to your reading content.",
+          "NSPhotoLibraryAddUsageDescription": "Used to save comic images you've favorited or downloaded to your photo library for easy access and sharing.",
+          "NSPhotoLibraryUsageDescription": "Used to select images from your photo library when needed, and to save comic images you've collected to your device."
+        }
+      },
+      "version": "2.8.4",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Venera Prime 2.8.4\n\n本次更新\n\n- 本地收藏夹标题与重命名 #66（@suppermanzero）：简洁模式的漫画标题可显示两行。进入收藏夹后，顶栏也能显示两行，长按可查看完整名称。重命名时会选中原名，便于直接替换。\n- 备份下载漫画 #65（@suppermanzero）：在「设置 → 应用 → 导出应用数据」可选择仅导出账号与配置，或同时备份由应用管理的下载漫画。导入后可继续离线阅读，已有同一来源、同一编号的漫画会跳过。WebDAV 同步仍只传配置及用户数据。\n- 阅读时点击截停 #64（@suppermanzero）：惯性滑动中点一下只截停，停稳后再点中央才打开工具栏。请特别复查翻页模式和章节边缘。\n- Android 在线下载写盘 #63（@JieZhiF）：下载到系统文件选择器授权的目录（SAF）时，在新建漫画目录写入普通页面可复用章节目录句柄，并发保存，减少逐页查找文件。实际速度取决于设备与存储提供方。\n- Android 下载目录迁移 #62（@JieZhiF）：迁移到 SAF 目录时并发复制文件，可查看进度、切到后台或取消。复制成功后才切换目录。感谢 @JieZhiF 提供实现。\n- Windows 下载目录保护 #61（@libai4hao）：恢复下载队列后，即使任务路径和目录列表使用不同的分隔符，「清理已放弃的下载」也会保留任务正在使用的目录。\n- 本地分类布局 #52（@suppermanzero）：「本地」页顶部的分类默认自动换行。通过布局按钮可选一至四列或单行横滑，下次打开会沿用所选布局。\n- 禁漫源偶发黑图 #49（@sakana155）：针对 Android 在线阅读超长图片，增加了解码尺寸限制并保留宽高比。尚未复现报告中的偶发黑图，请用之前出现问题的漫画和页码复查。\n\n验证范围\n\n本地针对性回归覆盖下载备份的恢复、重复导入和失败回滚，下载目录保护、图片刷新以及瀑布流截停。SAF 真机吞吐、Windows 原机复现、禁漫源真实黑图和 Android 真机覆盖升级仍待验证。\n\n请更新后验证并反馈\n\n请相关 issue 的提出者安装 2.8.4，按原步骤复查。若已解决，请在原 issue 确认并关闭。若仍能复现，请附版本、设备与系统、漫画源、步骤，以及必要的日志或录屏；已关闭的问题也可留言或重新打开。请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 不会自动关闭，测试覆盖范围见上文。",
+      "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.4/venera-prime-ios-2.8.4%2B284.ipa",
+      "size": 16744578
+    },
     {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
@@ -91,6 +447,31 @@
       "versionDescription": "• 全新“现在观看”\n• 双指缩放画面\n• 进度预览与片头片尾标记\n• 播放器内的节目单\n• 始终显示时间和电量\n• 继续观看已缓存的剧集\n• 评分更全，图片更快\n• 受 Cloudflare 保护的 Python 源\n• 逐字歌词\n• 更多改进\n\n• New Watch Now Look\n• Pinch to Zoom\n• Scrub Preview and Intro Marks\n• Program Guide in the Player\n• Always Show Time and Battery\n• Continue Cached Shows\n• More Ratings, Faster Pictures\n• Python Sources Behind Cloudflare\n• Word-by-Word Lyrics\n• More Improvements",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.41/Yingxia-1.8.41-ios.ipa",
       "size": 200604450
+    },
+    {
+      "name": "Mornye",
+      "bundleIdentifier": "com.zarz.mornye",
+      "developerName": "zarzet",
+      "localizedDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.\n\nSource: Mornye Source",
+      "iconURL": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/images/logo.png",
+      "versions": [
+        {
+          "version": "5.5.1",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
+          "size": 36222344
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.5.1",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
+      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
+      "size": 36222344
     },
     {
       "name": "Apollo for Reddit",
@@ -298,107 +679,6 @@
       "versionDescription": "小浣熊阅读 0.1.20（构建 35），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 长按书架中的书可更换封面，支持相册、文件、已有书源和搜源结果，也可恢复默认封面。\n- 搜索结果可选择「仅按来源数降序」，切换后立即重排并记住设置。\n- EPUB 文字阅读模式支持多级目录的展开和折叠。减少动画翻页时的闪烁和字重变化，改进自动翻页及朗读暂停、恢复。\n- 修复 MeloTTS 离线语音下载，支持镜像切换和断点续传，并显示下载进度。\n- 修复阅读进度回写与 WebDAV 同步、书源网页登录后的章节缓存刷新，以及 iOS 15 部分菜单跳转和中文显示问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。同页的 SHA256SUMS 可用于校验文件。封面功能已通过模拟器回归，本安装包尚未进行真机安装验证。在线阅读请自行导入书源。",
       "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.20/legado-ios-v0.1.20-build35-unsigned.ipa",
       "size": 30442486
-    },
-    {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.84",
-          "buildVersion": "455",
-          "date": "2026-12-04T08:01:37-05:00",
-          "localizedDescription": "- Bug reports signed with your Twitch account are now linked to it: they come back in \"My reports\" after a reinstall, on another device or from the website\n- Player: double-tapping the middle of the video shows or hides the chat in landscape again when double-tap seeking is on, on VODs too\n- Search: clearing the field (✕ or erasing the text) goes back to the start screen",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-455/TwitchUnblock.ipa",
-          "size": 5113030
-        },
-        {
-          "version": "1.7.83",
-          "buildVersion": "454",
-          "date": "2026-12-02T15:31:16-05:00",
-          "localizedDescription": "- iPad: opening the chat keyboard in portrait no longer makes the keyboard flicker and the chat go blank\n- Multi-live: typing in the chat on a small iPhone in portrait no longer closes the keyboard",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-454/TwitchUnblock.ipa",
-          "size": 5102144
-        },
-        {
-          "version": "1.7.82",
-          "buildVersion": "453",
-          "date": "2026-12-02T14:43:06-05:00",
-          "localizedDescription": "- Chat: when the last message slips off screen, the chat scrolls back to the bottom before rebuilding its list, so it no longer blinks or jumps to older messages (iPad in portrait).",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-453/TwitchUnblock.ipa",
-          "size": 5099254
-        },
-        {
-          "version": "1.7.81",
-          "buildVersion": "452",
-          "date": "2026-12-02T13:42:03-05:00",
-          "localizedDescription": "- Coming back from Picture in Picture no longer makes the screen flicker: the chat stays connected meanwhile, like in fullscreen.\n- Recent VODs with muted parts no longer freeze the app when they start or change quality.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-452/TwitchUnblock.ipa",
-          "size": 5097066
-        },
-        {
-          "version": "1.7.80",
-          "buildVersion": "451",
-          "date": "2026-12-02T13:32:36-05:00",
-          "localizedDescription": "- Recent VODs with muted parts no longer freeze the app when they start or change quality.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-451/TwitchUnblock.ipa",
-          "size": 5096815
-        },
-        {
-          "version": "1.7.79",
-          "buildVersion": "450",
-          "date": "2026-12-02T12:29:21-05:00",
-          "localizedDescription": "- Chat: opening the emote panel, the keyboard or coming back from Picture in Picture no longer empties the chat for a second or makes the screen jump (iPad in portrait).",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-450/TwitchUnblock.ipa",
-          "size": 5096199
-        },
-        {
-          "version": "1.7.78",
-          "buildVersion": "449",
-          "date": "2026-12-02T11:46:43-05:00",
-          "localizedDescription": "- Switching quality on the Bulgaria source no longer freezes the app: each quality now gets an address of its own, like official Twitch.\n- Detailed log: images (badges, emotes) no longer fill the network lines, and \"Main thread blocked\" names the player step it was waiting on.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-449/TwitchUnblock.ipa",
-          "size": 5093200
-        },
-        {
-          "version": "1.7.77",
-          "buildVersion": "448",
-          "date": "2026-12-02T10:41:27-05:00",
-          "localizedDescription": "- New setting \"Detailed log\" at the top of the log screen (off by default): the app records much more (each playback and quality change step, network requests, what iOS says of the stream, audio, chat rate, memory) to understand a bug, kept apart from the normal log.\n- With \"Detailed log\" on, a bug report or a reply carries its last 400 lines (without tokens or signatures), and the form says so before sending.\n- \"Main thread blocked\" now says what the app was doing when it froze.\n- Apple TV: Settings → Recent errors has the \"Detailed log\" switch and \"Send the log to the developer\".",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-448/TwitchUnblock.ipa",
-          "size": 5092205
-        },
-        {
-          "version": "1.7.76",
-          "buildVersion": "446",
-          "date": "2026-12-01T15:57:03-05:00",
-          "localizedDescription": "- Settings → Player: add up to five \"My source\" and five \"My proxy\" entries, each with its own place in the source order.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-446/TwitchUnblock.ipa",
-          "size": 5059617
-        },
-        {
-          "version": "1.7.75",
-          "buildVersion": "445",
-          "date": "2026-12-01T14:35:31-05:00",
-          "localizedDescription": "- Announcements can now show \"Report a bug\" and \"Suggest an idea\" buttons that open the report form directly.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-445/TwitchUnblock.ipa",
-          "size": 5046081
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.84",
-      "versionDate": "2026-12-04T08:01:37-05:00",
-      "versionDescription": "- Bug reports signed with your Twitch account are now linked to it: they come back in \"My reports\" after a reinstall, on another device or from the website\n- Player: double-tapping the middle of the video shows or hides the chat in landscape again when double-tap seeking is on, on VODs too\n- Search: clearing the field (✕ or erasing the text) goes back to the start screen",
-      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-455/TwitchUnblock.ipa",
-      "size": 5113030
     },
     {
       "name": "NekoSurf",
@@ -777,33 +1057,6 @@
       "versionDescription": "See the GitHub release notes for ios-v1.0.120.",
       "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.120/Reticulum-iOS-1.0.120-unsigned.ipa",
       "size": 4127783
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "Unknown",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: DouDuo 官方源（国内）",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "versions": [
-        {
-          "version": "2.0.8",
-          "date": "2026-12-03T12:02:50-05:00",
-          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-          "size": 22076053
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.0.8",
-      "versionDate": "2026-12-03T12:02:50-05:00",
-      "versionDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-      "size": 22076053
     },
     {
       "name": "iCube",
@@ -1920,31 +2173,6 @@
       "size": 1269242800
     },
     {
-      "name": "Mornye",
-      "bundleIdentifier": "com.zarz.mornye",
-      "developerName": "zarzet",
-      "localizedDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.\n\nSource: Mornye Source",
-      "iconURL": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/images/logo.png",
-      "versions": [
-        {
-          "version": "5.5.0",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.0/Mornye-v5.5.0-ios-unsigned.ipa",
-          "size": 35990172
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.5.0",
-      "versionDate": "2026-12-01T00:00:00-05:00",
-      "versionDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
-      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.0/Mornye-v5.5.0-ios-unsigned.ipa",
-      "size": 35990172
-    },
-    {
       "name": "iTorrent",
       "bundleIdentifier": "ru.nonamedude.iTorrent",
       "developerName": "XITRIX",
@@ -2393,111 +2621,6 @@
       "size": 21045449
     },
     {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "Your iPhone is the computer now.",
-      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
-      "tintColor": "#4C8DFF",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "date": "2026-11-30T03:15:15-05:00",
-          "localizedDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is signed without it.\n- **Sources from .json files**, and `altload://source?url=…` links.\n- **Links** that open AltLoad's tools, such as `altload://pair` and `altload://certificates`.\n- **Routes from KML, GeoJSON, CSV and text files.**\n- **Turkish**, and a language picker in Settings.\n- **Developer Mode.** Settings shows whether it's on, and can show its switch in iOS Settings or turn it on.\n- **Report a Problem** opens the GitHub form with your versions and the error filled in, and copies the log.\n- **Release Notes** in About.\n\n### Changed\n- **Network Extensions** is marked as needing a paid developer account.\n- **The simulated location** stays while AltLoad is in the background.\n- **License 6.0**, with clearer sections.\n\n### Fixed\n- **SideStore's 503 at sign-in.** AltLoad gives SideStore settings Apple accepts when it installs it. For one you already have, use Tools › Pairing Files › Place › Fix SideStore Sign-In.\n- **Pairing port.** When the known ports refuse the connection, AltLoad asks for the advertised one again before giving up.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
-          "size": 13689198,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.9.0",
-          "date": "2026-11-29T04:06:01-05:00",
-          "localizedDescription": "## AltLoad 1.9.0\n\nRefreshes that take seconds, a simpler app, and more ways to connect.\n\n### New\n- **Renew in place.** A refresh now gets a new profile instead of downloading and reinstalling the app. Pick how apps are refreshed in Settings › Refreshing, including from the copy AltLoad already has ([#20](https://github.com/mirazbakis/AltLoad/issues/20)).\n- **Mobile data (beta).** Without Wi-Fi, AltLoad connects in Airplane Mode, then goes on with mobile data.\n- **Another iPhone.** Pair a friend's iPhone and install on it from yours.\n- **Install from a link.** Paste a link to an IPA, or open `altload://install?url=…`.\n- **My Apps.** Every sideloaded app and when it expires.\n- **Export your certificate** as a password-protected .p12.\n- **Location:** saved places and GPX routes.\n- **Paid developer accounts.** A paid team is picked by itself, apps stay on the team that signed them, and reminders fit a one-year signing.\n\n### Changed\n- **Simpler Install and Tools screens.**\n- **Faster installs.** Sign-in and the device link run at the same time, files are uploaded over four connections, and AltLoad no longer waits for slow servers and lookups.\n- **Works from iOS 17.4.** Before iOS 27, import a pairing file made once on a computer. From iOS 26.4 it has to be a remote pairing file. Earlier versions of AltLoad needed iOS 18.\n- **Real icons** for UTM, MeloNX and LiveContainer.\n- **altpair runs in one app.** rootshell isn't needed any more, and there is a build for iSH. Pairing no longer uses multicast, which failed with ENETUNREACH ([#21](https://github.com/mirazbakis/AltLoad/issues/21)).\n- **Apple ID Install is off for now**, because Open Minis was removed from the App Store.\n\n### Fixed\n- **Pairing can be cancelled**, and gives up by itself when the device stalls.\n- **The pairing file goes into StikDebug** under the name it reads.\n- **Sign-in prefers anisette servers Apple accepts.**\n- **Apps with ExtensionKit extensions install.** Those extensions are left out.\n- **Pairing survives calls and AirPods connecting**, and Local Network turned off is noticed in seconds.\n- **An internal error shows a message** instead of closing AltLoad.\n\n### Thanks\nRenewing in place was inspired by hsallyyy's Reloader, and the combined pairing file by nab138's iloader.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
-          "size": 13338108,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.8.1",
-          "date": "2026-11-25T11:11:37-05:00",
-          "localizedDescription": "## AltLoad 1.8.1\n\nA fix release for AltLoad crashing when LocalDevVPN is on.\n\n### Fixed\n- **AltLoad crashed a few seconds after opening, or during an install, while LocalDevVPN was on.** Setting up the connection to the iPhone ran out of stack space in 1.8.0. It now runs on a thread with a larger stack. If you installed 1.6.1 to work around this, you can update now.\n- **Clearer connection errors.** When AltLoad can't connect to the iPhone, the error now lists what to try, in order: turn LocalDevVPN off and on, turn off other VPN or proxy apps, use Wi-Fi instead of mobile data, check Developer Mode, reopen AltLoad, and create a new pairing file. When the iPhone rejects the pairing file, it lists how to make a new one.\n\nIf something still fails, open Settings › Logs, tap Copy and paste it into an issue.\n\n### Changed\n- **altpair has its own repository.** Its source is now at [mirazbakis/AltPair](https://github.com/mirazbakis/AltPair), and AltLoad includes it as a submodule. The tools and the install line are unchanged, and their downloads stay on AltLoad's releases. Its readme has a new troubleshooting section with fixes to try in order.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.1/AltLoad.ipa",
-          "size": 12840783,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.8.0",
-          "date": "2026-11-23T12:20:50-05:00",
-          "localizedDescription": "## AltLoad 1.8.0 [BUG FOUND, UPDATE TO LATEST RELEASE]\r\n\r\nSources, Korean, a name for your certificate, and fixes for installs that timed out while connecting and for the Apple ID install tools.\r\n\r\n### New\r\n- **Sources.** Add AltStore and SideStore sources from the Install tab's **…** menu, then browse their apps, read release notes and install them. Apps from a source show **Update** when a newer version is out, in Sources and in Your Apps, and an app's page lists older versions too. Paste an https link or an `altstore://` / `sidestore://` source link; AltStore, SideStore and Husk are one tap away.\r\n- **Korean.** AltLoad and its readme are now in Korean.\r\n- **Certificate name.** Settings › Certificate Name sets the name AltLoad gives the development certificate it requests, which your Apple ID's certificate list shows. Changing it makes AltLoad request a new certificate on the next install or refresh.\r\n\r\n### Fixed\r\n- **\"Couldn't open a tunnel to this device\" during installs.** When an install and the JIT tab connected to the iPhone at the same moment, both could stall. AltLoad now sets up one connection at a time, and gives up on a setup that hangs instead of blocking the next one. The JIT tab also waits for a running install to finish before it lists apps.\r\n- **Pairing tool stuck at \"Reading ifconfig from stdin...\".** rootshell doesn't always finish sending `if.txt`, so the tool waited forever. It now reads `if.txt` by itself. Download it again with the `curl` line.\r\n- **\"Protocol not available (os error 92)\" in Open Minis.** The installer used socket options that Open Minis doesn't support when it fetched the pairing file and checked LocalDevVPN. It no longer does. Run the install line again to get the new installer.\r\n- Spanish, Japanese and Portuguese (Brazil) are now listed as the app's languages, so iOS offers them in Settings › AltLoad › Language.\r\n\r\n### Changed\r\n- **Logs moved to Settings.** Open them from the gear at the top right, under Logs. They now read like a terminal, oldest at the top and scrolled to the newest line.\r\n- The log no longer repeats the pairing port before every device call, only when it changes.\r\n\r\nIf something still fails, open Settings › Logs, tap Copy and paste it into an issue.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.0/AltLoad.ipa",
-          "size": 12739509,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.6.1",
-          "date": "2026-11-19T06:27:13-05:00",
-          "localizedDescription": "## AltLoad 1.6.1\n\nA fix release for installs, JIT and device tools that stopped with \"Connection refused\" or \"tunnel connect timed out\".\n\n### Fixed\n- **\"Connection refused\" on 10.7.0.1:49152.** AltLoad always connected to port 49152, but iOS doesn't keep its pairing service on a fixed port. It usually gets 49152, but after a restart it can move, and every install then failed. AltLoad now looks up the real port over Bonjour. If that doesn't lead to it, AltLoad checks the iPhone's other ports, which takes a few seconds, and remembers the one it finds.\n- **Installs on iOS 27.2.** Since iOS 27.2, the iPhone closes a tunnel's services when a new connection to it identifies itself differently. AltLoad now uses the same identity every time, so installs, refreshes, JIT and AltServer no longer cut each other off.\n- **Tunnel packet size.** AltLoad now caps the tunnel's packet size, which could make the connection stall on recent iOS versions.\n- **A port that never answers** no longer makes an install hang. AltLoad gives up on it after a few seconds and tries the next one.\n\nThe iOS 27.2 and packet-size fixes come from the latest version of idevice by jkcoxson. altpair uses the same update.\n\nAltLoad may ask for Local Network access again so it can find the pairing service. If installing still fails, open Tools › Support › Logs, tap Copy and paste it into an issue.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.1/AltLoad.ipa",
-          "size": 12517789,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.6.0",
-          "date": "2026-11-18T14:04:04-05:00",
-          "localizedDescription": "## AltLoad 1.6.0\n\nLogs, a choice of developer team, more control over entitlements and JIT, and three new languages.\n\n### New\n- **Logs.** Tools › Support › Logs shows what AltLoad did: installs, refreshes, sign-ins, pairing, JIT, AltServer and LocalDevVPN. Filter by category, show errors only, search, copy, share as a file or clear it. Apple ID emails are masked, and passwords, codes, tokens and pairing files are never logged.\n- **Copy Log.** When an install fails, tap Copy Log to copy the error, your AltLoad and iOS versions and the last lines of the log, ready to paste into an issue.\n- **Developer team.** If your Apple ID belongs to more than one team, pick which one signs your apps in Tools › Certificates. Automatic keeps using the first team. The choice is used for installs, refreshes and certificate actions.\n- **Entitlements per app.** Each installed app can use the shared set or its own. There are presets for emulators and JIT apps and for VPN and network tools, plus search. Capabilities that need a paid team are marked, and are skipped on a free team. A new card shows what the last signed profile actually granted.\n- **JIT.** Pin apps and see recent ones at the top of the JIT screen. A new Shortcuts and Siri action, Open App with JIT, lets you pick the app from a list. Long-press AltLoad on the Home Screen to start JIT for your most recent or pinned apps.\n- **Languages.** AltLoad is now in Spanish, Brazilian Portuguese and Japanese, as well as English, German, French, Italian, Russian and Chinese.\n- **Welcome screen.** A short welcome on first launch, with the official download site.\n\n### Fixed\n- **\"Tunnel connect timed out\" when installing.** AltLoad now retries the connection through LocalDevVPN up to three times. If it still fails, the error says what to try: turn LocalDevVPN off and on, turn off other VPN or proxy apps, and check Developer Mode.\n\n### altpair\n- **Team choice.** `--team <ID>`, or pick from a list when your Apple ID has more than one team. altpair remembers the pick.\n- **More reliable.** Downloads retry and resume, network steps retry, and altpair checks that LocalDevVPN is connected before starting.\n- **Clearer.** Numbered steps, a longer `--help`, `--verbose`, a summary at the end, and errors that say what to do next.\n\nOfficial downloads are only on GitHub and mirazbakis.github.io/AltLoad.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.0/AltLoad.ipa",
-          "size": 12454821,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.5.1",
-          "date": "2026-11-14T00:37:20-05:00",
-          "localizedDescription": "## AltLoad 1.5.1\n\nA fix release for altpair. The AltLoad app itself is unchanged apart from the version number.\n\n### Fixed\n- **altpair two-factor sign-in.** If Apple couldn't send the code to your devices, altpair kept asking for a code that Apple would never accept, and the only way out was to stop. Now it asks where to get a new code. At the code question you can also type `r` to resend the code, `s` to get it by text message (`s1`, `s2`… to pick a number), or `d` to send it to your devices.\n- **altpair sign-in messages.** When Apple turns down a sign-in, altpair now points to its own `--anisette <url>` option instead of a Settings screen that only exists in the app.\n- **altpair anisette servers.** A server given with `--anisette` and a trailing slash or capital letters is no longer tried twice.\n\n### Changed\n- **Troubleshooting for `wasm: command not found`.** The website and altpair's README now explain this rootshell error: that copy of rootshell can't run `.wasm` programs, so update it from the App Store. The pairing tool also needs rootshell 1.0.16-177 or later.\n\nI haven't tested the new two-factor options on a real iPhone yet. If something doesn't work, please open an issue.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.5.1/AltLoad.ipa",
-          "size": 11992467,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.5.0",
-          "date": "2026-11-13T10:34:23-05:00",
-          "localizedDescription": "## AltLoad 1.5.0\n\n### New\n- **altpair.** Install AltLoad with your own Apple ID, on the iPhone, with no computer, no DNS profile and no shared certificate. It uses three free App Store apps: rootshell, Open Minis and LocalDevVPN. I wrote it from scratch; the steps are on the [website](https://mirazbakis.github.io/AltLoad/) and the source is in [altpair](https://github.com/mirazbakis/AltLoad/tree/main/altpair).\n- **AltStore without AltServer.** After installing AltStore, AltLoad leaves this iPhone's pairing file where AltStore 2.3.1 and later look for it. Open AltStore › Settings › Set up Remote AltServer once, and it skips pairing; from then on AltStore installs and refreshes apps by itself, with AltLoad closed.\n- **JIT that stays.** AltLoad now stays with the app while it asks for JIT memory, which emulators need on newer iPhones, and lets go when the app is done.\n- **JIT scripts.** A script decides how AltLoad answers the app. AltLoad's own handles the usual requests, apps can send their own, and you can import .js scripts and pick one per app in Tools › JIT › Scripts.\n- **JIT from links and Shortcuts.** Other apps can open themselves with JIT through `altload://enable-jit?bundle-id=…`, and Shortcuts has an Enable JIT action. AltLoad asks before it follows a link.\n- **Automatic refresh.** AltLoad refreshes apps that expire within two days by itself, when you open it and in the background. If a certificate is revoked, it signs the affected apps again with a new certificate and provisioning profile. It finds revoked certificates through your Apple ID's developer account, not Apple's OCSP servers, which DNS profiles often block. It needs LocalDevVPN on and the Apple ID's password saved; turn it off in Settings › Automatic Refresh.\n- **Several Apple IDs.** Save more than one in Settings and switch in the sign-in form. Each app remembers the Apple ID that signed it, so a refresh uses the same one.\n- **UTM, MeloNX and Madeira.** Install them from the store list. Madeira gets this iPhone's pairing file for its built-in JIT; UTM and MeloNX get an **Open with JIT** button right after installing.\n- **Install time.** The success screen shows how long the install took.\n\n### Changed\n- **Faster installs.** The app unpacks while you sign in instead of after.\n- **New website.** A cleaner black and white design, with clearer install steps.\n\naltpair, the new JIT sessions, automatic refresh and AltStore's Remote AltServer setup are new and haven't had wide testing yet. If something doesn't work, please open an issue.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.5.0/AltLoad.ipa",
-          "size": 11992455,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.4.0",
-          "date": "2026-11-01T04:56:00-05:00",
-          "localizedDescription": "## AltLoad 1.4.0\n\n### New\n- **Husk.** Install Husk from the store list, with this iPhone's pairing file already inside it for its built-in JIT.\n- **French, German, Italian, Chinese and Russian.** AltLoad follows your iPhone's language.\n- **Update notices.** AltLoad tells you when a newer version is out.\n\n### Fixed\n- **Pairing files for SideStore and SideStore + LiveContainer.** They now include this iPhone's UDID and go everywhere SideStore looks, along with the settings newer builds need.\n- **\"Apple ID or password incorrect\" with Anisette on Automatic.** Apple gives that answer for anisette data it won't accept too, so AltLoad now tries the next server instead of stopping, and keeps your saved password.\n- Fixed potential issues with Apple IDs",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.4.0/AltLoad.ipa",
-          "size": 11794981,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-10-31T04:29:17-04:00",
-          "localizedDescription": "## AltLoad 1.3.0\n\n### Fixed\n- **SideStore no longer asks you to import a pairing file.** AltLoad now hands the pairing file over the way SideStore reads it, on stable and Nightly. If SideStore has already been opened and still asks, restart your iPhone.\n- **SideStore + LiveContainer gets the pairing file too.** It's placed for you at install, so there's nothing to import by hand.\n\n### Changed\n- **Far fewer Apple ID sign-ins.** AltLoad keeps Apple's developer token after you sign in and reuses it for installs, refreshes and the account screens, so unstable anisette servers and 2FA prompts get in the way less often. Signing out deletes it.\n- **Pure black background** with a small navy glow.\n- **Cleaner screens.** Pair, Pairing File to Apps and the install results are simpler, and placing a pairing file is now one button.\n\n### Removed\n- **Apple TV pairing.** Pairing files you already saved for an Apple TV stay in the list, but they're never used for installs.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.3.0/AltLoad.ipa",
-          "size": 11540525,
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
-          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
-        }
-      },
-      "version": "2.0.0",
-      "versionDate": "2026-11-30T03:15:15-05:00",
-      "versionDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is signed without it.\n- **Sources from .json files**, and `altload://source?url=…` links.\n- **Links** that open AltLoad's tools, such as `altload://pair` and `altload://certificates`.\n- **Routes from KML, GeoJSON, CSV and text files.**\n- **Turkish**, and a language picker in Settings.\n- **Developer Mode.** Settings shows whether it's on, and can show its switch in iOS Settings or turn it on.\n- **Report a Problem** opens the GitHub form with your versions and the error filled in, and copies the log.\n- **Release Notes** in About.\n\n### Changed\n- **Network Extensions** is marked as needing a paid developer account.\n- **The simulated location** stays while AltLoad is in the background.\n- **License 6.0**, with clearer sections.\n\n### Fixed\n- **SideStore's 503 at sign-in.** AltLoad gives SideStore settings Apple accepts when it installs it. For one you already have, use Tools › Pairing Files › Place › Fix SideStore Sign-In.\n- **Pairing port.** When the known ports refuse the connection, AltLoad asks for the advertised one again before giving up.",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
-      "size": 13689198
-    },
-    {
       "name": "Ultimate Lemmix",
       "bundleIdentifier": "academy.glasscode.ultimatelemmix",
       "developerName": "Erik Veland",
@@ -2907,120 +3030,6 @@
       "versionDate": "2026-11-28T05:51:27-05:00",
       "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.0-beta.6/Mangatan-v1.3.0-beta.6-build.221-61d3b7d-ios.ipa",
       "size": 182991918
-    },
-    {
-      "name": "Venera Prime",
-      "bundleIdentifier": "com.github.wgh136.venera.prime",
-      "developerName": "Venera Prime contributors",
-      "subtitle": "A comic reader that supports reading local and network comics",
-      "localizedDescription": "A comic reader that supports reading local and network comics\n\nSource: Venera Prime",
-      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/master/assets/app_icon.png",
-      "tintColor": "#0784FC",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.8.2",
-          "buildVersion": "282",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "Venera Prime 2.8.2\n\n本次更新\n\n- 取消下载后清理残留 #60（@JieZhiF）：取消时会等正在写入的文件结束，清理本次任务创建的内容，保留原有页面。刷新本地库时会跳过带有未完成下载标记的目录。此前留下的目录可在「设置 → 应用 → 清理已放弃的下载」中选择并确认清理。\n- Android 授权目录续传 #59（@JieZhiF）：使用系统文件选择器授权的目录时，恢复下载会在后台按章节批量读取文件名和大小，减少逐页查询造成的界面停顿。空文件和标记为失败的页面会重新下载。\n- 阅读页边距实时预览 #57（@suppermanzero）：拖动页边距滑块即可看到当前页面宽度变化，瀑布流也会应用新边距。高度较小的横屏下，页边距与进度控件并排显示。\n\n请更新后验证并反馈\n\n请以上问题的提出者安装 2.8.2，按原步骤复查。已解决请在原 issue 留言确认并关闭；仍可复现请附版本、系统与设备、漫画源、步骤和必要的日志或录屏。已关闭的问题也可继续留言或重新打开。请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 将保持开放，等待原设备、漫画源及服务端的实际反馈。\n\n历史待确认问题\n\n以下为此前版本已有改动的复查项。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #45 | @Arteiimis | 在原 Windows 环境导入约 674.7 MiB 的 ZIP/CBZ，检查能否完成解压。 |\n\n验证范围\n\n下载取消和续传、阅读页边距和瀑布流已做本地自动化回归。Android 真机此前使用测试存储提供程序批量读取了 1,327 张模拟图片，并检查了零字节文件识别。反馈者设备上整本漫画暂停后续传的表现，以及取消下载和调整边距的实际手势操作，仍待复查。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.2/venera-prime-ios-2.8.2%2B282.ipa",
-          "size": 16738680,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.8.1",
-          "buildVersion": "281",
-          "date": "2026-11-10T00:00:00-05:00",
-          "localizedDescription": "Venera Prime 2.8.1\n\n本次更新\n\n- 网络请求取消时闪退 #55（@fanhua2006）：修复请求超时或取消后，延迟返回的网络回调触发原生库 abort 的问题；同时处理无效请求方法、缺失上传流、自定义 DNS 异常等相似错误路径。已复现并消除与反馈相同的原生崩溃堆栈，仍请在原设备、不挂 VPN 的启动场景复查。\n- 非默认目录刷新与恢复 #53（@lzx377z）：补齐 Android 授权目录的属性查询和文本读写。“设置 → 应用 → 刷新本地库”与“导入 → 恢复本地下载”可读取漫画元数据，不再因缺少 stat/readAsString 实现抛出 UnimplementedError；未知修改时间不会覆盖已有漫画的创建时间。\n- 通用 SAF 存储目录 #54（@GalahadVi）：保留 DocumentsProvider 的完整目录标识，按真实文档 ID 读写、创建和扫描，不再假定所有授权目录都是系统本地存储。兼容旧目录配置；服务暂时离线时保留用户所选目录，写入失败如实报告，兼容仅支持 wt 的 Provider。下载、阅读、导出与目录迁移共用修正后的文件访问链路。\n- 阅读图片刷新与长按 #49（@sakana155）：刷新时清除实际图片缓存，防止此前的下载晚返回后覆盖刷新结果；长按缩放等待控制器就绪，退出阅读器后取消延迟手势。JM 偶发纯黑图本身仍未稳定复现，不能据此认定所有黑图已解决。\n- 更多主题色与自选颜色：在“设置 → 外观 → 主题颜色”选择系统色、18 种预设色或自定义色；支持 RGB 滑块和六位 HEX 输入、错误提示与取消编辑，重启后保留选择。\n- 外部链接冷启动与页码跳转：等待漫画源、首页导航和启动解锁完成后再处理外部链接，避免应用未启动时丢失跳转。识别 nhentai 与 e-hentai/exhentai 已知链接结构中的末尾页码，详情加载成功后进入指定页；未知链接不盲目删除末尾数字。阅读器打开时收到普通漫画链接，详情现在显示在阅读器上方。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.8.1，按原来的复现步骤复查。已解决时，请在原 issue 确认，并及时关闭尚未关闭的 issue；仍存在时，请提供版本号、系统与设备、漫画源、复现步骤及必要的日志或录屏。已关闭的问题也可继续留言或重新打开。\n\n日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。闪退请尽可能附系统 crash/logcat，应用内日志可能记录不到原生崩溃。关联 issue 不代表所有设备、漫画源与服务端均已验证，本次发布不会自动关闭 issue。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联用于收集升级后的验证结果，并非本次新增功能。发布前已重新核对开放状态及最新评论。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #45 | @Arteiimis | 导入原约 674.7 MiB 的 ZIP/CBZ，检查大压缩包读取与内存限制表现。 |\n\n验证范围\n\n- Flutter 3.41.4/Linux：发布前全量自动化测试 404 项通过、2 项跳过（启用原生库回归）；静态分析无 error/warning，仅有 about.dart 原有参数排序提示。版本一致性与 diff 空白检查通过。\n- HUAWEI TAS-AN00 / Android 12 独立测试包：真实原生网络库的响应/错误回调取消竞态回归通过；修复后的 Release 诊断包空闲 60 秒仍存活。回环服务测试不等同于原用户网络环境。\n- 同一设备的测试 DocumentsProvider 覆盖不透明文档 ID、未知时间、文本元数据、管道读取、写入失败、权限持久化、重启、下载、EPUB、复制删除、普通目录与 Provider 间迁移、离线保留配置。完整应用界面中刷新正常，恢复成功导入 1 本测试漫画。未连接真实 WebDAV 服务，尚未覆盖反馈者 ColorOS 17 和荣耀 90 GT 环境。\n- 完整应用 ADB 调试验证冷启动及运行中带页码跳转、阅读器上方打开普通链接；主题预设、HEX 校验、RGB 滑块、取消编辑、深色模式及强制停止后设置保留均通过。正式应用未被测试包覆盖或卸载。\n- 本轮实际界面调试未观察到应用崩溃；现有 comic_walker 源脚本仍有 response is not defined 报错，本版未修复该源脚本。其他平台真机、原设备正式包覆盖升级及所有第三方源/Provider 未完整验证。\n\n六平台构建与机器人发布结果以本次 GitHub Actions 为准；构建成功不等于对应平台真机功能验证。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.1/venera-prime-ios-2.8.1%2B281.ipa",
-          "size": 16730617,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.8.0",
-          "buildVersion": "280",
-          "date": "2026-11-06T00:00:00-05:00",
-          "localizedDescription": "Venera Prime 2.8.0\n\n本次更新\n\n- 搜索记录新旧切换 #51（@suppermanzero）：搜索页“清空”左侧新增切换按钮。旧版仅显示去重关键词，点击后按当前选择的漫画源及筛选条件重新搜索；新版保留来源、筛选和页码恢复。切换选择在重启后保留，两种记录同时保存，多个来源／筛选组合不再挤掉关键词模式中的其他历史词。默认仍为新版。\n- 自定义本地目录的 EPUB 与大小统计 #43（@lzx377z）：修正 Android 授权目录扫描返回的文件句柄，导出 EPUB 时在工作线程内重新打开文件，修复已有漫画重新加载后导出失败及大小显示为 0 B 的问题。请在原存储目录中重启应用后复查已有漫画，并检查导出图片完整性。\n- 目录扫描与线程生命周期 #43（@lzx377z）：扫描句柄数组改为显式复制和释放，修正压力测试中 384 个文件仅返回 64 个的遗漏；补齐 JNI 线程附着／解除的作用域管理。用户报告的启动一段时间后闪退仍未复现，尚未确认根因，不能视为已修复。\n- 连续音量键翻页：翻页动画尚未结束时，下一次按键从待到达页继续计算，避免快速按两三次只翻一页，并修正快速反向操作。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.8.0，按原复现步骤检查。已解决时，请在原 issue 确认，并及时关闭尚未关闭的问题；仍存在时，请提供版本号、系统与设备、漫画源、复现步骤及必要的日志或录屏。已关闭的问题也可继续留言或重新打开。\n\n请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。关联 issue 不代表所有设备、漫画源与服务端均已验证，本次发布不会自动关闭 issue。闪退请尽可能提供系统 crash/logcat 或进程退出记录，应用内错误日志可能不包含原生崩溃。\n\n历史待确认问题\n\n以下改动已包含在此前版本，本次再次关联用于收集新版复查结果，并非本次新增功能。发布前重新核对，仅保留仍开放且需要复查的条目。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #34 | @MisakaTukasa | 首页单张时前后移动一张图片，检查首页与第二组的配对是否符合预期，复查后续回归反馈。 |\n| #45 | @Arteiimis | 导入原约 674.7 MiB 的 ZIP/CBZ，检查大压缩包读取与内存限制表现。 |\n| #49 | @sakana155 | 原手机与 JM 源出现黑图时检查重新加载表现；最新反馈仍称需要重启应用，本次未确认解决黑图根因。 |\n\n验证范围\n\n- Flutter 3.41.4/Linux：发布前全量自动化测试 392 项通过、2 项跳过（启用原生压缩测试）；C++ SAF 短读、零长度管道、EOF 与读取错误回归通过。全仓静态分析无 error/warning，仅有 about.dart 原有的组件参数排序提示。版本一致性与 git diff --check 通过。\n- Android HUAWEI TAS-AN00 / Android 12，独立测试包：已验证授权目录同步／异步扫描、大小统计、本地数据库重新打开后的实际 EPUB 导出，导出封面和页图与测试输入逐字节一致。扫描数组改动的两次 Release 压测共检查 18,432 个文件条目，均完整且无读取错误；撤回该改动后再次出现目录遗漏。新版搜索切换已构建并经 ADB 安装，搜索记录保存／恢复和结果列表相关 11 项自动化测试通过。\n- 闪退对照包括旧版 JNI 的 32 并发 worker、最长 180 秒空闲、目录并发压力，以及去敏备份的 2.6.3 → 2.7.2 覆盖升级（保留 2,158 条历史，心跳观察 6 分钟），均未捕获 Venera 崩溃。这些测试用于本轮修复排查，不能替代 2.8.0 正式包在原设备上的升级验证。\n- 三份用户备份的 ZIP 与数据库完整性检查通过，但不含本地漫画文件和 local.db，未完整还原原漫画库；未导入账号／Cookie／WebDAV 或执行备份内漫画源脚本。荣耀 90 GT / MagicOS 7.2、真实第三方源及其他平台真机仍待复查。\n\n六平台构建与机器人发布结果以本次 GitHub Actions 为准；构建成功不等于对应平台真机功能验证。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.0/venera-prime-ios-2.8.0%2B280.ipa",
-          "size": 16717141,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.7.2",
-          "buildVersion": "272",
-          "date": "2026-11-04T00:00:00-05:00",
-          "localizedDescription": "Venera Prime 2.7.2\n\n本次更新\n\n- WebDAV 自动同步触发：补齐稍后阅读、阅读历史删除、阅读统计删除与图片收藏增删后的自动上传通知。关闭自动同步时仍不会自动上传，恢复备份不会再次触发上传；阅读进度继续在退出阅读器时保存同步。\n- WebDAV 最新备份选择：优先按数据修订号选择和保留备份，避免两端日期不一致或设备时钟回退时把较新的数据当作旧备份。恢复不含详细搜索记录字段的旧版备份时保留本地记录，明确为空的记录仍可清空。\n- 同步卡住与网络超时：为 WebDAV 设置连接、发送与接收超时，并补齐网络适配器对请求取消、上传停滞、等待响应和接收停滞的处理；单次请求超时后仍可继续发起请求。慢速但持续传输的上传不会被响应等待计时提前中断。\n- 首页收藏卡片界面：添加收藏夹改用应用统一的弹出面板、文件夹图标和列表样式，首页自定义页与设置弹窗沿用公共组件，并修正窄屏长标题溢出。\n- 首页收藏夹返回：从首页卡片进入收藏夹后显示返回按钮，正常浏览时点击返回或使用系统返回可直接回到首页，不再先返回收藏夹主页。搜索和多选模式仍先退出当前模式。\n\n请更新后验证并反馈\n\n请相关 issue 的提出者更新至 2.7.2，按原复现步骤复查。已解决时，请在原 issue 确认并及时关闭尚未关闭的问题；仍存在时，请提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏。已关闭的问题也可继续留言或重新打开。\n\n请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。关联 issue 不代表所有设备、漫画源或服务端均已验证，本次发布不会自动关闭 issue。\n\n历史待确认问题\n\n以下相关改动已包含在此前版本，本次列出是为了收集新版复查结果，并非本次新增功能。发布前已重新核对，表内 issue 当前均为开放状态。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #34 | @MisakaTukasa | 首张单页时前后调整双页配对，检查 P1/P2 等配对是否符合预期，复查后续回归反馈。 |\n| #43 | @lzx377z | 在原荣耀设备及漫画上导出 EPUB，检查图片是否完整、是否仍出现 Empty image data。 |\n| #45 | @Arteiimis | 打开原约 674.7 MiB 的 ZIP/CBZ，检查大压缩包读取与内存限制表现。 |\n| #47 | @zklall | 检查双页等高显示、宽图跨页、手动配对保存与双击定位。 |\n| #48 | @zklall | 检查数字、中文与英文章节标签混合时是否按实际章节号排序。 |\n| #49 | @sakana155 | 移动端 JM 源遇到黑图时尝试重新加载并反馈；原始偶发黑图原因尚未在原环境复现。 |\n| #50 | @lzx377z | 在 Windows 图片收藏页检查横向滚动操作。 |\n\n验证范围\n\n- Linux 环境、Flutter 3.41.4：完整自动化测试 392 项通过、2 项跳过，启用原生压缩与传输测试。覆盖同步触发、备份选择／恢复、上传与接收超时、取消后继续请求、首页收藏卡片添加及窄屏／宽屏返回。\n- 本次修改涉及的 20 个 Dart 文件静态分析通过；全仓分析存在 1 条原有提示（about.dart 的组件参数排序），无新增问题。\n- 版本一致性检查与 git diff --check 通过。\n\nWebDAV 测试使用本地服务与模拟数据，未连接用户实际 WebDAV 账户；未完成各平台真机升级、侧边返回手势及原 issue 设备／漫画源验证。同步仍为整份快照，不支持多端同时修改的自动合并；系统挂起或终止应用时不保证后台上传完成。本地下载文件及下载分类不在同步范围内。平台构建状态以本次 GitHub Actions 发布工作流结果为准，构建成功不等于真机功能验证。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.7.2/venera-prime-ios-2.7.2%2B272.ipa",
-          "size": 16716650,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.7.1",
-          "buildVersion": "271",
-          "date": "2026-11-04T00:00:00-05:00",
-          "localizedDescription": "Venera Prime 2.7.1\n\n本次更新\n\n- 瀑布流跨章节阅读：在阅读设置中选择“连续（从上到下）”，再开启“瀑布流阅读（跨章节）”，即可沿同一滚动列表继续阅读同组的前后章节；章节之间显示分隔线和章节名。向上加载时保留可见位置，阅读记录随实际可见章节和页码更新；遵循章节阅读方向，加载失败可在边界重试。横向连续及画廊模式仍沿用原有行为。\n- 收藏夹首页模块：从现有“自定义首页”入口进入，点击右上角加号选择本地收藏夹，以横向封面列表展示；可排序、隐藏或删除模块，点击标题进入对应收藏夹。删除模块不会删除收藏内容；收藏夹被删除或重命名时会提示重新添加。\n- 紧凑首页：在“自定义首页”右上角设置中开启“紧凑首页”，压缩控件高度和模块留白；历史、待读、本地及收藏夹预览的封面宽高同比缩小，并计入内边距，避免仅压缩高度造成额外裁切。继续使用原有自定义入口，不增加重复按钮。\n- 漫画源页面白屏：修复源设置的下拉选项文字过长时占满整行、触发布局异常并使整页无法显示的问题。选择框移到标题下方，闭合状态的长文字按可用宽度省略，展开菜单仍能查看完整选项。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.7.1，按原来的复现步骤复查。\n\n- 已解决时，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 仍存在时，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n历史待确认问题\n\n以下相关改动已包含在 2.7.0，本次仅收集升级验证结果，不作为本次新增功能。表内仅列发布前重新核实仍开放且需要复查的问题；已关闭问题不再列入。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #34 | @MisakaTukasa | 首页单张开启时，前后移一张能否正确调整首页配对 |\n| #38 | @suppermanzero | 本地下载的体积、来源、分类排序、批量移动及直接选章阅读 |\n| #43 | @lzx377z | 原荣耀设备与原漫画的 EPUB 导出缺图、本地阅读空图片问题 |\n| #45 | @Arteiimis | 原大 ZIP／CBZ 归档能否在现有展开大小限制内完成导入或解压 |\n| #46 | @GalahadVi | 连续阅读按约一屏翻动，长图中途不直接跳过整张图片 |\n| #47 | @zklall | 双页统一页高、宽图独占、手动配对及双击聚焦后的还原 |\n| #48 | @zklall | 纯数字、中英文前缀等混合章名按实际话号排列 |\n| #49 | @sakana155 | 阅读页重新加载操作及原禁漫黑图场景；原始黑图根因尚未复现 |\n| #50 | @lzx377z | 原 Windows 环境下图片收藏列表的横向滑动和滚动条拖动 |\n\n验证范围\n\n- 本次使用 Flutter 3.41.4 / Linux 执行全量自动化回归：376 项通过、13 项跳过；配置本机原生库并开启原生测试后，对 ZIP、备份、更新下载、HTTP 连接池、网络缓存与 WebDAV 补测，12 项通过、1 项外部更新源测试跳过（补齐全量中 11 项原生用例）。最终仍有 2 项外部配置用例未执行：真实更新源与 TLS 探测地址。静态分析无错误或警告，仅保留原有一条属性顺序信息提示。\n- 新增回归覆盖瀑布流向上插入章节、双向跨章、倒序阅读和阅读记录，以及首页模块配置保存、紧凑开关、窄屏漫画源长选项布局及菜单展开。章节与漫画源布局用例包含本地生成图片和模拟漫画源，不代表所有第三方源均已验证。\n- 开发调试包通过 ADB 覆盖安装到华为 TAS-AN00，保留应用数据；实机复现漫画源白屏的布局断言，修正后再次进入漫画源页面正常显示。此为开发构建验证，不是正式附件的真机升级验证；瀑布流与各漫画源、桌面及 iOS 环境仍需用户复查。\n- 正式发布采用 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台及十四个标准附件的机器人流程，以六平台及 Release 任务全部成功作为发布完成条件。iOS 为未签名 IPA；构建成功不等于平台真机验证。不额外下载或核验线上附件及签名。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.7.1/venera-prime-ios-2.7.1%2B271.ipa",
-          "size": 16708609,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.7.0",
-          "buildVersion": "270",
-          "date": "2026-11-03T00:00:00-05:00",
-          "localizedDescription": "Venera Prime 2.7.0\n\n本次更新\n\n- 搜索历史与页码恢复：历史条目显示搜索词、漫画源胶囊、源定义的筛选属性和上次浏览页码；同词不同源或不同筛选分别记录。点击条目恢复来源、筛选及对应页顶部。聚合搜索单独记录，从聚合进入单源列表也会建立记录。连续模式记录实际可见结果所属页，预加载不会提前推进历史，回滚也会更新页码；页与页之间增加细虚线和小号页码。只能使用游标翻页的源逐页恢复并显示进度，可取消；来源失效时提示重新选择，选项变化时回退到当前默认值及第一页。保留旧历史及复制、删除、清空功能，翻页合并本地保存，离开搜索时再同步。\n- 本地下载管理 #38（@suppermanzero）：本地列表显示漫画体积和来源，操作菜单可进入详情、继续阅读或直接选择已下载章节；新增漫画及分类排序、新建／重命名／删除分类、批量移动。分类为应用内虚拟分类，不移动实际文件；删除分类不会删除漫画。离线进度指向未下载章节时回退到已下载章节。\n- 双页排版与跨页 #47（@zklall）：双页保持各自比例并统一页高，宽图可独占展开页；支持手动固定配对、逐图调整和恢复自动排版，按漫画及章节保存。双击可聚焦单页，再次双击还原；保留阅读方向、封面单页、尾页空位及切换后的原图位置。参考并整合提出者提供的实现。\n- 首页单张时的图片移位 #34（@MisakaTukasa）：开启首页单张后，“后移一张图片”可将下一张并入首页；从第二组前移到首页时也会调整首组配对。\n- 连续阅读按屏幕翻页 #46（@GalahadVi）：连续阅读的点击、按键等翻页操作每次移动约 90% 视口，保留少量重叠，长图不会整张跳过；只有到达章节实际滚动边界后才进入相邻章节。\n- 章节混合名称排序 #48（@zklall）：统一按卷号、话号比较纯数字及中英文前缀章名，支持中文数字、全角数字和小数话数；同话号保持原顺序，章节 ID 与阅读记录映射不变。本地导入及扫描同时接入，“源默认排序”仍保留源顺序。整合提出者提供的修复。\n- 大 ZIP／CBZ 导入 #45（@Arteiimis）：归档预检和解压改用文件后备流，压缩文件上限从 512 MiB 调整为 2 GiB，避免将整包读入内存；继续保留总展开量 1 GiB、单条 256 MiB、条目数量、压缩比和路径等安全限制。\n- EPUB 导出与 Android 文件读写 #43（@lzx377z）：修正 EPUB 图片引用、XML 转义和并发导出临时目录冲突；Android 系统文档目录读写处理短读、短写和长度未知的文件，并收紧并发句柄及 JNI 引用生命周期。请在原荣耀设备及原漫画上复查导出缺图与本地空图片。\n- 阅读页重新加载与图片处理 #49（@sakana155）：顶部新增重新加载入口，清理当前可见页缓存后重载并保留位置；修正异步图片处理失败后等待不结束、旧取消流干扰新加载、像素通道及编码偏移等问题。原始禁漫黑图未复现，不能据此保证其根因已解决。\n- 图片收藏横向滚动 #50（@lzx377z）：每条图片收藏列表使用独立滚动控制器，支持桌面鼠标拖动及可拖动滚动条；仍需在原 Windows 环境复查。\n- 更新检查期间的 WebDAV 上传：检查收藏更新时，漫画源保存数据产生的自动上传请求合并，在最后一批检查结束后触发一次；异常和取消也会释放批处理。手动上传仍可执行，关闭自动同步会阻止最终自动上传。\n- Windows 代理与存储路径切换：修正系统代理读取失败、协议代理列表解析及原生内存释放；迁移存储目录改为分块复制，完整复制并持久化后再切换路径，旧目录因文件占用清理失败时保留旧文件并记录错误。仍须选择空目录、完成或取消排队下载；Windows WebDAV 原环境尚未验证。\n- 下载暂停／继续及完成入库：同一任务的异步运行串行化，旧任务回调不再调度新章节；完成入库和队列保存可等待，入库失败保留可重试任务。结合 Android 文件读写修正降低竞争与资源泄漏风险；尚未取得原始拷贝漫画闪退任务，仍需原环境复查。\n- 项目说明与交流入口：增加仅在本机首次确认前展示的项目说明，老用户升级后也会看到；说明非官方分支、LLM 辅助维护、个人本地／NAS 漫画阅读用途及通过 Fork + Issue 请求合并的贡献方式。“设置 → 关于”可重看说明，提供独立 Telegram 群及标明归属的上游群入口。README 同步更新英文说明。\n- 历史界面：移除常驻的“尚未检查”等更新状态文字，相关任务信息仍在后台任务中查看。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.7.0，按原来的复现步骤复查。\n\n- 如果问题已解决，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 如果问题仍存在，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n- #44 的沉浸阅读锁定仍未实现，不属于本版新增功能。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联是为了收集升级验证结果。已重新读取这些 issue 的正文、最新评论及状态；没有发现提出者明确确认升级验证通过的文字反馈，已关闭的条目仍列出需要复查的行为。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #26（已关闭） | @tkp206093 | 双页阅读方向、单双页切换后的阅读位置；此前反馈仅有截图，本版也进一步调整了双页布局 |\n| #33（已关闭） | @suppermanzero | 阅读页底部页边距按钮的实时预览、拖动及精确输入 |\n| #35（已关闭） | @suppermanzero | 收藏夹顶部无常驻检测文字，进度和结果可在后台任务查看 |\n| #36（已关闭） | @zklall | 连续阅读在章节实际边界通过滑动、点击、滚轮、触控板和方向键跨章 |\n| #37（已关闭） | @h0stg | AltStore 客户端能显示 Prime 新版并更新 |\n| #39（已关闭） | @lzx377z | 关闭自动同步后仍可手动上传／下载，WebDAV 配置页“继续”执行所选操作 |\n| #40（已关闭） | @zklall | 折叠屏设置入口、悬浮球完整显示、倒序目录下的实际跨章方向和返回上一章末尾的位置 |\n\n验证范围\n\n- 本地使用 Flutter 3.41.4 / Linux 执行全量自动化回归，覆盖搜索恢复、本地分类、双页布局、下载串行恢复、EPUB、大 ZIP、存储迁移、图片处理和 WebDAV 批处理；本次全量结果为 384 项通过、2 项外部配置测试跳过；静态分析无错误或警告，仅原有一条属性顺序信息提示。\n- 搜索来源、图片及旧备份用例包含合成数据；WebDAV 使用本地 HTTP 测试服务，不能视为验证了用户的坚果云／NAS 账户、代理或证书。\n- 本轮开发期间曾在华为 TAS-AN00 / Android 12 的独立测试包完成 16 项 ZIP、下载、EPUB、本地 WebDAV、图片处理及分类集成回归；首次通知和搜索改造后的调试预览包通过 ADB 安装并启动。这些是开发构建记录，不是 2.7.0 正式附件的真机升级验证。\n- 未完成 Windows／macOS／iOS 原环境功能验证，也没有原始拷贝漫画闪退任务或禁漫黑图样本；Windows WebDAV、原始导出缺图、折叠屏硬件及第三方服务仍需用户复查。\n- 正式发布采用 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台及十四个标准附件的机器人流程，以六平台及 Release 任务全部成功作为发布完成条件。iOS 生成未签名 IPA；构建成功不等于各平台真机功能验证。不额外下载或核验线上附件及签名。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.7.0/venera-prime-ios-2.7.0%2B270.ipa",
-          "size": 16692937,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.6.3",
-          "buildVersion": "263",
-          "date": "2026-10-17T00:00:00-04:00",
-          "localizedDescription": "Venera Prime 2.6.3\n\n本次更新\n\n- 旧备份导入后重启白屏：部分旧版 \".venera\" 备份的“稍后阅读”数据库使用旧字段，导入后首页读取失败，即使稍后阅读列表为空也会触发白屏。本版补齐数据库迁移，恢复后可正常进入首页，并继续添加、删除稍后阅读条目；已有条目、来源和加入时间会保留。已在受影响手机上覆盖安装修复构建，保留原有数据后正常启动。\n- 数据库迁移失败时保留数据：旧表转换使用事务，失败时回滚；不支持的表结构会报告初始化或导入失败，避免将结构不兼容的完整数据库误当成损坏文件而重建。\n\n请更新后验证并反馈\n\n请遇到导入后白屏的用户安装 2.6.3 后重新启动应用，无须先卸载或清除数据。关联 issue 的提出者也请按原来的复现步骤复查。\n\n- 如果问题已解决，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 如果问题仍存在，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联仅为收集新版验证结果。已核对当前正文及评论，尚未发现提出者明确确认升级后验证通过的文字反馈；已关闭的条目仍请按下表复查。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #26（已关闭） | @tkp206093 | 双页布局、阅读方向和切换后的阅读位置；最近反馈为截图，尚无明确文字结论 |\n| #33（已关闭） | @suppermanzero | 阅读页底部页边距按钮的实时预览、拖动和精确输入 |\n| #35（已关闭） | @suppermanzero | 收藏夹顶部不再常驻检测信息，进度和结果仍可在后台任务查看 |\n| #36（已关闭） | @zklall | 连续阅读在章节实际边界通过滑动、边缘点击、滚轮、触控板及方向键进入相邻章节 |\n| #37（已关闭） | @h0stg | AltStore 源能显示 Prime 新版并用于更新；源已由上一版机器人流程更新，仍需客户端复查 |\n| #39 | @lzx377z | 关闭自动同步后仍可手动上传、下载；WebDAV 配置页点击“继续”执行选中的操作 |\n| #40（已关闭） | @zklall | 折叠屏设置入口、悬浮球完整显示、目录排序与实际跨章方向，以及返回上一章章末的位置 |\n\n验证范围\n\n- 本次修复的 Linux 定向回归 7 项通过，覆盖旧表空数据及有数据的迁移、时间保留、条目读写、重开数据库、备份导入，以及原生 ZIP 和 WAL 快照。相关 Dart 静态分析无问题。\n- 华为 TAS-AN00 独立测试包 6 项通过、1 项仅供主机执行的 WAL 导出测试跳过，覆盖数据库迁移及导入后重新初始化。\n- 受影响手机已覆盖安装包含本次修复的 2.6.2 临时构建，未卸载、未清除应用数据；首页可见原有 291 条历史记录及阅读统计，再次冷启动成功，日志不再出现缺字段或相应渲染错误。这是实际受影响数据的升级恢复验证，不是 2.6.3 正式附件的真机安装验证。\n- 自动化用例采用与旧备份相同表结构的合成数据；未在手机上重新完整导入两份原始备份。部分导入漫画源脚本仍有独立的解析或配置错误，不属于本次数据库修复范围；未验证全部第三方漫画源、WebDAV 服务和其他设备。\n- 本版按 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台及十四个标准附件发布，以六平台构建及机器人 Release 任务全部成功作为发布完成条件。不额外下载核验线上附件；iOS 工作流生成未签名 IPA，构建成功不表示各平台真机验证完成。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.6.3/venera-prime-ios-2.6.3%2B263.ipa",
-          "size": 16597545,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.6.2",
-          "buildVersion": "262",
-          "date": "2026-10-17T00:00:00-04:00",
-          "localizedDescription": "Venera Prime 2.6.2\n\n本次更新\n\n- 收藏夹导入与导出入口：在收藏夹概览和本地“全部”页面的右上角菜单增加“从文件导入”和“导出”，导出时可选择一个本地收藏夹，沿用原有 JSON 格式。具体收藏夹原有的重命名、排序、导出、更新漫画信息和删除操作继续保留；补充导入导出失败提示，并修正菜单长文本溢出。\n- WebDAV 手动同步 #39（@lzx377z）：配置 WebDAV 后，即使关闭“自动同步数据”，主页仍可手动上传、下载；配置页点击“继续”会执行选中的上传或下载，“保存”只保存配置。自动同步仍受各设备独立开关控制，排队的自动上传在执行前重新检查开关。\n- 备份内容停留在旧数据：修复 SQLite WAL 模式下直接复制主数据库、遗漏日志中已提交记录的问题。自动同步和手动导出的历史、收藏、稍后阅读、阅读统计及 Cookie 数据库均改为生成完整快照。旧备份无法补回原先未打包的记录；升级后请先从数据最完整的设备重新上传，再让其他设备下载。\n- 多设备 WebDAV 备份识别：上传版本会递增到本地及远端已知版本之后，并使用独立文件名，避免多个设备从同一备份开始使用时生成同名文件。备份日期和版本按数字排序，下载根据实际备份标识判断是否已同步，避免相同版本号的不同内容被跳过；兼容旧格式的 ETag、修改时间及缺少元数据的服务端。上传失败不再空增版本，恢复数据产生的通知不再立即触发回传。同步仍采用整包快照，不会自动合并多台设备同时产生的不同修改。\n- 折叠屏侧栏和后台任务悬浮球 #40（@zklall）：扩大侧栏设置入口的有效点击区域，并避开底部系统导航安全区；悬浮球贴边后完整保留在可见区域内，继续支持拖动和窗口尺寸变化。\n- 倒序目录与跨章阅读 #40（@zklall）：将目录显示排序与实际阅读顺序分开，分组目录同样提供排序入口。自动模式优先复用已缓存页面中的明确章节链接，无法识别时可独立指定实际阅读顺序；目录正序或倒序不再直接决定上一章、下一章的方向。连续模式返回上一章时，等待可见图片解码后对齐章末。该问题与悬浮球问题统一在 #40 跟踪，原 #41、#42 已由提出者合并到该 issue。\n- AltStore 源 #37（@h0stg）：修正源中继承的旧应用包名和版本信息，使用 Venera Prime 实际 IPA 的版本、构建号、下载地址和大小。加入正式 Release 成功后由机器人更新源的工作流，跳过草稿和预发布版本，缺少完整 IPA 元数据时保留原源文件。\n\n感谢 @zklall 提供 #40 的修复分支和回归测试。本版不包含 #38 的下载管理新功能提案。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.6.2 后，按原来的复现步骤复查；遇到备份内容停留在旧数据的用户，也请重新上传并在其他设备下载检查。\n\n- 如果问题已解决，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 如果问题仍存在，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联仅为收集新版验证结果。表中 issue 虽已关闭，但当前没有提出者明确确认验证通过的文字反馈；#34 已由提出者确认符合预期，不再列为待确认。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #26 | @tkp206093 | 双页布局、阅读方向和切换后的阅读位置；最新反馈只有截图，尚无明确验证结论 |\n| #33 | @suppermanzero | 阅读页底部页边距按钮的实时预览、拖动和精确输入 |\n| #35 | @suppermanzero | 收藏夹顶部不再常驻检测信息，进度和结果仍可在后台任务查看 |\n| #36 | @zklall | 连续阅读在章节实际边界通过滑动、边缘点击、滚轮、触控板及方向键进入相邻章节；本版对倒序目录的进一步修正在 #40 跟踪 |\n\n验证范围\n\n- Linux、Flutter 3.41.4 环境下，完整 Flutter 回归 334 项通过、2 项需要外部配置的测试跳过。已启用本地原生 ZIP 库，覆盖收藏夹导入导出、WebDAV 同步、多设备备份、WAL 快照、章节顺序、六种阅读模式、折叠屏布局和后台任务。\n- AltStore 脚本测试 3 项、发布身份规则测试 6 项通过；版本一致性、工作流 YAML 及差异检查通过。Dart 静态分析无错误和警告，仅有关于页一处既有的组件参数排序提示。Linux x64 本地 Release 构建通过。\n- 跳过项分别需要外部 TLS 探测地址和真实更新 Feed 配置；原生更新下载模拟回归已执行，不能据此宣称真实升级成功。\n- 备份回归使用合成数据、本地原生 ZIP 库和 SQLite WAL 数据库；WebDAV 使用本地 HTTP 服务模拟多设备和失败场景。用户提供的原始备份仅检查了 ZIP、数据库完整性和 WAL 格式，未完整导入运行其中的图源脚本，未连接用户的 WebDAV 服务。\n- 阅读器使用模拟图源、缓存 HTML 和本地图片验证，未验证真实漫画网站上的整套流程、折叠屏真机和系统权限交互。\n- 本版按 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台及十四个标准附件发布，以六平台构建及机器人 Release 任务全部成功作为发布完成条件。未验证本版正式包真机安装及从上一版本的应用内升级；iOS 工作流生成未签名 IPA，构建成功不表示真机验证完成。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.6.2/venera-prime-ios-2.6.2%2B262.ipa",
-          "size": 16596993,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.6.1",
-          "buildVersion": "261",
-          "date": "2026-10-16T00:00:00-04:00",
-          "localizedDescription": "Venera Prime 2.6.1\n\n本次更新\n\n- 收藏更新检查进度：修复启动后的自动检查在漫画因检查间隔被跳过时显示 \"0/0\" 的问题。进度保留收藏夹的漫画总数，并将跳过项计入已处理数量；完成后分别显示检查数与跳过数。空收藏夹显示“没有需要检查的漫画”，后台任务列表和详情不再显示无意义的 \"0/0\"。\n- 备份导入兼容性：导入 \".venera\" 备份时，空文件或仅含空白的图源脚本不再阻断整份数据恢复；跳过这些脚本并列出文件名，本机同名非空脚本会保留。手动导入和 WebDAV 恢复均提供提示，并补充简体、繁体中文翻译。配置、账号数据、数据库、备份清单和压缩包安全校验仍然保留，导入失败时继续执行原有回滚。\n\n请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.6.1 后，按原来的复现步骤复查；遇到上述两项问题的用户也请复查自动检查进度和备份导入结果。\n\n- 如果问题已解决，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 如果问题仍存在，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n历史待确认问题\n\n以下改动属于此前版本，本次再次关联仅为收集新版验证结果。发布前已重新核对正文、作者和最新评论；已关闭但没有明确验证结论的条目仍列出并注明状态。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #21 | @huangshengshi | 更换本地漫画存储目录后能否正常下载 |\n| #22 | @18258163996 | 更换本地漫画存储目录后的下载；其他用户已反馈 2.4.1 有效，仍待提出者确认 |\n| #26 | @tkp206093 | 双页布局、阅读方向和切换后的阅读位置；issue 已关闭，最新反馈只有截图，尚无明确验证结论 |\n| #28 | @Arteiimis | 自动同步开启时，相同源数据是否仍重复上传，以及追更遇到 HTTP 429 后的请求与上传频率；关闭开关已有确认，后续上传风暴仍待复查 |\n| #32 | @akschy | 探索页设为初始页面时，图源后台加载完成后是否自动显示内容 |\n| #33 | @suppermanzero | 阅读页底部页边距按钮的实时预览、拖动和精确输入；issue 已关闭，尚无提出者明确验证反馈 |\n| #34 | @MisakaTukasa | 双页和多图画廊能否前移、后移一张图片以调整跨页配对；issue 已关闭，尚无提出者明确验证反馈 |\n| #35 | @suppermanzero | 收藏夹顶部不再常驻检测信息，进度和结果仍可在后台任务查看；issue 已关闭，尚无提出者明确验证反馈 |\n| #36 | @zklall | 连续阅读在章节实际边界通过滑动、边缘点击、滚轮、触控板及方向键进入相邻章节，短章节和边界回弹时也能继续阅读 |\n\n验证范围\n\n- Linux、Flutter 3.41.4 环境下，已完成本次更新进度与后台任务显示的相关回归，以及备份导入、旧 ZIP 兼容、文件回滚、压缩包安全、同步门禁、备份保留策略和凭据恢复相关回归；相关 Dart 静态分析与差异检查通过。\n- 导入回归使用合成备份和模拟图源，覆盖有无清单、空白脚本、保留本机同名脚本、账号数据恢复，以及清单缺失文件、损坏账号数据和数据库时拒绝导入。未执行用户原始备份的完整应用恢复，也未连接用户 WebDAV 服务验证。\n- 本版执行 Android、iOS、macOS、Windows、Linux x64 和 Linux ARM64 六平台构建，标准产物范围为十四个附件；以六平台构建及机器人 Release 任务全部成功作为发布完成条件。不额外执行附件下载、哈希比对或签名复核。\n- 尚未执行本版正式包的真机安装、从上一版本应用内升级、原始备份在各平台的导入及系统权限交互验证。iOS 工作流生成未签名 IPA；构建成功不表示完成签名安装或各平台真机验证。",
-          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.6.1/venera-prime-ios-2.6.1%2B261.ipa",
-          "size": 16570331,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "com.apple.security.application-groups",
-          "get-task-allow",
-          "keychain-access-groups",
-          "com.apple.developer.kernel.extended-virtual-addressing",
-          "com.apple.developer.kernel.increased-memory-limit",
-          "com.apple.developer.healthkit.background-delivery"
-        ],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Face ID or Touch ID is used to protect your privacy when opening the app, ensuring secure access to your reading content.",
-          "NSPhotoLibraryAddUsageDescription": "Used to save comic images you've favorited or downloaded to your photo library for easy access and sharing.",
-          "NSPhotoLibraryUsageDescription": "Used to select images from your photo library when needed, and to save comic images you've collected to your device."
-        }
-      },
-      "version": "2.8.2",
-      "versionDate": "2026-11-28T00:00:00-05:00",
-      "versionDescription": "Venera Prime 2.8.2\n\n本次更新\n\n- 取消下载后清理残留 #60（@JieZhiF）：取消时会等正在写入的文件结束，清理本次任务创建的内容，保留原有页面。刷新本地库时会跳过带有未完成下载标记的目录。此前留下的目录可在「设置 → 应用 → 清理已放弃的下载」中选择并确认清理。\n- Android 授权目录续传 #59（@JieZhiF）：使用系统文件选择器授权的目录时，恢复下载会在后台按章节批量读取文件名和大小，减少逐页查询造成的界面停顿。空文件和标记为失败的页面会重新下载。\n- 阅读页边距实时预览 #57（@suppermanzero）：拖动页边距滑块即可看到当前页面宽度变化，瀑布流也会应用新边距。高度较小的横屏下，页边距与进度控件并排显示。\n\n请更新后验证并反馈\n\n请以上问题的提出者安装 2.8.2，按原步骤复查。已解决请在原 issue 留言确认并关闭；仍可复现请附版本、系统与设备、漫画源、步骤和必要的日志或录屏。已关闭的问题也可继续留言或重新打开。请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 将保持开放，等待原设备、漫画源及服务端的实际反馈。\n\n历史待确认问题\n\n以下为此前版本已有改动的复查项。\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #45 | @Arteiimis | 在原 Windows 环境导入约 674.7 MiB 的 ZIP/CBZ，检查能否完成解压。 |\n\n验证范围\n\n下载取消和续传、阅读页边距和瀑布流已做本地自动化回归。Android 真机此前使用测试存储提供程序批量读取了 1,327 张模拟图片，并检查了零字节文件识别。反馈者设备上整本漫画暂停后续传的表现，以及取消下载和调整边距的实际手势操作，仍待复查。",
-      "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.2/venera-prime-ios-2.8.2%2B282.ipa",
-      "size": 16738680
     },
     {
       "name": "BuildBox",
@@ -90573,6 +90582,29 @@
       "versionDescription": "The World Clock Time Shifter Pro IPA v3.5.7 for iOS is an essential tool for anyone who frequently interacts across different time zones, whether for. IOS 15.6",
       "downloadURL": "https://file.ipaomtk.com/ipa/World_Clock_-_Time_Shifter_Pro-ipaomtk.com.ipa",
       "size": 17217618
+    },
+    {
+      "name": "MuffinStoreJailed",
+      "bundleIdentifier": "dev.mineek.MuffinStoreJailed",
+      "developerName": "Unknown",
+      "localizedDescription": "MuffinStoreJailed\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/dev.mineek.MuffinStoreJailed.png",
+      "versions": [
+        {
+          "version": "20240103",
+          "date": "2025-01-03T00:00:00-05:00",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-01-03/MuffinStoreJailed_20240103_%40repo.owo.network.ipa",
+          "size": 459185
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "20240103",
+      "versionDate": "2025-01-03T00:00:00-05:00",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-01-03/MuffinStoreJailed_20240103_%40repo.owo.network.ipa",
+      "size": 459185
     },
     {
       "name": "iEditor Pro – Text Code Editor",

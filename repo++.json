@@ -1,12 +1,87 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/4/26 15:24] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/5/26 01:20] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Bearable",
+      "bundleIdentifier": "co.codeleap.bearable",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
+      "versions": [
+        {
+          "version": "1.0.619",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bearable_1.0.619_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 69859448
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.619",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bearable_1.0.619_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 69859448
+    },
+    {
+      "name": "LEMOFM",
+      "bundleIdentifier": "com.LEMO.LemoFM",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/LEMOFM_2.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 116452107
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.6.0",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/LEMOFM_2.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 116452107
+    },
+    {
+      "name": "Sofa",
+      "bundleIdentifier": "com.astrio.Sofa",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png",
+      "versions": [
+        {
+          "version": "5.5",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Sofa_5.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 225418991
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.5",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Sofa_5.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 225418991
+    },
     {
       "name": "GrowMe",
       "bundleIdentifier": "com.book.summaries.reading",
@@ -16,7 +91,7 @@
       "versions": [
         {
           "version": "1.5.0",
-          "date": "2026-12-04T15:24:06-05:00",
+          "date": "2026-12-05T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/GrowMe_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 167706012
@@ -27,7 +102,7 @@
         "privacy": {}
       },
       "version": "1.5.0",
-      "versionDate": "2026-12-04T15:24:06-05:00",
+      "versionDate": "2026-12-05T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/GrowMe_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 167706012
@@ -41,7 +116,7 @@
       "versions": [
         {
           "version": "2026.21",
-          "date": "2026-12-04T15:24:06-05:00",
+          "date": "2026-12-05T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Slopes_2026.21_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 106482679
@@ -52,10 +127,60 @@
         "privacy": {}
       },
       "version": "2026.21",
-      "versionDate": "2026-12-04T15:24:06-05:00",
+      "versionDate": "2026-12-05T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Slopes_2026.21_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 106482679
+    },
+    {
+      "name": "CarMechanicShopSimulator3D",
+      "bundleIdentifier": "com.dmg.carmechanicshopsimulator",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with UnlimitedCurrency\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dmg.carmechanicshopsimulator.png",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with UnlimitedCurrency",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CarMechanicShopSimulator3D_1.5.0_UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+          "size": 160418114
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.5.0",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with UnlimitedCurrency",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CarMechanicShopSimulator3D_1.5.0_UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "size": 160418114
+    },
+    {
+      "name": "Hevy",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Hevy_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 152797134
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Hevy_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 152797134
     },
     {
       "name": "Locket",
@@ -66,7 +191,7 @@
       "versions": [
         {
           "version": "2.76.0",
-          "date": "2026-12-04T15:24:06-05:00",
+          "date": "2026-12-05T00:00:00-05:00",
           "localizedDescription": "Injected with Gold",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
           "size": 100988684
@@ -77,10 +202,135 @@
         "privacy": {}
       },
       "version": "2.76.0",
-      "versionDate": "2026-12-04T15:24:06-05:00",
+      "versionDate": "2026-12-05T00:00:00-05:00",
       "versionDescription": "Injected with Gold",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
       "size": 100988684
+    },
+    {
+      "name": "BreakZero",
+      "bundleIdentifier": "com.noah.breakzero",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with GodMode-UnlimitedCurrency\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noah.breakzero.png",
+      "versions": [
+        {
+          "version": "0.0.11",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with GodMode-UnlimitedCurrency",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/BreakZero_0.0.11_GodMode-UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+          "size": 161607753
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.0.11",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with GodMode-UnlimitedCurrency",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/BreakZero_0.0.11_GodMode-UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "size": 161607753
+    },
+    {
+      "name": "RiseSleep",
+      "bundleIdentifier": "com.risesci.nyx",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+      "versions": [
+        {
+          "version": "0.1.658",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/RiseSleep_0.1.658_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 136677847
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.658",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/RiseSleep_0.1.658_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 136677847
+    },
+    {
+      "name": "ProCCD",
+      "bundleIdentifier": "com.yengshine.proccd",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
+      "versions": [
+        {
+          "version": "7.3",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ProCCD_7.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 271117548
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.3",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ProCCD_7.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 271117548
+    },
+    {
+      "name": "ShutEye",
+      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+      "versions": [
+        {
+          "version": "3.6.5",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ShutEye_3.6.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 643086517
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.6.5",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ShutEye_3.6.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 643086517
+    },
+    {
+      "name": "Bedtime",
+      "bundleIdentifier": "llc.greenfieldlabs.bedtimevsnightmares",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with GodMode-UnlimitedCurrency\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/llc.greenfieldlabs.bedtimevsnightmares.png",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "Injected with GodMode-UnlimitedCurrency",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bedtime_1.8.0_GodMode-UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+          "size": 96360725
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.8.0",
+      "versionDate": "2026-12-05T00:00:00-05:00",
+      "versionDescription": "Injected with GodMode-UnlimitedCurrency",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bedtime_1.8.0_GodMode-UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "size": 96360725
     },
     {
       "name": "PeakVisor",
@@ -91,7 +341,7 @@
       "versions": [
         {
           "version": "5.128",
-          "date": "2026-12-04T15:24:06-05:00",
+          "date": "2026-12-05T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/PeakVisor_5.128_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 167835983
@@ -102,7 +352,7 @@
         "privacy": {}
       },
       "version": "5.128",
-      "versionDate": "2026-12-04T15:24:06-05:00",
+      "versionDate": "2026-12-05T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/PeakVisor_5.128_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 167835983
@@ -431,31 +681,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/HelloAI_2026.11.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 66463929
-    },
-    {
-      "name": "LEMOFM",
-      "bundleIdentifier": "com.LEMO.LemoFM",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/LEMOFM_2.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 113654714
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.5.0",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/LEMOFM_2.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 113654714
     },
     {
       "name": "Drafts",
@@ -1435,31 +1660,6 @@
       "size": 131727045
     },
     {
-      "name": "RiseSleep",
-      "bundleIdentifier": "com.risesci.nyx",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
-      "versions": [
-        {
-          "version": "0.1.657",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/RiseSleep_0.1.657_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 135862488
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.657",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/RiseSleep_0.1.657_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 135862488
-    },
-    {
       "name": "SnapEdit",
       "bundleIdentifier": "com.sfun.snapedit",
       "developerName": "Unknown",
@@ -1558,31 +1758,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/TORVPN_12.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 177856362
-    },
-    {
-      "name": "ShutEye",
-      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
-      "versions": [
-        {
-          "version": "3.6.4",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/ShutEye_3.6.4_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 641697203
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.6.4",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/ShutEye_3.6.4_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 641697203
     },
     {
       "name": "LINECamera",
@@ -1939,31 +2114,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/SimplySing_3.2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 120438104
-    },
-    {
-      "name": "ProCCD",
-      "bundleIdentifier": "com.yengshine.proccd",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
-      "versions": [
-        {
-          "version": "7.2.2",
-          "date": "2026-12-02T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ProCCD_7.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 253894494
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "7.2.2",
-      "versionDate": "2026-12-02T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ProCCD_7.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 253894494
     },
     {
       "name": "Pinterest",
@@ -2439,31 +2589,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Mojo_1.285.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 181651929
-    },
-    {
-      "name": "Bearable",
-      "bundleIdentifier": "co.codeleap.bearable",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
-      "versions": [
-        {
-          "version": "1.0.618",
-          "date": "2026-11-30T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Bearable_1.0.618_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 69845108
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.618",
-      "versionDate": "2026-11-30T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Bearable_1.0.618_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 69845108
     },
     {
       "name": "AlightMotion",
@@ -4003,31 +4128,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Bazaart_27.1.0_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 116317904
-    },
-    {
-      "name": "Hevy",
-      "bundleIdentifier": "com.hevyapp.hevy",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-      "versions": [
-        {
-          "version": "3.3.0",
-          "date": "2026-11-29T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Hevy_3.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 147684210
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.3.0",
-      "versionDate": "2026-11-29T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Hevy_3.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 147684210
     },
     {
       "name": "JSCodePad",
@@ -19568,31 +19668,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/simpleweather_3.54_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 233532572
-    },
-    {
-      "name": "Sofa",
-      "bundleIdentifier": "com.astrio.Sofa",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png",
-      "versions": [
-        {
-          "version": "5.4.4",
-          "date": "2026-10-28T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/Sofa_5.4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 220855946
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.4.4",
-      "versionDate": "2026-10-28T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/Sofa_5.4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 220855946
     },
     {
       "name": "Flacbox",

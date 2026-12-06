@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/5/26 14:56] Every single repo I could find, united.",
+  "subtitle": "[12/6/26 01:04] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 150 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -16,6 +16,248 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.42",
+          "buildVersion": "81",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "• 全新“正在播放”样式\n• 经典播放控件\n• 在线逐字歌词\n• 过期链接自动续上\n• Pro 会员专属\n• 更多改进\n\n• New Now Playing Styles\n• Classic Player Controls\n• Online Word-by-Word Lyrics\n• Expired Links Renew Automatically\n• For Pro Members\n• More Improvements",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.42/Yingxia-1.8.42-ios.ipa",
+          "size": 212620433,
+          "sha256": "65c8e501f168af42a7b2175bb4a78925d45427a1e5d0e2f6d87baac02d711825",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.41",
+          "buildVersion": "80",
+          "date": "2026-12-05T00:00:00-05:00",
+          "localizedDescription": "• 全新“现在观看”\n• 双指缩放画面\n• 进度预览与片头片尾标记\n• 播放器内的节目单\n• 始终显示时间和电量\n• 继续观看已缓存的剧集\n• 评分更全，图片更快\n• 受 Cloudflare 保护的 Python 源\n• 逐字歌词\n• 更多改进\n\n• New Watch Now Look\n• Pinch to Zoom\n• Scrub Preview and Intro Marks\n• Program Guide in the Player\n• Always Show Time and Battery\n• Continue Cached Shows\n• More Ratings, Faster Pictures\n• Python Sources Behind Cloudflare\n• Word-by-Word Lyrics\n• More Improvements",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.41/Yingxia-1.8.41-ios.ipa",
+          "size": 200604450,
+          "sha256": "abe70e3181b379fb0ae2aee36c5e5d5f7b6248b2d9badc8a203a6a0bef0144ee",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.40",
+          "buildVersion": "79",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "• Anime4K 与 Waifu2x 超分\n• 小组件和 Apple TV 顶部推荐\n• 漫画：离线阅读与更多\n• 本机翻译字幕\n• Plex 登录与进度同步\n• 从其他设备添加\n• 按你的方式安排“现在观看”\n• 检测并整理点播源\n• 更多改进\n\n• Anime4K and Waifu2x Upscaling\n• Widgets and Top Shelf\n• Comics: Offline Reading and More\n• Translate Subtitles on Your Device\n• Plex Sign-In and Synced Progress\n• Add from Another Device\n• Watch Now Your Way\n• Check and Tidy Your Sources\n• More Improvements",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.40/Yingxia-1.8.40-ios.ipa",
+          "size": 199924893,
+          "sha256": "c0df3e068826bf00daef74834a0ae91c11edc12dde644a4e7bfbfa7b9552ff27",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.39",
+          "buildVersion": "78",
+          "date": "2026-12-03T00:00:00-05:00",
+          "localizedDescription": "• 支持韩语\n• 边看边翻译字幕\n• 不再每次询问画质\n• 下一集秒开\n• 按你的习惯设置播放器\n• 杜比视界、HDR 与媒体标签\n• SMB、Plex 与本地文件\n• 新集提醒\n• 更多改进\n\n• Now in Korean\n• Translate Subtitles While You Watch\n• Quality Without the Question\n• Next Episode Starts at Once\n• Your Player, Your Way\n• Dolby Vision, HDR and Media Badges\n• SMB, Plex and Local Files\n• New Episode Alerts\n• More Improvements",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.39/Yingxia-1.8.39-ios.ipa",
+          "size": 196883502,
+          "sha256": "47e58c9b7940303836a86a9f8b7b164d14e1e612a29c3f199783efb3066d30a8",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.38",
+          "buildVersion": "77",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "• 全新的点播源\n• 会动的图标\n• 全新设计的设置\n\n• A New Sources Tab\n• Animated Icons\n• Redesigned Settings",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.38/Yingxia-1.8.38-ios.ipa",
+          "size": 195744137,
+          "sha256": "3293cace83b5ef3907f11ed3c6e1c46de773164f61041f41bc146b120fbbfe64",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      },
+      "version": "1.8.42",
+      "versionDate": "2026-12-06T00:00:00-05:00",
+      "versionDescription": "• 全新“正在播放”样式\n• 经典播放控件\n• 在线逐字歌词\n• 过期链接自动续上\n• Pro 会员专属\n• 更多改进\n\n• New Now Playing Styles\n• Classic Player Controls\n• Online Word-by-Word Lyrics\n• Expired Links Renew Automatically\n• For Pro Members\n• More Improvements",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.42/Yingxia-1.8.42-ios.ipa",
+      "size": 212620433
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11513",
+          "marketingVersion": "3.4.0-alpha.20261206.4b986f9",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "Alpha build 4b986f9 · 2026-12-06\n\nChanges in this build:\n• update dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 790168543,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-06T00:00:00-05:00",
+      "versionDescription": "Alpha build 4b986f9 · 2026-12-06\n\nChanges in this build:\n• update dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 790168543
+    },
+    {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.92",
+          "buildVersion": "463",
+          "date": "2026-12-05T19:57:17-05:00",
+          "localizedDescription": "- Settings → General → Hidden channels and categories always opens its list, so hidden tags can be seen and edited even when no channel or category is hidden, and the card now counts hidden tags.\n- The settings backup file now includes Background playback.\n- Clearing the hidden chat users now asks you to confirm.\n- On a Mac, the volume and brightness swipe and Live Activity settings are hidden, since they did nothing there.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-463/TwitchUnblock.ipa",
+          "size": 5149440
+        },
+        {
+          "version": "1.7.91",
+          "buildVersion": "462",
+          "date": "2026-12-05T15:13:48-05:00",
+          "localizedDescription": "- Scrolling up in the chat now reliably pauses it until you tap Follow or scroll back down, instead of jumping back to the newest messages.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-462/TwitchUnblock.ipa",
+          "size": 5143704
+        },
+        {
+          "version": "1.7.90",
+          "buildVersion": "461",
+          "date": "2026-12-05T10:15:26-05:00",
+          "localizedDescription": "- Discord and Ko-fi header buttons now ask before opening, so a stray tap opens nothing.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-461/TwitchUnblock.ipa",
+          "size": 5141300
+        },
+        {
+          "version": "1.7.89",
+          "buildVersion": "460",
+          "date": "2026-12-05T09:14:24-05:00",
+          "localizedDescription": "- Chat of an offline channel: when the channel goes live, a banner tells you, with a Watch button that starts the live.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-460/TwitchUnblock.ipa",
+          "size": 5137700
+        },
+        {
+          "version": "1.7.88",
+          "buildVersion": "459",
+          "date": "2026-12-05T08:08:20-05:00",
+          "localizedDescription": "- Discord and Ko-fi buttons in the header, next to the bug report button.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-459/TwitchUnblock.ipa",
+          "size": 5131713
+        },
+        {
+          "version": "1.7.87",
+          "buildVersion": "458",
+          "date": "2026-12-05T07:48:17-05:00",
+          "localizedDescription": "- Settings → About: a \"Support me on Ko-fi\" link under the Discord one.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-458/TwitchUnblock.ipa",
+          "size": 5126843
+        },
+        {
+          "version": "1.7.86",
+          "buildVersion": "457",
+          "date": "2026-12-05T07:08:11-05:00",
+          "localizedDescription": "- Picture in Picture: the player now fades out where it is while the picture flies into the window, instead of sliding down as a big black box.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-457/TwitchUnblock.ipa",
+          "size": 5126566
+        },
+        {
+          "version": "1.7.85",
+          "buildVersion": "456",
+          "date": "2026-12-05T06:10:56-05:00",
+          "localizedDescription": "- Chat: alternating line background (Settings → Chat, off by default), every other line tinted in gray or a color, synced with the website and Android\n- Update alert: \"Later\" now keeps that version quiet for 3 days, and a new \"Update alerts\" setting (Settings → About) turns the alert off",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-456/TwitchUnblock.ipa",
+          "size": 5121951
+        },
+        {
+          "version": "1.7.84",
+          "buildVersion": "455",
+          "date": "2026-12-04T08:01:37-05:00",
+          "localizedDescription": "- Bug reports signed with your Twitch account are now linked to it: they come back in \"My reports\" after a reinstall, on another device or from the website\n- Player: double-tapping the middle of the video shows or hides the chat in landscape again when double-tap seeking is on, on VODs too\n- Search: clearing the field (✕ or erasing the text) goes back to the start screen",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-455/TwitchUnblock.ipa",
+          "size": 5113030
+        },
+        {
+          "version": "1.7.83",
+          "buildVersion": "454",
+          "date": "2026-12-02T15:31:16-05:00",
+          "localizedDescription": "- iPad: opening the chat keyboard in portrait no longer makes the keyboard flicker and the chat go blank\n- Multi-live: typing in the chat on a small iPhone in portrait no longer closes the keyboard",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-454/TwitchUnblock.ipa",
+          "size": 5102144
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.92",
+      "versionDate": "2026-12-05T19:57:17-05:00",
+      "versionDescription": "- Settings → General → Hidden channels and categories always opens its list, so hidden tags can be seen and edited even when no channel or category is hidden, and the card now counts hidden tags.\n- The settings backup file now includes Background playback.\n- Clearing the hidden chat users now asks you to confirm.\n- On a Mac, the volume and brightness swipe and Live Activity settings are hidden, since they did nothing there.",
+      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-463/TwitchUnblock.ipa",
+      "size": 5149440
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "Unknown",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: DouDuo 官方源（国内）",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-05T15:20:03-05:00",
+          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+          "size": 22087393
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.1.0",
+      "versionDate": "2026-12-05T15:20:03-05:00",
+      "versionDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+      "size": 22087393
+    },
     {
       "name": "AltLoad",
       "bundleIdentifier": "com.mirazbakis.altload",
@@ -120,134 +362,6 @@
       "versionDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A nightly install shows as the nightly in Your Apps and on the Install screen. Picking Nightly over the regular build, or the other way round, offers Install instead of Refresh.\n- **\"Couldn't read the pairing file: io on plist\".** Pairing files made on a computer without a Wi-Fi address work, a file that can't be used says why, and imported files are checked before they replace a good one.\n- **Codes by text message.** When Apple won't send a text, sign-in starts once more and asks for the code from one of your devices instead of failing.",
       "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
       "size": 12394782
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "Unknown",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: DouDuo 官方源（国内）",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "versions": [
-        {
-          "version": "2.0.9",
-          "date": "2026-12-05T11:44:19-05:00",
-          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
-          "size": 22084386
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.0.9",
-      "versionDate": "2026-12-05T11:44:19-05:00",
-      "versionDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
-      "size": 22084386
-    },
-    {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.90",
-          "buildVersion": "461",
-          "date": "2026-12-05T10:15:26-05:00",
-          "localizedDescription": "- Discord and Ko-fi header buttons now ask before opening, so a stray tap opens nothing.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-461/TwitchUnblock.ipa",
-          "size": 5141300
-        },
-        {
-          "version": "1.7.89",
-          "buildVersion": "460",
-          "date": "2026-12-05T09:14:24-05:00",
-          "localizedDescription": "- Chat of an offline channel: when the channel goes live, a banner tells you, with a Watch button that starts the live.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-460/TwitchUnblock.ipa",
-          "size": 5137700
-        },
-        {
-          "version": "1.7.88",
-          "buildVersion": "459",
-          "date": "2026-12-05T08:08:20-05:00",
-          "localizedDescription": "- Discord and Ko-fi buttons in the header, next to the bug report button.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-459/TwitchUnblock.ipa",
-          "size": 5131713
-        },
-        {
-          "version": "1.7.87",
-          "buildVersion": "458",
-          "date": "2026-12-05T07:48:17-05:00",
-          "localizedDescription": "- Settings → About: a \"Support me on Ko-fi\" link under the Discord one.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-458/TwitchUnblock.ipa",
-          "size": 5126843
-        },
-        {
-          "version": "1.7.86",
-          "buildVersion": "457",
-          "date": "2026-12-05T07:08:11-05:00",
-          "localizedDescription": "- Picture in Picture: the player now fades out where it is while the picture flies into the window, instead of sliding down as a big black box.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-457/TwitchUnblock.ipa",
-          "size": 5126566
-        },
-        {
-          "version": "1.7.85",
-          "buildVersion": "456",
-          "date": "2026-12-05T06:10:56-05:00",
-          "localizedDescription": "- Chat: alternating line background (Settings → Chat, off by default), every other line tinted in gray or a color, synced with the website and Android\n- Update alert: \"Later\" now keeps that version quiet for 3 days, and a new \"Update alerts\" setting (Settings → About) turns the alert off",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-456/TwitchUnblock.ipa",
-          "size": 5121951
-        },
-        {
-          "version": "1.7.84",
-          "buildVersion": "455",
-          "date": "2026-12-04T08:01:37-05:00",
-          "localizedDescription": "- Bug reports signed with your Twitch account are now linked to it: they come back in \"My reports\" after a reinstall, on another device or from the website\n- Player: double-tapping the middle of the video shows or hides the chat in landscape again when double-tap seeking is on, on VODs too\n- Search: clearing the field (✕ or erasing the text) goes back to the start screen",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-455/TwitchUnblock.ipa",
-          "size": 5113030
-        },
-        {
-          "version": "1.7.83",
-          "buildVersion": "454",
-          "date": "2026-12-02T15:31:16-05:00",
-          "localizedDescription": "- iPad: opening the chat keyboard in portrait no longer makes the keyboard flicker and the chat go blank\n- Multi-live: typing in the chat on a small iPhone in portrait no longer closes the keyboard",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-454/TwitchUnblock.ipa",
-          "size": 5102144
-        },
-        {
-          "version": "1.7.82",
-          "buildVersion": "453",
-          "date": "2026-12-02T14:43:06-05:00",
-          "localizedDescription": "- Chat: when the last message slips off screen, the chat scrolls back to the bottom before rebuilding its list, so it no longer blinks or jumps to older messages (iPad in portrait).",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-453/TwitchUnblock.ipa",
-          "size": 5099254
-        },
-        {
-          "version": "1.7.81",
-          "buildVersion": "452",
-          "date": "2026-12-02T13:42:03-05:00",
-          "localizedDescription": "- Coming back from Picture in Picture no longer makes the screen flicker: the chat stays connected meanwhile, like in fullscreen.\n- Recent VODs with muted parts no longer freeze the app when they start or change quality.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-452/TwitchUnblock.ipa",
-          "size": 5097066
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.90",
-      "versionDate": "2026-12-05T10:15:26-05:00",
-      "versionDescription": "- Discord and Ko-fi header buttons now ask before opening, so a stray tap opens nothing.",
-      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-461/TwitchUnblock.ipa",
-      "size": 5141300
     },
     {
       "name": "Venera Prime",
@@ -371,82 +485,6 @@
       "versionDescription": "Venera Prime 2.8.4\n\n本次更新\n\n- 本地收藏夹标题与重命名 #66（@suppermanzero）：简洁模式的漫画标题可显示两行。进入收藏夹后，顶栏也能显示两行，长按可查看完整名称。重命名时会选中原名，便于直接替换。\n- 备份下载漫画 #65（@suppermanzero）：在「设置 → 应用 → 导出应用数据」可选择仅导出账号与配置，或同时备份由应用管理的下载漫画。导入后可继续离线阅读，已有同一来源、同一编号的漫画会跳过。WebDAV 同步仍只传配置及用户数据。\n- 阅读时点击截停 #64（@suppermanzero）：惯性滑动中点一下只截停，停稳后再点中央才打开工具栏。请特别复查翻页模式和章节边缘。\n- Android 在线下载写盘 #63（@JieZhiF）：下载到系统文件选择器授权的目录（SAF）时，在新建漫画目录写入普通页面可复用章节目录句柄，并发保存，减少逐页查找文件。实际速度取决于设备与存储提供方。\n- Android 下载目录迁移 #62（@JieZhiF）：迁移到 SAF 目录时并发复制文件，可查看进度、切到后台或取消。复制成功后才切换目录。感谢 @JieZhiF 提供实现。\n- Windows 下载目录保护 #61（@libai4hao）：恢复下载队列后，即使任务路径和目录列表使用不同的分隔符，「清理已放弃的下载」也会保留任务正在使用的目录。\n- 本地分类布局 #52（@suppermanzero）：「本地」页顶部的分类默认自动换行。通过布局按钮可选一至四列或单行横滑，下次打开会沿用所选布局。\n- 禁漫源偶发黑图 #49（@sakana155）：针对 Android 在线阅读超长图片，增加了解码尺寸限制并保留宽高比。尚未复现报告中的偶发黑图，请用之前出现问题的漫画和页码复查。\n\n验证范围\n\n本地针对性回归覆盖下载备份的恢复、重复导入和失败回滚，下载目录保护、图片刷新以及瀑布流截停。SAF 真机吞吐、Windows 原机复现、禁漫源真实黑图和 Android 真机覆盖升级仍待验证。\n\n请更新后验证并反馈\n\n请相关 issue 的提出者安装 2.8.4，按原步骤复查。若已解决，请在原 issue 确认并关闭。若仍能复现，请附版本、设备与系统、漫画源、步骤，以及必要的日志或录屏；已关闭的问题也可留言或重新打开。请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 不会自动关闭，测试覆盖范围见上文。",
       "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.4/venera-prime-ios-2.8.4%2B284.ipa",
       "size": 16744578
-    },
-    {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.41",
-          "buildVersion": "80",
-          "date": "2026-12-05T00:00:00-05:00",
-          "localizedDescription": "• 全新“现在观看”\n• 双指缩放画面\n• 进度预览与片头片尾标记\n• 播放器内的节目单\n• 始终显示时间和电量\n• 继续观看已缓存的剧集\n• 评分更全，图片更快\n• 受 Cloudflare 保护的 Python 源\n• 逐字歌词\n• 更多改进\n\n• New Watch Now Look\n• Pinch to Zoom\n• Scrub Preview and Intro Marks\n• Program Guide in the Player\n• Always Show Time and Battery\n• Continue Cached Shows\n• More Ratings, Faster Pictures\n• Python Sources Behind Cloudflare\n• Word-by-Word Lyrics\n• More Improvements",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.41/Yingxia-1.8.41-ios.ipa",
-          "size": 200604450,
-          "sha256": "abe70e3181b379fb0ae2aee36c5e5d5f7b6248b2d9badc8a203a6a0bef0144ee",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.40",
-          "buildVersion": "79",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "• Anime4K 与 Waifu2x 超分\n• 小组件和 Apple TV 顶部推荐\n• 漫画：离线阅读与更多\n• 本机翻译字幕\n• Plex 登录与进度同步\n• 从其他设备添加\n• 按你的方式安排“现在观看”\n• 检测并整理点播源\n• 更多改进\n\n• Anime4K and Waifu2x Upscaling\n• Widgets and Top Shelf\n• Comics: Offline Reading and More\n• Translate Subtitles on Your Device\n• Plex Sign-In and Synced Progress\n• Add from Another Device\n• Watch Now Your Way\n• Check and Tidy Your Sources\n• More Improvements",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.40/Yingxia-1.8.40-ios.ipa",
-          "size": 199924893,
-          "sha256": "c0df3e068826bf00daef74834a0ae91c11edc12dde644a4e7bfbfa7b9552ff27",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.39",
-          "buildVersion": "78",
-          "date": "2026-12-03T00:00:00-05:00",
-          "localizedDescription": "• 支持韩语\n• 边看边翻译字幕\n• 不再每次询问画质\n• 下一集秒开\n• 按你的习惯设置播放器\n• 杜比视界、HDR 与媒体标签\n• SMB、Plex 与本地文件\n• 新集提醒\n• 更多改进\n\n• Now in Korean\n• Translate Subtitles While You Watch\n• Quality Without the Question\n• Next Episode Starts at Once\n• Your Player, Your Way\n• Dolby Vision, HDR and Media Badges\n• SMB, Plex and Local Files\n• New Episode Alerts\n• More Improvements",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.39/Yingxia-1.8.39-ios.ipa",
-          "size": 196883502,
-          "sha256": "47e58c9b7940303836a86a9f8b7b164d14e1e612a29c3f199783efb3066d30a8",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.38",
-          "buildVersion": "77",
-          "date": "2026-12-02T00:00:00-05:00",
-          "localizedDescription": "• 全新的点播源\n• 会动的图标\n• 全新设计的设置\n\n• A New Sources Tab\n• Animated Icons\n• Redesigned Settings",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.38/Yingxia-1.8.38-ios.ipa",
-          "size": 195744137,
-          "sha256": "3293cace83b5ef3907f11ed3c6e1c46de773164f61041f41bc146b120fbbfe64",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.37",
-          "buildVersion": "76",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "• 按影片搜索\n• 播放器里的字幕设置\n• 更可靠的全局搜索\n• 更流畅的发现和现在观看\n• 播放改进\n• 更多修复\n\n• Search by Title\n• Subtitle Settings in the Player\n• More Reliable Global Search\n• Smoother Discover and Watch Now\n• Playback Improvements\n• More Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.37/Yingxia-1.8.37-ios.ipa",
-          "size": 190386947,
-          "sha256": "7aac5597ec5d2cb3a6a21e05335fda6a6c935cead8309d8276c0f9401564ae70",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
-        }
-      },
-      "version": "1.8.41",
-      "versionDate": "2026-12-05T00:00:00-05:00",
-      "versionDescription": "• 全新“现在观看”\n• 双指缩放画面\n• 进度预览与片头片尾标记\n• 播放器内的节目单\n• 始终显示时间和电量\n• 继续观看已缓存的剧集\n• 评分更全，图片更快\n• 受 Cloudflare 保护的 Python 源\n• 逐字歌词\n• 更多改进\n\n• New Watch Now Look\n• Pinch to Zoom\n• Scrub Preview and Intro Marks\n• Program Guide in the Player\n• Always Show Time and Battery\n• Continue Cached Shows\n• More Ratings, Faster Pictures\n• Python Sources Behind Cloudflare\n• Word-by-Word Lyrics\n• More Improvements",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.41/Yingxia-1.8.41-ios.ipa",
-      "size": 200604450
     },
     {
       "name": "Mornye",
@@ -1477,44 +1515,6 @@
       "versionDescription": "iFly 1.0.0 (build 1796278651) for iOS",
       "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
       "size": 111207378
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11512",
-          "marketingVersion": "3.4.0-alpha.20261203.1746359",
-          "date": "2026-12-03T00:00:00-05:00",
-          "localizedDescription": "Alpha build 1746359 · 2026-12-03\n\nChanges in this build:\n• test: isolate concurrent import queue submissions (#3955)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 790090535,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-03T00:00:00-05:00",
-      "versionDescription": "Alpha build 1746359 · 2026-12-03\n\nChanges in this build:\n• test: isolate concurrent import queue submissions (#3955)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 790090535
     },
     {
       "name": "Bangumi",

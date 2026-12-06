@@ -1,12 +1,87 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/5/26 14:56] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/6/26 01:04] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "BoxBox",
+      "bundleIdentifier": "club.boxbox.widgets-ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
+      "versions": [
+        {
+          "version": "5.5.7",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 123897230
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.5.7",
+      "versionDate": "2026-12-06T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 123897230
+    },
+    {
+      "name": "PUSH",
+      "bundleIdentifier": "com.ADPTVLTD.push",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+      "versions": [
+        {
+          "version": "4.3.4",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/PUSH_4.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 88173126
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.3.4",
+      "versionDate": "2026-12-06T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/PUSH_4.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 88173126
+    },
+    {
+      "name": "Wallpapers",
+      "bundleIdentifier": "com.apalonapps.wallpaperspys",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
+      "versions": [
+        {
+          "version": "2.8.5",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Wallpapers_2.8.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 48054344
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8.5",
+      "versionDate": "2026-12-06T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Wallpapers_2.8.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 48054344
+    },
     {
       "name": "Overdrop",
       "bundleIdentifier": "com.weather.overdrop",
@@ -16,7 +91,7 @@
       "versions": [
         {
           "version": "2.4.0",
-          "date": "2026-12-05T14:56:45-05:00",
+          "date": "2026-12-06T00:00:00-05:00",
           "localizedDescription": "Injected with Pro",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
           "size": 232721505
@@ -27,7 +102,7 @@
         "privacy": {}
       },
       "version": "2.4.0",
-      "versionDate": "2026-12-05T14:56:45-05:00",
+      "versionDate": "2026-12-06T00:00:00-05:00",
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 232721505
@@ -781,31 +856,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/VSCO_463.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 158684243
-    },
-    {
-      "name": "PUSH",
-      "bundleIdentifier": "com.ADPTVLTD.push",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
-      "versions": [
-        {
-          "version": "4.3.3",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PUSH_4.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 87859627
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.3.3",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PUSH_4.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 87859627
     },
     {
       "name": "CalculatorAir",
@@ -8709,31 +8759,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Scanner_2.12.13_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 127133863
-    },
-    {
-      "name": "Wallpapers",
-      "bundleIdentifier": "com.apalonapps.wallpaperspys",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
-      "versions": [
-        {
-          "version": "2.8.4",
-          "date": "2026-11-26T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Wallpapers_2.8.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 47648406
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.8.4",
-      "versionDate": "2026-11-26T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Wallpapers_2.8.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 47648406
     },
     {
       "name": "DynamicLyrics",
@@ -19393,31 +19418,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/GOWOD_5.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 66537496
-    },
-    {
-      "name": "BoxBox",
-      "bundleIdentifier": "club.boxbox.widgets-ios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
-      "versions": [
-        {
-          "version": "5.5.6",
-          "date": "2026-11-07T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-11-2026/BoxBox_5.5.6_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 123990013
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.5.6",
-      "versionDate": "2026-11-07T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-11-2026/BoxBox_5.5.6_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 123990013
     },
     {
       "name": "BlitzerdePRO",

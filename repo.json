@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/6/26 14:56] Every single repo I could find, united.",
+  "subtitle": "[12/7/26 01:34] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -28,7 +28,7 @@
         {
           "version": "1.8.43",
           "buildVersion": "82",
-          "date": "2026-12-06T14:56:10-05:00",
+          "date": "2026-12-07T00:00:00-05:00",
           "localizedDescription": "• 黑胶唱机播放器样式\n• 网盘与服务器归入“网盘”\n• 画面比例\n• 离线播放更好用\n• 片头片尾时间同步\n• 更多改进\n\n• Turntable Player Style\n• Drives and Servers in Cloud Drives\n• Picture Aspect Ratio\n• Better Offline Playback\n• Intro and Outro Times Sync\n• More Improvements",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.43/Yingxia-1.8.43-ios.ipa",
           "size": 213325983,
@@ -87,10 +87,493 @@
         }
       },
       "version": "1.8.43",
-      "versionDate": "2026-12-06T14:56:10-05:00",
+      "versionDate": "2026-12-07T00:00:00-05:00",
       "versionDescription": "• 黑胶唱机播放器样式\n• 网盘与服务器归入“网盘”\n• 画面比例\n• 离线播放更好用\n• 片头片尾时间同步\n• 更多改进\n\n• Turntable Player Style\n• Drives and Servers in Cloud Drives\n• Picture Aspect Ratio\n• Better Offline Playback\n• Intro and Outro Times Sync\n• More Improvements",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.43/Yingxia-1.8.43-ios.ipa",
       "size": 213325983
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11529",
+          "marketingVersion": "3.4.0-alpha.20261207.ff63178",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "Alpha build ff63178 · 2026-12-07\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#3966)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 790194445,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-07T00:00:00-05:00",
+      "versionDescription": "Alpha build ff63178 · 2026-12-07\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#3966)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 790194445
+    },
+    {
+      "name": "Empo",
+      "bundleIdentifier": "sh.mateo.empo",
+      "developerName": "Mateo M.",
+      "subtitle": "Run RPG Maker and PSDK games on iPhone and iPad.",
+      "localizedDescription": "Empo is a native SwiftUI game library with customizable touch controls. It runs RPG Maker XP, VX, and VX Ace games, modern Pokemon Essentials forks, and PSDK games on the device, with no desktop emulator.\n\nFeatures:\n- Plays games made for RGSS1 (XP), RGSS2 (VX), RGSS3 (VX Ace), modern mkxp-z forks, and PSDK\n- Picks the right engine and Ruby version (1.8, 1.9, 3.0, 3.1) for each game\n- Imports games from folders, .zip, .7z, .rar, and JoiPlay's .jgp format\n- Customizable on-screen D-pad and action buttons, with per-game layouts\n- Pause and resume from the library with a hero zoom transition\n- Library with sort, search, grid/list views, and bulk delete\n\nSource: Empo",
+      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/empo-icon.png",
+      "tintColor": "#FA8F29",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-cinematic.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-battle.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-overworld.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "buildVersion": "950",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "New\n• Report each missing Windows function\n• Report each missing Windows function to the host\n\nFixed\n• Send one release name for all sideloaded copies\n• Keep a game that is in a subfolder of another game in that game\n• Show an alert when a game core cannot open\n• Pick Ruby 3.1 for one Ruby 2 syntax line\n• Keep the empty folders of a game\n• Drop crashes of other apps that have frames with no binary\n• Search for a game's sound font off the main thread before it starts\n• Answer AmUtils GetSecurityCode from the game's own files and add SHGetFolderPath\n• Clear the display data after a screen disconnects\n• Keep the methods that nil already has\n• Size the ruby 1.8 stack check from the rgss thread\n• Run the game's own loader to pick the Data/Scripts files\n• Give plugins the util and process modules\n\nOther changes\n• Update the MV/MZ core pin to v13\n• Update mimalloc to v3.7.2\n• Update the core pin to v34\n• Update the core and ANGLE pins\n• Update the core pin to v36",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.1/Empo-ios.ipa",
+          "size": 102269610,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "933",
+          "date": "2026-11-28T00:00:00-05:00",
+          "localizedDescription": "New\n• Import the rpg maker rtp from the official downloads or a windows folder\n• Announce the rpg maker files in what's new",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.0/Empo-ios.ipa",
+          "size": 102246083,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.5",
+          "buildVersion": "929",
+          "date": "2026-11-28T00:00:00-05:00",
+          "localizedDescription": "New\n• Add the end, memory, and ruby details to the game crash report\n• Bind the hm7_* library\n\nFixed\n• Send no crash report after a start error that the player saw\n• Write core log lines only to the session log\n• Center the loading screen on the closed iPhone Duo\n• Copy the files next to the www folder of a desktop MV release\n• Send background ends to sentry as logs, not issues\n• Restart the game after iOS stops it during play\n• Drop the native Win32API branch that loops under a game's own wrap\n• Log a missing Win32API call once without a write to a frozen object\n• Hide Ruby's socket classes from RGSS games on the 1.8 and 1.9 VMs\n• Build the get items adapter on the item mart adapter when the game has one\n• Pass the arguments of a game's update call to the game's update\n• Find a file whose accented name is in another unicode form with the path cache off\n• Define save_to_file in the preload so it works with the fix-up scripts off\n• Lock the decoder lock itself, not a copy of it\n• Report a main.js error when a plugin sets window.onload after it\n• Give desktop plugins the node calls and platform they need at boot\n• Give desktop plugins a sha256 crypto module and the script files of the game folder\n• Give folder entries file types when a plugin asks\n• Give plugins promise file functions\n• Give plugins a write stream that writes the file when it ends\n• Load the game again after the web content process stops during play\n\nOther changes\n• Update the core and ANGLE pins\n• Update the MV/MZ core pin to v7\n• Update the MV/MZ core pin to v8\n• Update the MV/MZ core pin to v9\n• Update the MV/MZ core pin to v10\n• Update the core pin to v32\n• Update the core pin to v33",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.5/Empo-ios.ipa",
+          "size": 102140812,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.4",
+          "buildVersion": "913",
+          "date": "2026-11-26T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Count a press once when a game reads repeat? before trigger?\n\nOther changes\n• Update the core and ANGLE pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.4/Empo-ios.ipa",
+          "size": 102053683,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.3",
+          "buildVersion": "910",
+          "date": "2026-11-26T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Read keyword parameters over several lines and skip a huge archived Scripts file\n• Repeat a held key by the real time it is held\n• End the frame work interval before a pause or a dialog wait\n\nOther changes\n• Update the engine pin to v29",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.3/Empo-ios.ipa",
+          "size": 102053467,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.2",
+          "buildVersion": "906",
+          "date": "2026-11-26T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Keep the key repeat delay in real time under fast-forward\n• Start a GC after each 256 MB of new bitmap pixels\n\nOther changes\n• Update the engine pin to v28",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.2/Empo-ios.ipa",
+          "size": 102053623,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.1",
+          "buildVersion": "903",
+          "date": "2026-11-25T00:00:00-05:00",
+          "localizedDescription": "New\n• Fill the closed iPhone Duo screen and put the toolbar in the top left corner\n• Report games that end while Empo is in the background\n• Write the frame times to the debug log\n\nFixed\n• Read a keyword parameter as modern ruby grammar\n• Read a prepend call as a ruby 1.9 call\n• Read the scripts inside encrypted rgss archives\n• Keep the Japanese and Chinese file names of a zip made on Windows\n• Show a 40 fps game evenly on a 120 Hz iPhone\n• Show the script error that stops a game at boot\n• Convert text in the Win32API stand-ins on Ruby 1.8\n• Open http and https links with System.launch\n• Add the Essentials screen border to the full-screen size\n• Run a frozen screen at the full frame rate\n• Run LonaRPG on Ruby 1.9\n• Let LonaRPG start a new game\n• Log the frame rate only when it changes\n• Split only the .rb files of the Data/Scripts loader\n• Read a clear pixel without NaN in high-res mode\n• Skip a patch folder that is missing\n• End the game only when the first load fails\n• Report a script error that stops the game before its first frame\n• Start the game again from its resume point when iOS stops the web content process\n• Load the gems that a game ships, and build bigdecimal\n\nFaster\n• Read game files through a buffer\n• Give the game thread a frame deadline so that iOS runs it on the fast cores\n• Send the texts of one frame to a bitmap together\n\nOther changes\n• Pass the purchase tests on the first run on a new simulator\n• Update the engine and PSDK pins\n• Update the core and ANGLE pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.1/Empo-ios.ipa",
+          "size": 102053442,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.0",
+          "buildVersion": "885",
+          "date": "2026-11-19T00:00:00-05:00",
+          "localizedDescription": "New\n• Lower the minimum to iOS 17 and macOS 14",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.0/Empo-ios.ipa",
+          "size": 101839940,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.11.5",
+          "buildVersion": "882",
+          "date": "2026-11-19T00:00:00-05:00",
+          "localizedDescription": "New\n• Report save repairs and tag game errors that follow a save load\n\nFixed\n• Do not count a pause as a frame in Graphics.average_frame_rate\n• Stop the engine clock while a pause, a game dialog, or a pause request is open\n• Repair sound names that the old Ruby 1.8 sweep broke in saves\n• Repair broken sound names before a save\n\nOther changes\n• Update the core and ANGLE pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.11.5/Empo-ios.ipa",
+          "size": 101670547,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.11.4",
+          "buildVersion": "874",
+          "date": "2026-11-18T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Drop the crash reports of other apps in LiveContainer\n• Title game errors by the error and its message",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.11.4/Empo-ios.ipa",
+          "size": 101656602,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Game controllers may connect over Bluetooth.",
+          "NSCameraUsageDescription": "Take a photo to use as custom game artwork or banner."
+        }
+      },
+      "version": "0.13.1",
+      "versionDate": "2026-12-07T00:00:00-05:00",
+      "versionDescription": "New\n• Report each missing Windows function\n• Report each missing Windows function to the host\n\nFixed\n• Send one release name for all sideloaded copies\n• Keep a game that is in a subfolder of another game in that game\n• Show an alert when a game core cannot open\n• Pick Ruby 3.1 for one Ruby 2 syntax line\n• Keep the empty folders of a game\n• Drop crashes of other apps that have frames with no binary\n• Search for a game's sound font off the main thread before it starts\n• Answer AmUtils GetSecurityCode from the game's own files and add SHGetFolderPath\n• Clear the display data after a screen disconnects\n• Keep the methods that nil already has\n• Size the ruby 1.8 stack check from the rgss thread\n• Run the game's own loader to pick the Data/Scripts files\n• Give plugins the util and process modules\n\nOther changes\n• Update the MV/MZ core pin to v13\n• Update mimalloc to v3.7.2\n• Update the core pin to v34\n• Update the core and ANGLE pins\n• Update the core pin to v36",
+      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.1/Empo-ios.ipa",
+      "size": 102269610
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "Native Swift Pixiv client for iPhone and iPad.",
+      "localizedDescription": "Native Swift Pixiv client for iPhone and iPad, built for Liquid Glass.\n\nFeatures:\n- Pure Swift UI, true-black Dark Mode, and iPad layouts\n- Illustrations, manga, auto-playing Ugoira, rankings, and 10+ Pixivision article formats\n- Popularity-estimated search for non-premium accounts, plus AI and bookmark filters\n- CoreText light novel reader with page-turn animations and bilingual reading\n- Offline system translation and optional OpenAI-compatible AI translation\n- Reverse image search via SauceNAO, Ascii2D, and Trace.moe\n- Blur/hide content filters, Face ID lock, and local browsing stats\n\nRequires iOS / iPadOS 26.0+. Free and open source under GNU GPL v3.\n\nSource: PixAP",
+      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
+      "tintColor": "#42A5F5",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-01-home.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-02-detail.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-03-search.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-04-ranking.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-05-profile.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-06-novel-bilingual.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-07-stats.jpg",
+            "width": 945,
+            "height": 2052
+          }
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-01-home.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-02-detail.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-03-profile.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-04-novel-bilingual.jpg",
+            "width": 2048,
+            "height": 1536
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.3.4",
+          "buildVersion": "566",
+          "date": "2026-12-06T23:20:16-05:00",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容 / What's New\n\n- **支持 iOS / iPadOS / macOS 26+**：最低系统要求降至 26.0，iOS 26 设备可直接安装使用。\n- **软件源规范升级**：补全 AltStore 2.0 与 SideStore 源元信息、权限说明及 iPhone / iPad 独立截图。\n- **界面与多语言修复**：修复小说内嵌插画卡片圆角贴合问题，修正英文界面下搜索排序、排行榜分类、小说页码与插画卡文案。\n- **演示模式更新**：翻新演示模式的画师、作品、评论与小说双语数据。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.4/PixAP-iOS.ipa",
+          "size": 13942050,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.3.3",
+          "buildVersion": "565",
+          "date": "2026-12-06T07:46:37-05:00",
+          "localizedDescription": "> **现已支持 SideStore 订阅更新！**\n> 在 SideStore / AltStore / Feather 中前往 **浏览 → 源 → +**，添加永久订阅源即可持续接收正式版更新并支持回退历史版本：\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **网络连接更简单**：移除已失效的旧连接方式，仅保留「直接连接（推荐）」与「免代理连接（实验性功能）」，在「偏好设置」中可直接下拉切换。\n- **更新更省心**：检测到新版本时，如已安装 SideStore / AltStore / Feather 可一键跳转更新，也支持一键复制订阅源地址。\n- **连接体验优化**：提升免代理连接与账号登录的稳定性。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad（需 iOS / iPadOS 27 及以上），签名后即可安装；可用 `PixAP-iOS.sha256` 校验文件。",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.3/PixAP-iOS.ipa",
+          "size": 11315503,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.3.2",
+          "buildVersion": "564",
+          "date": "2026-12-05T04:07:31-05:00",
+          "localizedDescription": "## 新增纯本地「统计」与回忆海报\n\n- **纯本机记录、按账号隔离**：入口位于「更多 → 数据与关于 → 应用数据」上方，默认关闭，开启后所有数据仅存于本机数据库，绝不上传网络；不同 Pixiv 账号与游客各自独立统计。\n- **隐私锁与状态管理**：有统计数据时强制经面容 ID / 锁屏密码验证才可查看，离开页面或退回后台立即重锁；随时可暂停统计或一键清除当前/全部账号记录。\n- **全方位浏览仪表盘**：支持周 / 月 / 年 / 全部周期切换，呈现浏览总数、使用时长、连续天数、趋势图、24 小时活跃节律、插画/漫画/动图/小说分布与阅读字数、手绘/AI 占比、最爱标签、每月最爱标签演变与最常看画师；自动过滤 `users入り` 热度标签，默认隐藏 R-18 并支持长按屏蔽任意标签。\n- **PixAP Replay 与分享海报工坊**：提供 7 页全屏沉浸回顾，以及「完整长图 / 3:4 精简卡片」双版式 × 6 套配色（极简浅色 / OLED 极夜 / 主题流光 / 樱花粉 / 男娘蓝粉 / 森屿青岚）分享海报，支持一键隐藏 R-18 与昵称。\n\n## 轻小说翻页稳态与大屏手感优化\n\n- **双语翻页按行平滑续接**：修复页面剩余空间不足容纳整段双语内容时段落闪现或留下大块空白的问题，并避免未完成流式译文触发抖动重排。\n- **按话缓存与位置锁定**：翻页模式按话缓存已译内容，来回切话瞬时还原；后台译文陆续返回时锁死当前视口位置，不再反复跳动。\n- **iPad 大屏滑动手感**：按人手滑动跨度优化大屏左右滑翻页的松手速度，与点按翻页保持同样干脆利落。\n\n## 多端布局、引导与多模式备份\n\n- **iPhone 横屏与 iPad 详情布局**：iPhone 偏好设置新增「允许横屏浏览」开关（默认关闭，开启后横屏自动双栏）；iPad 竖屏详情支持单栏 / 双栏切换（默认双栏），横屏分栏的「更多」列表宽度也更舒展。\n- **按页升级的首次引导**：首次启动引导改为按页记录，老用户升级后仅补跑新增的统计开启引导页，支持全步骤液态玻璃导航。\n- **更灵活的数据备份**：「完整设置与数据备份」导出时可弹窗勾选一并打包插画历史、小说历史与统计数据；导入自动适配完整包、旧版包及各类单项备份文件；「应用数据」底部同步提供统计数据单独导出与导入。\n\n## 细节改进与修复\n\n- **统一视觉与锁屏体验**：历史记录与统计锁定页统一为极简无背景卡片样式；所有打开外部浏览器的行与按钮统一使用外链箭头图标。\n- **排行与首页修复**：排行榜「重选」允许全部取消勾选并点击「重置」恢复默认榜单；修复首页横屏启动或完成引导后列数先闪变再恢复的问题。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.2/PixAP-iOS.ipa",
+          "size": 13931802,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.3.0",
+          "buildVersion": "563",
+          "date": "2026-12-04T13:23:44-05:00",
+          "localizedDescription": "## 轻小说阅读器全面升级\n\n- **5 种全屏无边翻页动效**：支持 **仿真（3D 卷页）、覆盖、平移、淡入、无** 五种翻页方式，安全区与页眉页脚内置于每张独立书页，翻页动画完整覆满全屏与设置预览区。\n- **CoreText 同源零截断排版**：分页测算与正文绘制统一采用 CoreText 引擎，覆盖原文（含注音）、译文、双语及窄视口预览，彻底消除省略号截断与上下半行裁剪；新增段距三档调节、两端对齐与可开关的沉浸底部状态栏（章节名、进度、时间与电量）。\n- **文内全文搜索与返回原位置**：阅读器顶栏新增文内全文搜索（覆盖原文与译文），跳转后弹出「返回原位置」悬浮胶囊一键回跳。\n- **本地多书签与系列连载无缝切话**：新增 SQLite 本地多书签（摘录预览、直达跳转、左滑删除）；连载分页末页可无缝切入下一话/回上一话，滚动模式两话之间新增连载分隔卡片。\n- **偏好设置实时预览**：偏好设置新增「小说阅读设置」实时预览视口（《爱丽丝梦游仙境》样本），与阅读器内样式完全双向同步。\n\n## 搜索与 AI 三态筛选升级\n\n- **精简两行搜索头部**：搜索框右侧内嵌主题色「插画 / 漫画 / 小说 / 画师」领域下拉切换；顶部筛选胶囊支持顺滑横滑，筛选面板移除与顶部胶囊重复的选项，iPad 弹窗底色清晰可读；上滑浏览自然收起头部，下滑超半页右上角浮现圆形液态玻璃回顶部按钮。\n- **AI 三态精准筛选**：顶部筛选栏提供紧凑液态玻璃「含 AI / 只看手绘 / 只看 AI」三态切换，修正服务端 `search_ai_type` 映射并结合官方 AI 元数据、创作工具与低误杀标签多维判定。\n\n## 速览、画师主页与作品详情体验优化\n\n- **画师个人主页重构**：主分段升级为单层液态玻璃四栏「插画 / 漫画 / 小说 / 收藏」，新增作者详情原生弹窗（含简介 AI 翻译、统计与外链）与底部悬浮收藏筛选条，空栏目统一提示「这里什么也没有喵」。\n- **速览「公开 / 非公开」智能显隐**：iPhone 端收藏、动态与关注分页上滑浏览自动隐藏筛选条、轻微下滑或回顶重新浮现（iPad / Mac 保持常显）。\n- **多图详情下翻聚光引导与手势修复**：首次单列打开大于 3 张图的多图作品时展示右上角「下翻直达简介」聚光引导；修复 `.zoom` 转场下页面未在顶部时下滑误触发关闭的问题。\n\n## 更新检查、账号体验与关于页完善\n\n- **智能更新卡片与防限流降级**：偏好设置支持自定义更新检查频率（默认 6 小时），发现新版本时在「更多」页展示更新长卡片与 Markdown 详情弹窗；更新检测内置 `ETag` 缓存与 `releases.atom` / `releases/latest` 多级降级通道，彻底解决共享代理出口下频繁提示检查失败的问题。\n- **账号头像持久化缓存与开源许可页**：已登录账号头像独立持久化缓存并与个人主页同步；关于页新增离线原生「开放源代码许可」页与十连击隐藏调试菜单（1 秒防误关）；首次启动引导（OOBE）支持语言切换实时刷新。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.0/PixAP-iOS.ipa",
+          "size": 12938114,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.2.1",
+          "buildVersion": "562",
+          "date": "2026-12-04T01:04:48-05:00",
+          "localizedDescription": "## 稳定性与账号交互修复\n\n- **修复登录 / 退出登录闪退**：统一将账号、设置、屏蔽与翻译缓存通知改为安全的主线程派发，彻底解决后台线程触发 `@MainActor` 监听回调导致的闪退问题；登录、退出与切换账号均可就地生效，无需重启 App。\n- **修复手机版已登录态点击添加账号 / 登录瞬间收起**：将手机端账号切换弹窗的登录跳转延后至 `.sheet` 收起完成，并补齐转场就绪防护，避免登录页随账号弹窗一并关闭。\n\n## 未登录引导与布局优化\n\n- **排行榜未登录提示登录**：未登录状态下直接展示与速览页一致的居中登录引导（`登录后查看排行榜` + 液态玻璃 `登录 Pixiv` 按钮），不再出现加载错误提示。\n- **首页顶部建议登录小卡片**：未登录状态下在首页顶部展示紧凑原生建议登录卡片，登录后自动隐藏。\n- **「更多」页登录入口上移**：未登录时的登录入口移至「更多」页面顶部用户信息区域，已登录时的「退出登录」按钮保持在底部原位置。\n- **iPad 竖屏作品详情相关推荐三列**：iPad 竖屏（宽度 ≥ 600pt）查看作品详情时，相关推荐与加载骨架屏统一升级为 3 列瀑布流展示。\n\n## 全新精修液态玻璃品牌图标\n\n- 基于原版方正斜切骨架重构精密三次贝塞尔轮廓与零接缝青色玻璃折带，全面同步更新 iPhone / iPad / Mac 原生 `AppIcon.icon`（支持亮色、深色与透明色液态玻璃形态）、经典图标集、多语言 README Logo，以及应用内 OOBE 引导页、登录界面与关于页自适应亮暗色图标。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.2.1/PixAP-iOS.ipa",
+          "size": 11984687,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Take a photo to run reverse image search via SauceNAO, Ascii2D, or Trace.moe.",
+          "NSFaceIDUsageDescription": "Protect your app, browsing history, and local statistics with Face ID.",
+          "NSPhotoLibraryAddUsageDescription": "Save illustrations and manga pages directly to your Photo Library.",
+          "NSPhotoLibraryUsageDescription": "Access your Photo Library to save artworks, organize albums, and pick images for reverse image search."
+        }
+      },
+      "version": "2.3.4",
+      "versionDate": "2026-12-06T23:20:16-05:00",
+      "versionDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容 / What's New\n\n- **支持 iOS / iPadOS / macOS 26+**：最低系统要求降至 26.0，iOS 26 设备可直接安装使用。\n- **软件源规范升级**：补全 AltStore 2.0 与 SideStore 源元信息、权限说明及 iPhone / iPad 独立截图。\n- **界面与多语言修复**：修复小说内嵌插画卡片圆角贴合问题，修正英文界面下搜索排序、排行榜分类、小说页码与插画卡文案。\n- **演示模式更新**：翻新演示模式的画师、作品、评论与小说双语数据。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.4/PixAP-iOS.ipa",
+      "size": 13942050
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1127",
+          "date": "2026-12-06T19:04:19-05:00",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1127.ipa",
+          "size": 146180547,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-06T19:04:19-05:00",
+      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1127.ipa",
+      "size": 146180547
+    },
+    {
+      "name": "NekoSurf",
+      "bundleIdentifier": "com.wrngwrld.Chanyan",
+      "developerName": "wrngwrld",
+      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
+      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
+      "iconURL": "https://i.imgur.com/QvADqxl.png",
+      "tintColor": "#6DD4EC",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://i.imgur.com/B40QWPl.png"
+          },
+          {
+            "imageURL": "https://i.imgur.com/IAfnXoA.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "buildVersion": "333",
+          "date": "2026-12-06T15:38:21-05:00",
+          "localizedDescription": "Threads scroll on a new list with grey placeholders for pictures and videos, cleaner bars with a soft shadow, saved threads show their files right after launch, and videos in a thread start sooner.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B333/Runner.ipa",
+          "size": 32633517,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "308",
+          "date": "2026-11-13T11:12:46-05:00",
+          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
+          "size": 34224809,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.1",
+          "buildVersion": "300",
+          "date": "2026-11-09T15:33:00-05:00",
+          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
+          "size": 33419927,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.0",
+          "buildVersion": "293",
+          "date": "2026-10-29T06:38:10-04:00",
+          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
+          "size": 33123987,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.11.5",
+          "buildVersion": "286",
+          "date": "2026-10-16T18:13:00-04:00",
+          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
+          "size": 32500000,
+          "minOSVersion": "17.6"
+        },
+        {
+          "version": "0.11.4",
+          "buildVersion": "64",
+          "date": "2026-05-27T14:00:00-04:00",
+          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
+          "size": 42600000,
+          "minOSVersion": "17.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.13.1",
+      "versionDate": "2026-12-06T15:38:21-05:00",
+      "versionDescription": "Threads scroll on a new list with grey placeholders for pictures and videos, cleaner bars with a soft shadow, saved threads show their files right after launch, and videos in a thread start sooner.",
+      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B333/Runner.ipa",
+      "size": 32633517
+    },
+    {
+      "name": "YTMusicUltimate",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "mrdrvt99",
+      "localizedDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.49.2 | YTMusicUltimate_9.49.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page\n\nSource: YouProEXTRA",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
+      "tintColor": "#FF0000",
+      "versions": [
+        {
+          "version": "9.49.2",
+          "date": "2026-12-06T15:15:04-05:00",
+          "localizedDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.49.2 | YTMusicUltimate_9.49.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
+          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa47/YTMusicUltimate_9.49.2_2.4.1.ipa",
+          "size": 108787405
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
+          "com.apple.developer.siri",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
+          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
+        }
+      },
+      "version": "9.49.2",
+      "versionDate": "2026-12-06T15:15:04-05:00",
+      "versionDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.49.2 | YTMusicUltimate_9.49.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
+      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa47/YTMusicUltimate_9.49.2_2.4.1.ipa",
+      "size": 108787405
     },
     {
       "name": "DouDuo",
@@ -209,91 +692,6 @@
       "versionDescription": "## tvOS Beta 3.5.6\n\n> **Install:** [NuvioTV-3.5.6-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.6/NuvioTV-3.5.6-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### CloudStream Extensions on Apple TV (CS3Bridge)\n\n- **On-Device CloudStream Repositories:** Add CloudStream extension repositories directly in **Settings → Plugins** alongside Nuvio plugins. Enabled extensions convert from Android DEX to Java classes on Apple TV and execute inside OpenJDK's Zero VM via `CS3Bridge`.\n- **Streams, Catalogs, Search & Settings:** Provides streams across titles (with AniList matching for anime), extension catalogs and search, per-extension settings (both on TV and via the web setup page), `WKWebView` bot-check/resolver support, and per-extension logs.\n- **Cancelable Background Conversion:** Shows conversion progress, supports cancellation, pauses ongoing searches when video playback starts, and downloads the ~40 MB runtime engine on first CloudStream use from a pinned checksummed release.\n\n### Synchronized External Audio Tracks (AetherEngine)\n\n- **Secondary Dub & External Audio Streaming:** Pair a separate VOD audio/dub stream with the primary video stream in AetherEngine so you keep Dolby Vision, HDR10+, and frame-rate matching intact while playing an external soundtrack.\n- **Automatic Acoustic Sync & Offset Tuning:** Aligns external audio against the primary soundtrack automatically via `ExternalAudioSynchronizer`, with manual offset fine-tuning and resync controls in the player.\n- **Preferred Secondary Audio Settings:** Added **Preferred Secondary Audio** and prioritization toggles in **Settings → Playback** to rank and match secondary audio sources automatically.\n\n### Native IPTV Multiview, Sports Hub, Catch-Up & VOD\n\n- **IPTV Multiview:** Watch multiple live channels simultaneously in customizable multiview layouts with seamless live handoff and quick audio focus switching.\n- **Sports Hub & League Preferences:** Browse live and upcoming sports events with per-profile league filtering and priority ranking.\n- **Stalker Portals, Catch-Up & IPTV VOD:** Added Stalker/MAC portal client support, TV archive / catch-up URL playback, grouped channel views, Movies & Series VOD library indexing, in-player live channel & zapper panels, and **Phone Setup** QR/web onboarding.\n\n### Usenet Disc Folders, Subtitles, Priorities & Fast Start\n\n- **Blu-ray Folder (`BDMV`) Disc Playback:** Opens Blu-ray folder releases as full discs with main-title playlists, chapters, and track languages.\n- **External Subtitles in NZBs:** Automatically discovers and serves `.srt`, `.ass`, `.ssa`, `.vtt`, and `.sub` subtitle files posted beside videos in NZBs (including PAR2-restored filenames).\n- **3-Volume Fast RAR Startup & Resume Read Cache:** Starts 6+ volume single-file stored RAR sets from just 3 volumes and remembers initial MP4/MKV header and resume read offsets beside the NZB for faster restarts.\n- **Server Priorities & Shared Fetching:** Configure Usenet server priorities (1–5) so servers of the same priority share article downloads while lower-priority backups only fill missing articles.\n- **Smart NZB Cache, 429 Cooldown & Availability Sorting:** Extends NZB cache lifetime by last use, respects indexer HTTP 429 cooldowns, moves known incomplete releases to the bottom without losing focus, and optionally lists played releases first.\n\n### Playback, Subtitles, Cache & Debug HUD\n\n- **Full-Screen Until End Post-Play:** Keeps movies full screen until playback completes, displaying a non-intrusive `PostPlayPreviewCard` in the top-right corner instead of shrinking the video early.\n- **Live Download Speed & Cache Indicator:** Added real-time download speed and Hybrid Disk Cache status indicators to the Debug HUD, improved torrent scheduling, and reused cached debrid/StremThru data on reopen.\n- **Sources Panel Stream Cards:** In-player **Sources** panel now renders full `TvStreamCard` items with badges and add-on logos, waits 30 seconds for hosted AIOStreams instances, and preserves exact add-on order for episode Priority Mode streams.\n- **RTL Subtitle Punctuation & Sync Alignment:** Automatically restores reading-order punctuation on pre-flipped Hebrew and Arabic subtitles and improves subtitle auto-sync alignment.\n- **Pause Wall Clock & Scene Recovery:** Added a profile-synced **Show current time** setting on the pause overlay, improved Scene frame capture recovery and Watch Party panels, and enhanced Actor Recognition diagnostics.\n\n### Home, Details, Search & Liquid Glass Accessibility\n\n- **Collections in Sidebar & Jellyfin/Emby Browsing:** Added Collections directly to the sidebar navigation, a **Retry** button on failed collection folder loads, a **Show Poster** toggle for the Details hero, and improved Jellyfin/Emby collection browsing.\n- **Progressive Search & Persistent History:** Streams search results incrementally as sources respond without blocking the UI, backed by persistent per-profile search history.\n- **Liquid Glass & Accessibility Polish:** Respects **Reduce Transparency** and **Increase Contrast**, prevents layered glass-on-glass artifacts and transport glass blending at rest, and checks device Liquid Glass support on focused cards.\n- **Catalog Caching & Navigation Performance:** Added conditional HTTP `ETag`/`If-Modified-Since` caching for add-on catalogs/metas, fast-scroll Home row building, instant trailer exit artwork restoration, standard-range Top Shelf rendering, and off-lock `UserDefaults` writes.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
       "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.6/NuvioTV-3.5.6-unsigned-release.ipa",
       "size": 105849969
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1125",
-          "date": "2026-12-06T12:24:14-05:00",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1125.ipa",
-          "size": 146180532,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0-beta9-ios",
-          "buildVersion": "1.0.0-beta9-ios",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "iCube 1.0.0-beta9-ios Beta 9 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta9/iCube.ipa",
-          "size": 82799373,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.0-beta8-ios",
-          "buildVersion": "1.0.0-beta8-ios",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "iCube 1.0.0-beta8-ios Beta 8 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta8/iCube.ipa",
-          "size": 82893911,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.0-beta7-ios",
-          "buildVersion": "1.0.0-beta7-ios",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "iCube 1.0.0-beta7-ios Beta 7 for iOS",
-          "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta7/iCube.ipa",
-          "size": 82893502,
-          "minOSVersion": "15.6"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-06T12:24:14-05:00",
-      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1125.ipa",
-      "size": 146180532
     },
     {
       "name": "TU Test",
@@ -498,42 +896,143 @@
       "size": 11208937
     },
     {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
+      "name": "iFly",
+      "bundleIdentifier": "com.provenance.ifly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#FF6900",
       "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+          }
+        ]
+      },
       "versions": [
         {
-          "version": "3.4.0",
-          "buildVersion": "11514",
-          "marketingVersion": "3.4.0-alpha.20261206.70554d9",
+          "version": "1.0.0+1796546314",
+          "buildVersion": "1796546314",
           "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "Alpha build 70554d9 · 2026-12-06\n\nChanges in this build:\n• improve claude rules\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 790188480,
+          "localizedDescription": "iFly 1.0.0 (build 1796546314) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa",
+          "size": 111294545,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796278651",
+          "buildVersion": "1796278651",
+          "date": "2026-12-03T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796278651) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
+          "size": 111207378,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796275184",
+          "buildVersion": "1796275184",
+          "date": "2026-12-03T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796275184) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796275184/iFly-1.0.0-1796275184.ipa",
+          "size": 111207092,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796111260",
+          "buildVersion": "1796111260",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796111260) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796111260/iFly-1.0.0-1796111260.ipa",
+          "size": 110947510,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796105724",
+          "buildVersion": "1796105724",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796105724) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796105724/iFly-1.0.0-1796105724.ipa",
+          "size": 110946577,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796101010",
+          "buildVersion": "1796101010",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796101010) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796101010/iFly-1.0.0-1796101010.ipa",
+          "size": 110946677,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796100313",
+          "buildVersion": "1796100313",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796100313) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796100313/iFly-1.0.0-1796100313.ipa",
+          "size": 110946360,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796095746",
+          "buildVersion": "1796095746",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796095746) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796095746/iFly-1.0.0-1796095746.ipa",
+          "size": 110947731,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796092849",
+          "buildVersion": "1796092849",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796092849) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796092849/iFly-1.0.0-1796092849.ipa",
+          "size": 110682211,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796089036",
+          "buildVersion": "1796089036",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796089036) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796089036/iFly-1.0.0-1796089036.ipa",
+          "size": 110560149,
           "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
+        "entitlements": [],
+        "privacy": {}
       },
-      "version": "3.4.0",
+      "version": "1.0.0+1796546314",
       "versionDate": "2026-12-06T00:00:00-05:00",
-      "versionDescription": "Alpha build 70554d9 · 2026-12-06\n\nChanges in this build:\n• improve claude rules\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 790188480
+      "versionDescription": "iFly 1.0.0 (build 1796546314) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa",
+      "size": 111294545
     },
     {
       "name": "AltLoad",
@@ -994,91 +1493,6 @@
       "versionDescription": "小浣熊阅读 0.1.20（构建 35），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 长按书架中的书可更换封面，支持相册、文件、已有书源和搜源结果，也可恢复默认封面。\n- 搜索结果可选择「仅按来源数降序」，切换后立即重排并记住设置。\n- EPUB 文字阅读模式支持多级目录的展开和折叠。减少动画翻页时的闪烁和字重变化，改进自动翻页及朗读暂停、恢复。\n- 修复 MeloTTS 离线语音下载，支持镜像切换和断点续传，并显示下载进度。\n- 修复阅读进度回写与 WebDAV 同步、书源网页登录后的章节缓存刷新，以及 iOS 15 部分菜单跳转和中文显示问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。同页的 SHA256SUMS 可用于校验文件。封面功能已通过模拟器回归，本安装包尚未进行真机安装验证。在线阅读请自行导入书源。",
       "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.20/legado-ios-v0.1.20-build35-unsigned.ipa",
       "size": 30442486
-    },
-    {
-      "name": "NekoSurf",
-      "bundleIdentifier": "com.wrngwrld.Chanyan",
-      "developerName": "wrngwrld",
-      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
-      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
-      "iconURL": "https://i.imgur.com/QvADqxl.png",
-      "tintColor": "#6DD4EC",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://i.imgur.com/B40QWPl.png"
-          },
-          {
-            "imageURL": "https://i.imgur.com/IAfnXoA.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.13.1",
-          "buildVersion": "331",
-          "date": "2026-12-04T05:30:06-05:00",
-          "localizedDescription": "Threads with many videos keep the phone cooler while you scroll, with solid bars and buttons instead of frosted ones.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B331/Runner.ipa",
-          "size": 32622042,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.13.0",
-          "buildVersion": "308",
-          "date": "2026-11-13T11:12:46-05:00",
-          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
-          "size": 34224809,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.1",
-          "buildVersion": "300",
-          "date": "2026-11-09T15:33:00-05:00",
-          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
-          "size": 33419927,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.0",
-          "buildVersion": "293",
-          "date": "2026-10-29T06:38:10-04:00",
-          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
-          "size": 33123987,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.11.5",
-          "buildVersion": "286",
-          "date": "2026-10-16T18:13:00-04:00",
-          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
-          "size": 32500000,
-          "minOSVersion": "17.6"
-        },
-        {
-          "version": "0.11.4",
-          "buildVersion": "64",
-          "date": "2026-05-27T14:00:00-04:00",
-          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
-          "size": 42600000,
-          "minOSVersion": "17.6"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.13.1",
-      "versionDate": "2026-12-04T05:30:06-05:00",
-      "versionDescription": "Threads with many videos keep the phone cooler while you scroll, with solid bars and buttons instead of frosted ones.",
-      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B331/Runner.ipa",
-      "size": 32622042
     },
     {
       "name": "TwinDesk",
@@ -1568,145 +1982,6 @@
       "versionDescription": "Version 2.6.17 (build 54). Notes de version : https://github.com/movixstream/MovixOpenSource/releases/tag/ios-v2.6.17",
       "downloadURL": "https://raw.githubusercontent.com/movixstream/MovixOpenSource/main/app/movix-ios-unsigner.ipa",
       "size": 7401783
-    },
-    {
-      "name": "iFly",
-      "bundleIdentifier": "com.provenance.ifly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#FF6900",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0+1796278651",
-          "buildVersion": "1796278651",
-          "date": "2026-12-03T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796278651) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
-          "size": 111207378,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796275184",
-          "buildVersion": "1796275184",
-          "date": "2026-12-03T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796275184) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796275184/iFly-1.0.0-1796275184.ipa",
-          "size": 111207092,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796111260",
-          "buildVersion": "1796111260",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796111260) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796111260/iFly-1.0.0-1796111260.ipa",
-          "size": 110947510,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796105724",
-          "buildVersion": "1796105724",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796105724) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796105724/iFly-1.0.0-1796105724.ipa",
-          "size": 110946577,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796101010",
-          "buildVersion": "1796101010",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796101010) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796101010/iFly-1.0.0-1796101010.ipa",
-          "size": 110946677,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796100313",
-          "buildVersion": "1796100313",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796100313) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796100313/iFly-1.0.0-1796100313.ipa",
-          "size": 110946360,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796095746",
-          "buildVersion": "1796095746",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796095746) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796095746/iFly-1.0.0-1796095746.ipa",
-          "size": 110947731,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796092849",
-          "buildVersion": "1796092849",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796092849) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796092849/iFly-1.0.0-1796092849.ipa",
-          "size": 110682211,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796089036",
-          "buildVersion": "1796089036",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796089036) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796089036/iFly-1.0.0-1796089036.ipa",
-          "size": 110560149,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796078487",
-          "buildVersion": "1796078487",
-          "date": "2026-11-30T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796078487) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796078487/iFly-1.0.0-1796078487.ipa",
-          "size": 108520355,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0+1796278651",
-      "versionDate": "2026-12-03T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1796278651) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
-      "size": 111207378
     },
     {
       "name": "Bangumi",
@@ -3340,133 +3615,6 @@
       "size": 108570045
     },
     {
-      "name": "Empo",
-      "bundleIdentifier": "sh.mateo.empo",
-      "developerName": "Mateo M.",
-      "subtitle": "Run RPG Maker and PSDK games on iPhone and iPad.",
-      "localizedDescription": "Empo is a native SwiftUI game library with customizable touch controls. It runs RPG Maker XP, VX, and VX Ace games, modern Pokemon Essentials forks, and PSDK games on the device, with no desktop emulator.\n\nFeatures:\n- Plays games made for RGSS1 (XP), RGSS2 (VX), RGSS3 (VX Ace), modern mkxp-z forks, and PSDK\n- Picks the right engine and Ruby version (1.8, 1.9, 3.0, 3.1) for each game\n- Imports games from folders, .zip, .7z, .rar, and JoiPlay's .jgp format\n- Customizable on-screen D-pad and action buttons, with per-game layouts\n- Pause and resume from the library with a hero zoom transition\n- Library with sort, search, grid/list views, and bulk delete\n\nSource: Empo",
-      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/empo-icon.png",
-      "tintColor": "#FA8F29",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-cinematic.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-battle.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-overworld.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.13.0",
-          "buildVersion": "933",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "New\n• Import the rpg maker rtp from the official downloads or a windows folder\n• Announce the rpg maker files in what's new",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.0/Empo-ios.ipa",
-          "size": 102246083,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.5",
-          "buildVersion": "929",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "New\n• Add the end, memory, and ruby details to the game crash report\n• Bind the hm7_* library\n\nFixed\n• Send no crash report after a start error that the player saw\n• Write core log lines only to the session log\n• Center the loading screen on the closed iPhone Duo\n• Copy the files next to the www folder of a desktop MV release\n• Send background ends to sentry as logs, not issues\n• Restart the game after iOS stops it during play\n• Drop the native Win32API branch that loops under a game's own wrap\n• Log a missing Win32API call once without a write to a frozen object\n• Hide Ruby's socket classes from RGSS games on the 1.8 and 1.9 VMs\n• Build the get items adapter on the item mart adapter when the game has one\n• Pass the arguments of a game's update call to the game's update\n• Find a file whose accented name is in another unicode form with the path cache off\n• Define save_to_file in the preload so it works with the fix-up scripts off\n• Lock the decoder lock itself, not a copy of it\n• Report a main.js error when a plugin sets window.onload after it\n• Give desktop plugins the node calls and platform they need at boot\n• Give desktop plugins a sha256 crypto module and the script files of the game folder\n• Give folder entries file types when a plugin asks\n• Give plugins promise file functions\n• Give plugins a write stream that writes the file when it ends\n• Load the game again after the web content process stops during play\n\nOther changes\n• Update the core and ANGLE pins\n• Update the MV/MZ core pin to v7\n• Update the MV/MZ core pin to v8\n• Update the MV/MZ core pin to v9\n• Update the MV/MZ core pin to v10\n• Update the core pin to v32\n• Update the core pin to v33",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.5/Empo-ios.ipa",
-          "size": 102140812,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.4",
-          "buildVersion": "913",
-          "date": "2026-11-26T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Count a press once when a game reads repeat? before trigger?\n\nOther changes\n• Update the core and ANGLE pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.4/Empo-ios.ipa",
-          "size": 102053683,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.3",
-          "buildVersion": "910",
-          "date": "2026-11-26T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Read keyword parameters over several lines and skip a huge archived Scripts file\n• Repeat a held key by the real time it is held\n• End the frame work interval before a pause or a dialog wait\n\nOther changes\n• Update the engine pin to v29",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.3/Empo-ios.ipa",
-          "size": 102053467,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.2",
-          "buildVersion": "906",
-          "date": "2026-11-26T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Keep the key repeat delay in real time under fast-forward\n• Start a GC after each 256 MB of new bitmap pixels\n\nOther changes\n• Update the engine pin to v28",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.2/Empo-ios.ipa",
-          "size": 102053623,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.1",
-          "buildVersion": "903",
-          "date": "2026-11-25T00:00:00-05:00",
-          "localizedDescription": "New\n• Fill the closed iPhone Duo screen and put the toolbar in the top left corner\n• Report games that end while Empo is in the background\n• Write the frame times to the debug log\n\nFixed\n• Read a keyword parameter as modern ruby grammar\n• Read a prepend call as a ruby 1.9 call\n• Read the scripts inside encrypted rgss archives\n• Keep the Japanese and Chinese file names of a zip made on Windows\n• Show a 40 fps game evenly on a 120 Hz iPhone\n• Show the script error that stops a game at boot\n• Convert text in the Win32API stand-ins on Ruby 1.8\n• Open http and https links with System.launch\n• Add the Essentials screen border to the full-screen size\n• Run a frozen screen at the full frame rate\n• Run LonaRPG on Ruby 1.9\n• Let LonaRPG start a new game\n• Log the frame rate only when it changes\n• Split only the .rb files of the Data/Scripts loader\n• Read a clear pixel without NaN in high-res mode\n• Skip a patch folder that is missing\n• End the game only when the first load fails\n• Report a script error that stops the game before its first frame\n• Start the game again from its resume point when iOS stops the web content process\n• Load the gems that a game ships, and build bigdecimal\n\nFaster\n• Read game files through a buffer\n• Give the game thread a frame deadline so that iOS runs it on the fast cores\n• Send the texts of one frame to a bitmap together\n\nOther changes\n• Pass the purchase tests on the first run on a new simulator\n• Update the engine and PSDK pins\n• Update the core and ANGLE pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.1/Empo-ios.ipa",
-          "size": 102053442,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.0",
-          "buildVersion": "885",
-          "date": "2026-11-19T00:00:00-05:00",
-          "localizedDescription": "New\n• Lower the minimum to iOS 17 and macOS 14",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.0/Empo-ios.ipa",
-          "size": 101839940,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.11.5",
-          "buildVersion": "882",
-          "date": "2026-11-19T00:00:00-05:00",
-          "localizedDescription": "New\n• Report save repairs and tag game errors that follow a save load\n\nFixed\n• Do not count a pause as a frame in Graphics.average_frame_rate\n• Stop the engine clock while a pause, a game dialog, or a pause request is open\n• Repair sound names that the old Ruby 1.8 sweep broke in saves\n• Repair broken sound names before a save\n\nOther changes\n• Update the core and ANGLE pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.11.5/Empo-ios.ipa",
-          "size": 101670547,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.11.4",
-          "buildVersion": "874",
-          "date": "2026-11-18T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Drop the crash reports of other apps in LiveContainer\n• Title game errors by the error and its message",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.11.4/Empo-ios.ipa",
-          "size": 101656602,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.11.3",
-          "buildVersion": "870",
-          "date": "2026-11-17T00:00:00-05:00",
-          "localizedDescription": "New\n• Send the iOS crash reports of Empo to Sentry\n\nFixed\n• Remove the crash mark while a game is paused in the library\n• Remove the crash mark while a game error shows\n• Read the cheat menu key through the native input\n• An empty path names no file or folder\n\nOther changes\n• Name the native key read in the cheat key comment\n• Update the core and ANGLE pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.11.3/Empo-ios.ipa",
-          "size": 101653499,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "Game controllers may connect over Bluetooth.",
-          "NSCameraUsageDescription": "Take a photo to use as custom game artwork or banner."
-        }
-      },
-      "version": "0.13.0",
-      "versionDate": "2026-11-28T00:00:00-05:00",
-      "versionDescription": "New\n• Import the rpg maker rtp from the official downloads or a windows folder\n• Announce the rpg maker files in what's new",
-      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.0/Empo-ios.ipa",
-      "size": 102246083
-    },
-    {
       "name": "Photos Backup",
       "bundleIdentifier": "com.g8row.photosbackup",
       "developerName": "g8row",
@@ -4255,47 +4403,6 @@
       "versionDescription": "• Twitch updated to v32.2\n• TwitchAdBlock updated to v0.1.24",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.2.+.TwitchAdBlock.v0.1.24.ipa",
       "size": 196595031
-    },
-    {
-      "name": "YTMusicUltimate",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "mrdrvt99",
-      "localizedDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.47.2 | YTMusicUltimate_9.47.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page\n\nSource: YouProEXTRA",
-      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
-      "tintColor": "#FF0000",
-      "versions": [
-        {
-          "version": "9.47.2",
-          "date": "2026-11-22T21:41:12-05:00",
-          "localizedDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.47.2 | YTMusicUltimate_9.47.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
-          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa46/YTMusicUltimate_9.47.2_2.4.1.ipa",
-          "size": 109060371
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.security.application-groups",
-          "keychain-access-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
-          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
-          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
-        }
-      },
-      "version": "9.47.2",
-      "versionDate": "2026-11-22T21:41:12-05:00",
-      "versionDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.47.2 | YTMusicUltimate_9.47.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
-      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa46/YTMusicUltimate_9.47.2_2.4.1.ipa",
-      "size": 109060371
     },
     {
       "name": "Vesper",
@@ -117003,10 +117110,10 @@
   ],
   "news": [
     {
-      "identifier": "new-apps-2026-11-30",
-      "title": "52 new apps",
-      "caption": "Andarium, AppStorePlusPlus, Apps2Samsung, Backburner, Bangumi, ChargeLimiter, CopylogTS, Crypto Miner Tycoon, and 44 more",
-      "date": "2026-11-30T00:00:00-05:00",
+      "identifier": "new-apps-2026-12-07",
+      "title": "1 new app",
+      "caption": "PixAP",
+      "date": "2026-12-07T00:00:00-05:00",
       "tintColor": "#8A5CF5",
       "notify": false
     }

@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/7/26 20:25] Every single repo I could find, united.",
+  "subtitle": "[12/8/26 12:45] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -17,6 +17,277 @@
   ],
   "apps": [
     {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.100",
+          "buildVersion": "469",
+          "date": "2026-12-08T11:18:39-05:00",
+          "localizedDescription": "- My reports: the “In progress” status is now called “In test build”: the fix or feature is already in the test build, not yet in the regular app.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-469/TwitchUnblock.ipa",
+          "size": 5285837
+        },
+        {
+          "version": "1.7.99",
+          "buildVersion": "468",
+          "date": "2026-12-08T05:27:33-05:00",
+          "localizedDescription": "- Fewer ads when a live opens from the Twitch source: since 8 December, Twitch adds an extra 15-second ad to lives opened like an embedded player, so the app now asks like Twitch's pop-out player (same quality).",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-468/TwitchUnblock.ipa",
+          "size": 5285958
+        },
+        {
+          "version": "1.7.98",
+          "buildVersion": "467",
+          "date": "2026-12-08T02:41:01-05:00",
+          "localizedDescription": "- The chat's ⋯ menu now shows who's in the chat, like Twitch's Community tab: the channel, its moderators, its VIPs and everyone else, with a search. Twitch only gives the full list to moderators; for everyone else, it lists the people who chatted.\n- Moderators get moderation tools on a person's card: delete a message, timeout (1 min to 24 h), ban and unban. The first time, they ask Twitch for one more permission.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-467/TwitchUnblock.ipa",
+          "size": 5285968
+        },
+        {
+          "version": "1.7.97",
+          "buildVersion": "466",
+          "date": "2026-12-08T02:03:42-05:00",
+          "localizedDescription": "- Double-tapping the left or right of a live now goes back or forward 10 s by default, like on a VOD (in landscape, the middle still shows or hides the chat).\n- Muted, the app no longer pauses other apps: a movie can play with sound while a muted live stays in picture in picture.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-466/TwitchUnblock.ipa",
+          "size": 5231805
+        },
+        {
+          "version": "1.7.95",
+          "buildVersion": "465",
+          "date": "2026-12-07T06:23:00-05:00",
+          "localizedDescription": "- Categories: a new Tag button filters a category's streams by one or more tags, like on twitch.tv.\n- Settings → Customize: \"Followed channels order\" can put the channels you watch most on this device first.\n- Settings → General → Appearance: a new Text size setting changes the size of the text in the whole app, from 80 % to 200 %, or follows the system.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-465/TwitchUnblock.ipa",
+          "size": 5228267
+        },
+        {
+          "version": "1.7.94",
+          "buildVersion": "464",
+          "date": "2026-12-06T07:27:31-05:00",
+          "localizedDescription": "- The \"Claim bonus\" button for channel point chests now shows a spinner and stays greyed out until Twitch answers; extra taps no longer show an error.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-464/TwitchUnblock.ipa",
+          "size": 5150185
+        },
+        {
+          "version": "1.7.92",
+          "buildVersion": "463",
+          "date": "2026-12-05T19:57:17-05:00",
+          "localizedDescription": "- Settings → General → Hidden channels and categories always opens its list, so hidden tags can be seen and edited even when no channel or category is hidden, and the card now counts hidden tags.\n- The settings backup file now includes Background playback.\n- Clearing the hidden chat users now asks you to confirm.\n- On a Mac, the volume and brightness swipe and Live Activity settings are hidden, since they did nothing there.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-463/TwitchUnblock.ipa",
+          "size": 5149440
+        },
+        {
+          "version": "1.7.91",
+          "buildVersion": "462",
+          "date": "2026-12-05T15:13:48-05:00",
+          "localizedDescription": "- Scrolling up in the chat now reliably pauses it until you tap Follow or scroll back down, instead of jumping back to the newest messages.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-462/TwitchUnblock.ipa",
+          "size": 5143704
+        },
+        {
+          "version": "1.7.90",
+          "buildVersion": "461",
+          "date": "2026-12-05T10:15:26-05:00",
+          "localizedDescription": "- Discord and Ko-fi header buttons now ask before opening, so a stray tap opens nothing.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-461/TwitchUnblock.ipa",
+          "size": 5141300
+        },
+        {
+          "version": "1.7.89",
+          "buildVersion": "460",
+          "date": "2026-12-05T09:14:24-05:00",
+          "localizedDescription": "- Chat of an offline channel: when the channel goes live, a banner tells you, with a Watch button that starts the live.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-460/TwitchUnblock.ipa",
+          "size": 5137700
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.100",
+      "versionDate": "2026-12-08T11:18:39-05:00",
+      "versionDescription": "- My reports: the “In progress” status is now called “In test build”: the fix or feature is already in the test build, not yet in the regular app.",
+      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-469/TwitchUnblock.ipa",
+      "size": 5285837
+    },
+    {
+      "name": "NekoSurf",
+      "bundleIdentifier": "com.wrngwrld.Chanyan",
+      "developerName": "wrngwrld",
+      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
+      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
+      "iconURL": "https://raw.githubusercontent.com/NekoSurf/NekoSurf/main/assets/icons/icon.png",
+      "tintColor": "#6DD4EC",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://i.imgur.com/B40QWPl.png"
+          },
+          {
+            "imageURL": "https://i.imgur.com/IAfnXoA.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "buildVersion": "338",
+          "date": "2026-12-08T07:42:38-05:00",
+          "localizedDescription": "A new app icon, the cat surfing a wave, with 24 more to pick from in Settings, the original among them; the developer's polls on the Boards tab; the Saved tab can show your saves in a random order; and swiping anywhere to go back can be turned off.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B338/Runner.ipa",
+          "size": 177493899,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "308",
+          "date": "2026-11-13T11:12:46-05:00",
+          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
+          "size": 34224809,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.1",
+          "buildVersion": "300",
+          "date": "2026-11-09T15:33:00-05:00",
+          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
+          "size": 33419927,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.0",
+          "buildVersion": "293",
+          "date": "2026-10-29T06:38:10-04:00",
+          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
+          "size": 33123987,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.11.5",
+          "buildVersion": "286",
+          "date": "2026-10-16T18:13:00-04:00",
+          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
+          "size": 32500000,
+          "minOSVersion": "17.6"
+        },
+        {
+          "version": "0.11.4",
+          "buildVersion": "64",
+          "date": "2026-05-27T14:00:00-04:00",
+          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
+          "size": 42600000,
+          "minOSVersion": "17.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.13.1",
+      "versionDate": "2026-12-08T07:42:38-05:00",
+      "versionDescription": "A new app icon, the cat surfing a wave, with 24 more to pick from in Settings, the original among them; the developer's polls on the Boards tab; the Saved tab can show your saves in a random order; and swiping anywhere to go back can be turned off.",
+      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B338/Runner.ipa",
+      "size": 177493899
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "Unknown",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源（国内）",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-08T03:26:08-05:00",
+          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
+          "size": 22620807
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2.0",
+      "versionDate": "2026-12-08T03:26:08-05:00",
+      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
+      "size": 22620807
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1228",
+          "date": "2026-12-08T00:49:17-05:00",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
+          "size": 146554554,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-08T00:49:17-05:00",
+      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
+      "size": 146554554
+    },
+    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -28,7 +299,7 @@
         {
           "version": "1.8.44",
           "buildVersion": "83",
-          "date": "2026-12-07T20:25:15-05:00",
+          "date": "2026-12-08T00:00:00-05:00",
           "localizedDescription": "• 更省内存\n• 更流畅的“正在播放”\n• 播放器快捷操作\n• 助手服务商\n• 源与搜索\n• 小说与漫画\n• 音乐与收听\n• 浏览\n\n• Lighter on Memory\n• Smoother Now Playing\n• Player Shortcuts\n• Assistant Providers\n• Sources and Search\n• Novels and Comics\n• Music and Listening\n• Browsing",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.44/Yingxia-1.8.44-ios.ipa",
           "size": 213679959,
@@ -87,68 +358,178 @@
         }
       },
       "version": "1.8.44",
-      "versionDate": "2026-12-07T20:25:15-05:00",
+      "versionDate": "2026-12-08T00:00:00-05:00",
       "versionDescription": "• 更省内存\n• 更流畅的“正在播放”\n• 播放器快捷操作\n• 助手服务商\n• 源与搜索\n• 小说与漫画\n• 音乐与收听\n• 浏览\n\n• Lighter on Memory\n• Smoother Now Playing\n• Player Shortcuts\n• Assistant Providers\n• Sources and Search\n• Novels and Comics\n• Music and Listening\n• Browsing",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.44/Yingxia-1.8.44-ios.ipa",
       "size": 213679959
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "subtitle": "Use your iPhone and computers together.",
+      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
+      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
       "screenshots": {
         "iphone": [
           {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
           }
         ]
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "buildVersion": "1195",
-          "date": "2026-12-07T19:03:01-05:00",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1195.ipa",
-          "size": 146347294,
-          "minOSVersion": "17.0"
+          "version": "3.3.4",
+          "buildVersion": "126",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "size": 4414945,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "buildVersion": "121",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "size": 4315769,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "46",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
+          "size": 2732258,
+          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
+          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
+          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
+          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
+          "NSMicrophoneUsageDescription": "Send this microphone's sound to your computer, while you let it.",
+          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
+        }
       },
-      "version": "1.0.0",
-      "versionDate": "2026-12-07T19:03:01-05:00",
-      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1195.ipa",
-      "size": 146347294
+      "version": "3.3.4",
+      "versionDate": "2026-12-08T00:00:00-05:00",
+      "versionDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+      "size": 4414945
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11573",
+          "marketingVersion": "3.4.0-alpha.20261208.42bbe8f",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "Alpha build 42bbe8f · 2026-12-08\n\nChanges in this build:\n• build(deps): emulator-content-server 0.1.10\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 793567441,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-08T00:00:00-05:00",
+      "versionDescription": "Alpha build 42bbe8f · 2026-12-08\n\nChanges in this build:\n• build(deps): emulator-content-server 0.1.10\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 793567441
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "搜书快一点，读书舒服一点。",
+      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。\n\nSource: 小浣熊阅读",
+      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#315C50",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/bookshelf.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/search.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/reader.png",
+            "width": 1206,
+            "height": 2622
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.21",
+          "buildVersion": "36",
+          "date": "2026-12-07T22:01:16-05:00",
+          "localizedDescription": "小浣熊阅读 0.1.21（构建 36），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 从其他应用分享 TXT 文件时，小说会加入书架，书源 JSON 会打开导入预览。\n- HTTP 朗读规则支持直接使用 speakText 和数值型 speakSpeed，修复语速计算和文本转义问题。\n- 文字阅读的覆盖和仿真翻页动画延伸至整个阅读页面，保留正文排版与边距。\n- 换源和刷新时保留自定义封面，修复退出后仍可能保存图片的问题。相册和文件选图上限为 32 MiB。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.21/legado-ios-v0.1.21-build36-unsigned.ipa",
+          "size": 30456190,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描书源和净化规则的导入二维码。",
+          "NSPhotoLibraryAddUsageDescription": "用于保存阅读页面中的图片到照片图库。"
+        }
+      },
+      "version": "0.1.21",
+      "versionDate": "2026-12-07T22:01:16-05:00",
+      "versionDescription": "小浣熊阅读 0.1.21（构建 36），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 从其他应用分享 TXT 文件时，小说会加入书架，书源 JSON 会打开导入预览。\n- HTTP 朗读规则支持直接使用 speakText 和数值型 speakSpeed，修复语速计算和文本转义问题。\n- 文字阅读的覆盖和仿真翻页动画延伸至整个阅读页面，保留正文排版与边距。\n- 换源和刷新时保留自定义封面，修复退出后仍可能保存图片的问题。相册和文件选图上限为 32 MiB。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.21/legado-ios-v0.1.21-build36-unsigned.ipa",
+      "size": 30456190
     },
     {
       "name": "Resonus",
@@ -280,89 +661,50 @@
       "size": 21444602
     },
     {
-      "name": "NekoSurf",
-      "bundleIdentifier": "com.wrngwrld.Chanyan",
-      "developerName": "wrngwrld",
-      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
-      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
-      "iconURL": "https://raw.githubusercontent.com/NekoSurf/NekoSurf/main/assets/icons/icon.png",
-      "tintColor": "#6DD4EC",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://i.imgur.com/B40QWPl.png"
-          },
-          {
-            "imageURL": "https://i.imgur.com/IAfnXoA.png"
-          }
-        ]
-      },
+      "name": "YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace0",
+      "localizedDescription": "[YTKACE] YouTube 21.49.5 | YTKACE_21.49.5_1.2.1\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.0)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.\n\nSource: YouProEXTRA",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
+      "tintColor": "#FF0000",
+      "category": "photo-video",
       "versions": [
         {
-          "version": "0.13.1",
-          "buildVersion": "336",
-          "date": "2026-12-07T13:55:17-05:00",
-          "localizedDescription": "The app now starts out in NekoSurf's own look, dark like its website with its grid and glow, and can look like 4chan in any of its six styles, from Yotsuba to Tomorrow.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B336/Runner.ipa",
-          "size": 32668590,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.13.0",
-          "buildVersion": "308",
-          "date": "2026-11-13T11:12:46-05:00",
-          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
-          "size": 34224809,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.1",
-          "buildVersion": "300",
-          "date": "2026-11-09T15:33:00-05:00",
-          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
-          "size": 33419927,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.0",
-          "buildVersion": "293",
-          "date": "2026-10-29T06:38:10-04:00",
-          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
-          "size": 33123987,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.11.5",
-          "buildVersion": "286",
-          "date": "2026-10-16T18:13:00-04:00",
-          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
-          "size": 32500000,
-          "minOSVersion": "17.6"
-        },
-        {
-          "version": "0.11.4",
-          "buildVersion": "64",
-          "date": "2026-05-27T14:00:00-04:00",
-          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
-          "size": 42600000,
-          "minOSVersion": "17.6"
+          "version": "21.49.5",
+          "date": "2026-12-07T15:21:57-05:00",
+          "localizedDescription": "[YTKACE] YouTube 21.49.5 | YTKACE_21.49.5_1.2.1\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.0)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.49.5_1.2.1.ipa",
+          "size": 140557301
         }
       ],
       "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
+          "com.apple.developer.siri",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth devices.",
+          "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to devices on your local network.",
+          "NSMicrophoneUsageDescription": "Used to record audio for videos.",
+          "NSPhotoLibraryAddUsageDescription": "Used to save videos to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Used to upload photos and videos from your library."
+        }
       },
-      "version": "0.13.1",
-      "versionDate": "2026-12-07T13:55:17-05:00",
-      "versionDescription": "The app now starts out in NekoSurf's own look, dark like its website with its grid and glow, and can look like 4chan in any of its six styles, from Yotsuba to Tomorrow.",
-      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B336/Runner.ipa",
-      "size": 32668590
+      "version": "21.49.5",
+      "versionDate": "2026-12-07T15:21:57-05:00",
+      "versionDescription": "[YTKACE] YouTube 21.49.5 | YTKACE_21.49.5_1.2.1\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.0)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.49.5_1.2.1.ipa",
+      "size": 140557301
     },
     {
       "name": "PixAP",
@@ -499,107 +841,6 @@
       "size": 14114656
     },
     {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.95",
-          "buildVersion": "465",
-          "date": "2026-12-07T06:23:00-05:00",
-          "localizedDescription": "- Categories: a new Tag button filters a category's streams by one or more tags, like on twitch.tv.\n- Settings → Customize: \"Followed channels order\" can put the channels you watch most on this device first.\n- Settings → General → Appearance: a new Text size setting changes the size of the text in the whole app, from 80 % to 200 %, or follows the system.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-465/TwitchUnblock.ipa",
-          "size": 5228267
-        },
-        {
-          "version": "1.7.94",
-          "buildVersion": "464",
-          "date": "2026-12-06T07:27:31-05:00",
-          "localizedDescription": "- The \"Claim bonus\" button for channel point chests now shows a spinner and stays greyed out until Twitch answers; extra taps no longer show an error.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-464/TwitchUnblock.ipa",
-          "size": 5150185
-        },
-        {
-          "version": "1.7.92",
-          "buildVersion": "463",
-          "date": "2026-12-05T19:57:17-05:00",
-          "localizedDescription": "- Settings → General → Hidden channels and categories always opens its list, so hidden tags can be seen and edited even when no channel or category is hidden, and the card now counts hidden tags.\n- The settings backup file now includes Background playback.\n- Clearing the hidden chat users now asks you to confirm.\n- On a Mac, the volume and brightness swipe and Live Activity settings are hidden, since they did nothing there.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-463/TwitchUnblock.ipa",
-          "size": 5149440
-        },
-        {
-          "version": "1.7.91",
-          "buildVersion": "462",
-          "date": "2026-12-05T15:13:48-05:00",
-          "localizedDescription": "- Scrolling up in the chat now reliably pauses it until you tap Follow or scroll back down, instead of jumping back to the newest messages.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-462/TwitchUnblock.ipa",
-          "size": 5143704
-        },
-        {
-          "version": "1.7.90",
-          "buildVersion": "461",
-          "date": "2026-12-05T10:15:26-05:00",
-          "localizedDescription": "- Discord and Ko-fi header buttons now ask before opening, so a stray tap opens nothing.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-461/TwitchUnblock.ipa",
-          "size": 5141300
-        },
-        {
-          "version": "1.7.89",
-          "buildVersion": "460",
-          "date": "2026-12-05T09:14:24-05:00",
-          "localizedDescription": "- Chat of an offline channel: when the channel goes live, a banner tells you, with a Watch button that starts the live.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-460/TwitchUnblock.ipa",
-          "size": 5137700
-        },
-        {
-          "version": "1.7.88",
-          "buildVersion": "459",
-          "date": "2026-12-05T08:08:20-05:00",
-          "localizedDescription": "- Discord and Ko-fi buttons in the header, next to the bug report button.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-459/TwitchUnblock.ipa",
-          "size": 5131713
-        },
-        {
-          "version": "1.7.87",
-          "buildVersion": "458",
-          "date": "2026-12-05T07:48:17-05:00",
-          "localizedDescription": "- Settings → About: a \"Support me on Ko-fi\" link under the Discord one.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-458/TwitchUnblock.ipa",
-          "size": 5126843
-        },
-        {
-          "version": "1.7.86",
-          "buildVersion": "457",
-          "date": "2026-12-05T07:08:11-05:00",
-          "localizedDescription": "- Picture in Picture: the player now fades out where it is while the picture flies into the window, instead of sliding down as a big black box.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-457/TwitchUnblock.ipa",
-          "size": 5126566
-        },
-        {
-          "version": "1.7.85",
-          "buildVersion": "456",
-          "date": "2026-12-05T06:10:56-05:00",
-          "localizedDescription": "- Chat: alternating line background (Settings → Chat, off by default), every other line tinted in gray or a color, synced with the website and Android\n- Update alert: \"Later\" now keeps that version quiet for 3 days, and a new \"Update alerts\" setting (Settings → About) turns the alert off",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-456/TwitchUnblock.ipa",
-          "size": 5121951
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.95",
-      "versionDate": "2026-12-07T06:23:00-05:00",
-      "versionDescription": "- Categories: a new Tag button filters a category's streams by one or more tags, like on twitch.tv.\n- Settings → Customize: \"Followed channels order\" can put the channels you watch most on this device first.\n- Settings → General → Appearance: a new Text size setting changes the size of the text in the whole app, from 80 % to 200 %, or follows the system.",
-      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-465/TwitchUnblock.ipa",
-      "size": 5228267
-    },
-    {
       "name": "Tools for Autodarts",
       "bundleIdentifier": "com.boltapi.autodarts-tools",
       "developerName": "Tobias Thiele",
@@ -658,59 +899,6 @@
       "versionDate": "2026-12-07T05:28:48-05:00",
       "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
       "size": 14228315
-    },
-    {
-      "name": "YouMod",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "Tonwalter888",
-      "localizedDescription": "[YouMod] YouTube 21.49.5 | YouMod_21.49.5_2.0.0\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - 🫧 Liquid Glass Support\r\n> - ❕ Restart app after first launch\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\n\nSource: YouProEXTRA",
-      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
-      "tintColor": "#FF0000",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "21.49.5",
-          "date": "2026-12-07T04:43:55-05:00",
-          "localizedDescription": "[YouMod] YouTube 21.49.5 | YouMod_21.49.5_2.0.0\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - 🫧 Liquid Glass Support\r\n> - ❕ Restart app after first launch\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.49.5_2.0.0.ipa",
-          "size": 137510635
-        },
-        {
-          "version": "21.47.6",
-          "date": "2026-11-24T00:00:00-05:00",
-          "localizedDescription": "https://t.me/+rvcObIvOpctiMDI9\n\nA modified version of Youtube",
-          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
-          "size": 130097628
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.security.application-groups",
-          "keychain-access-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
-          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth devices.",
-          "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to devices on your local network.",
-          "NSMicrophoneUsageDescription": "Used to record audio for videos.",
-          "NSPhotoLibraryAddUsageDescription": "Used to save videos to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Used to upload photos and videos from your library."
-        }
-      },
-      "version": "21.49.5",
-      "versionDate": "2026-12-07T04:43:55-05:00",
-      "versionDescription": "[YouMod] YouTube 21.49.5 | YouMod_21.49.5_2.0.0\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - 🫧 Liquid Glass Support\r\n> - ❕ Restart app after first launch\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.49.5_2.0.0.ipa",
-      "size": 137510635
     },
     {
       "name": "HaKa Comic",
@@ -844,6 +1032,33 @@
       },
       "versions": [
         {
+          "version": "1.0.0+1796678731",
+          "buildVersion": "1796678731",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
+          "size": 111335347,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796641541",
+          "buildVersion": "1796641541",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
+          "size": 111335381,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796640729",
+          "buildVersion": "1796640729",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796640729) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796640729/iFly-1.0.0-1796640729.ipa",
+          "size": 111333914,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.0+1796632990",
           "buildVersion": "1796632990",
           "date": "2026-12-07T00:00:00-05:00",
@@ -905,82 +1120,17 @@
           "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
           "size": 111207378,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796275184",
-          "buildVersion": "1796275184",
-          "date": "2026-12-03T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796275184) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796275184/iFly-1.0.0-1796275184.ipa",
-          "size": 111207092,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796111260",
-          "buildVersion": "1796111260",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796111260) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796111260/iFly-1.0.0-1796111260.ipa",
-          "size": 110947510,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796105724",
-          "buildVersion": "1796105724",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796105724) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796105724/iFly-1.0.0-1796105724.ipa",
-          "size": 110946577,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.0+1796632990",
+      "version": "1.0.0+1796678731",
       "versionDate": "2026-12-07T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1796632990) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796632990/iFly-1.0.0-1796632990.ipa",
-      "size": 111328605
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11568",
-          "marketingVersion": "3.4.0-alpha.20261207.c900856",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "Alpha build c900856 · 2026-12-07\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#3986)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 793567096,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-07T00:00:00-05:00",
-      "versionDescription": "Alpha build c900856 · 2026-12-07\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#3986)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 793567096
+      "versionDescription": "iFly 1.0.0 (build 1796678731) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
+      "size": 111335347
     },
     {
       "name": "Empo",
@@ -1110,6 +1260,99 @@
       "size": 102267859
     },
     {
+      "name": "Twitch++",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "zeroxdeadbeef",
+      "subtitle": "All-In-One Tweak for Twitch!",
+      "localizedDescription": "(Coming Soon)\n\nSource: WuXu's Library",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/9e/c0/649ec0ba-0f46-b437-401a-6633a175b235/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#67419F",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/4e/1d/684e1de1-a959-ca48-ce23-c40f689e6554/37b30cee-8c44-4162-944b-4def125308cf_01-1242x2208.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/65/12/51651214-6c86-bb9f-76be-488912a721ff/121623e7-1287-49f0-9ea7-068ffc760e1f_02-1242x2208.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/fb/0c/59fb0cbc-21c9-616d-f506-900d754a4624/77c505ba-b565-443b-83da-642a3bbc96f8_03-1242x2208.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/a6/e6/dfa6e626-5e8e-b267-a9fa-e299fb81ca96/f1b8408a-d231-4e9a-aeff-9bcc55be2d34_04-1242x2208.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/6d/2a/326d2a95-329a-bb30-c491-a8e219ecaa70/d09d7800-f33b-4f91-b9a7-1c0a8a9fc7bb_05-1242x2208.png/392x696bb.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "32.4",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "• Twitch updated to v32.4",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.4.+.TwitchAdBlock.v0.1.31.ipa",
+          "size": 199109112,
+          "sha256": "80a432604ebacbb7fc82e18ff9dbcdc8abe02ab191ae00de79985afefae1e4e8"
+        },
+        {
+          "version": "32.3",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "• Twitch updated to v32.3\n• TwitchAdBlock updated to v0.1.31",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.3.+.TwitchAdBlock.v0.1.31.ipa",
+          "size": 197618451,
+          "sha256": "787fec08f63ca787f9b7671fca4657392925b59f3054f7be47635e337f734cba"
+        },
+        {
+          "version": "32.2",
+          "date": "2026-11-23T00:00:00-05:00",
+          "localizedDescription": "• Twitch updated to v32.2\n• TwitchAdBlock updated to v0.1.24",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.2.+.TwitchAdBlock.v0.1.24.ipa",
+          "size": 196595031,
+          "sha256": "c4a3ac603947752f429917d43a9f39c439ed00683a571d004a16e52021bdfa9c"
+        },
+        {
+          "version": "32.1",
+          "date": "2026-11-23T00:00:00-05:00",
+          "localizedDescription": "- Added Twitch v32.1 with TwitchControl v0.0.7",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.1.ipa",
+          "size": 197299449,
+          "sha256": "4449b5147b0627317c435b66bb140389746a334f4c37892197048c9ba04b41c4",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.group-session",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Twitch needs permission to access the camera on this device to stream live video and change your profile image.",
+          "NSLocalNetworkUsageDescription": "Twitch uses the local network to discover Cast-enabled devices on your WiFi network.",
+          "NSMicrophoneUsageDescription": "Twitch needs permission to access the microphone on this device to stream live video.",
+          "NSPhotoLibraryAddUsageDescription": "Twitch needs permission to write to your photo library in order to save images.",
+          "NSUserTrackingUsageDescription": "Your iOS advertising ID and device data will be used to support creators and provide a personal ad experience."
+        }
+      },
+      "version": "32.4",
+      "versionDate": "2026-12-07T00:00:00-05:00",
+      "versionDescription": "• Twitch updated to v32.4",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.4.+.TwitchAdBlock.v0.1.31.ipa",
+      "size": 199109112
+    },
+    {
       "name": "YTMusicUltimate",
       "bundleIdentifier": "com.google.ios.youtubemusic",
       "developerName": "mrdrvt99",
@@ -1149,33 +1392,6 @@
       "versionDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.49.2 | YTMusicUltimate_9.49.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
       "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa47/YTMusicUltimate_9.49.2_2.4.1.ipa",
       "size": 108787405
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "Unknown",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: DouDuo 官方源（国内）",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "versions": [
-        {
-          "version": "2.1.1",
-          "date": "2026-12-06T13:53:31-05:00",
-          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
-          "size": 22110375
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.1.1",
-      "versionDate": "2026-12-06T13:53:31-05:00",
-      "versionDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
-      "size": 22110375
     },
     {
       "name": "NuvioTVOS",
@@ -1516,91 +1732,6 @@
       "versionDescription": "• SoundCloud updated to v9.2.1",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.2.1.+.NexaSC-b5.ipa",
       "size": 166904495
-    },
-    {
-      "name": "Twitch++",
-      "bundleIdentifier": "tv.twitch",
-      "developerName": "zeroxdeadbeef",
-      "subtitle": "All-In-One Tweak for Twitch!",
-      "localizedDescription": "(Coming Soon)\n\nSource: WuXu's Library",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/9e/c0/649ec0ba-0f46-b437-401a-6633a175b235/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
-      "tintColor": "#67419F",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/4e/1d/684e1de1-a959-ca48-ce23-c40f689e6554/37b30cee-8c44-4162-944b-4def125308cf_01-1242x2208.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/65/12/51651214-6c86-bb9f-76be-488912a721ff/121623e7-1287-49f0-9ea7-068ffc760e1f_02-1242x2208.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/fb/0c/59fb0cbc-21c9-616d-f506-900d754a4624/77c505ba-b565-443b-83da-642a3bbc96f8_03-1242x2208.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/a6/e6/dfa6e626-5e8e-b267-a9fa-e299fb81ca96/f1b8408a-d231-4e9a-aeff-9bcc55be2d34_04-1242x2208.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/6d/2a/326d2a95-329a-bb30-c491-a8e219ecaa70/d09d7800-f33b-4f91-b9a7-1c0a8a9fc7bb_05-1242x2208.png/392x696bb.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "32.3",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "• Twitch updated to v32.3\n• TwitchAdBlock updated to v0.1.31",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.3.+.TwitchAdBlock.v0.1.31.ipa",
-          "size": 197618451,
-          "sha256": "787fec08f63ca787f9b7671fca4657392925b59f3054f7be47635e337f734cba"
-        },
-        {
-          "version": "32.2",
-          "date": "2026-11-23T00:00:00-05:00",
-          "localizedDescription": "• Twitch updated to v32.2\n• TwitchAdBlock updated to v0.1.24",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.2.+.TwitchAdBlock.v0.1.24.ipa",
-          "size": 196595031,
-          "sha256": "c4a3ac603947752f429917d43a9f39c439ed00683a571d004a16e52021bdfa9c"
-        },
-        {
-          "version": "32.1",
-          "date": "2026-11-23T00:00:00-05:00",
-          "localizedDescription": "- Added Twitch v32.1 with TwitchControl v0.0.7",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.1.ipa",
-          "size": 197299449,
-          "sha256": "4449b5147b0627317c435b66bb140389746a334f4c37892197048c9ba04b41c4",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "com.apple.developer.applesignin",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.group-session",
-          "com.apple.developer.networking.wifi-info",
-          "com.apple.developer.storekit.request-data",
-          "com.apple.developer.team-identifier",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.security.application-groups",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Twitch needs permission to access the camera on this device to stream live video and change your profile image.",
-          "NSLocalNetworkUsageDescription": "Twitch uses the local network to discover Cast-enabled devices on your WiFi network.",
-          "NSMicrophoneUsageDescription": "Twitch needs permission to access the microphone on this device to stream live video.",
-          "NSPhotoLibraryAddUsageDescription": "Twitch needs permission to write to your photo library in order to save images.",
-          "NSUserTrackingUsageDescription": "Your iOS advertising ID and device data will be used to support creators and provide a personal ad experience."
-        }
-      },
-      "version": "32.3",
-      "versionDate": "2026-12-06T00:00:00-05:00",
-      "versionDescription": "• Twitch updated to v32.3\n• TwitchAdBlock updated to v0.1.31",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.3.+.TwitchAdBlock.v0.1.31.ipa",
-      "size": 197618451
     },
     {
       "name": "AltLoad",
@@ -2009,127 +2140,6 @@
       "versionDescription": "Features\n- Add Reddit's For You feed to Home: pick For You in Home's Sort by… menu to see the posts Reddit picks for you, drawn with Apollo's own post cards (#1641: @jordanearle)\n- It needs a signed-in account: API-Key-Free accounts load it right away, and API-key accounts sign in to reddit.com once, the same sign-in Polls use. It stays on across launches until you pick another sort\n- Add GraphQL (Beta) for API-Key-Free accounts: with Use GraphQL on, Apollo loads a subreddit's posts, a post's comments and their \"more replies\" through Reddit's GraphQL API, the one Reddit's own apps use, which Reddit counts separately from the usual rate limit (#1811, #1818: @DeltAndy123, @icpryde)\n- Off by default under Accounts & API Keys → Routes → GraphQL (Beta). It covers a subreddit's Best, Hot, New and Top, its details, threads and lookups by ID such as your subreddits' icons; Home, r/all, profiles, search and everything you post take the usual route, as does anything it can't answer\n- While the usual route waits out a rate limit, a subreddit's next page and a thread's \"more replies\" keep loading through GraphQL\n- Turn the composer's formatting bar into a floating Liquid Glass capsule with every option in one strip you swipe sideways, including Spoiler, Strikethrough, Header, lists, Code, Text Faces and SpongeText that used to sit behind ••• (#1718, #1799: @IllIIllIllIllII, @icpryde)\n- r/ and u/ suggestions and Add Title To Link now show inside the capsule, and the strip scrolls even with Disable Left Swipes and Disable Right Swipes on; the classic look keeps Apollo's bar\n- Give the comment and post composers a modern look on iOS 26: on Liquid Glass, Distinguish and Sticky become capsules, the \"replying to\" text sits in a rounded card and Post fills with your accent, and new posts' Media, Link and Text tabs use rounded cards like Poll (#1723: @IllIIllIllIllII)\n- The rounded post tabs show on the classic look on iOS 26 too, and on the closed iPhone Duo the post-type picker no longer runs under the status column\n- Play GIF galleries in the feed: Reddit galleries with GIFs now use the swipe-through gallery instead of a still three-image collage, and the page you're on plays muted and looping while it's on screen (#1776: @IllIIllIllIllII)\n- It follows Apollo's Autoplay GIFs/Videos setting, and galleries that mix images and GIFs work too\n- Open follow-up choices as submenus in Liquid Glass menus, such as Top's time ranges under Sort and the Delete confirmation under a post's or comment's •••, instead of closing the menu and opening a new one (#1766: @DeltAndy123)\n- This also covers Add to Multireddit, Default Posts Sort, Default Reddit to Load → Multireddit and moderator menus such as Comment Nuke, the Mod Log filters, Unapprove and Unmute Modmail\n- Add Reddit Tracking under Privacy so your accounts aren't tied together: Apollo stops sending this phone's ID when it asks Reddit for a signed-out token, keeps Reddit's visitor cookies off requests made as your accounts, and clears Reddit's leftover site data before another web sign-in (#1816: @icpryde)\n- Send Device ID and Keep Reddit Cookies bring the old behavior back and are off by default; a User Agent picker offers Default or this device's Safari, which stays current after iOS updates\n- Show a red suspension banner when Reddit has suspended your account, with the time left and a tap to read Reddit's notice, instead of comments failing with \"Authentication Error\" and API-Key-Free accounts hitting the rate limit with no reason given (#1772: @icpryde)\n- It reminds you at most once a day (once a week for a permanent suspension), its ••• has Remind Me in a Week and Don't Remind Me Again, and Suspension Banner under Accounts & API Keys turns it off\n- On API-Key-Free accounts, \"Reddit Rate Limit Reached\" now shows once per limit and once more when you come back after a minute away, instead of every time you open Control Center or the notification shade\n- Translate Inbox items too: with Enable Bulk Translation on, replies, mentions and messages follow your Translation Mode, with the same Translated from … line and tap to see the original as comments (#1713: @icpryde)\n- In Manual (Globe) mode each Inbox item gets its own Translate tap; private message threads and modern Modmail aren't translated yet\n- Rework Filters & Blocks: each list (Filtered Keywords, Filtered Subreddits, Blocked Users, Subreddit-Specific Filters and Subreddit Name Filters) folds under a heading with its count, its Add row stays in reach while folded, and Tag Filters shows its options only while it's on (#1822: @icpryde, @AcornElf)\n- Sort Alphabetically, on by default, lists keywords, filtered subreddits and blocked users A-Z, and filters keep the capitals you type while still matching any case\n- Every add prompt works the same way, and removing a subreddit's filter asks first when it has keywords or flairs\n- Add a Feed Sidebar beside Posts on the open iPhone Duo in landscape, in place of the List button: it lists your feed shortcuts, a Subreddits button for the subreddit list, and your favorites, followed users or multireddits, and switches the feed in place when you tap one (#1765, #1774: @IllIIllIllIllII, @nunoo)\n- Off by default: turn on Feed Sidebar on the new iPhone Duo page in Apollo Reborn's settings, where Sidebar Style picks Standard or Liquid Glass and Show in Sidebar picks Favorites, Multireddits or Both\n- The subreddit list's Panel Style moved to the same page from Subreddits, keeping your choice\n- Opening a thread beside the feed in Split View swaps the sidebar for the List button until you close it, and a Back swipe from the feed's edge then closes the thread\n- Move both columns with your finger when you swipe a thread closed or swipe forward to bring it back on the open iPhone Duo, the way the Back button animates them, instead of sliding a picture of the thread over a stretched feed that only resized when you let go (#1725: @IllIIllIllIllII)\n- A thread you swipe back keeps its Find in Comments bar and header video, and a swipe you let go of early leaves the thread as it was\n- Add Mark Stickied Posts Read so Mark Read on Scroll also marks stickied posts read once you scroll past them, which Apollo never did (#1795: @icpryde)\n- Off by default under Settings → General → Mark Read / Hiding Posts\n- Add Show Hidden Posts so posts you hid show up again in a subreddit's own feed, while Home, Popular, All and multireddits keep hiding them (#1760: @Tokahiro, @icpryde)\n- Off by default under Settings → General → Mark Read / Hiding Posts → Subreddit Feeds, for signed-in accounts with an API key. It also brings back posts hidden by Hide Read Posts, Auto Hide Read Posts and Reddit's \"hide posts I voted on\" options\n- A subreddit's ••• menu turns it on or off for that subreddit, and Remember Per Subreddit keeps that choice after Apollo quits\n- Add a Monochrome Icon Style for Feed Shortcuts that shows Tinted's icons in white in Dark Mode and black in Light Mode, under Subreddits → Feed Shortcuts → Icon Style (#1749: @IllIIllIllIllII)\n- Add Liquid Glass versions of Qi Sandor's Ye Snow Guardian and Gingerbread George to the Classics app icons, and show them in the Christmas Daily Spotlight in place of the Ultra ones (#1830: @IllIIllIllIllII)\n- Show Friends, the flair picker and a subreddit's Bans, Mutes, Approved Submitters and Removal Reasons as rounded inset cards on iOS 26, like Settings and Apollo's other lists (#1819: @IllIIllIllIllII)\n- On Liquid Glass, Bans, Mutes and the Mod Mail inbox give their two top-right buttons room instead of squeezing them into one pill\n\nPerformance\n- Load Reddit's Chat page the first time you open the Inbox instead of in the background at every launch when Use Modern Reddit Chat is on, and check for new chat messages without loading reddit.com in a hidden page (#1812, #1811: @DeltAndy123)\n\nFixes\n- Play Reddit videos and GIFs when Reddit fails to serve them, instead of a GIF label with no sound, a spinner that never ends, a black viewer, or Apollo freezing for several seconds as you open the post (#1726: @icpryde)\n- Stop API-Key-Free sign-ins being treated as expired after Reddit began refusing Apollo's account check, which could ask you to sign in again on a working account; Apollo also reads your Blur mature (18+) images and media preference again (#1780: @DeltAndy123)\n- Load post flairs when submitting a post, and View Moderators, again on API-Key-Free accounts, instead of a flair menu with only Cancel and an empty moderator list; the user flair editor shows each flair's emoji and text limits again (#1734: @DeltAndy123)\n- Post from API-Key-Free accounts Reddit asks for a captcha, such as new or low-karma ones, instead of \"Server Error\" on every try, and see \"Posted!\" for image posts from them instead of an error for a post that went up (#1793: @icpryde)\n- If Reddit still wants a captcha, the composer keeps your draft and says so; the sidebar's widgets, your own flair, modmail and moderator lists also load again on these accounts a day after signing in\n- Wait for Reddit's rate limit to reset before loading more of a list on API-Key-Free accounts, then load it by itself, instead of showing \"Loading next page failed\" each time you scroll near the end (#1788: @icpryde)\n- Make Add Friend and Remove Friend stick on API-Key-Free accounts, instead of saying \"Added friend!\" and the friend being gone after you reopen Apollo (#1792: @icpryde)\n- Load a subreddit's flair emojis on API-Key-Free accounts in subreddits that don't let you pick your own flair, such as in your flair on a comment you just posted and on Floating Tabs match-thread crests, without loading the subreddit's page in the background each time (#1806: @DeltAndy123)\n- Finish signing in with an API key from Issue Signing In and with any Redirect URI, instead of a Safari page saying the address is invalid or an Accept button that does nothing (#1764: @DeltAndy123)\n- Apollo now picks the sign-in sheet for you, so Universal OAuth Sign-In is gone: the system sheet, with passkeys and Sign in with Apple, on iOS 16 and later, and the in-app sheet for \"Web app\" keys and iOS 15\n- Fix Apollo crashing at every launch on some jailbroken iOS 14 devices since 4.1.0 (#1756: @icpryde)\n- Fix a crash right after opening an image when Apollo is low on memory, caused by link cards looking for faces to frame their image around (#1748: @icpryde)\n- Fix a crash on iPad when you tap Share in the YouTube player's long-press menu; the share sheet now opens in the middle of the screen (#1832: @icpryde)\n- Fill the screen with tall images and vertical videos in the fullscreen viewer, and land the opening zoom where the media ends up, instead of black bands above and below and a jump right after it opens (#1739: @IllIIllIllIllII)\n- Tall media now runs under the Dynamic Island and home indicator, like Photos; Close, the page count and the vote bar stay on top\n- Zoom open any page you tap in a feed gallery, instead of pages after the third fading to black until the image downloads (#1738: @IllIIllIllIllII)\n- Show each post once on Home and other feeds when Reddit sends the same post more than once, instead of repeats that vanish and make the list jump when the next page loads (#1747: @icpryde)\n- Show Reddit's content warning when you open a subreddit Reddit puts one in front of, such as r/Drugs, and accept it with Continue, instead of \"Couldn't load posts\" every time until you accepted it on Reddit's website (#1796: @icpryde)\n- After Not Now, the feed says the subreddit has a content warning and View Warning opens it again. API-key accounts that haven't signed in to reddit.com, the sign-in Polls use, get Open Reddit in place of Continue, and an expired sign-in asks you to sign in again\n- Keep subreddit icons after relaunching Apollo, instead of Favorites and other subreddits in the subreddit list going back to letter placeholders every other launch (#1803: @DeltAndy123)\n- Slide out just the subreddit you swipe to Unfavorite in the subreddit list, instead of other favorites vanishing, a gap opening and a row sliding sideways (#1754: @IllIIllIllIllII)\n- Keep Moderator Posts hidden in the subreddit list after you hide every subreddit you moderate, instead of Edit bringing it back and leaving a gap in your favorites (#1775: @IllIIllIllIllII)\n- Go forward with a swipe that starts on the subreddit list's A-Z index, instead of the index scrolling the list under your finger or blocking the swipe (#1697: @Thetromboneman1)\n- Show the right separators in subreddit feeds with Community Highlights on when sorted by New, Top, Rising or Controversial, instead of a missing line under the first post and a double-thick one where a pinned post was hidden (#1807: @IllIIllIllIllII)\n- Load a different community each time you pull to refresh Random or Random NSFW, and name a banned or private pick in the title and error instead of the previous community (#1724: @DeltAndy123)\n- Write Apollo AI summaries in the language you picked, instead of sometimes in the article's own language when it's long and in another script such as Arabic (#1737: @icpryde)\n- Show a removed, deleted or hidden post's text in Hidden & Deleted, on its card and above its comments, instead of a blank space (a hidden post only got its text the second time you opened it) (#1828: @icpryde)\n- Hidden & Deleted now loads on API-Key-Free accounts, as the account you're using, and says when Reddit couldn't be asked instead of \"No hidden or deleted posts found\"\n- Keep the Find in Comments bar intact on Liquid Glass when you start a swipe back and let go, and fade its match count away with it when it scrolls off, instead of the bar losing its glass or staying stuck in its searching layout and the count floating over the comments (#1808, #1809: @IllIIllIllIllII)\n- Hide the header and tab bar as you scroll Friends' Posts and Comments and a subreddit's Traffic Stats on Liquid Glass, with the tabs under the header hiding along with it (#1814: @IllIIllIllIllII)\n- Make Apollo Reborn's settings rows the same height as Apollo's own at every text size on the classic look, instead of shorter rows at larger text sizes and on iPad (#1823: @IllIIllIllIllII)\n- Keep the feed scrolling when you swipe back from a post after folding, unfolding or rotating the iPhone Duo, instead of the feed freezing with overlapping rows until you switched tabs (#1813: @IllIIllIllIllII)\n- Fix a crash while using Find in Comments on the unfolded iPhone Duo, such as unfolding the phone in the middle of a search (#1778: @IllIIllIllIllII)\n- Show feed posts in full on the iPhone Duo after you rotate, fold or unfold, switch between the Focused feed and Original, or return to Apollo, instead of some images staying cut off with no vote row below (#1769: @IllIIllIllIllII)\n- Switch to the half-folded layout when you half-fold the open iPhone Duo in landscape, and back to the flat one when you open it fully, instead of keeping the flat layout until the next fold and then jumping back and forth (#1732: @IllIIllIllIllII)\n- Search's two columns follow the fold too, and other tabs are already laid out for it when you switch back\n- Scroll to the top when you tap the top of the screen on the iPhone Duo with Hide Header on Scroll on, instead of opening the post under your finger once the header has hidden (#1758: @IllIIllIllIllII)\n- Taps near the middle of the top scroll up even with Pixel Pals on, and in the open iPhone Duo's split view a top tap scrolls only the column you tapped\n- Reopen the subreddit list on the unfolded iPhone Duo where you left it, instead of jumping back to Home, Popular and All every time, and keep your place across rotating, folding and unfolding (#1753: @IllIIllIllIllII)\n- Keep the Settings page you opened, and your place on it, when you fold or unfold the iPhone Duo, instead of the closed iPhone Duo going back to the Settings list and the page coming back several rows off after unfolding (#1833: @icpryde)\n- Keep the feed behind a fullscreen image or video the right way up while you swipe it away on the unfolded iPhone Duo in landscape, instead of turned sideways with the tab bar across the top (#1740: @IllIIllIllIllII)\n- Keep comments in place on the iPhone Duo when you let go of a Back swipe with the header hidden, instead of every comment jumping down as the header comes back (#1727: @IllIIllIllIllII)\n- Keep the Saved! banners for saved images and posts clear of the side rail on the closed iPhone Duo, instead of running under it (#1762: @IllIIllIllIllII)\n- Bring back the ••• button on the iPhone Duo's side rail as soon as you close Find in Comments, instead of it staying gone until you leave the thread (#1805: @IllIIllIllIllII)\n- Keep Friends and Traffic Stats clear of the iPhone Duo's side rail, so Friends' Comments tab on the closed iPhone Duo and Traffic Stats' tabs, charts and tables are no longer cut off under it (#1815: @IllIIllIllIllII)",
       "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0.ipa",
       "size": 98345899
-    },
-    {
-      "name": "小浣熊阅读",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "subtitle": "搜书快一点，读书舒服一点。",
-      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。\n\nSource: 小浣熊阅读",
-      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#315C50",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/bookshelf.png",
-            "width": 1206,
-            "height": 2622
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/search.png",
-            "width": 1206,
-            "height": 2622
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/reader.png",
-            "width": 1206,
-            "height": 2622
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.1.20",
-          "buildVersion": "35",
-          "date": "2026-12-04T13:30:48-05:00",
-          "localizedDescription": "小浣熊阅读 0.1.20（构建 35），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 长按书架中的书可更换封面，支持相册、文件、已有书源和搜源结果，也可恢复默认封面。\n- 搜索结果可选择「仅按来源数降序」，切换后立即重排并记住设置。\n- EPUB 文字阅读模式支持多级目录的展开和折叠。减少动画翻页时的闪烁和字重变化，改进自动翻页及朗读暂停、恢复。\n- 修复 MeloTTS 离线语音下载，支持镜像切换和断点续传，并显示下载进度。\n- 修复阅读进度回写与 WebDAV 同步、书源网页登录后的章节缓存刷新，以及 iOS 15 部分菜单跳转和中文显示问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。同页的 SHA256SUMS 可用于校验文件。封面功能已通过模拟器回归，本安装包尚未进行真机安装验证。在线阅读请自行导入书源。",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.20/legado-ios-v0.1.20-build35-unsigned.ipa",
-          "size": 30442486,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "用于扫描书源和净化规则的导入二维码。",
-          "NSPhotoLibraryAddUsageDescription": "用于保存阅读页面中的图片到照片图库。"
-        }
-      },
-      "version": "0.1.20",
-      "versionDate": "2026-12-04T13:30:48-05:00",
-      "versionDescription": "小浣熊阅读 0.1.20（构建 35），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 长按书架中的书可更换封面，支持相册、文件、已有书源和搜源结果，也可恢复默认封面。\n- 搜索结果可选择「仅按来源数降序」，切换后立即重排并记住设置。\n- EPUB 文字阅读模式支持多级目录的展开和折叠。减少动画翻页时的闪烁和字重变化，改进自动翻页及朗读暂停、恢复。\n- 修复 MeloTTS 离线语音下载，支持镜像切换和断点续传，并显示下载进度。\n- 修复阅读进度回写与 WebDAV 同步、书源网页登录后的章节缓存刷新，以及 iOS 15 部分菜单跳转和中文显示问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。同页的 SHA256SUMS 可用于校验文件。封面功能已通过模拟器回归，本安装包尚未进行真机安装验证。在线阅读请自行导入书源。",
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.20/legado-ios-v0.1.20-build35-unsigned.ipa",
-      "size": 30442486
-    },
-    {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "Inuka Asith",
-      "subtitle": "Use your iPhone and computers together.",
-      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
-      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#5E5CE6",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "3.3.3",
-          "buildVersion": "121",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-          "size": 4315769,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.0",
-          "buildVersion": "46",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
-          "size": 2732258,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
-          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
-          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
-          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
-          "NSMicrophoneUsageDescription": "Send this microphone's sound to your computer, while you let it.",
-          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
-        }
-      },
-      "version": "3.3.3",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-      "size": 4315769
     },
     {
       "name": "Venera",

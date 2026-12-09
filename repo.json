@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/8/26 22:19] Every single repo I could find, united.",
+  "subtitle": "[12/9/26 15:03] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -17,6 +17,106 @@
   ],
   "apps": [
     {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1240",
+          "date": "2026-12-09T11:32:02-05:00",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1240.ipa",
+          "size": 146563951,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-09T11:32:02-05:00",
+      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1240.ipa",
+      "size": 146563951
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara",
+      "subtitle": "On-device signing application",
+      "localizedDescription": "Feather is a free on-device iOS application manager/installer built with UIKit for quality.\n\nSource: Feather Repository",
+      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "tintColor": "#848EF9",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Library.png?raw=true"
+          },
+          {
+            "imageURL": "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Repos.png?raw=true"
+          },
+          {
+            "imageURL": "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Sign.png?raw=true"
+          },
+          {
+            "imageURL": "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Store.png?raw=true"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T00:49:34-05:00",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 12598584
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.10.1",
+      "versionDate": "2026-12-09T00:49:34-05:00",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 12598584
+    },
+    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -26,9 +126,19 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.46",
+          "buildVersion": "85",
+          "date": "2026-12-09T00:00:00-05:00",
+          "localizedDescription": "• 你自己的音乐服务器\n• 均衡器与音效\n• 歌单与歌词\n• 胡桃木与石墨唱机\n• 其他修复\n\n• Your Own Music Servers\n• Equalizer and Sound Effects\n• Playlists and Lyrics\n• Walnut and Graphite Record Players\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.46/Yingxia-1.8.46-ios.ipa",
+          "size": 215778610,
+          "sha256": "0e67801e71a86b6874d3c8eff5b26b6a9b4a333960201549c1115aceb0fddcea",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.45",
           "buildVersion": "84",
-          "date": "2026-12-08T22:19:10-05:00",
+          "date": "2026-12-09T00:00:00-05:00",
           "localizedDescription": "• 无损音轨保持无损\n• 更整洁的“现在观看”\n• 小说阅读器\n• 音乐\n• 播放器\n• 其他修复\n\n• Lossless Sound Stays Lossless\n• A Tidier Watch Now\n• Novel Reader\n• Music\n• Player\n• Other Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.45/Yingxia-1.8.45-ios.ipa",
           "size": 214091951,
@@ -64,16 +174,6 @@
           "size": 212620433,
           "sha256": "65c8e501f168af42a7b2175bb4a78925d45427a1e5d0e2f6d87baac02d711825",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.41",
-          "buildVersion": "80",
-          "date": "2026-12-05T00:00:00-05:00",
-          "localizedDescription": "• 全新“现在观看”\n• 双指缩放画面\n• 进度预览与片头片尾标记\n• 播放器内的节目单\n• 始终显示时间和电量\n• 继续观看已缓存的剧集\n• 评分更全，图片更快\n• 受 Cloudflare 保护的 Python 源\n• 逐字歌词\n• 更多改进\n\n• New Watch Now Look\n• Pinch to Zoom\n• Scrub Preview and Intro Marks\n• Program Guide in the Player\n• Always Show Time and Battery\n• Continue Cached Shows\n• More Ratings, Faster Pictures\n• Python Sources Behind Cloudflare\n• Word-by-Word Lyrics\n• More Improvements",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.41/Yingxia-1.8.41-ios.ipa",
-          "size": 200604450,
-          "sha256": "abe70e3181b379fb0ae2aee36c5e5d5f7b6248b2d9badc8a203a6a0bef0144ee",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -86,11 +186,11 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
         }
       },
-      "version": "1.8.45",
-      "versionDate": "2026-12-08T22:19:10-05:00",
-      "versionDescription": "• 无损音轨保持无损\n• 更整洁的“现在观看”\n• 小说阅读器\n• 音乐\n• 播放器\n• 其他修复\n\n• Lossless Sound Stays Lossless\n• A Tidier Watch Now\n• Novel Reader\n• Music\n• Player\n• Other Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.45/Yingxia-1.8.45-ios.ipa",
-      "size": 214091951
+      "version": "1.8.46",
+      "versionDate": "2026-12-09T00:00:00-05:00",
+      "versionDescription": "• 你自己的音乐服务器\n• 均衡器与音效\n• 歌单与歌词\n• 胡桃木与石墨唱机\n• 其他修复\n\n• Your Own Music Servers\n• Equalizer and Sound Effects\n• Playlists and Lyrics\n• Walnut and Graphite Record Players\n• Other Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.46/Yingxia-1.8.46-ios.ipa",
+      "size": 215778610
     },
     {
       "name": "Resonus",
@@ -526,50 +626,311 @@
       "size": 22620807
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
+      "name": "Facebook++",
+      "bundleIdentifier": "com.facebook.Facebook",
+      "developerName": "Michael Lema",
+      "subtitle": "Facebook with a number of new features!",
+      "localizedDescription": "Facebook Wolf brings a number of new features to Facebook such as:\n\nUser\n• Disable marking messages as seen\n• Disable typing status in messages\n• No feed ads\n\nStory\n• Disable marking stories\n• Disable auto-advance in stories\n• Save Story images and videos\n• No story ads (Not working)\n\nFeed\n• Save Feed videos by long-pressing the video\n\nAnd more!\n\nSource: WuXu's Library",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/72/b7/7f72b76a-5865-3da5-8dc3-71a2b75551e9/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#0C63F9",
+      "category": "social",
       "screenshots": {
         "iphone": [
           {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/c0/fa/e2c0faf7-2613-0ead-3c3a-193d992e3930/f254967c-6ef9-4cc6-b4bf-e89cf016337c_1-iOS-5.5-Home.png/392x696bb.png"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/d9/9b/6ad99bf8-e769-1fd2-0ac7-f9f0553978a2/c795c58d-ec37-463c-9ab9-ba0b8bc00ddd_2-iOS-5.5-Reels.png/392x696bb.png"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/96/e9/f496e921-c05e-ade9-ef3c-c37949d0e6aa/0130e841-7bad-4f8c-83c9-61ea0bac7d7b_3-iOS-5.5-Stories.png/392x696bb.png"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/c9/20/a5c9207f-2eb4-ccf1-6573-bda3c3e089cb/9b761f68-4cd1-4c66-b5f2-76de4f58005f_4-iOS-5.5-Groups.png/392x696bb.png"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/40/05/e9400518-1876-dbdd-89aa-a2f88916f117/68c29824-a52c-4766-8aea-0a70c7a2f86f_5-iOS-5.5-Profile.png/392x696bb.png"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/b2/5c/40b25ca0-8eee-0e9c-b068-08ec6741908b/28ff37e9-d855-4e6e-a8b4-fb2d585bb9ca_6-iOS-5.5-Marketplace.png/392x696bb.png"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/a0/d6/dfa0d6c7-a1a2-873f-953c-4997aab4acbb/691c88f4-f976-46bb-92e1-5f088e8aa47f_7-iOS-5.5-Share.png/392x696bb.png"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/50/41/325041cd-f718-ba5b-5c05-3c930a8af80c/d49c0719-9500-4504-8a4c-3124b914bafa_8-iOS-5.5-Search_with_AI.png/392x696bb.png"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/29/3e/02293e8a-d565-25b2-2405-31389c8a6e6e/ee650e7b-1eaa-4de6-81a2-0b35dac16446_9-iOS-5.5-Write_with_AI.png/392x696bb.png"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/b2/32/f6b2327b-e56b-7c4c-b41b-2ee19340e8d5/89fe27f2-ff0a-4a61-a502-73c2bd05da89_10-iOS-5.5-Notifications.png/392x696bb.png"
           }
         ]
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "buildVersion": "1228",
-          "date": "2026-12-08T00:49:17-05:00",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
-          "size": 146554554,
+          "version": "590.0.0",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "• Facebook updated to v590.0.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.0.0.+.iQFace.v1.2.ipa",
+          "size": 268336634,
+          "sha256": "c686e9e374e02b37c6f046e20b3030f48bf11136d688c451fed928187c27589c"
+        },
+        {
+          "version": "589.0.0",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "• Facebook updated to v589.0.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v589.0.0.+.iQFace.v1.2.ipa",
+          "size": 263793338,
+          "sha256": "7f9168aab7fff41addc1c5fd827e77622209a17b7d4ef9c6b6a263c612b7285b"
+        },
+        {
+          "version": "588.1.0",
+          "date": "2026-11-20T00:00:00-05:00",
+          "localizedDescription": "• Facebook updated to v588.1.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v588.1.0.+.iQFace.v1.2.ipa",
+          "size": 256777664,
+          "sha256": "e7d47f2dda5f31d8dc995395a09e00d1a14e099323d3982c7c3078faead96aff"
+        },
+        {
+          "version": "588.0.0",
+          "date": "2026-11-18T00:00:00-05:00",
+          "localizedDescription": "• Facebook updated to v588.0.0\n• iQFace updated to v1.2",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v588.0.0.+.iQFace.v1.2.ipa",
+          "size": 256841637,
+          "sha256": "cf41ebf3645bb9ea55c45e252567f06c0f1937286d56db6ab51a080903cd8c22"
+        },
+        {
+          "version": "587.0.0",
+          "date": "2026-11-10T00:00:00-05:00",
+          "localizedDescription": "• Facebook updated to v587.0.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v587.0.0.+.iQFace.ipa",
+          "size": 251133088,
+          "sha256": "8b86d440eb0419d1c890f33b1d55d068c7c6eb4c5b75ae63cdfa5c045c7780f4"
+        },
+        {
+          "version": "586.0.0",
+          "date": "2026-11-04T00:00:00-05:00",
+          "localizedDescription": "• Facebook updated to v586.0.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v586.0.0.+.iQFace.ipa",
+          "size": 248198767,
+          "sha256": "bb0bb8ab00ef046a473578e0673828c9064bb5d080b05a7f34fee6f193b5f884"
+        },
+        {
+          "version": "585.0.0",
+          "date": "2026-10-28T00:00:00-04:00",
+          "localizedDescription": "• Facebook updated to v585.0.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v585.0.0.+.iQFace.fixed.ipa",
+          "size": 242479481,
+          "sha256": "1b990423649b7a5b74a87d7cae861c490c4913808cea731ec8e9343218746532"
+        },
+        {
+          "version": "584.1.0",
+          "date": "2026-10-23T00:00:00-04:00",
+          "localizedDescription": "• Facebook updated to v584.1.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v584.1.0.iQFace.ipa",
+          "size": 241651824,
+          "sha256": "c7276e0199ed030eb344848bb2c25f71c1fe65d77703441db371bd1a250f7b61"
+        },
+        {
+          "version": "584.0.0",
+          "date": "2026-10-19T00:00:00-04:00",
+          "localizedDescription": "• Facebook updated to v584.0.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v584.0.0.iQFace.ipa",
+          "size": 239358167,
+          "sha256": "cbe3b7571e3150d3026c218eddda97c07316356fe3c109af39cd4787d2efe326"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2025-10-04T00:00:00-04:00",
+          "localizedDescription": "• Facebook++ updated to v\n• Replaced Tweak (Glow v1.3.1)",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v1.3.1.ipa",
+          "size": 163114417,
+          "minOSVersion": "7.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.accounts.facebook.defaultaccess",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.avfoundation.multitasking-camera-access",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.in-app-payments",
+          "com.apple.developer.in-app-payments-delegate",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.networking.HotspotConfiguration",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.nfc.readersession.formats",
+          "com.apple.developer.siri",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Facebook uses access to your media library to do things like help you play music and other audio from your device, and to save audio to your device.",
+          "NSBluetoothAlwaysUsageDescription": "Facebook uses Bluetooth so you can do things like find and connect to devices and cast videos to TV.",
+          "NSBluetoothPeripheralUsageDescription": "Facebook uses Bluetooth so you can do things like find and connect to devices and cast videos to TV.",
+          "NSCalendarsFullAccessUsageDescription": "This will let Facebook sync events you're hosting or attending to your calendar.",
+          "NSCalendarsUsageDescription": "This will let Facebook sync events you're hosting or attending to your calendar.",
+          "NSCameraUsageDescription": "Facebook uses access to your camera to do things like help you take and share photos, record videos, and use visual effects.\n\nYou can always change this in your device settings.",
+          "NSContactsUsageDescription": "Allowing access to your address book helps you see the contacts you can choose to add and helps us provide a better service.",
+          "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Facebook.",
+          "NSLocalNetworkUsageDescription": "Facebook uses your local network so you can do things like find and connect to devices and cast videos to TV.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Facebook uses this to provide more relevant and personalized experiences, like helping you check-in, find local events and get better ads.",
+          "NSLocationWhenInUseUsageDescription": "Facebook uses this to provide more relevant and personalized experiences, like helping you check-in, find local events and get better ads.",
+          "NSMicrophoneUsageDescription": "Facebook uses access to your microphone to do things like help you record audio, identify songs, search with your voice and use audio effects.\n\nYou can always change this in your device settings.",
+          "NSMotionUsageDescription": "Facebook uses this to provide more relevant and personalized experiences.",
+          "NSPhotoLibraryAddUsageDescription": "Facebook uses access to your photos to do things like help you save images to your device, share and apply visual effects to your photos and videos, and to suggest photos and videos to share.",
+          "NSPhotoLibraryUsageDescription": "Facebook uses access to your photos to do things like help you share and apply visual effects to your photos and videos, and to suggest photos and videos to share.",
+          "NSSiriUsageDescription": "This will let Siri help you look for photos on Facebook",
+          "NSSpeechRecognitionUsageDescription": "Facebook will use speech recognition to detect your confirmation.",
+          "NSUserTrackingUsageDescription": "This helps Facebook personalize ads we show you."
+        }
+      },
+      "version": "590.0.0",
+      "versionDate": "2026-12-08T00:00:00-05:00",
+      "versionDescription": "• Facebook updated to v590.0.0",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.0.0.+.iQFace.v1.2.ipa",
+      "size": 268336634
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.provenance.ifly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#FF6900",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0+1796752269",
+          "buildVersion": "1796752269",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796752269) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa",
+          "size": 111349465,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796705802",
+          "buildVersion": "1796705802",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796705802) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796705802/iFly-1.0.0-1796705802.ipa",
+          "size": 111339236,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796678731",
+          "buildVersion": "1796678731",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
+          "size": 111335347,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796641541",
+          "buildVersion": "1796641541",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
+          "size": 111335381,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796640729",
+          "buildVersion": "1796640729",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796640729) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796640729/iFly-1.0.0-1796640729.ipa",
+          "size": 111333914,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796632990",
+          "buildVersion": "1796632990",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796632990) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796632990/iFly-1.0.0-1796632990.ipa",
+          "size": 111328605,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796624994",
+          "buildVersion": "1796624994",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796624994) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796624994/iFly-1.0.0-1796624994.ipa",
+          "size": 111314104,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796622083",
+          "buildVersion": "1796622083",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796622083) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796622083/iFly-1.0.0-1796622083.ipa",
+          "size": 111314026,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796616329",
+          "buildVersion": "1796616329",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796616329) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796616329/iFly-1.0.0-1796616329.ipa",
+          "size": 111302232,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1796593523",
+          "buildVersion": "1796593523",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1796593523) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796593523/iFly-1.0.0-1796593523.ipa",
+          "size": 111305259,
           "minOSVersion": "17.0"
         }
       ],
@@ -577,11 +938,128 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.0",
-      "versionDate": "2026-12-08T00:49:17-05:00",
-      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
-      "size": 146554554
+      "version": "1.0.0+1796752269",
+      "versionDate": "2026-12-08T00:00:00-05:00",
+      "versionDescription": "iFly 1.0.0 (build 1796752269) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa",
+      "size": 111349465
+    },
+    {
+      "name": "Reddit++",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "developerName": "Moe",
+      "subtitle": "Reddit with added features!",
+      "localizedDescription": "Features:\n\n• (Coming soon)\n\nSource: WuXu's Library",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/74/9d/a1749d85-1061-a0ac-0731-6ea329d668cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#A24320",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/4b/53/b54b5327-21a6-8edb-e501-1cad4de9be0f/2f5e42be-b39e-4832-afa2-35480ddeab3c_Reddit_SS_5.5_1.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/e5/67/06e5675b-2ac9-726d-d3f5-e4a01e99b280/a69a9c76-db1f-4d3e-8c8a-14728d2a7302_Reddit_SS_5.5_2.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/03/df/dc03dfc4-1a75-58fb-008a-b376ebe0faa4/d6df48a8-9439-40d2-857e-090f02a9e3e7_Reddit_SS_5.5_3.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/90/f0/3e90f04b-3370-8693-9da7-389727269bd1/39c1679e-1446-4ba0-b49d-95337ee04d49_Reddit_SS_5.5_4.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/ef/32/cdef3232-e4b6-64ef-0c86-68edc197000b/d4453d1f-b547-44e2-b761-1316d216b3b0_Reddit_SS_5.5_5.jpg/392x696bb.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2026.49.0",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.49.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
+          "size": 149192595,
+          "sha256": "ea97c4e891471fe5513c0f0605444132b98c6e1944e11806057e81668159058c"
+        },
+        {
+          "version": "2026.48.1",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.48.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
+          "size": 148794622,
+          "sha256": "197ebe1d63364c01bbc5bbb548d49fb6f6d346755f12677af88580a05da799c6"
+        },
+        {
+          "version": "2026.46.0",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.46.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.46.0.+.RedditFilter.ipa",
+          "size": 145441527,
+          "sha256": "bf06808efc1c8a0b6d3f76167e1ba164296aa20c390708c29cda54a26baf2ca1"
+        },
+        {
+          "version": "2026.45.1",
+          "date": "2026-11-11T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.45.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.45.1.+.RedditFilter.ipa",
+          "size": 141548252,
+          "sha256": "f7a9a7c4bc79f0133137d64deb03c9063fd67f8fc018fc1dcc8ae82dd8b5b4da"
+        },
+        {
+          "version": "2026.45.0",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.45.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.45.0.+.RedditFilter.ipa",
+          "size": 141506307,
+          "sha256": "4dc4ba7f44949f28385026507a29cce6e31e2c9da366a56874089fff6fb3fec7"
+        },
+        {
+          "version": "2026.44.1",
+          "date": "2026-11-06T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.44.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.44.1.+.RedditFilter.fixed.ipa",
+          "size": 146915526,
+          "sha256": "f051115a36c2047694b1bf9df47e54b3a3fc168f6902e2bdf11132f6f2454b7a"
+        },
+        {
+          "version": "2026.44.0",
+          "date": "2026-11-05T00:00:00-05:00",
+          "localizedDescription": "Initial addition.",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.44.0.ipa",
+          "size": 147004450,
+          "sha256": "fbcbfb1429afa8c6d1b5f07b044bc9a3c68b37f76bed2094a40c353f1de1d593",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.networking.multipath",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCalendarsUsageDescription": "Reddit needs access to your calendar to operate the community calendar widget.",
+          "NSCameraUsageDescription": "Use your camera to record videos. See our Privacy Policy for more information.",
+          "NSFaceIDUsageDescription": "Reddit needs access to Face ID to unlock your Vault.",
+          "NSMicrophoneUsageDescription": "Reddit needs access to your microphone to post videos with audio.",
+          "NSPhotoLibraryAddUsageDescription": "Reddit needs permission to save photos and videos to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Reddit needs access to your photo library to post, save, and upload photos or videos.",
+          "NSUserTrackingUsageDescription": "This allows Reddit to provide you with a better ads experience."
+        }
+      },
+      "version": "2026.49.0",
+      "versionDate": "2026-12-08T00:00:00-05:00",
+      "versionDescription": "• Reddit updated to v2026.49.0",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
+      "size": 149192595
     },
     {
       "name": "TwinDesk",
@@ -1037,145 +1515,6 @@
       "versionDescription": "Version 2.6.18 (build 55). Notes de version : https://github.com/movixstream/MovixOpenSource/releases/tag/ios-v2.6.18",
       "downloadURL": "https://raw.githubusercontent.com/movixstream/MovixOpenSource/main/app/movix-ios-unsigner.ipa",
       "size": 7402371
-    },
-    {
-      "name": "iFly",
-      "bundleIdentifier": "com.provenance.ifly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#FF6900",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0+1796678731",
-          "buildVersion": "1796678731",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
-          "size": 111335347,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796641541",
-          "buildVersion": "1796641541",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
-          "size": 111335381,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796640729",
-          "buildVersion": "1796640729",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796640729) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796640729/iFly-1.0.0-1796640729.ipa",
-          "size": 111333914,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796632990",
-          "buildVersion": "1796632990",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796632990) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796632990/iFly-1.0.0-1796632990.ipa",
-          "size": 111328605,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796624994",
-          "buildVersion": "1796624994",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796624994) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796624994/iFly-1.0.0-1796624994.ipa",
-          "size": 111314104,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796622083",
-          "buildVersion": "1796622083",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796622083) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796622083/iFly-1.0.0-1796622083.ipa",
-          "size": 111314026,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796616329",
-          "buildVersion": "1796616329",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796616329) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796616329/iFly-1.0.0-1796616329.ipa",
-          "size": 111302232,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796593523",
-          "buildVersion": "1796593523",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796593523) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796593523/iFly-1.0.0-1796593523.ipa",
-          "size": 111305259,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796546314",
-          "buildVersion": "1796546314",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796546314) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa",
-          "size": 111294545,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796278651",
-          "buildVersion": "1796278651",
-          "date": "2026-12-03T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796278651) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
-          "size": 111207378,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0+1796678731",
-      "versionDate": "2026-12-07T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1796678731) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
-      "size": 111335347
     },
     {
       "name": "Empo",
@@ -2856,115 +3195,6 @@
       "size": 316546471
     },
     {
-      "name": "Reddit++",
-      "bundleIdentifier": "com.reddit.Reddit",
-      "developerName": "Moe",
-      "subtitle": "Reddit with added features!",
-      "localizedDescription": "Features:\n\n• (Coming soon)\n\nSource: WuXu's Library",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/74/9d/a1749d85-1061-a0ac-0731-6ea329d668cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "tintColor": "#A24320",
-      "category": "lifestyle",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/4b/53/b54b5327-21a6-8edb-e501-1cad4de9be0f/2f5e42be-b39e-4832-afa2-35480ddeab3c_Reddit_SS_5.5_1.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/e5/67/06e5675b-2ac9-726d-d3f5-e4a01e99b280/a69a9c76-db1f-4d3e-8c8a-14728d2a7302_Reddit_SS_5.5_2.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/03/df/dc03dfc4-1a75-58fb-008a-b376ebe0faa4/d6df48a8-9439-40d2-857e-090f02a9e3e7_Reddit_SS_5.5_3.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/90/f0/3e90f04b-3370-8693-9da7-389727269bd1/39c1679e-1446-4ba0-b49d-95337ee04d49_Reddit_SS_5.5_4.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/ef/32/cdef3232-e4b6-64ef-0c86-68edc197000b/d4453d1f-b547-44e2-b761-1316d216b3b0_Reddit_SS_5.5_5.jpg/392x696bb.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2026.48.1",
-          "date": "2026-12-02T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.48.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
-          "size": 148794622,
-          "sha256": "197ebe1d63364c01bbc5bbb548d49fb6f6d346755f12677af88580a05da799c6"
-        },
-        {
-          "version": "2026.46.0",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.46.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.46.0.+.RedditFilter.ipa",
-          "size": 145441527,
-          "sha256": "bf06808efc1c8a0b6d3f76167e1ba164296aa20c390708c29cda54a26baf2ca1"
-        },
-        {
-          "version": "2026.45.1",
-          "date": "2026-11-11T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.45.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.45.1.+.RedditFilter.ipa",
-          "size": 141548252,
-          "sha256": "f7a9a7c4bc79f0133137d64deb03c9063fd67f8fc018fc1dcc8ae82dd8b5b4da"
-        },
-        {
-          "version": "2026.45.0",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.45.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.45.0.+.RedditFilter.ipa",
-          "size": 141506307,
-          "sha256": "4dc4ba7f44949f28385026507a29cce6e31e2c9da366a56874089fff6fb3fec7"
-        },
-        {
-          "version": "2026.44.1",
-          "date": "2026-11-06T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.44.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.44.1.+.RedditFilter.fixed.ipa",
-          "size": 146915526,
-          "sha256": "f051115a36c2047694b1bf9df47e54b3a3fc168f6902e2bdf11132f6f2454b7a"
-        },
-        {
-          "version": "2026.44.0",
-          "date": "2026-11-05T00:00:00-05:00",
-          "localizedDescription": "Initial addition.",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.44.0.ipa",
-          "size": 147004450,
-          "sha256": "fbcbfb1429afa8c6d1b5f07b044bc9a3c68b37f76bed2094a40c353f1de1d593",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "com.apple.developer.applesignin",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.icloud-container-identifiers",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.networking.multipath",
-          "com.apple.developer.ubiquity-container-identifiers",
-          "com.apple.security.application-groups",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSCalendarsUsageDescription": "Reddit needs access to your calendar to operate the community calendar widget.",
-          "NSCameraUsageDescription": "Use your camera to record videos. See our Privacy Policy for more information.",
-          "NSFaceIDUsageDescription": "Reddit needs access to Face ID to unlock your Vault.",
-          "NSMicrophoneUsageDescription": "Reddit needs access to your microphone to post videos with audio.",
-          "NSPhotoLibraryAddUsageDescription": "Reddit needs permission to save photos and videos to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Reddit needs access to your photo library to post, save, and upload photos or videos.",
-          "NSUserTrackingUsageDescription": "This allows Reddit to provide you with a better ads experience."
-        }
-      },
-      "version": "2026.48.1",
-      "versionDate": "2026-12-02T00:00:00-05:00",
-      "versionDescription": "• Reddit updated to v2026.48.1",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
-      "size": 148794622
-    },
-    {
       "name": "RyukSign",
       "bundleIdentifier": "ryuk2.anoxclan.com",
       "developerName": "faroukbmiled",
@@ -4640,7 +4870,7 @@
           "date": "2026-11-22T19:03:41-05:00",
           "localizedDescription": "iPadn v2.3.4 (49.56 MB) — Sidelix App Store release.",
           "downloadURL": "https://appstore.sidelix.vip/repos/download/132/app_21_nabzclan_sidelix.ipa",
-          "size": 52599516,
+          "size": 53143603,
           "minOSVersion": "16.0"
         },
         {
@@ -4676,7 +4906,7 @@
           "date": "2026-11-20T22:14:48-05:00",
           "localizedDescription": "iPadn v2.3.0 (45.27 MB) — Sidelix App Store release.",
           "downloadURL": "https://appstore.sidelix.vip/repos/download/21/app_21_nabzclan_sidelix.ipa",
-          "size": 52599516,
+          "size": 53143603,
           "minOSVersion": "14.0"
         },
         {
@@ -8671,48 +8901,6 @@
       "versionDescription": "New fixes for atmos.",
       "downloadURL": "https://github.com/yodaluca23/Fusion-AltStore/releases/download/1.2026.192/Fusion-tvos-unsigned.ipa",
       "size": 26606040
-    },
-    {
-      "name": "Feather",
-      "bundleIdentifier": "thewonderofyou.Feather",
-      "developerName": "Samara",
-      "subtitle": "On-device signing application",
-      "localizedDescription": "Feather is a free on-device iOS application manager/installer built with UIKit for quality.\n\nSource: Feather Repository",
-      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
-      "tintColor": "#848EF9",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Library.png?raw=true"
-          },
-          {
-            "imageURL": "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Repos.png?raw=true"
-          },
-          {
-            "imageURL": "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Sign.png?raw=true"
-          },
-          {
-            "imageURL": "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Store.png?raw=true"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.9.0",
-          "date": "2026-07-04T22:11:53-04:00",
-          "downloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
-          "size": 12598584
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.9.0",
-      "versionDate": "2026-07-04T22:11:53-04:00",
-      "downloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
-      "size": 12598584
     },
     {
       "name": "DukeX",

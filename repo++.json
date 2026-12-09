@@ -1,12 +1,327 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/8/26 12:45] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/8/26 22:19] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Shapeyard",
+      "bundleIdentifier": "app.chudo",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
+      "versions": [
+        {
+          "version": "5.35.4",
+          "date": "2026-12-08T22:19:10-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Shapeyard_5.35.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 134301185
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.35.4",
+      "versionDate": "2026-12-08T22:19:10-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Shapeyard_5.35.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 134301185
+    },
+    {
+      "name": "CuteWeather",
+      "bundleIdentifier": "at.stefanstangl.CuteWeather",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
+      "versions": [
+        {
+          "version": "6.0.3",
+          "date": "2026-12-08T22:19:10-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/CuteWeather_6.0.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 794164718
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.0.3",
+      "versionDate": "2026-12-08T22:19:10-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/CuteWeather_6.0.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 794164718
+    },
+    {
+      "name": "RunGo",
+      "bundleIdentifier": "com.leapingcoyote.rungo",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
+      "versions": [
+        {
+          "version": "7.5",
+          "date": "2026-12-08T22:19:10-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RunGo_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 56438329
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.5",
+      "versionDate": "2026-12-08T22:19:10-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RunGo_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 56438329
+    },
+    {
+      "name": "Locket",
+      "bundleIdentifier": "com.locket.Locket",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Gold\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+      "versions": [
+        {
+          "version": "2.76.1",
+          "date": "2026-12-08T22:19:10-05:00",
+          "localizedDescription": "Injected with Gold",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Locket_2.76.1_Gold_%40thisismanpreets_apptesters.org.ipa",
+          "size": 101085290
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.76.1",
+      "versionDate": "2026-12-08T22:19:10-05:00",
+      "versionDescription": "Injected with Gold",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Locket_2.76.1_Gold_%40thisismanpreets_apptesters.org.ipa",
+      "size": 101085290
+    },
+    {
+      "name": "MyFitnessPal",
+      "bundleIdentifier": "com.myfitnesspal.mfp",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
+      "versions": [
+        {
+          "version": "26.49.0",
+          "date": "2026-12-08T22:19:10-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 224110081
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "26.49.0",
+      "versionDate": "2026-12-08T22:19:10-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 224110081
+    },
+    {
+      "name": "RiseSleep",
+      "bundleIdentifier": "com.risesci.nyx",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+      "versions": [
+        {
+          "version": "0.1.659",
+          "date": "2026-12-08T22:19:10-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RiseSleep_0.1.659_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 136362401
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.659",
+      "versionDate": "2026-12-08T22:19:10-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RiseSleep_0.1.659_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 136362401
+    },
+    {
+      "name": "Athlytic",
+      "bundleIdentifier": "myndarc.newFitnessApp",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png",
+      "versions": [
+        {
+          "version": "27.1.2",
+          "date": "2026-12-08T22:19:10-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Athlytic_27.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 48431322
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "27.1.2",
+      "versionDate": "2026-12-08T22:19:10-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Athlytic_27.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 48431322
+    },
+    {
+      "name": "Minecraft",
+      "bundleIdentifier": "com.mojang.minecraftpe",
+      "developerName": "NabzClan",
+      "subtitle": "Dive into an open world of building, crafting and survival. Gather resources, survive the night, and build wha",
+      "localizedDescription": "Dive into an open world of building, crafting and survival. Gather resources, survive the night, and build whatever you can imagine one block at a time. Explore and craft your way through a completely open world where you can play with friends, build a city, start a farm, mine deep into the ground, face mysterious enemies, or just experiment to the limits of your imagination!\n\nThe possibilities are endless. Embark on an epic adventure and play with friends, building from the ground up. Build and expand in Creative mode, where you can craft from unlimited resources. Survive the night, face intense battles, craft tools, and fend off danger in Survival mode. With seamless cross-platform and multiplayer gameplay on Minecraft: Bedrock Edition, you can adventure solo or with friends, and discover an infinite, randomly generated world filled with blocks to mine, biomes to explore, and mobs to befriend (or battle)! \n\r\n \n\r\nIn Minecraft, the world is yours to shape! \n\r\n \n\r\nCREATE YOUR WORLD \n\r\n• Build anything from the ground up \n\r\n• Craft from special resources and tools to create brand new structures and landscapes \n\r\n• Explore an endless open world full of different biomes and creatures \n\r\n• Minecraft Marketplace – Get creator-made add-ons, thrilling worlds, and stylish cosmetics on Minecraft Marketplace \n\r\n• Connect with millions of players on community servers, or subscribe to Realms Plus to cross-play with up to 10 friends on your own private server \n\r\n• Slash commands – Tweak how the game plays: you can change the weather, summon mobs, change the time of day, and more \n\r\n• Add-ons – Customize your experience even further with add-ons! If you're more tech-inclined, you can modify your game to create new resource packs \n\r\n \n\r\nMULTIPLAYER ONLINE GAMES \n\r\n• Join free massive multiplayer servers and play with thousands of others \n\r\n• Multiplayer servers allow you to play with up to 4 players online with a free Xbox Live account \n\r\n• Build, battle and explore other realms. With Realms and Realms Plus, you can play with up to 10 friends cross-platform, anytime, anywhere on Realms, your own private server that we host for you \n\r\n• With Realms Plus, get instant access to over 150 Marketplace items with new additions each month. Share with friends on your own private Realms server* \n\r\n• Connect and play with players across the world, wherever they are, and join in on MMO battles for survival in other worlds \n\r\n• Discover gigantic community-run worlds, compete in unique mini-games and socialize in lobbies full of fellow Minecrafters \n\r\n \n\r\nSUPPORT: https://www.minecraft.net/help \n\r\nLEARN MORE: https://www.minecraft.net/ \n\r\n\n\r\nHere are the links to our Privacy Policy and Terms and Conditions:\n\r\nPrivacy Policy: https://www.minecraft.net/privacy/gdpr\n\r\nTerms and Conditions: https://account.mojang.com/terms\n\r\n \n\r\nMINIMUM RECOMMENDED SPECIFICATION \n\r\n \n\r\nTo check the requirements for your device visit: https://help.minecraft.net/hc/en-us/articles/4409172223501 \n\r\n \n\r\n*Realms & Realms Plus: Try a free 30-day trial in-app. \n\r\n\n\r\nMinecraft may request the following optional permissions, which require your consent. You can continue to use Minecraft without granting these permissions; however, some features may be limited or unavailable.\n\r\nFor more information, please see below:\n\r\n• Local Network: To find other devices on the same Wi‑Fi network for multiplayer gameplay.\n\r\n• App Tracking: To deliver personalized ads and improve application experience\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1796781100_2472.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967811004526142.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967811009687686.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967811008018764.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967811003755927.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967811003709227.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967811001626193.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967811005891847.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.26.70",
+          "buildVersion": "1.26.70.03",
+          "date": "2026-12-08T20:51:39-05:00",
+          "localizedDescription": "Minecraft v1.26.70 (668.23 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/268/app_237_nabzclan_sidelix.ipa",
+          "size": 700690551,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "26.62",
+          "buildVersion": "1",
+          "date": "2026-11-28T21:27:03-05:00",
+          "localizedDescription": "Minecraft v26.62 (666.15 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/233/app_237_nabzclan_sidelix.ipa",
+          "size": 700690551,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Used for Live Broadcast",
+          "NSContactsUsageDescription": "When you use the Xbox Live Friend Finder, it will access your contacts to help you find your friends.",
+          "NSLocalNetworkUsageDescription": "Minecraft wants to access your local network. This allows you and others on your local network to play together. Declining this permission does not affect online features or gameplay. But will prevent you and others, on the same network, from playing together.",
+          "NSMicrophoneUsageDescription": "Used for Live Broadcast",
+          "NSPhotoLibraryAddUsageDescription": "Used to read and write Minecraft images.",
+          "NSPhotoLibraryUsageDescription": "Used to read and write Minecraft images.",
+          "NSUserTrackingUsageDescription": "Your data will be used to track advertising efficiency."
+        }
+      },
+      "version": "1.26.70",
+      "versionDate": "2026-12-08T20:51:39-05:00",
+      "versionDescription": "Minecraft v1.26.70 (668.23 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/268/app_237_nabzclan_sidelix.ipa",
+      "size": 700690551
+    },
+    {
+      "name": "YouTube plus (Hacked)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "PoomSmart",
+      "subtitle": "Features: • no ads • 120Hz screen recording trail • YTPiP 1.12.15 Picture-in-Picture • YTKACE 1.1.8 • YTHUD 2.",
+      "localizedDescription": "Features: • no ads • 120Hz screen recording trail • YTPiP 1.12.15 Picture-in-Picture • YTKACE 1.1.8 • YTHUD 2.7.0 Unlocks high-quality video; settings - video preferences - quality • YTLite 6.0 Cracked by Zarzel • Mute 1.4.1 | Quality 1.3.6 | Speed 1.7.3 The player interface displays quality/mute buttons; settings - video overlay - enable manually. The YTKACE and YTLite plugins have overlapping functionality and may conflict. Choose to disable one of them.\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1796781012_8381.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810125279476.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810127834488.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810125904758.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810127212140.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810125577624.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "21.49.5",
+          "buildVersion": "21.49.5",
+          "date": "2026-12-08T20:50:11-05:00",
+          "localizedDescription": "YouTube plus (Hacked) v21.49.5 (164.07 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/269/app_7_nabzclan_sidelix.ipa",
+          "size": 172037146,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.46.3",
+          "buildVersion": "1",
+          "date": "2026-11-27T00:40:03-05:00",
+          "localizedDescription": "YouTube plus (Hacked) v21.46.3 (160.20 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/7/app_7_nabzclan_sidelix.ipa",
+          "size": 172037146,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
+        }
+      },
+      "version": "21.49.5",
+      "versionDate": "2026-12-08T20:50:11-05:00",
+      "versionDescription": "YouTube plus (Hacked) v21.49.5 (164.07 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/269/app_7_nabzclan_sidelix.ipa",
+      "size": 172037146
+    },
     {
       "name": "LEMOFM",
       "bundleIdentifier": "com.LEMO.LemoFM",
@@ -31,6 +346,31 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/LEMOFM_2.7.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 103670765
+    },
+    {
+      "name": "AdobeFresco",
+      "bundleIdentifier": "com.adobe.fresco.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.fresco.ios.png",
+      "versions": [
+        {
+          "version": "8.2.1",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/AdobeFresco_8.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 849166669
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.2.1",
+      "versionDate": "2026-12-08T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/AdobeFresco_8.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 849166669
     },
     {
       "name": "Phocus",
@@ -532,31 +872,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Mojo_1.286.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 182570024
-    },
-    {
-      "name": "CuteWeather",
-      "bundleIdentifier": "at.stefanstangl.CuteWeather",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
-      "versions": [
-        {
-          "version": "6.0.1",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/CuteWeather_6.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 785621431
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.0.1",
-      "versionDate": "2026-12-07T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/CuteWeather_6.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 785621431
     },
     {
       "name": "Detail",
@@ -1610,31 +1925,6 @@
       "size": 111913563
     },
     {
-      "name": "Locket",
-      "bundleIdentifier": "com.locket.Locket",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Gold\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
-      "versions": [
-        {
-          "version": "2.76.0",
-          "date": "2026-12-05T00:00:00-05:00",
-          "localizedDescription": "Injected with Gold",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
-          "size": 100988684
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.76.0",
-      "versionDate": "2026-12-05T00:00:00-05:00",
-      "versionDescription": "Injected with Gold",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
-      "size": 100988684
-    },
-    {
       "name": "BreakZero",
       "bundleIdentifier": "com.noah.breakzero",
       "developerName": "Unknown",
@@ -1683,31 +1973,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Documents_8.23.2_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 350014628
-    },
-    {
-      "name": "RiseSleep",
-      "bundleIdentifier": "com.risesci.nyx",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
-      "versions": [
-        {
-          "version": "0.1.658",
-          "date": "2026-12-05T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/RiseSleep_0.1.658_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 136677847
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.658",
-      "versionDate": "2026-12-05T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/RiseSleep_0.1.658_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 136677847
     },
     {
       "name": "Fitia",
@@ -1858,31 +2123,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Enki_2.40.18_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 23319026
-    },
-    {
-      "name": "Shapeyard",
-      "bundleIdentifier": "app.chudo",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
-      "versions": [
-        {
-          "version": "5.35.2",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Shapeyard_5.35.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 98881547
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.35.2",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Shapeyard_5.35.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 98881547
     },
     {
       "name": "Labbet",
@@ -2886,31 +3126,6 @@
       "size": 193392686
     },
     {
-      "name": "Athlytic",
-      "bundleIdentifier": "myndarc.newFitnessApp",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png",
-      "versions": [
-        {
-          "version": "27.1.1",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Athlytic_27.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 48207809
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "27.1.1",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Athlytic_27.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 48207809
-    },
-    {
       "name": "Koloro",
       "bundleIdentifier": "org.skydomain.foodcamera",
       "developerName": "Unknown",
@@ -3065,31 +3280,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-12-2026/UHF_2.11.0_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 86144997
-    },
-    {
-      "name": "AdobeFresco",
-      "bundleIdentifier": "com.adobe.fresco.ios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.fresco.ios.png",
-      "versions": [
-        {
-          "version": "8.2.0",
-          "date": "2026-12-02T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/AdobeFresco_8.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 847708147
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "8.2.0",
-      "versionDate": "2026-12-02T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/AdobeFresco_8.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 847708147
     },
     {
       "name": "PlanesLiveFree",
@@ -3390,31 +3580,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/BetterSleep_26.22_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 219155843
-    },
-    {
-      "name": "MyFitnessPal",
-      "bundleIdentifier": "com.myfitnesspal.mfp",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
-      "versions": [
-        {
-          "version": "26.47.0",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/MyFitnessPal_26.47.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 220410203
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "26.47.0",
-      "versionDate": "2026-12-01T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/MyFitnessPal_26.47.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 220410203
     },
     {
       "name": "VideoLite",
@@ -5698,69 +5863,6 @@
       "versionDescription": "Pou (paid app) v1.4.123 (26.32 MB) — Sidelix App Store release.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/231/app_235_nabzclan_sidelix.ipa",
       "size": 27597886
-    },
-    {
-      "name": "Minecraft",
-      "bundleIdentifier": "com.mojang.minecraftpe",
-      "developerName": "NabzClan",
-      "subtitle": "Dive into an open world of building, crafting and survival. Gather resources, survive the night, and build wha",
-      "localizedDescription": "Dive into an open world of building, crafting and survival. Gather resources, survive the night, and build whatever you can imagine one block at a time. Explore and craft your way through a completely open world where you can play with friends, build a city, start a farm, mine deep into the ground, face mysterious enemies, or just experiment to the limits of your imagination!\n\nThe possibilities are endless. Embark on an epic adventure and play with friends, building from the ground up. Build and expand in Creative mode, where you can craft from unlimited resources. Survive the night, face intense battles, craft tools, and fend off danger in Survival mode. With seamless cross-platform and multiplayer gameplay on Minecraft: Bedrock Edition, you can adventure solo or with friends, and discover an infinite, randomly generated world filled with blocks to mine, biomes to explore, and mobs to befriend (or battle)! \n\r\n \n\r\nIn Minecraft, the world is yours to shape! \n\r\n \n\r\nCREATE YOUR WORLD \n\r\n• Build anything from the ground up \n\r\n• Craft from special resources and tools to create brand new structures and landscapes \n\r\n• Explore an endless open world full of different biomes and creatures \n\r\n• Minecraft Marketplace – Get creator-made add-ons, thrilling worlds, and stylish cosmetics on Minecraft Marketplace \n\r\n• Connect with millions of players on community servers, or subscribe to Realms Plus to cross-play with up to 10 friends on your own private server \n\r\n• Slash commands – Tweak how the game plays: you can change the weather, summon mobs, change the time of day, and more \n\r\n• Add-ons – Customize your experience even further with add-ons! If you're more tech-inclined, you can modify your game to create new resource packs \n\r\n \n\r\nMULTIPLAYER ONLINE GAMES \n\r\n• Join free massive multiplayer servers and play with thousands of others \n\r\n• Multiplayer servers allow you to play with up to 4 players online with a free Xbox Live account \n\r\n• Build, battle and explore other realms. With Realms and Realms Plus, you can play with up to 10 friends cross-platform, anytime, anywhere on Realms, your own private server that we host for you \n\r\n• With Realms Plus, get instant access to over 150 Marketplace items with new additions each month. Share with friends on your own private Realms server* \n\r\n• Connect and play with players across the world, wherever they are, and join in on MMO battles for survival in other worlds \n\r\n• Discover gigantic community-run worlds, compete in unique mini-games and socialize in lobbies full of fellow Minecrafters \n\r\n \n\r\nSUPPORT: https://www.minecraft.net/help \n\r\nLEARN MORE: https://www.minecraft.net/ \n\r\n\n\r\nHere are the links to our Privacy Policy and Terms and Conditions:\n\r\nPrivacy Policy: https://www.minecraft.net/privacy/gdpr\n\r\nTerms and Conditions: https://account.mojang.com/terms\n\r\n \n\r\nMINIMUM RECOMMENDED SPECIFICATION \n\r\n \n\r\nTo check the requirements for your device visit: https://help.minecraft.net/hc/en-us/articles/4409172223501 \n\r\n \n\r\n*Realms & Realms Plus: Try a free 30-day trial in-app. \n\r\n\n\r\nMinecraft may request the following optional permissions, which require your consent. You can continue to use Minecraft without granting these permissions; however, some features may be limited or unavailable.\n\r\nFor more information, please see below:\n\r\n• Local Network: To find other devices on the same Wi‑Fi network for multiplayer gameplay.\n\r\n• App Tracking: To deliver personalized ads and improve application experience\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.nabzclan.vip/images/1795919223_9065.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959192235117297.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959192231646346.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959192237291882.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959192238995305.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959192232362275.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959192235847935.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959192236487732.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "26.62",
-          "buildVersion": "1.26.62.01",
-          "date": "2026-11-28T21:27:03-05:00",
-          "localizedDescription": "Minecraft v26.62 (666.15 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/233/app_237_nabzclan_sidelix.ipa",
-          "size": 698504471,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "Used for Live Broadcast",
-          "NSContactsUsageDescription": "When you use the Xbox Live Friend Finder, it will access your contacts to help you find your friends.",
-          "NSLocalNetworkUsageDescription": "Minecraft wants to access your local network. This allows you and others on your local network to play together. Declining this permission does not affect online features or gameplay. But will prevent you and others, on the same network, from playing together.",
-          "NSMicrophoneUsageDescription": "Used for Live Broadcast",
-          "NSPhotoLibraryAddUsageDescription": "Used to read and write Minecraft images.",
-          "NSPhotoLibraryUsageDescription": "Used to read and write Minecraft images.",
-          "NSUserTrackingUsageDescription": "Your data will be used to track advertising efficiency."
-        }
-      },
-      "version": "26.62",
-      "versionDate": "2026-11-28T21:27:03-05:00",
-      "versionDescription": "Minecraft v26.62 (666.15 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/233/app_237_nabzclan_sidelix.ipa",
-      "size": 698504471
     },
     {
       "name": "Clash Royale - Null’s Royale (Hacked)",
@@ -19616,31 +19718,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-11-2026/KineMaster_8.2.9_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 157456218
-    },
-    {
-      "name": "RunGo",
-      "bundleIdentifier": "com.leapingcoyote.rungo",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
-      "versions": [
-        {
-          "version": "7.4.2",
-          "date": "2026-11-06T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-11-2026/RunGo_7.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 54805792
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "7.4.2",
-      "versionDate": "2026-11-06T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-11-2026/RunGo_7.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 54805792
     },
     {
       "name": "CarScanner",

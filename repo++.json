@@ -1,12 +1,62 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/12/26 00:15] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/12/26 16:40] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "CuteWeather",
+      "bundleIdentifier": "at.stefanstangl.CuteWeather",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
+      "versions": [
+        {
+          "version": "6.0.6",
+          "date": "2026-12-12T16:40:41-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/CuteWeather_6.0.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 806174034
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.0.6",
+      "versionDate": "2026-12-12T16:40:41-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/CuteWeather_6.0.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 806174034
+    },
+    {
+      "name": "Slopes",
+      "bundleIdentifier": "com.consumedbycode.slopes",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "versions": [
+        {
+          "version": "2026.23",
+          "date": "2026-12-12T16:40:41-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Slopes_2026.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 107709213
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2026.23",
+      "versionDate": "2026-12-12T16:40:41-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Slopes_2026.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 107709213
+    },
     {
       "name": "Swiftgram",
       "bundleIdentifier": "app.swiftgram.ios",
@@ -31,6 +81,31 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Swiftgram_13.5_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 102003797
+    },
+    {
+      "name": "Uplens",
+      "bundleIdentifier": "app.uplens",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
+      "versions": [
+        {
+          "version": "4.5.1",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 179510135
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.5.1",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 179510135
     },
     {
       "name": "andyworkscalculator",
@@ -106,6 +181,106 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/GrowMe_1.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 182063218
+    },
+    {
+      "name": "Endel",
+      "bundleIdentifier": "com.endel.endel",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+      "versions": [
+        {
+          "version": "4.49.366",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Endel_4.49.366_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 186785932
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.49.366",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Endel_4.49.366_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 186785932
+    },
+    {
+      "name": "Action",
+      "bundleIdentifier": "com.future.kapi",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
+      "versions": [
+        {
+          "version": "4.50.0",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Action_4.50.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 116088891
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.50.0",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Action_4.50.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 116088891
+    },
+    {
+      "name": "RunGo",
+      "bundleIdentifier": "com.leapingcoyote.rungo",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
+      "versions": [
+        {
+          "version": "7.5.1",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/RunGo_7.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 56437950
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.5.1",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/RunGo_7.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 56437950
+    },
+    {
+      "name": "ProFit",
+      "bundleIdentifier": "com.maxty.gofitness",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.maxty.gofitness.png",
+      "versions": [
+        {
+          "version": "8.11.2",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/ProFit_8.11.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 56662478
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.11.2",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/ProFit_8.11.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 56662478
     },
     {
       "name": "VideoLite",
@@ -206,31 +381,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/MDClock_2.79_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 291292952
-    },
-    {
-      "name": "CuteWeather",
-      "bundleIdentifier": "at.stefanstangl.CuteWeather",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
-      "versions": [
-        {
-          "version": "6.0.5",
-          "date": "2026-12-11T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/CuteWeather_6.0.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 789750197
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.0.5",
-      "versionDate": "2026-12-11T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/CuteWeather_6.0.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 789750197
     },
     {
       "name": "VSCO",
@@ -1382,31 +1532,6 @@
       "size": 67963189
     },
     {
-      "name": "ProFit",
-      "bundleIdentifier": "com.maxty.gofitness",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.maxty.gofitness.png",
-      "versions": [
-        {
-          "version": "8.11.1",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/ProFit_8.11.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 56614929
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "8.11.1",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/ProFit_8.11.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 56614929
-    },
-    {
       "name": "Moonly",
       "bundleIdentifier": "com.moonly.Moonly",
       "developerName": "Unknown",
@@ -1705,31 +1830,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Shapeyard_5.35.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 134301185
-    },
-    {
-      "name": "RunGo",
-      "bundleIdentifier": "com.leapingcoyote.rungo",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
-      "versions": [
-        {
-          "version": "7.5",
-          "date": "2026-12-09T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RunGo_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 56438329
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "7.5",
-      "versionDate": "2026-12-09T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RunGo_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 56438329
     },
     {
       "name": "MyFitnessPal",
@@ -2130,31 +2230,6 @@
       "size": 182108802
     },
     {
-      "name": "Slopes",
-      "bundleIdentifier": "com.consumedbycode.slopes",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-      "versions": [
-        {
-          "version": "2026.22",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Slopes_2026.22_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 106688434
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2026.22",
-      "versionDate": "2026-12-08T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Slopes_2026.22_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 106688434
-    },
-    {
       "name": "MafiaIIPORTbyfree",
       "bundleIdentifier": "com.dedsec.mafia2",
       "developerName": "Unknown",
@@ -2178,31 +2253,6 @@
       "versionDescription": "Injected with Unlocked All Functions",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/MafiaIIPORTbyfree_1.2.16_Unlocked_All_Functions_%40thisismanpreets_apptesters.org.ipa",
       "size": 49692808
-    },
-    {
-      "name": "Endel",
-      "bundleIdentifier": "com.endel.endel",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
-      "versions": [
-        {
-          "version": "4.49.359",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Endel_4.49.359_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 186227911
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.49.359",
-      "versionDate": "2026-12-08T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Endel_4.49.359_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 186227911
     },
     {
       "name": "Notability",
@@ -3129,31 +3179,6 @@
       "versionDescription": "Injected with UnlimitedCurrency",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CarMechanicShopSimulator3D_1.5.0_UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
       "size": 160418114
-    },
-    {
-      "name": "Action",
-      "bundleIdentifier": "com.future.kapi",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
-      "versions": [
-        {
-          "version": "4.49.0",
-          "date": "2026-12-05T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Action_4.49.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 111913563
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.49.0",
-      "versionDate": "2026-12-05T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Action_4.49.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 111913563
     },
     {
       "name": "BreakZero",
@@ -9850,31 +9875,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/Lifesum_24.1.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 133801846
-    },
-    {
-      "name": "Uplens",
-      "bundleIdentifier": "app.uplens",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
-      "versions": [
-        {
-          "version": "4.5.0",
-          "date": "2026-11-24T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Uplens_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 179513406
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.5.0",
-      "versionDate": "2026-11-24T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Uplens_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 179513406
     },
     {
       "name": "AdGuard",

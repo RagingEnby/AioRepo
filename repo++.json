@@ -1,12 +1,212 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/11/26 03:56] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/12/26 00:15] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Swiftgram",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.swiftgram.ios.png",
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Swiftgram_13.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 102003797
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "13.5",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Swiftgram_13.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 102003797
+    },
+    {
+      "name": "andyworkscalculator",
+      "bundleIdentifier": "com.andyworks.calculator",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.calculator.png",
+      "versions": [
+        {
+          "version": "3.25",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/andyworkscalculator_3.25_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 130004363
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.25",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/andyworkscalculator_3.25_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 130004363
+    },
+    {
+      "name": "simpletimer",
+      "bundleIdentifier": "com.andyworks.timer",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.timer.png",
+      "versions": [
+        {
+          "version": "3.24",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/simpletimer_3.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 190244748
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.24",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/simpletimer_3.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 190244748
+    },
+    {
+      "name": "GrowMe",
+      "bundleIdentifier": "com.book.summaries.reading",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/GrowMe_1.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 182063218
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.5.1",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/GrowMe_1.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 182063218
+    },
+    {
+      "name": "VideoLite",
+      "bundleIdentifier": "com.videobrowser.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.videobrowser.ios.png",
+      "versions": [
+        {
+          "version": "630000",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/VideoLite_630000_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 47177475
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "630000",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/VideoLite_630000_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 47177475
+    },
+    {
+      "name": "Overdrop",
+      "bundleIdentifier": "com.weather.overdrop",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Overdrop_2.5.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 237658104
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.5.2",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Overdrop_2.5.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 237658104
+    },
+    {
+      "name": "Dazz",
+      "bundleIdentifier": "dazz.camera.vintagecamera",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
+      "versions": [
+        {
+          "version": "2.18.2",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Dazz_2.18.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 123492598
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.18.2",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Dazz_2.18.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 123492598
+    },
+    {
+      "name": "MDClock",
+      "bundleIdentifier": "tech.miidii.MDClock",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
+      "versions": [
+        {
+          "version": "2.79",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/MDClock_2.79_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 291292952
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.79",
+      "versionDate": "2026-12-12T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/MDClock_2.79_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 291292952
+    },
     {
       "name": "CuteWeather",
       "bundleIdentifier": "at.stefanstangl.CuteWeather",
@@ -83,6 +283,31 @@
       "size": 195114420
     },
     {
+      "name": "Wallpapers",
+      "bundleIdentifier": "com.apalonapps.wallpaperspys",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
+      "versions": [
+        {
+          "version": "2.8.6",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Wallpapers_2.8.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 48142371
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8.6",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Wallpapers_2.8.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 48142371
+    },
+    {
       "name": "SNOW",
       "bundleIdentifier": "com.campmobile.snow",
       "developerName": "Unknown",
@@ -108,29 +333,179 @@
       "size": 186485513
     },
     {
-      "name": "Dazz",
-      "bundleIdentifier": "dazz.camera.vintagecamera",
+      "name": "Crsel",
+      "bundleIdentifier": "com.frameoneapps.Crsel",
       "developerName": "Unknown",
       "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
       "versions": [
         {
-          "version": "2.18.1",
+          "version": "1.7.1",
           "date": "2026-12-11T00:00:00-05:00",
           "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Dazz_2.18.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 123487164
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Crsel_1.7.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 132947449
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.18.1",
+      "version": "1.7.1",
       "versionDate": "2026-12-11T00:00:00-05:00",
       "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Dazz_2.18.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 123487164
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Crsel_1.7.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 132947449
+    },
+    {
+      "name": "Hevy",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "versions": [
+        {
+          "version": "3.5.0",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Hevy_3.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 153104673
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.5.0",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Hevy_3.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 153104673
+    },
+    {
+      "name": "SimplyPiano",
+      "bundleIdentifier": "com.joytunes.asla",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
+      "versions": [
+        {
+          "version": "9.11.13",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/SimplyPiano_9.11.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 166519902
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "9.11.13",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/SimplyPiano_9.11.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 166519902
+    },
+    {
+      "name": "Flacbox",
+      "bundleIdentifier": "com.leshko.flap",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
+      "versions": [
+        {
+          "version": "7.9",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Flacbox_7.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 96802080
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.9",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Flacbox_7.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 96802080
+    },
+    {
+      "name": "Locket",
+      "bundleIdentifier": "com.locket.Locket",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Gold\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+      "versions": [
+        {
+          "version": "2.77.0",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Gold",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Locket_2.77.0_Gold_%40thisismanpreets_apptesters.org.ipa",
+          "size": 111998165
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.77.0",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Gold",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Locket_2.77.0_Gold_%40thisismanpreets_apptesters.org.ipa",
+      "size": 111998165
+    },
+    {
+      "name": "Unfold",
+      "bundleIdentifier": "com.moonlab.unfoldstories",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
+      "versions": [
+        {
+          "version": "8.170.0",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Unfold_8.170.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 228009652
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.170.0",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Unfold_8.170.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 228009652
+    },
+    {
+      "name": "PhotoSync",
+      "bundleIdentifier": "com.touchbyte.PhotoSync",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
+      "versions": [
+        {
+          "version": "4.11",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PhotoSync_4.11_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 47946073
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.11",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PhotoSync_4.11_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 47946073
     },
     {
       "name": "GOWOD",
@@ -183,6 +558,31 @@
       "size": 643225607
     },
     {
+      "name": "FreeYourMusic",
+      "bundleIdentifier": "io.stampapp.Stamp",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/io.stampapp.Stamp.png",
+      "versions": [
+        {
+          "version": "11.5.0",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/FreeYourMusic_11.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 26726278
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "11.5.0",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/FreeYourMusic_11.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 26726278
+    },
+    {
       "name": "PeakVisor",
       "bundleIdentifier": "ru.routes.peakvisor",
       "developerName": "Unknown",
@@ -206,6 +606,31 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PeakVisor_5.130_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 169958787
+    },
+    {
+      "name": "Sketchar",
+      "bundleIdentifier": "tech.sketchar.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.sketchar.ios.png",
+      "versions": [
+        {
+          "version": "11.1",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Sketchar_11.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 160133230
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "11.1",
+      "versionDate": "2026-12-11T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Sketchar_11.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 160133230
     },
     {
       "name": "Roblox Delta (Hacked)",
@@ -732,31 +1157,6 @@
       "size": 134747700
     },
     {
-      "name": "Crsel",
-      "bundleIdentifier": "com.frameoneapps.Crsel",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
-      "versions": [
-        {
-          "version": "1.7.0",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Crsel_1.7.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 125972564
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.0",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Crsel_1.7.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 125972564
-    },
-    {
       "name": "VlogNow",
       "bundleIdentifier": "com.frontrow.vlog",
       "developerName": "Unknown",
@@ -780,31 +1180,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/VlogNow_2.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 518602163
-    },
-    {
-      "name": "Hevy",
-      "bundleIdentifier": "com.hevyapp.hevy",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-      "versions": [
-        {
-          "version": "3.4.2",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Hevy_3.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 152807181
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.4.2",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Hevy_3.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 152807181
     },
     {
       "name": "Buddy",
@@ -930,31 +1305,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/SimplyDraw_1.29.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 68512318
-    },
-    {
-      "name": "SimplyPiano",
-      "bundleIdentifier": "com.joytunes.asla",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
-      "versions": [
-        {
-          "version": "9.11.12",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/SimplyPiano_9.11.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 166522333
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "9.11.12",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/SimplyPiano_9.11.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 166522333
     },
     {
       "name": "KineMaster",
@@ -1380,31 +1730,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RunGo_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 56438329
-    },
-    {
-      "name": "Locket",
-      "bundleIdentifier": "com.locket.Locket",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Gold\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
-      "versions": [
-        {
-          "version": "2.76.1",
-          "date": "2026-12-09T00:00:00-05:00",
-          "localizedDescription": "Injected with Gold",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Locket_2.76.1_Gold_%40thisismanpreets_apptesters.org.ipa",
-          "size": 101085290
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.76.1",
-      "versionDate": "2026-12-09T00:00:00-05:00",
-      "versionDescription": "Injected with Gold",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Locket_2.76.1_Gold_%40thisismanpreets_apptesters.org.ipa",
-      "size": 101085290
     },
     {
       "name": "MyFitnessPal",
@@ -2431,31 +2756,6 @@
       "size": 129054235
     },
     {
-      "name": "Overdrop",
-      "bundleIdentifier": "com.weather.overdrop",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
-      "versions": [
-        {
-          "version": "2.5.1",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Overdrop_2.5.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 237656451
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.5.1",
-      "versionDate": "2026-12-07T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Overdrop_2.5.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 237656451
-    },
-    {
       "name": "Yazio",
       "bundleIdentifier": "com.yazio.ios.YAZIO",
       "developerName": "Unknown",
@@ -2604,31 +2904,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.8_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 123897273
-    },
-    {
-      "name": "Wallpapers",
-      "bundleIdentifier": "com.apalonapps.wallpaperspys",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
-      "versions": [
-        {
-          "version": "2.8.5",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Wallpapers_2.8.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 48054344
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.8.5",
-      "versionDate": "2026-12-06T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Wallpapers_2.8.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 48054344
     },
     {
       "name": "NoFusion",
@@ -2829,31 +3104,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Sofa_5.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 225418991
-    },
-    {
-      "name": "GrowMe",
-      "bundleIdentifier": "com.book.summaries.reading",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
-      "versions": [
-        {
-          "version": "1.5.0",
-          "date": "2026-12-05T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/GrowMe_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 167706012
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.5.0",
-      "versionDate": "2026-12-05T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/GrowMe_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 167706012
     },
     {
       "name": "CarMechanicShopSimulator3D",
@@ -3887,31 +4137,6 @@
       "size": 188656976
     },
     {
-      "name": "MDClock",
-      "bundleIdentifier": "tech.miidii.MDClock",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
-      "versions": [
-        {
-          "version": "2.78",
-          "date": "2026-12-02T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/MDClock_2.78_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 346530503
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.78",
-      "versionDate": "2026-12-02T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/MDClock_2.78_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 346530503
-    },
-    {
       "name": "NotePlan",
       "bundleIdentifier": "co.noteplan.NotePlan3",
       "developerName": "Unknown",
@@ -4012,31 +4237,6 @@
       "size": 219155843
     },
     {
-      "name": "VideoLite",
-      "bundleIdentifier": "com.videobrowser.ios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.videobrowser.ios.png",
-      "versions": [
-        {
-          "version": "629200",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/VideoLite_629200_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 46641435
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "629200",
-      "versionDate": "2026-12-01T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/VideoLite_629200_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 46641435
-    },
-    {
       "name": "rPlayer",
       "bundleIdentifier": "com.wangyuehuan.vrtef",
       "developerName": "Unknown",
@@ -4060,31 +4260,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/rPlayer_8.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 62592678
-    },
-    {
-      "name": "FreeYourMusic",
-      "bundleIdentifier": "io.stampapp.Stamp",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/io.stampapp.Stamp.png",
-      "versions": [
-        {
-          "version": "11.4.0",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/FreeYourMusic_11.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 26469701
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "11.4.0",
-      "versionDate": "2026-12-01T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/FreeYourMusic_11.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 26469701
     },
     {
       "name": "AlightMotion",
@@ -6325,88 +6500,6 @@
       "versionDescription": "Minecraft - RUST v0.1.44 (57.87 MB) — Sidelix App Store release.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/232/app_236_nabzclan_sidelix.ipa",
       "size": 61222806
-    },
-    {
-      "name": "Ryukgram (Hacked)",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "ryukgram team",
-      "subtitle": "Features: General Hide ads and Meta AI Hide the TestFlight popup and turn off app haptics Always mute keeps ev",
-      "localizedDescription": "Features: General Hide ads and Meta AI Hide the TestFlight popup and turn off app haptics Always mute keeps everything silent until you tap a speaker or press volume Copy captions, comments, and profile info, or select just part of the text Download, copy, or expand image and GIF comments Send any Giphy link as a comment GIF and pin your favorites Download audio from the reels audio page or any music picker Audio categories in every music picker: hold a song to file it, then play and pick from a row under the tabs Clean shared links for embeds and strip tracking, with your own param list and many more\n\nFeatures:\n\nGeneral\n\nHide ads and Meta AI\n\nHide the TestFlight popup and turn off app haptics\n\nAlways mute keeps everything silent until you tap a speaker or press volume\n\nCopy captions, comments, and profile info, or select just part of the text\n\nDownload, copy, or expand image and GIF comments\n\nSend any Giphy link as a comment GIF and pin your favorites\n\nDownload audio from the reels audio page or any music picker\n\nAudio categories in every music picker: hold a song to file it, then play and pick from a row under the tabs\n\nClean shared links for embeds and strip tracking, with your own param list\n\nOpen links in an external browser or straight from the clipboard\n\nTappable links, emails and phone numbers in captions, comments and bios\n\nNative color picker, teen app icons, and the bundled app icons\n\nLiquid glass controls with a force off switch\n\nInstagram Plus features, or just hide its upsells\n\nNotes tweaks: hide the tray or friends map, custom themes\n\nHide suggested accounts and searches, trending, the explore grid, sensitive covers, and surveys\n\nCompact save sheet that skips the empty collections prompt\n\nHide reels in explore\n\nStat pills on search and explore, picked and reordered by you\n\nAnonymous live viewing and toggleable live comments\n\nRedact RyukGram's buttons in screenshots and recordings\n\nUpdate checker with release notes\n\nSafari extension that opens any Instagram page in RyukGram and blocks app prompts\n\nCrash logs you can search and share\n\nFeed\n\nGrid feed: your home feed as thumbnails with stats, columns, shapes, spacing, shading, rounded corners and date format of your choice\n\nHold a tile to preview, like, follow, expand, share, or copy the link\n\nSwitch back to Instagram's feed from the header or a floating button\n\nHide the stories tray, suggested stories, highlights, and live streams\n\nView a profile picture from a story tray long press\n\nHide the whole feed, or just suggested posts, accounts, reels, threads, and Facebook cards\n\nCap posts in a row and filter by minimum likes, comments, views, or reposts\n\nTurn off video autoplay\n\nHide the full screen button on feed videos\n\nPlay feed reels in place\n\nLong press any media to open it full screen\n\nCustom date format with relative times\n\nTurn off background and home button refresh\n\nStatus bar tap scrolls up only, or does nothing\n\nStop the feed swipe from opening the camera\n\nConfirm pull to refresh, or refresh only the stories tray\n\nReorder, hide, or drop the counts on post buttons\n\nReels\n\nCustom tap controls and auto scroll that skips sponsored and photo reels\n\nHold controls for pause, the options menu, or picture in picture\n\nPlayback menu for speed, seek, next and previous, sound, and picture in picture\n\nAction button, playback menu and menu button hold in the long video player\n\nAlways visible scrubber, no auto unmute, and refresh confirmation\n\nExpanded view without cropped sides\n\nUnlock password locked reels\n\nReorder, hide, or drop the counts on sidebar buttons\n\nHide the header, friend avatars, promo pills, the comment bar, and live streams\n\nSwipe left to open the author's profile\n\nShow the repost date\n\nDisable reel scrolling\n\nReels limit per session or per day, with time or reel caps, chosen weekdays, reels-free days, a week chart, break nudges, and strict mode\n\nLimited extra time with a daily cap and optional wait\n\nHide feed videos once a limit hits\n\nFilter reels by minimum likes, comments, views, or reposts\n\nEnhanced pause and play mode\n\nAction buttons\n\nContext aware menus on feed, reels, stories, DMs, and profiles\n\nConfigurable default tap and icon browser\n\nBulk download carousels and multiple stories\n\nSave a photo post with its music as a video\n\nSave a photo story as just the image\n\nRepost through Instagram's own flow\n\nFull screen viewer with zoom and swipe\n\nDrag overlay buttons into place on a live preview, with size and spacing controls\n\nProfile\n\nZoom or save the profile picture, and view every picture on the account\n\nView highlight covers from a long press\n\nAction button for info, the picture, and follower stats\n\nFollows you back indicator in lists and on profiles\n\nCopy notes and reveal full counts\n\nSpoof your picture, username, name, bio, Threads handle, stats, badge, post metrics and story views on your device\n\nClone any profile into your spoof and keep it synced\n\nSpoof multipliers that grow with the real count, with an optional base and random daily growth\n\nHide the Threads button\n\nSort and search follower and following lists\n\nFollow request tracker, even for requests canceled before you answer\n\nConfirm or decline follow requests in bulk, with a warning before asking someone who declined you\n\nProfile analyzer\n\nFollower and following scans with mutuals and non followbacks\n\nNew and lost trackers across scans\n\nChange history for name, username, bio, and picture\n\nInline and batch follow, unfollow, and remove\n\nPrivate log of profiles you open, with notes, filters and export\n\nWatchlist that checks accounts on a schedule\n\nTracked changes for username, name, bio, links, picture, privacy, follow back and counts, with alerts per type\n\nWatchlist saves new stories, posts, reels and profile pictures to the gallery\n\nPer check toggles and a badge for gains and losses\n\nSaving\n\nHD downloads up to 1080p with a quality picker and preview\n\nFull resolution photos, or pick the size\n\nAudio only and raw photo options\n\nSave, share, or copy any sticker, animated ones included\n\nSave all media from any profile by count or date range, queued with a daily limit\n\nDownload manager with live speed, filters, and bulk select\n\nDownload history with redownload\n\nDuplicate check before saving the same media twice\n\nAuto retry for dropped downloads\n\nSave into a dedicated RyukGram album\n\nAdvanced encoding for codec, bitrate, and resolution\n\nConsistent filenames stamped with the post date, with an optional ryuk_ prefix\n\nOptional download confirmation\n\nGallery\n\nPrivate in-app library for every download\n\nImages, video, audio, and animated GIFs\n\nFilter by type, source, uploader, date, favorites, and folders\n\nSort by date, name, or size\n\nGroup by user into sections or folders, from 2 to 5 columns\n\nPosts and stories stay one swipeable album, which you can group or split\n\nImport your own photos, videos and files\n\nPick from it inside Instagram to send or post several at once\n\nRepost any photo, video or GIF as a story, post or reel\n\nEdit photos, videos, audio and GIFs, saved as new or over the original\n\nInfo page with source details, camera and codec info, and location removal\n\nUpgrade saved media to HD\n\nSave a folder or the whole view to Photos\n\nDeleted filter for saved posts and stories removed from Instagram\n\nStories and messages\n\nKeep deleted messages, including your own unsends, marked how you like\n\nSearchable log of every unsent message, with a jump to where it sat\n\nCatch view-once media that arrives while Instagram is closed\n\nLog view-once media when you open it\n\nActivity notifications for reads, online, offline, and typing, per person\n\nActivity log as a filterable timeline\n\nAccurate active status\n\nStory playback menu for speed, seek, next and previous, sound, and picture in picture\n\nYour own fonts in the story text tool\n\nManual and automatic mark as seen\n\nHold the eye button to mark a whole story reel seen, or up to where you are\n\nMark chats seen on your device only\n\nSeen stories hide or tint the eye button for 48 hours\n\nSend audio as a file or voice note, with a trim editor\n\nSend an image as your doodle in Draw\n\nDownload voice messages\n\nForce the missing sound toggle in the DM camera\n\nTurn off typing status, the vanish swipe, and view once limits\n\nPick the score you send in the DM emoji game\n\nHide shared reels in chats\n\nToggle your activity status from the DMs inbox\n\nCustom chat backgrounds from an image, video, or GIF\n\nFilter, sort, search, and pin story viewers, with their reactions\n\nArchive your own stories with their viewers, plus story stats\n\nView story mentions and reveal poll and quiz results\n\nBypass Reveal stickers and pick custom sticker colors\n\nCutout stickers from the gallery\n\nStory backgrounds in any color or gradient\n\nLong videos post to stories as back to back parts, not trimmed\n\nDownload disappearing DM media in full quality\n\nHide the views toggle and keep views blocked\n\nSend Instants from your album, with crop and trim\n\nAuto close the Instants viewer\n\nToggle the Instants switch confirmation from the viewer\n\nKeep Instants unseen until you mark them seen\n\nRecord voice and video calls, browsed per person\n\nSave, share, or delete recordings in bulk, or share them as audio only\n\nInterface\n\nCustom notification sounds for DMs and other alerts\n\nHide Instagram's in-app banners\n\nNotification pill you can place anywhere\n\nMirror notifications to the iOS notification center\n\nReorder and hide tab bar icons on a live preview\n\nNative iOS liquid glass tab bar on iOS 26 with 5 tabs or fewer\n\nAdd RyukGram screens, Saved and Activity as tabs, and pick the launch tab\n\nHold any tab to open a RyukGram screen\n\nMessages-only mode on a schedule, for a set time, or from Shortcuts links\n\nShortcuts links to switch Messages-only and Reels limit from iOS automations, or from a file without opening Instagram\n\nForce Instagram into any supported language\n\nHome shortcut button with new item badges, also shown on added tabs\n\nNotification history with filters and search\n\nBring back the old Instagram logo\n\nInstagram feature flags browser to read, change, export and import Instagram's internal MobileConfig settings\n\nEvery MobileConfig config named, with notes, search, and new ones marked per update\n\nRecord which configs Instagram reads during any action\n\nConfirm actions\n\nOptional confirmations for likes, follows, reposts, calls, comments, and more\n\nConfirm DM reactions\n\nFake location\n\nOverride your location with a map picker and saved presets\n\nTheme\n\nOff, light, dark, or OLED, applied to Instagram only\n\nOLED chat theme and matching keyboard\n\nCustom fonts for Instagram, RyukGram, or both\n\nImport your own fonts, or download from thousands online\n\nCustom emoji fonts\n\nManage installed fonts in bulk\n\nSecurity and privacy\n\nMask the device identifiers Instagram reads\n\nPasscode and biometric lock for settings, chats, logs, recordings, and the app\n\nHidden chats with per account lists, optionally kept out of the share sheet\n\nApp switcher shroud and hidden previews for locked chats\n\nBackup and profiles\n\nExport settings and feature data as JSON or an encrypted bundle\n\nRestore with replace or merge, scoped to the accounts you pick or into a new profile\n\nSave your setup as a named profile and switch in a tap\n\nName, color, duplicate, or share profiles as files\n\nTie a profile to Instagram accounts so it switches with them\n\nReset a profile or turn everything off in it\n\nSee and clear what RyukGram keeps on your device\n\nLocalization\n\nEnglish, Spanish, French, Russian, Korean, Japanese, Arabic, Vietnamese, Chinese, Portuguese, Turkish, Indonesian, and Slovak\n\nIn app language picker\n\nOptimization\n\nClear the Instagram cache on demand or on a timer\n\nInstagram API controls to reuse replies, pace requests, and cap daily actions and scans\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.nabzclan.vip/images/1795917196_4903.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959171966068051.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959171968918594.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959171969861723.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959171962683724.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959171961352019.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959171966976247.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17959171968140011.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "456.0.0",
-          "buildVersion": "1114925422",
-          "date": "2026-11-28T20:53:16-05:00",
-          "localizedDescription": "Ryukgram (Hacked) v456.0.0 (367.00 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/230/app_23_nabzclan_sidelix.ipa",
-          "size": 385371421,
-          "minOSVersion": "16.3"
-        },
-        {
-          "version": "453.0.0",
-          "buildVersion": "1",
-          "date": "2026-11-20T22:33:04-05:00",
-          "localizedDescription": "Ryukgram (Hacked) v453.0.0 (332.10 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/23/app_23_nabzclan_sidelix.ipa",
-          "size": 385371421,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "Instagram uses this to connect your Apple Music account so you can add music to your content.",
-          "NSBluetoothAlwaysUsageDescription": "This allows your phone to find and connect to the glasses using a Bluetooth connection.",
-          "NSCalendarsUsageDescription": "This will let Instagram sync events to your calendar.",
-          "NSCalendarsWriteOnlyAccessUsageDescription": "This will let Instagram sync events to your calendar.",
-          "NSCameraUsageDescription": "Instagram uses your device's camera to do things like help you take photos, record videos and use effects.",
-          "NSContactsUsageDescription": "Instagram will use your contacts to suggest people and things you care about, and offer a better service. Your contacts will be periodically synced and securely stored on Instagram’s servers.",
-          "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Instagram.",
-          "NSFocusStatusUsageDescription": "This allows Instagram to check to see if you’ve been missing notifications from friends. You can always change this later in settings.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to compatible streaming devices on your Wi-Fi network.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-          "NSLocationUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-          "NSLocationWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-          "NSMicrophoneUsageDescription": "Instagram uses your device's microphone to do things like help you record videos and preview audio effects.",
-          "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
-          "NSPhotoLibraryUsageDescription": "Instagram uses access to your camera roll to do things like help you share photos and videos to Instagram, apply effects and suggest photos and videos to share.",
-          "NSSpeechRecognitionUsageDescription": "Instagram uses speech recognition to turn what you say into text, so you can speak a message instead of typing it.",
-          "NSUserTrackingUsageDescription": "This helps Instagram personalize ads we show you."
-        }
-      },
-      "version": "456.0.0",
-      "versionDate": "2026-11-28T20:53:16-05:00",
-      "versionDescription": "Ryukgram (Hacked) v456.0.0 (367.00 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/230/app_23_nabzclan_sidelix.ipa",
-      "size": 385371421
     },
     {
       "name": "Stretch (Hacked)",
@@ -18604,31 +18697,6 @@
       "size": 310515038
     },
     {
-      "name": "Sketchar",
-      "bundleIdentifier": "tech.sketchar.ios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.sketchar.ios.png",
-      "versions": [
-        {
-          "version": "11.0.1",
-          "date": "2026-11-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Sketchar_11.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 160156233
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "11.0.1",
-      "versionDate": "2026-11-18T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Sketchar_11.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 160156233
-    },
-    {
       "name": "FitNotes",
       "bundleIdentifier": "xyz.gingertech.fitnotes",
       "developerName": "Unknown",
@@ -19473,31 +19541,6 @@
       "size": 182206025
     },
     {
-      "name": "Swiftgram",
-      "bundleIdentifier": "app.swiftgram.ios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.swiftgram.ios.png",
-      "versions": [
-        {
-          "version": "13.2",
-          "date": "2026-11-12T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-11-2026/Swiftgram_13.2_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 93686639
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "13.2",
-      "versionDate": "2026-11-12T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-11-2026/Swiftgram_13.2_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 93686639
-    },
-    {
       "name": "iTranslate",
       "bundleIdentifier": "com.outerspaceapps.itranslate",
       "developerName": "Unknown",
@@ -19923,31 +19966,6 @@
       "size": 102910743
     },
     {
-      "name": "Flacbox",
-      "bundleIdentifier": "com.leshko.flap",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
-      "versions": [
-        {
-          "version": "7.8",
-          "date": "2026-10-28T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/Flacbox_7.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 87560450
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "7.8",
-      "versionDate": "2026-10-28T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/Flacbox_7.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 87560450
-    },
-    {
       "name": "DiamondFinder",
       "bundleIdentifier": "com.mcdiamondfinder.app",
       "developerName": "Unknown",
@@ -20098,56 +20116,6 @@
       "size": 115948511
     },
     {
-      "name": "Unfold",
-      "bundleIdentifier": "com.moonlab.unfoldstories",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
-      "versions": [
-        {
-          "version": "8.169.0",
-          "date": "2026-10-26T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-10-2026/Unfold_8.169.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 222656548
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "8.169.0",
-      "versionDate": "2026-10-26T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-10-2026/Unfold_8.169.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 222656548
-    },
-    {
-      "name": "simpletimer",
-      "bundleIdentifier": "com.andyworks.timer",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.timer.png",
-      "versions": [
-        {
-          "version": "3.23",
-          "date": "2026-10-24T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/simpletimer_3.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 187919747
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.23",
-      "versionDate": "2026-10-24T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/simpletimer_3.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 187919747
-    },
-    {
       "name": "DtdSounds",
       "bundleIdentifier": "com.dtd.aroundu",
       "developerName": "Unknown",
@@ -20271,31 +20239,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Mindllama_2.5.20_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 187487876
-    },
-    {
-      "name": "andyworkscalculator",
-      "bundleIdentifier": "com.andyworks.calculator",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.calculator.png",
-      "versions": [
-        {
-          "version": "3.24",
-          "date": "2026-10-22T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/andyworkscalculator_3.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 128834217
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.24",
-      "versionDate": "2026-10-22T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/andyworkscalculator_3.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 128834217
     },
     {
       "name": "真果鉴",
@@ -21022,31 +20965,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-09-2026/MyCalendar_2.106.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 71220183
-    },
-    {
-      "name": "PhotoSync",
-      "bundleIdentifier": "com.touchbyte.PhotoSync",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
-      "versions": [
-        {
-          "version": "4.10",
-          "date": "2026-09-04T00:00:00-04:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-09-2026/PhotoSync_4.10_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 37279725
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.10",
-      "versionDate": "2026-09-04T00:00:00-04:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-09-2026/PhotoSync_4.10_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 37279725
     },
     {
       "name": "SwipeMix",

@@ -1,12 +1,187 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/13/26 06:56] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/13/26 22:27] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "FitnessOnline",
+      "bundleIdentifier": "com.aiti.FitnessOnline",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
+      "versions": [
+        {
+          "version": "1.34.0",
+          "date": "2026-12-13T22:27:50-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/FitnessOnline_1.34.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125382624
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.34.0",
+      "versionDate": "2026-12-13T22:27:50-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/FitnessOnline_1.34.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 125382624
+    },
+    {
+      "name": "Boostcamp",
+      "bundleIdentifier": "com.bpmhealth.boostfitness",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
+      "versions": [
+        {
+          "version": "272",
+          "date": "2026-12-13T22:27:50-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Boostcamp_272_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 103407452
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "272",
+      "versionDate": "2026-12-13T22:27:50-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Boostcamp_272_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 103407452
+    },
+    {
+      "name": "Stay",
+      "bundleIdentifier": "com.dajiu.stay.pro",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dajiu.stay.pro.png",
+      "versions": [
+        {
+          "version": "2.9.28",
+          "date": "2026-12-13T22:27:50-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Stay_2.9.28_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 40665230
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.9.28",
+      "versionDate": "2026-12-13T22:27:50-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Stay_2.9.28_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 40665230
+    },
+    {
+      "name": "StressWatch",
+      "bundleIdentifier": "com.ideation.Stress",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
+      "versions": [
+        {
+          "version": "3.4.11",
+          "date": "2026-12-13T22:27:50-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/StressWatch_3.4.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 371350193
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.4.11",
+      "versionDate": "2026-12-13T22:27:50-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/StressWatch_3.4.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 371350193
+    },
+    {
+      "name": "Lyfta",
+      "bundleIdentifier": "com.lyftaios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+      "versions": [
+        {
+          "version": "1.175",
+          "date": "2026-12-13T22:27:50-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Lyfta_1.175_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 68290516
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.175",
+      "versionDate": "2026-12-13T22:27:50-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Lyfta_1.175_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 68290516
+    },
+    {
+      "name": "Tachimanga",
+      "bundleIdentifier": "com.mangacrush.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
+      "versions": [
+        {
+          "version": "5.6",
+          "date": "2026-12-13T22:27:50-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Tachimanga_5.6_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 136112161
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.6",
+      "versionDate": "2026-12-13T22:27:50-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Tachimanga_5.6_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 136112161
+    },
+    {
+      "name": "CollaNote",
+      "bundleIdentifier": "net.quochuywdm.collanote496",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.quochuywdm.collanote496.png",
+      "versions": [
+        {
+          "version": "5.1.3",
+          "date": "2026-12-13T22:27:50-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/CollaNote_5.1.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125106380
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.1.3",
+      "versionDate": "2026-12-13T22:27:50-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/CollaNote_5.1.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 125106380
+    },
     {
       "name": "Shapeyard",
       "bundleIdentifier": "app.chudo",
@@ -83,6 +258,81 @@
       "size": 155336996
     },
     {
+      "name": "Wallpapers",
+      "bundleIdentifier": "com.apalonapps.wallpaperspys",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
+      "versions": [
+        {
+          "version": "2.8.7",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Wallpapers_2.8.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 48279286
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8.7",
+      "versionDate": "2026-12-13T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Wallpapers_2.8.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 48279286
+    },
+    {
+      "name": "WeatherLive",
+      "bundleIdentifier": "com.apalonapps.wlf",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wlf.png",
+      "versions": [
+        {
+          "version": "7.24.46",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/WeatherLive_7.24.46_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 179559227
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "7.24.46",
+      "versionDate": "2026-12-13T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/WeatherLive_7.24.46_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 179559227
+    },
+    {
+      "name": "Busuu",
+      "bundleIdentifier": "com.busuu.english.app",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
+      "versions": [
+        {
+          "version": "30.36.0",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Busuu_30.36.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 195561648
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "30.36.0",
+      "versionDate": "2026-12-13T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Busuu_30.36.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 195561648
+    },
+    {
       "name": "Slopes",
       "bundleIdentifier": "com.consumedbycode.slopes",
       "developerName": "Unknown",
@@ -133,6 +383,31 @@
       "size": 312670410
     },
     {
+      "name": "SimplyGuitar",
+      "bundleIdentifier": "com.joytunes.SimplyGuitar",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.SimplyGuitar.png",
+      "versions": [
+        {
+          "version": "10.33",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/SimplyGuitar_10.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 157769411
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "10.33",
+      "versionDate": "2026-12-13T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/SimplyGuitar_10.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 157769411
+    },
+    {
       "name": "Locket",
       "bundleIdentifier": "com.locket.Locket",
       "developerName": "Unknown",
@@ -156,31 +431,6 @@
       "versionDescription": "Injected with Gold",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Locket_2.77.1_Gold_%40thisismanpreets_apptesters.org.ipa",
       "size": 112120872
-    },
-    {
-      "name": "Lyfta",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
-      "versions": [
-        {
-          "version": "1.174",
-          "date": "2026-12-13T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Lyfta_1.174_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 68292912
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.174",
-      "versionDate": "2026-12-13T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Lyfta_1.174_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 68292912
     },
     {
       "name": "Splice",
@@ -231,6 +481,31 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/fGet_1.8.0_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 19885371
+    },
+    {
+      "name": "Picsart",
+      "bundleIdentifier": "com.picsart.studio",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
+      "versions": [
+        {
+          "version": "31.4",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Picsart_31.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 143028984
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "31.4",
+      "versionDate": "2026-12-13T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Picsart_31.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 143028984
     },
     {
       "name": "SnapEdit",
@@ -681,31 +956,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Homeworkouts_1.56.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 195114420
-    },
-    {
-      "name": "Wallpapers",
-      "bundleIdentifier": "com.apalonapps.wallpaperspys",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
-      "versions": [
-        {
-          "version": "2.8.6",
-          "date": "2026-12-11T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Wallpapers_2.8.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 48142371
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.8.6",
-      "versionDate": "2026-12-11T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Wallpapers_2.8.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 48142371
     },
     {
       "name": "SNOW",
@@ -1432,31 +1682,6 @@
       "size": 130358583
     },
     {
-      "name": "Boostcamp",
-      "bundleIdentifier": "com.bpmhealth.boostfitness",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
-      "versions": [
-        {
-          "version": "271",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Boostcamp_271_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 101391638
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "271",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Boostcamp_271_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 101391638
-    },
-    {
       "name": "Habits",
       "bundleIdentifier": "com.dreamer.Habits",
       "developerName": "Unknown",
@@ -1807,31 +2032,6 @@
       "size": 220392740
     },
     {
-      "name": "Picsart",
-      "bundleIdentifier": "com.picsart.studio",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
-      "versions": [
-        {
-          "version": "31.2.4",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Picsart_31.2.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 131732307
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "31.2.4",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Picsart_31.2.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 131732307
-    },
-    {
       "name": "ScannerPro",
       "bundleIdentifier": "com.readdle.Scanner",
       "developerName": "Unknown",
@@ -2159,74 +2359,6 @@
       "versionDescription": "Minecraft v1.26.70 (668.23 MB) — Sidelix App Store release.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/268/app_237_nabzclan_sidelix.ipa",
       "size": 700688878
-    },
-    {
-      "name": "YouTube plus (Hacked)",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "PoomSmart",
-      "subtitle": "Features: • no ads • 120Hz screen recording trail • YTPiP 1.12.15 Picture-in-Picture • YTKACE 1.1.8 • YTHUD 2.",
-      "localizedDescription": "Features: • no ads • 120Hz screen recording trail • YTPiP 1.12.15 Picture-in-Picture • YTKACE 1.1.8 • YTHUD 2.7.0 Unlocks high-quality video; settings - video preferences - quality • YTLite 6.0 Cracked by Zarzel • Mute 1.4.1 | Quality 1.3.6 | Speed 1.7.3 The player interface displays quality/mute buttons; settings - video overlay - enable manually. The YTKACE and YTLite plugins have overlapping functionality and may conflict. Choose to disable one of them.\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.nabzclan.vip/images/1796781012_8381.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810125279476.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810127834488.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810125904758.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810127212140.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17967810125577624.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "21.49.5",
-          "buildVersion": "21.49.5",
-          "date": "2026-12-08T20:50:11-05:00",
-          "localizedDescription": "YouTube plus (Hacked) v21.49.5 (164.07 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/269/app_7_nabzclan_sidelix.ipa",
-          "size": 172035487,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.46.3",
-          "buildVersion": "1",
-          "date": "2026-11-27T00:40:03-05:00",
-          "localizedDescription": "YouTube plus (Hacked) v21.46.3 (160.20 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/7/app_7_nabzclan_sidelix.ipa",
-          "size": 172035487,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
-        }
-      },
-      "version": "21.49.5",
-      "versionDate": "2026-12-08T20:50:11-05:00",
-      "versionDescription": "YouTube plus (Hacked) v21.49.5 (164.07 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/269/app_7_nabzclan_sidelix.ipa",
-      "size": 172035487
     },
     {
       "name": "AdobeFresco",
@@ -2879,31 +3011,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/SleepCycle_6.26.480_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 219647474
-    },
-    {
-      "name": "Tachimanga",
-      "bundleIdentifier": "com.mangacrush.ios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
-      "versions": [
-        {
-          "version": "5.5",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Tachimanga_5.5_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 135940408
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.5",
-      "versionDate": "2026-12-07T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Tachimanga_5.5_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 135940408
     },
     {
       "name": "ColorPop",
@@ -3606,31 +3713,6 @@
       "size": 56159022
     },
     {
-      "name": "Busuu",
-      "bundleIdentifier": "com.busuu.english.app",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
-      "versions": [
-        {
-          "version": "30.35.0",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Busuu_30.35.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 194874197
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "30.35.0",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Busuu_30.35.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 194874197
-    },
-    {
       "name": "Calm",
       "bundleIdentifier": "com.calm.calmapp",
       "developerName": "Unknown",
@@ -3729,31 +3811,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/FujiXWeekly_1.18.0_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 22923886
-    },
-    {
-      "name": "StressWatch",
-      "bundleIdentifier": "com.ideation.Stress",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
-      "versions": [
-        {
-          "version": "3.4.10",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/StressWatch_3.4.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 369719919
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.4.10",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/StressWatch_3.4.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 369719919
     },
     {
       "name": "iLovePDF",
@@ -9603,31 +9660,6 @@
       "size": 231456635
     },
     {
-      "name": "WeatherLive",
-      "bundleIdentifier": "com.apalonapps.wlf",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wlf.png",
-      "versions": [
-        {
-          "version": "7.24.45",
-          "date": "2026-11-27T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-11-2026/WeatherLive_7.24.45_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 179543502
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "7.24.45",
-      "versionDate": "2026-11-27T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-11-2026/WeatherLive_7.24.45_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 179543502
-    },
-    {
       "name": "Picsew",
       "bundleIdentifier": "com.sugarmo.ScrollClip",
       "developerName": "Unknown",
@@ -9725,31 +9757,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/PSExpress_26.47.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 176265170
-    },
-    {
-      "name": "FitnessOnline",
-      "bundleIdentifier": "com.aiti.FitnessOnline",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
-      "versions": [
-        {
-          "version": "1.33.0",
-          "date": "2026-11-26T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/FitnessOnline_1.33.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 124916151
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.33.0",
-      "versionDate": "2026-11-26T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/FitnessOnline_1.33.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 124916151
     },
     {
       "name": "DynamicLyrics",
@@ -10025,31 +10032,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/ism_7.53.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 144875121
-    },
-    {
-      "name": "SimplyGuitar",
-      "bundleIdentifier": "com.joytunes.SimplyGuitar",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.SimplyGuitar.png",
-      "versions": [
-        {
-          "version": "10.32.2",
-          "date": "2026-11-24T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/SimplyGuitar_10.32.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 158975348
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "10.32.2",
-      "versionDate": "2026-11-24T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/SimplyGuitar_10.32.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 158975348
     },
     {
       "name": "Stronger (Hacked)",
@@ -18926,31 +18908,6 @@
       "size": 182906116
     },
     {
-      "name": "CollaNote",
-      "bundleIdentifier": "net.quochuywdm.collanote496",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.quochuywdm.collanote496.png",
-      "versions": [
-        {
-          "version": "5.1.2",
-          "date": "2026-11-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/CollaNote_5.1.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 155557844
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.1.2",
-      "versionDate": "2026-11-17T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/CollaNote_5.1.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 155557844
-    },
-    {
       "name": "My Dear Farm+",
       "bundleIdentifier": "com.hyperbeard.mydearfarmplus",
       "developerName": "NabzClan",
@@ -19364,31 +19321,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Paste_7.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 128348415
-    },
-    {
-      "name": "Stay",
-      "bundleIdentifier": "com.dajiu.stay.pro",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dajiu.stay.pro.png",
-      "versions": [
-        {
-          "version": "2.9.26",
-          "date": "2026-11-15T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Stay_2.9.26_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 40480282
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.9.26",
-      "versionDate": "2026-11-15T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Stay_2.9.26_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 40480282
     },
     {
       "name": "Mockup",

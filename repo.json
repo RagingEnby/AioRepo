@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/13/26 22:27] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[12/14/26 19:45] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 150 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -17,6 +17,53 @@
   ],
   "apps": [
     {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "subtitle": "Android on iPhone and iPad",
+      "localizedDescription": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal.\n\nIt needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.\n\nSource: Kernarium",
+      "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.3",
+          "buildVersion": "20",
+          "date": "2026-12-14T19:45:00-05:00",
+          "localizedDescription": "New: profiles keep several Androids on one device, each with its own apps, accounts and files. Resolution, screen area and 120 Hz now sit together under Display on Home. Send text copied on this device to Android’s clipboard with one tap, reach a server in Android with port forwarding, and use Apple Pencil as a stylus on iPad. Android can now speak with this device’s voices; choose iOS voices in Android’s text-to-speech settings. Android’s security patch level is now November 1, 2026. Stats shows whether Android runs on JIT, and Andarium asks before it starts without a JIT you turned on. Andarium is also in Spanish.\n\nApps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\n\nFixed: apps and files added just before Andarium closed being lost, and sound restarting after a short stall. A start that fails for lack of the Increased Memory Limit capability now says what to do.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "size": 1274099672,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.2",
+          "buildVersion": "19",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "New: Android fills the whole screen by default, with a Screen area choice on Home. Music and podcasts keep playing after you leave Andarium, and Picture in Picture keeps Android in a small window. JIT turns on by itself when StikDebug attaches, with a Turn on JIT control on Home. Send feedback by email from the Info menu. Side keys that fade when idle, safe mode and a Magisk app reinstall with root on, ADB over network from a terminal app on the device, and a warning when the installation lacks the Increased Memory Limit capability.\n\nFixed: Android failing to start on some devices with iOS 26, some 32-bit apps closing as soon as they open, Android losing the location while the device stays still. Android also starts faster.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.1",
+          "buildVersion": "16",
+          "date": "2026-11-23T00:00:00-05:00",
+          "localizedDescription": "New: root access with Magisk, Android's system libraries translated ahead of time, 120 Hz on ProMotion devices, Add to Home Screen, VoiceOver support, a frame rate that drops only when the device is very hot, text messages you write, and a notice when a newer version is out.\n\nFixed: Wi-Fi dropping when you return to Andarium, face scans in some apps that use the front camera, connections hanging after a move from Wi-Fi to cellular data, apps failing to reach servers after the network returns. VP9 videos now play with the hardware decoder.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
+          "size": 1248669708,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3",
+      "versionDate": "2026-12-14T19:45:00-05:00",
+      "versionDescription": "New: profiles keep several Androids on one device, each with its own apps, accounts and files. Resolution, screen area and 120 Hz now sit together under Display on Home. Send text copied on this device to Android’s clipboard with one tap, reach a server in Android with port forwarding, and use Apple Pencil as a stylus on iPad. Android can now speak with this device’s voices; choose iOS voices in Android’s text-to-speech settings. Android’s security patch level is now November 1, 2026. Stats shows whether Android runs on JIT, and Andarium asks before it starts without a JIT you turned on. Andarium is also in Spanish.\n\nApps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\n\nFixed: apps and files added just before Andarium closed being lost, and sound restarting after a short stall. A start that fails for lack of the Increased Memory Limit capability now says what to do.",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+      "size": 1274099672
+    },
+    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -26,9 +73,19 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.52",
+          "buildVersion": "91",
+          "date": "2026-12-14T19:45:00-05:00",
+          "localizedDescription": "• 选择全局搜索要问哪些源\n• RSS 移入点播源\n• 菜单使用 Kubai 图标\n• 播放更顺畅\n• 直播与字幕\n• 点播源、选集与发现\n• 小说与音乐\n• 脚本与人机验证\n• 其他修复\n\n• Choose What Global Search Asks\n• RSS Moves into Sources\n• Kubai Icons in Menus\n• Smoother Playback\n• Live TV and Subtitles\n• Sources, Episodes and Discover\n• Novels and Music\n• Scripts and Human Checks\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.52/Yingxia-1.8.52-ios.ipa",
+          "size": 237041429,
+          "sha256": "111bb591985ac0ea4e4ff4e1f8d6cca5e921f361bf47a3898b2dce51f03f6f9e",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.51",
           "buildVersion": "90",
-          "date": "2026-12-13T22:27:50-05:00",
+          "date": "2026-12-14T00:00:00-05:00",
           "localizedDescription": "• mpv 播放内核\n• 音乐源移到点播源页面\n• 为插件源设置 Cookie\n• 搜索与 RSS\n• 小说与漫画\n• 静音网站的人机验证\n• 设置与备份\n• 其他修复\n\n• mpv Player Engine\n• Music Sources on the Sources Page\n• Cookies for Sources\n• Search and RSS\n• Novels and Comics\n• Mute a Site's Human Checks\n• Settings and Backups\n• Other Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.51/Yingxia-1.8.51-ios.ipa",
           "size": 236105004,
@@ -64,16 +121,6 @@
           "size": 216699123,
           "sha256": "01eb6f96cbe0420e5ca7551f5b4dfb5958c57caaf68be70ae2784a53dc2c8841",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.47",
-          "buildVersion": "86",
-          "date": "2026-12-11T00:00:00-05:00",
-          "localizedDescription": "• 看看谁看过\n• 推荐与分享\n• 图片徽章\n• 音乐细节改进\n• 按你的节奏更新订阅\n• 其他修复\n\n• See Who Watched\n• Recommend and Share\n• Picture Badges\n• Music Touches\n• Subscriptions on Your Schedule\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.47/Yingxia-1.8.47-ios.ipa",
-          "size": 216445024,
-          "sha256": "f0744e1fd58c067458530c626f6342a9a5455574f0f2f5ec0f00a63a48aae06a",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -86,11 +133,628 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
         }
       },
-      "version": "1.8.51",
-      "versionDate": "2026-12-13T22:27:50-05:00",
-      "versionDescription": "• mpv 播放内核\n• 音乐源移到点播源页面\n• 为插件源设置 Cookie\n• 搜索与 RSS\n• 小说与漫画\n• 静音网站的人机验证\n• 设置与备份\n• 其他修复\n\n• mpv Player Engine\n• Music Sources on the Sources Page\n• Cookies for Sources\n• Search and RSS\n• Novels and Comics\n• Mute a Site's Human Checks\n• Settings and Backups\n• Other Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.51/Yingxia-1.8.51-ios.ipa",
-      "size": 236105004
+      "version": "1.8.52",
+      "versionDate": "2026-12-14T19:45:00-05:00",
+      "versionDescription": "• 选择全局搜索要问哪些源\n• RSS 移入点播源\n• 菜单使用 Kubai 图标\n• 播放更顺畅\n• 直播与字幕\n• 点播源、选集与发现\n• 小说与音乐\n• 脚本与人机验证\n• 其他修复\n\n• Choose What Global Search Asks\n• RSS Moves into Sources\n• Kubai Icons in Menus\n• Smoother Playback\n• Live TV and Subtitles\n• Sources, Episodes and Discover\n• Novels and Music\n• Scripts and Human Checks\n• Other Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.52/Yingxia-1.8.52-ios.ipa",
+      "size": 237041429
+    },
+    {
+      "name": "Ultimate Lemmix",
+      "bundleIdentifier": "academy.glasscode.ultimatelemmix",
+      "developerName": "Erik Veland",
+      "subtitle": "Rescue the crowd in pixel puzzles.",
+      "localizedDescription": "Guide the crowd through pixel puzzles. Play three starter levels, take turns in local Hot Seat, and find new levels in Creator Spotlight.\n\nSource: Ultimate Lemmings",
+      "iconURL": "https://raw.githubusercontent.com/ErikVeland/Lemmings/b55d48983d5690fdb54f2401ef027bc3fb5572db/Apps/UltimateLemmixIOS/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "buildVersion": "133",
+          "date": "2026-12-14T19:33:35-05:00",
+          "localizedDescription": "The Amiga-style loading intro returns with 11 original MOD tracks. Golden Path keeps the music playing when you retry a solo lesson. Hot Seat waits for Ready. The Christmas logo appears throughout December.",
+          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2.1-build133-ios/UltimateLemmixIOS.ipa",
+          "size": 75610824,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2",
+          "buildVersion": "131",
+          "date": "2026-12-13T21:07:45-05:00",
+          "localizedDescription": "Play 80 Fiat Lem! levels with imported NeoLemmix styles. This update fixes replay timing, Golden Path results and Hot Seat save labels. Build 131 fixes a crash when audio effects stop during a transition.",
+          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2-build131-ios/UltimateLemmixIOS.ipa",
+          "size": 75450690,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.1",
+          "buildVersion": "119",
+          "date": "2026-11-30T03:14:04-05:00",
+          "localizedDescription": "Browse the monthly Creator Spotlight and play levels with their original pack credits. Tap a neighbouring cover to select it.",
+          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-2.8.1-ios/UltimateLemmixIOS.ipa",
+          "size": 72996830,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "beta-reports-active",
+          "com.apple.developer.game-center",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "The Desk Clock shows your next event on the signpost. Lemmix cannot change your calendar.",
+          "NSCalendarsUsageDescription": "The Desk Clock shows your next event on the signpost. Lemmix cannot change your calendar."
+        }
+      },
+      "version": "3.2.1",
+      "versionDate": "2026-12-14T19:33:35-05:00",
+      "versionDescription": "The Amiga-style loading intro returns with 11 original MOD tracks. Golden Path keeps the music playing when you retry a solo lesson. Hot Seat waits for Ready. The Christmas logo appears throughout December.",
+      "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2.1-build133-ios/UltimateLemmixIOS.ipa",
+      "size": 75610824
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "Unknown",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源（国内）",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "3.0.2",
+          "date": "2026-12-14T14:19:18-05:00",
+          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+          "size": 22953125
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.2",
+      "versionDate": "2026-12-14T14:19:18-05:00",
+      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+      "size": 22953125
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "Your iPhone is the computer now.",
+      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
+      "tintColor": "#4C8DFF",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-14T12:18:48-05:00",
+          "localizedDescription": "## AltLoad 2.4.0\n\nA button that finds what's wrong with your connection, backups, downloads that carry on, and a new Settings.\n\n### New\n- **Fix My Connection.** In Settings. It checks the internet, VPN, pairing, Developer Mode, Apple ID and anisette server, says what's wrong and helps you fix it.\n- **Backup & Restore.** Save your settings, sources, Apple ID emails and JIT scripts to a file, and bring them back later. Passwords, certificates and pairing files are never in it.\n- **Downloads that carry on.** When a download breaks off, or AltLoad is closed, it goes on from where it stopped, if the server allows it.\n- **A new Settings.** Everything has its own page, and the list shows what's on and what's chosen.\n\n### Fixed\n- **Saved Apple IDs disappeared** when switching between them. AltLoad brings back the ones it lost, if their password was saved. (#36)\n- **Sign-in stopped with a 503.** Apple refuses the sign-in data of some anisette servers with the same error it uses for \"busy\". AltLoad now goes on to the next server instead of making you wait. (#34)\n- **\"Nothing answered as the pairing service\".** When the iPhone's pairing service is slow to answer, AltLoad tries it again. If it still fails, the error says more about why. (#35)",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
+          "size": 12985681,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-12-13T11:20:55-05:00",
+          "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
+          "size": 12843834,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-13T05:44:34-05:00",
+          "localizedDescription": "## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this on in Settings. AltLoad does everything from Apple first, then waits while you switch to its tunnel. (#33)\n- **Check Loopback.** A button in Settings says whether the tunnel works, who answers it, and what to do when nothing does.\n- **More places to download from.** When a store's source or file doesn't answer, AltLoad tries its other ones.\n\n### altpair\n- **Installs more than AltLoad.** AltStore, SideStore, LiveContainer and others, from its menu or with `--app`.\n- **Works in iSH.** It no longer stops with \"Bad system call\", and it finds the tunnel in WireGuard. (#32)\n- `--pause-vpn` waits while you switch VPNs, and `--no-sign-in` leaves the sign-in out.\n\n### Fixed\n- **Deactivated apps still took a slot.** Deactivating now takes the app off your iPhone. AltLoad saves its data first, and puts it back when you activate it. Data an app shares with others can't be saved, so AltLoad asks before going on. (#31)\n\n### Updating\nYour tunnel from 2.2.0 keeps working in AltLoad. To share one tunnel with SideStore, delete it in WireGuard and add it again in **Settings › VPN**.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
+          "size": 12843797,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-11T15:08:05-05:00",
+          "localizedDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
+          "size": 12655110,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-05T12:07:26-05:00",
+          "localizedDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A nightly install shows as the nightly in Your Apps and on the Install screen. Picking Nightly over the regular build, or the other way round, offers Install instead of Refresh.\n- **\"Couldn't read the pairing file: io on plist\".** Pairing files made on a computer without a Wi-Fi address work, a file that can't be used says why, and imported files are checked before they replace a good one.\n- **Codes by text message.** When Apple won't send a text, sign-in starts once more and asks for the code from one of your devices instead of failing.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
+          "size": 12394782,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-30T03:15:15-05:00",
+          "localizedDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is signed without it.\n- **Sources from .json files**, and `altload://source?url=…` links.\n- **Links** that open AltLoad's tools, such as `altload://pair` and `altload://certificates`.\n- **Routes from KML, GeoJSON, CSV and text files.**\n- **Turkish**, and a language picker in Settings.\n- **Developer Mode.** Settings shows whether it's on, and can show its switch in iOS Settings or turn it on.\n- **Report a Problem** opens the GitHub form with your versions and the error filled in, and copies the log.\n- **Release Notes** in About.\n\n### Changed\n- **Network Extensions** is marked as needing a paid developer account.\n- **The simulated location** stays while AltLoad is in the background.\n- **License 6.0**, with clearer sections.\n\n### Fixed\n- **SideStore's 503 at sign-in.** AltLoad gives SideStore settings Apple accepts when it installs it. For one you already have, use Tools › Pairing Files › Place › Fix SideStore Sign-In.\n- **Pairing port.** When the known ports refuse the connection, AltLoad asks for the advertised one again before giving up.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
+          "size": 13689198,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.9.0",
+          "date": "2026-11-29T04:06:01-05:00",
+          "localizedDescription": "## AltLoad 1.9.0\n\nRefreshes that take seconds, a simpler app, and more ways to connect.\n\n### New\n- **Renew in place.** A refresh now gets a new profile instead of downloading and reinstalling the app. Pick how apps are refreshed in Settings › Refreshing, including from the copy AltLoad already has ([#20](https://github.com/mirazbakis/AltLoad/issues/20)).\n- **Mobile data (beta).** Without Wi-Fi, AltLoad connects in Airplane Mode, then goes on with mobile data.\n- **Another iPhone.** Pair a friend's iPhone and install on it from yours.\n- **Install from a link.** Paste a link to an IPA, or open `altload://install?url=…`.\n- **My Apps.** Every sideloaded app and when it expires.\n- **Export your certificate** as a password-protected .p12.\n- **Location:** saved places and GPX routes.\n- **Paid developer accounts.** A paid team is picked by itself, apps stay on the team that signed them, and reminders fit a one-year signing.\n\n### Changed\n- **Simpler Install and Tools screens.**\n- **Faster installs.** Sign-in and the device link run at the same time, files are uploaded over four connections, and AltLoad no longer waits for slow servers and lookups.\n- **Works from iOS 17.4.** Before iOS 27, import a pairing file made once on a computer. From iOS 26.4 it has to be a remote pairing file. Earlier versions of AltLoad needed iOS 18.\n- **Real icons** for UTM, MeloNX and LiveContainer.\n- **altpair runs in one app.** rootshell isn't needed any more, and there is a build for iSH. Pairing no longer uses multicast, which failed with ENETUNREACH ([#21](https://github.com/mirazbakis/AltLoad/issues/21)).\n- **Apple ID Install is off for now**, because Open Minis was removed from the App Store.\n\n### Fixed\n- **Pairing can be cancelled**, and gives up by itself when the device stalls.\n- **The pairing file goes into StikDebug** under the name it reads.\n- **Sign-in prefers anisette servers Apple accepts.**\n- **Apps with ExtensionKit extensions install.** Those extensions are left out.\n- **Pairing survives calls and AirPods connecting**, and Local Network turned off is noticed in seconds.\n- **An internal error shows a message** instead of closing AltLoad.\n\n### Thanks\nRenewing in place was inspired by hsallyyy's Reloader, and the combined pairing file by nab138's iloader.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
+          "size": 13338108,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-11-25T11:11:37-05:00",
+          "localizedDescription": "## AltLoad 1.8.1\n\nA fix release for AltLoad crashing when LocalDevVPN is on.\n\n### Fixed\n- **AltLoad crashed a few seconds after opening, or during an install, while LocalDevVPN was on.** Setting up the connection to the iPhone ran out of stack space in 1.8.0. It now runs on a thread with a larger stack. If you installed 1.6.1 to work around this, you can update now.\n- **Clearer connection errors.** When AltLoad can't connect to the iPhone, the error now lists what to try, in order: turn LocalDevVPN off and on, turn off other VPN or proxy apps, use Wi-Fi instead of mobile data, check Developer Mode, reopen AltLoad, and create a new pairing file. When the iPhone rejects the pairing file, it lists how to make a new one.\n\nIf something still fails, open Settings › Logs, tap Copy and paste it into an issue.\n\n### Changed\n- **altpair has its own repository.** Its source is now at [mirazbakis/AltPair](https://github.com/mirazbakis/AltPair), and AltLoad includes it as a submodule. The tools and the install line are unchanged, and their downloads stay on AltLoad's releases. Its readme has a new troubleshooting section with fixes to try in order.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.1/AltLoad.ipa",
+          "size": 12840783,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-11-23T12:20:50-05:00",
+          "localizedDescription": "## AltLoad 1.8.0 [BUG FOUND, UPDATE TO LATEST RELEASE]\r\n\r\nSources, Korean, a name for your certificate, and fixes for installs that timed out while connecting and for the Apple ID install tools.\r\n\r\n### New\r\n- **Sources.** Add AltStore and SideStore sources from the Install tab's **…** menu, then browse their apps, read release notes and install them. Apps from a source show **Update** when a newer version is out, in Sources and in Your Apps, and an app's page lists older versions too. Paste an https link or an `altstore://` / `sidestore://` source link; AltStore, SideStore and Husk are one tap away.\r\n- **Korean.** AltLoad and its readme are now in Korean.\r\n- **Certificate name.** Settings › Certificate Name sets the name AltLoad gives the development certificate it requests, which your Apple ID's certificate list shows. Changing it makes AltLoad request a new certificate on the next install or refresh.\r\n\r\n### Fixed\r\n- **\"Couldn't open a tunnel to this device\" during installs.** When an install and the JIT tab connected to the iPhone at the same moment, both could stall. AltLoad now sets up one connection at a time, and gives up on a setup that hangs instead of blocking the next one. The JIT tab also waits for a running install to finish before it lists apps.\r\n- **Pairing tool stuck at \"Reading ifconfig from stdin...\".** rootshell doesn't always finish sending `if.txt`, so the tool waited forever. It now reads `if.txt` by itself. Download it again with the `curl` line.\r\n- **\"Protocol not available (os error 92)\" in Open Minis.** The installer used socket options that Open Minis doesn't support when it fetched the pairing file and checked LocalDevVPN. It no longer does. Run the install line again to get the new installer.\r\n- Spanish, Japanese and Portuguese (Brazil) are now listed as the app's languages, so iOS offers them in Settings › AltLoad › Language.\r\n\r\n### Changed\r\n- **Logs moved to Settings.** Open them from the gear at the top right, under Logs. They now read like a terminal, oldest at the top and scrolled to the newest line.\r\n- The log no longer repeats the pairing port before every device call, only when it changes.\r\n\r\nIf something still fails, open Settings › Logs, tap Copy and paste it into an issue.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.0/AltLoad.ipa",
+          "size": 12739509,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-11-19T06:27:13-05:00",
+          "localizedDescription": "## AltLoad 1.6.1\n\nA fix release for installs, JIT and device tools that stopped with \"Connection refused\" or \"tunnel connect timed out\".\n\n### Fixed\n- **\"Connection refused\" on 10.7.0.1:49152.** AltLoad always connected to port 49152, but iOS doesn't keep its pairing service on a fixed port. It usually gets 49152, but after a restart it can move, and every install then failed. AltLoad now looks up the real port over Bonjour. If that doesn't lead to it, AltLoad checks the iPhone's other ports, which takes a few seconds, and remembers the one it finds.\n- **Installs on iOS 27.2.** Since iOS 27.2, the iPhone closes a tunnel's services when a new connection to it identifies itself differently. AltLoad now uses the same identity every time, so installs, refreshes, JIT and AltServer no longer cut each other off.\n- **Tunnel packet size.** AltLoad now caps the tunnel's packet size, which could make the connection stall on recent iOS versions.\n- **A port that never answers** no longer makes an install hang. AltLoad gives up on it after a few seconds and tries the next one.\n\nThe iOS 27.2 and packet-size fixes come from the latest version of idevice by jkcoxson. altpair uses the same update.\n\nAltLoad may ask for Local Network access again so it can find the pairing service. If installing still fails, open Tools › Support › Logs, tap Copy and paste it into an issue.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.1/AltLoad.ipa",
+          "size": 12517789,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
+          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
+        }
+      },
+      "version": "2.4.0",
+      "versionDate": "2026-12-14T12:18:48-05:00",
+      "versionDescription": "## AltLoad 2.4.0\n\nA button that finds what's wrong with your connection, backups, downloads that carry on, and a new Settings.\n\n### New\n- **Fix My Connection.** In Settings. It checks the internet, VPN, pairing, Developer Mode, Apple ID and anisette server, says what's wrong and helps you fix it.\n- **Backup & Restore.** Save your settings, sources, Apple ID emails and JIT scripts to a file, and bring them back later. Passwords, certificates and pairing files are never in it.\n- **Downloads that carry on.** When a download breaks off, or AltLoad is closed, it goes on from where it stopped, if the server allows it.\n- **A new Settings.** Everything has its own page, and the list shows what's on and what's chosen.\n\n### Fixed\n- **Saved Apple IDs disappeared** when switching between them. AltLoad brings back the ones it lost, if their password was saved. (#36)\n- **Sign-in stopped with a 503.** Apple refuses the sign-in data of some anisette servers with the same error it uses for \"busy\". AltLoad now goes on to the next server instead of making you wait. (#34)\n- **\"Nothing answered as the pairing service\".** When the iPhone's pairing service is slow to answer, AltLoad tries it again. If it still fails, the error says more about why. (#35)",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
+      "size": 12985681
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "Native Swift Pixiv client for iPhone and iPad.",
+      "localizedDescription": "Native Swift Pixiv client for iPhone and iPad, built for Liquid Glass.\n\nFeatures:\n- Pure Swift UI, true-black Dark Mode, and iPad layouts\n- Illustrations, manga, auto-playing Ugoira, rankings, and 10+ Pixivision article formats\n- Multi-dimensional tag, AI, and bookmark filtering across artworks and novels\n- CoreText light novel reader with page-turn animations and bilingual reading\n- Offline system translation and optional custom AI translation\n- Reverse image search via SauceNAO, Ascii2D, and Trace.moe\n- Blur/hide content filters, Face ID lock, and local browsing stats\n\nRequires iOS / iPadOS 26.0+. Free and open source under GNU GPL v3.\n\nSource: PixAP",
+      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
+      "tintColor": "#42A5F5",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-01-home.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-02-detail.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-03-search.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-04-ranking.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-05-profile.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-06-novel-bilingual.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-07-stats.jpg",
+            "width": 945,
+            "height": 2052
+          }
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-01-home.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-02-detail.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-03-profile.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-04-novel-bilingual.jpg",
+            "width": 2048,
+            "height": 1536
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.4.1",
+          "buildVersion": "573",
+          "date": "2026-12-14T08:43:36-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+          "size": 16942510,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.4.0",
+          "buildVersion": "572",
+          "date": "2026-12-13T12:14:43-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\n**Major Update**: A major refresh for novels, unified history, and smoother everyday performance.\n\n- **Refreshed Novel Experience**: Redesigned novel details, series chapters, and novel search, with automatic last-read tracking per series and smoother page turns and bilingual translation.\n- **Unified History & Privacy Lock**: Illustration and novel history now live in one place with separate clear options, plus new History & Stats Lock and Filter History toggles.\n- **Easier Viewing & Search**: Tap to translate images right from the photo viewer bar, one-tap save all in artwork detail (or long-press a single image), and enjoy a pinned search bar with a quick scroll-to-top button.\n- **Faster & More Reliable**: Noticeably smoother long-manga scrolling, animated artwork playback, feed loading, and cache handling.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
+          "size": 16526416,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.3.9",
+          "buildVersion": "571",
+          "date": "2026-12-12T09:38:40-05:00",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Swipe-to-Switch & Edge Return**: Swipe smoothly through artworks from any list with automatic tail loading; right-edge swipe-back now works seamlessly alongside swipe-to-switch with instant interactive zoom-back from both edges.\n- **Smoother Photo Viewer Paging**: Improved horizontal paging responsiveness whether zoomed in or at 1x, preserving silky panning inertia while making boundary page turns effortless and resetting zoom on page changes.\n- **Reliability & Polish**: Hardened preference migration across upgrades, sped up the multi-page quick-jump guide, and streamlined settings and UI copy.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
+          "size": 15834359,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.3.7",
+          "buildVersion": "569",
+          "date": "2026-12-10T21:49:16-05:00",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Image Translation (Full Release)**: Graduating from experimental to full release with sharper text grounding and cleaner typesetting, rotated text and inline accent colors, and tap-to-peek original comparison. Added **Auto-Translate on Swipe** and configurable **1–5 Page Prefetch** in AI Translation settings for effortless multi-page manga reading, plus automatic on-device offline fallback for specific artworks.\n- **Localized Release Notes & History**: Release notes now automatically adapt to your in-app language (English, Simplified/Traditional Chinese, Japanese, Korean) with instant switching. Added a **Release Notes** entry in *About* and a recent 5-version history section inside the update details sheet.\n- **Single-Paragraph Menu in Novel Reader**: Long-press any paragraph to open a native context menu without accidentally triggering page turns or toggling reader controls.\n- **Widgets & UI Polish**: Fixed Home Screen widget scrim legibility in Clear/Tinted modes and capped archival image memory across sizes; stabilized artist profile header sizing on iPhone/iPad, smoothed comment translation animations, and tightened settings copy.\n\n### Also Included from v2.3.6\n\nIn case you missed v2.3.6, this release also includes:\n\n- **Faster Launch & Search**: Choose the exact Home feed or QuickView tab for *Open on Launch*, and tap the Search tab again while on Search to summon the keyboard.\n- **Reliable Downloads**: Fixed stuck downloads for novel fonts and offline translation packs with live progress and background continuation.\n- **More Controls**: Added widget content filtering, novel keyword muting, and configurable image disk cache limits.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
+          "size": 15831948,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.3.6",
+          "buildVersion": "568",
+          "date": "2026-12-10T05:54:14-05:00",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.6/PixAP-iOS.ipa",
+          "size": 15585762,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Take a photo to run reverse image search via SauceNAO, Ascii2D, or Trace.moe.",
+          "NSFaceIDUsageDescription": "Protect your app, browsing history, and local statistics with Face ID.",
+          "NSPhotoLibraryAddUsageDescription": "Save illustrations and manga pages directly to your Photo Library.",
+          "NSPhotoLibraryUsageDescription": "Access your Photo Library to save artworks, organize albums, and pick images for reverse image search."
+        }
+      },
+      "version": "2.4.1",
+      "versionDate": "2026-12-14T08:43:36-05:00",
+      "versionDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+      "size": 16942510
+    },
+    {
+      "name": "PT Mate",
+      "bundleIdentifier": "com.github.justlookatnow.ptmate",
+      "developerName": "JustLookAtNow",
+      "subtitle": "PT private tracker companion",
+      "localizedDescription": "PT Mate is a Flutter-based private tracker client for browsing, searching, and managing downloads across multiple PT sites.\n\nSource: PT Mate",
+      "iconURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/mt.png",
+      "tintColor": "#1D4ED8",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/1.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/2.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/3.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.29.10",
+          "date": "2026-12-14T08:43:22-05:00",
+          "localizedDescription": "Changes in this release\n- 适配新版猪猪（PigGo Lab API），支持无关键词浏览及分类标签显示；旧版 Cookie 用户需重新配置 API Token。\n- 修复首页搜索栏不显示已提交的关键词。\n- 更新 Flutter / Android 构建工具链，修复 Android 发布检查的兼容问题。\n- 修正 SideStore 源和 README 截图资源。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `198`\n- Source commit: `8c363a5c2a45b704dca57b18fc90193993980b31`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.10/pt_mate-2.29.10-unsigned.ipa",
+          "size": 14505075
+        },
+        {
+          "version": "2.29.9",
+          "date": "2026-11-30T00:51:16-05:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.29.9\n\n🎉Highlights\n\n- 优化首页、站点选择和种子列表布局，统一多个页面的主题样式。\n\n✨新增功能\n\n- 设置中新增网络超时选项，可分别调整连接、发送和接收的等待时间。\n\n🐛修复问题\n\n- 批量刷新站点状态时，单个站点完成检查后立即保存结果，中途退出也能保留已完成的结果。\n\n🔧性能优化\n\n- 支持图片磁盘缓存，重启应用后仍可复用有效缓存，减少重复下载。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `197`\n- Source commit: `f9f7e783e3ce5a606293cdec48ad7d980a4c9c3b`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.9/pt_mate-2.29.9-unsigned.ipa",
+          "size": 14138482
+        },
+        {
+          "version": "2.29.8",
+          "date": "2026-11-16T03:23:46-05:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.29.8\n\n✨新增功能\n- 封面画廊新增收藏和下载按钮。\n\n🐛修复问题\n- 修复 Android 后台下载更新后无法继续安装的问题，并支持复用已下载的安装包。\n- 修复 WebDAV 错误提示不准确及配置弹窗自动滚动的问题。\n- 修正标签连字符边界判断，补全 VR 标签识别。\n- 改善 Android 安全存储兼容性，新建存储时若加密检测失败，可自动回退明文存储。\n- 记住明文存储警告的确认状态，避免重复提示。\n\n🔧性能优化\n- 缩短种子列表左右滑动的触发距离，让滑动操作更灵敏。\n\n📋其它\n- 完善安全存储失败时的诊断信息，便于排查问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `196`\n- Source commit: `e25012bf15a2ad2460c86f64cc35b799b44534c6`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.8/pt_mate-2.29.8-unsigned.ipa",
+          "size": 14091051
+        },
+        {
+          "version": "2.29.5",
+          "date": "2026-10-21T09:04:16-04:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.29.5\n\n✨新增功能\n- 种子列表新增“左滑收藏，右滑下载”模式，可在设置中切换。\n- 配置备份与恢复支持保存种子列表滑动方式。\n\n🐛修复问题\n- 修复下载、收藏操作遇到部分超时异常时未能自动重试的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `193`\n- Source commit: `5ae2f84b58ff186ad3250d546e6a2087d437be87`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.5/pt_mate-2.29.5-unsigned.ipa",
+          "size": 14084035
+        },
+        {
+          "version": "2.29.4",
+          "date": "2026-10-18T02:12:52-04:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.29.4\n\n✨新增功能\n- 优化首页搜索弹框布局及分类、搜索策略选项样式，适配不同屏幕尺寸。\n\n🐛修复问题\n- 修复封面全屏预览双指缩放与滑动翻页的手势冲突。\n- 修复首页排序按钮未使用主题色的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `192`\n- Source commit: `1da123e52e25ad5a6fe4f703d485128b21cc0d81`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.4/pt_mate-2.29.4-unsigned.ipa",
+          "size": 14070391
+        },
+        {
+          "version": "2.29.3",
+          "date": "2026-10-05T02:53:20-04:00",
+          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.3\n\n✨新增功能\n- 聚合搜索整合到首页，可在搜索面板切换当前站点或聚合搜索，搜索结果直接显示在首页。\n\n🐛修复问题\n- 支持在 iOS 种子详情页侧滑返回。\n- 修复标签展示设置未同步控制种子列表项标签的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `191`\n- Source commit: `68651029bd3b7d449b9d01f023f76d84f4768449`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.3/pt_mate-2.29.3-unsigned.ipa",
+          "size": 14072806
+        },
+        {
+          "version": "2.29.2",
+          "date": "2026-09-30T03:37:58-04:00",
+          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.2\n\n✨新增功能\n- 新增“自动添加站点标签”开关，开启后为下载任务自动附加“站点/站点名称”标签，方便分类管理。\n\n🐛修复问题\n- 支持 Android 旧版安全数据迁移，通过备份恢复已有的 Cookie、API Key 和密码。\n- 修复首页切换站点或筛选条件后，旧请求覆盖当前结果的问题。\n- 修复 qBittorrent 分类菜单在小屏幕上显示不全的问题，支持滚动选择分类。\n\n📋其它\n- 将“尝鲜（接收 Beta 版本更新）”开关移至“关于”页面的应用更新区域。\n\n祝大家国庆快乐 🎆🎇\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `190`\n- Source commit: `210497bdece02c72fa3887031abdf57da81f206c`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.2/pt_mate-2.29.2-unsigned.ipa",
+          "size": 14068353
+        },
+        {
+          "version": "2.29.0",
+          "date": "2026-09-11T05:45:54-04:00",
+          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.0\n\n🎉Highlights\n- Android 安全存储全面加固：设备不支持 OAEP+GCM 时自动降级为应用私有目录明文存储，并在设置页明确提示风险，同时提供旧数据恢复与重置入口，解决部分设备凭据完全无法读写的问题。\n\n✨新增功能\n- 封面查看器在原始尺寸下支持垂直滑动翻页：向上滑切换下一张、向下滑切换上一张（放大/平移状态下仍为拖动图片）。\n\n🐛修复问题\n- 修复封面画廊分页加载更多数据后，右翻按钮不显示的问题。\n- 修复从封面画廊查看大图返回后，列表封面小图未刷新的问题。\n- 修复 Android 安全存储事务读取异常、旧版数据恢复校验不通过，导致已保存的 Cookie/API Key/密码无法读取的问题。\n- 完善安全存储失败诊断，恢复页面可显示具体失败阶段与原因，便于定位问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `188`\n- Source commit: `e9cd7fac343b0505d4deebc87b1c1f04881623b8`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.0/pt_mate-2.29.0-unsigned.ipa",
+          "size": 14013799
+        },
+        {
+          "version": "2.28.1",
+          "date": "2026-08-18T07:57:12-04:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.28.1\n\n🎉Highlights\n- 封面查看器全新升级：支持左右翻页浏览，并与列表滚动智能联动，浏览体验更流畅\n\n✨新增功能\n- 收藏和下载操作新增超时自动重试，弱网环境下更稳定\n- 封面查看器支持左右翻页并联动滚动列表\n\n🐛修复问题\n- 优惠标签支持分钟级倒计时，时间展示更精准\n- 修复分类名称过长时的显示问题，最多显示两行\n- 扩大封面加载失败后的重试点击区域，操作更易触发\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `187`\n- Source commit: `b2972c751a734764bb55a6ce7d38fc3149858c75`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.28.1/pt_mate-2.28.1-unsigned.ipa",
+          "size": 13772453
+        },
+        {
+          "version": "2.28.0",
+          "date": "2026-08-07T03:28:41-04:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.28.0\n\n🎉Highlights\n\n- 聚合搜索体验升级：统一搜索交互，支持增量结果展示、错误查看及失败站点单独重试。\n- 加固 Android 安全存储保护，并新增异常提示与备份恢复引导。\n\n✨新增功能\n\n- 新增 Jpopsuki、杏坛站点支持及杏坛分类。\n- 新增 VR、8K 标签识别。\n\n🐛修复问题\n\n- 修复 ruTorrent 保存目录不存在导致任务添加失败、302 错误及列表顺序问题。\n- 修复站点设置操作按钮被悬浮按钮遮挡的问题。\n- 修复 Linux 无 Keyring 环境下的安全存储回退问题。\n- 优化首页站点切换按钮显示。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `186`\n- Source commit: `0fe5811acc1481a1590985141d55b6788995da46`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.28.0/pt_mate-2.28.0-unsigned.ipa",
+          "size": 13761318
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.29.10",
+      "versionDate": "2026-12-14T08:43:22-05:00",
+      "versionDescription": "Changes in this release\n- 适配新版猪猪（PigGo Lab API），支持无关键词浏览及分类标签显示；旧版 Cookie 用户需重新配置 API Token。\n- 修复首页搜索栏不显示已提交的关键词。\n- 更新 Flutter / Android 构建工具链，修复 Android 发布检查的兼容问题。\n- 修正 SideStore 源和 README 截图资源。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `198`\n- Source commit: `8c363a5c2a45b704dca57b18fc90193993980b31`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+      "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.10/pt_mate-2.29.10-unsigned.ipa",
+      "size": 14505075
+    },
+    {
+      "name": "SoundCloud++",
+      "bundleIdentifier": "com.soundcloud.TouchApp",
+      "developerName": "VAXMG",
+      "subtitle": "SoundCloud with no ads! Read Description.",
+      "localizedDescription": "Steps to unlock SoundCloud Go+ and Downloading Songs:\n\n1.) Open SoundCloud\n2.) Press and hold the Home button on the bottom-left corner of the tab bar\n3.) Tap Settings ⚙️ on the bottom\n4.) Toggle on: Unlock Plus Subscription, Download Songs\n5.) Tap the checkmark ✔️ icon on the top-right corner and click Restart Now\n\nSteps to Download Songs:\n\n1.) Play any song\n2.) Tap the orange 🟠 Download icon ⬇️ to download the song\n3.) Swipe down to exit the song\n4.) Press and hold the Home button on the bottom-left corner of the tab bar\n5.) Tap the downloaded song to play it\n6.) Swipe down to exit the song\n7.) Swipe from right-to-left on the downloaded song you want to export\n8.) Tap Save to Files, choose where you want to save the song, then tap Save\n\nSource: WuXu's Library",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/36/22f936bd-f61d-d1e1-8227-7352688e9367/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#0A0A0A",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/5c/b1/555cb18f-d974-428d-9233-e2b6d36f3694/01.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/60/69/a26069d7-2b4a-2405-5643-c7c90338de09/02.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/d7/d6/02d7d6c9-99a5-33ac-3d3b-f0c1d2980398/03.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/f6/38/37f6384f-ae80-8e83-3f2b-806fb6fd4ad2/04.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/99/25/57992551-9713-826b-99d2-698ca86e5532/05.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/44/4a/35444a3a-ccc7-b520-e536-c4f1567cf488/6_U00279.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/a2/5d/6aa25d36-12c5-6772-2bcb-4afb4bea9b60/07.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/1f/4d/c61f4d4f-567a-fc0f-4db9-7e6c197a07c2/08.jpg/320x480bb.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "9.3.0",
+          "date": "2026-12-14T00:00:00-05:00",
+          "localizedDescription": "• SoundCloud updated to v9.3.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.3.0.+.NexaSC-b5.ipa",
+          "size": 168471821,
+          "sha256": "4aefb9eaea1aa09c151d7bc00c31eb0070812d2f3dfbcb75cb9b3e8ca2fdee8b"
+        },
+        {
+          "version": "9.2.1",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "• SoundCloud updated to v9.2.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.2.1.+.NexaSC-b5.ipa",
+          "size": 166904495,
+          "sha256": "ba556e98cdd5af5d50fad9958b8cc17190fbd53d3451ae0231e1e4aabf634ffd"
+        },
+        {
+          "version": "9.1.0",
+          "date": "2026-11-25T00:00:00-05:00",
+          "localizedDescription": "• SoundCloud updated to v9.1.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.1.0.+.NexaSC-b5.ipa",
+          "size": 166748130,
+          "sha256": "da2b2e51decb34103f6ab6e1e9b8f48c3930088e1abb1407517ad9b56cf68954"
+        },
+        {
+          "version": "9.0.0",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "• SoundCloud updated to v9.0.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.0.0.+.NexaSC-b5.ipa",
+          "size": 164248079,
+          "sha256": "cf7be35bd96116789c13ce25bef6cd1f796f5952b2ee776380d270a086c4da68"
+        },
+        {
+          "version": "8.86.0",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "• SoundCloud updated to v8.86.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.86.0.+.NexaSC-b5.ipa",
+          "size": 214716051,
+          "sha256": "3e37c8bef0198262b6b8a936772edfeed19c68ba4e528497dc9f382a117ff660"
+        },
+        {
+          "version": "8.85.0",
+          "date": "2026-11-02T00:00:00-05:00",
+          "localizedDescription": "• SoundCloud updated to v8.85.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.85.0.+.NexaSC.fixed.ipa",
+          "size": 340224194,
+          "sha256": "ca4bd0286bee8bb7fe96eb46532da97842dfff4113bf21d0ca27b2c32af92209"
+        },
+        {
+          "version": "8.84.0",
+          "date": "2026-10-27T00:00:00-04:00",
+          "localizedDescription": "• SoundCloud updated to v8.84.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.84.0.+.NexaSC.ipa",
+          "size": 227577628,
+          "sha256": "ebf631e0b830f5dd54574cbd7d3919f0b019ac5a346892217063038b7a231eeb"
+        },
+        {
+          "version": "8.83.1",
+          "date": "2026-10-25T00:00:00-04:00",
+          "localizedDescription": "• SoundCloud updated to v8.83.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.83.1.NexaSC.ipa",
+          "size": 227742189,
+          "sha256": "f2f986efc8ee5e32127378852cb6f429084e71b344cafadff9ce0d2348e47054"
+        },
+        {
+          "version": "8.83.0",
+          "date": "2026-10-19T00:00:00-04:00",
+          "localizedDescription": "• SoundCloud updated to v8.83.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.83.0.NexaSC.ipa",
+          "size": 227377895,
+          "sha256": "372650e63febf9bd7f5ddf20b7cd7a74d9e038074bcb0fd5928095dd2b21cbb2"
+        },
+        {
+          "version": "8.71.0",
+          "date": "2026-07-28T00:00:00-04:00",
+          "localizedDescription": "• SoundCloud++ updated to v8.71.0\n• Replaced Tweak",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud++.v8.71.0.ipa",
+          "size": 117581520,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.carplay-audio",
+          "com.apple.developer.mediasetup",
+          "com.apple.developer.siri",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSBluetoothPeripheralUsageDescription": "SoundCloud would like to use bluetooth.",
+          "NSCameraUsageDescription": "bla-bla-bla",
+          "NSLocalNetworkUsageDescription": "SoundCloud uses the local network to discover Cast-enabled devices on your WiFi network.",
+          "NSMicrophoneUsageDescription": "SoundCloud would like to use the microphone.",
+          "NSPhotoLibraryAddUsageDescription": "SoundCloud would like to access the photos library.",
+          "NSPhotoLibraryUsageDescription": "SoundCloud would like to store a photo.",
+          "NSSiriUsageDescription": "SoundCloud would like to use Siri",
+          "NSUserTrackingUsageDescription": "This helps us personalize your tracks and show ads that match your energy."
+        }
+      },
+      "version": "9.3.0",
+      "versionDate": "2026-12-14T00:00:00-05:00",
+      "versionDescription": "• SoundCloud updated to v9.3.0",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.3.0.+.NexaSC-b5.ipa",
+      "size": 168471821
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11583",
+          "marketingVersion": "3.4.0-alpha.20261214.e0240ec",
+          "date": "2026-12-14T00:00:00-05:00",
+          "localizedDescription": "Alpha build e0240ec · 2026-12-14\n\nChanges in this build:\n• bump dolphin\n• build(stella): fall back to source when the prebuilt engine is stale (#3999)\n• [Agent] fix: probe rpath candidates lazily in the framework check (#3998)\n• build: make the embedded-framework check follow dyld load order (#3997)\n• build: fail the archive when an extension links a framework the app doesn't ship (#3996)\n• [Agent] Remind sideloaded installs about updates and signing (#3995)\n• [Agent] build: fetch custom libretro dylibs without a token (#3994)\n• bump dolphin\n• CI: upload smoke-build simulator app to Revyl for Proof of Changes (#3991)\n• build(dolphin): pin core ee512239ff with shader mode rebuild and PGO\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 792996527,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-14T00:00:00-05:00",
+      "versionDescription": "Alpha build e0240ec · 2026-12-14\n\nChanges in this build:\n• bump dolphin\n• build(stella): fall back to source when the prebuilt engine is stale (#3999)\n• [Agent] fix: probe rpath candidates lazily in the framework check (#3998)\n• build: make the embedded-framework check follow dyld load order (#3997)\n• build: fail the archive when an extension links a framework the app doesn't ship (#3996)\n• [Agent] Remind sideloaded installs about updates and signing (#3995)\n• [Agent] build: fetch custom libretro dylibs without a token (#3994)\n• bump dolphin\n• CI: upload smoke-build simulator app to Revyl for Proof of Changes (#3991)\n• build(dolphin): pin core ee512239ff with shader mode rebuild and PGO\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 792996527
     },
     {
       "name": "iCube",
@@ -132,11 +796,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1285",
-          "date": "2026-12-13T22:23:13-05:00",
+          "buildVersion": "1287",
+          "date": "2026-12-13T23:45:26-05:00",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1285.ipa",
-          "size": 145950810,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
+          "size": 145950803,
           "minOSVersion": "17.0"
         }
       ],
@@ -145,62 +809,10 @@
         "privacy": {}
       },
       "version": "1.0.0",
-      "versionDate": "2026-12-13T22:23:13-05:00",
+      "versionDate": "2026-12-13T23:45:26-05:00",
       "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1285.ipa",
-      "size": 145950810
-    },
-    {
-      "name": "Ultimate Lemmix",
-      "bundleIdentifier": "academy.glasscode.ultimatelemmix",
-      "developerName": "Erik Veland",
-      "subtitle": "Rescue the crowd in pixel puzzles.",
-      "localizedDescription": "Guide the crowd through pixel puzzles. Play three starter levels, take turns in local Hot Seat, and find new levels in Creator Spotlight.\n\nSource: Ultimate Lemmings",
-      "iconURL": "https://raw.githubusercontent.com/ErikVeland/Lemmings/b55d48983d5690fdb54f2401ef027bc3fb5572db/Apps/UltimateLemmixIOS/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.2",
-          "buildVersion": "131",
-          "date": "2026-12-13T21:07:45-05:00",
-          "localizedDescription": "Play 80 Fiat Lem! levels with imported NeoLemmix styles. This update fixes replay timing, Golden Path results and Hot Seat save labels. Build 131 fixes a crash when audio effects stop during a transition.",
-          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2-build131-ios/UltimateLemmixIOS.ipa",
-          "size": 75450690,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.8.1",
-          "buildVersion": "119",
-          "date": "2026-11-30T03:14:04-05:00",
-          "localizedDescription": "Browse the monthly Creator Spotlight and play levels with their original pack credits. Tap a neighbouring cover to select it.",
-          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-2.8.1-ios/UltimateLemmixIOS.ipa",
-          "size": 72996830,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "beta-reports-active",
-          "com.apple.developer.game-center",
-          "com.apple.developer.icloud-container-environment",
-          "com.apple.developer.icloud-container-identifiers",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.team-identifier",
-          "com.apple.developer.ubiquity-container-identifiers",
-          "com.apple.security.application-groups",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSCalendarsFullAccessUsageDescription": "The Desk Clock shows your next event on the signpost. Lemmix cannot change your calendar.",
-          "NSCalendarsUsageDescription": "The Desk Clock shows your next event on the signpost. Lemmix cannot change your calendar."
-        }
-      },
-      "version": "3.2",
-      "versionDate": "2026-12-13T21:07:45-05:00",
-      "versionDescription": "Play 80 Fiat Lem! levels with imported NeoLemmix styles. This update fixes replay timing, Golden Path results and Hot Seat save labels. Build 131 fixes a crash when audio effects stop during a transition.",
-      "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2-build131-ios/UltimateLemmixIOS.ipa",
-      "size": 75450690
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
+      "size": 145950803
     },
     {
       "name": "Apollo Reborn",
@@ -358,6 +970,47 @@
       "size": 136008597
     },
     {
+      "name": "YTMusicUltimate",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "dayanch96",
+      "localizedDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.50.2 | YTMusicUltimate_9.50.2_2.4.1\n\n> [!WARNING]\r\n> - Tweak is outdated by now, so expect bugs and glitches. or use YTMACE instead. \r\n\r\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page\n\nSource: YouProEXTRA",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
+      "tintColor": "#FF0000",
+      "versions": [
+        {
+          "version": "9.50.2",
+          "date": "2026-12-13T19:48:02-05:00",
+          "localizedDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.50.2 | YTMusicUltimate_9.50.2_2.4.1\n\n> [!WARNING]\r\n> - Tweak is outdated by now, so expect bugs and glitches. or use YTMACE instead. \r\n\r\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
+          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa54/YTMusicUltimate_9.50.2_2.4.1.ipa",
+          "size": 109153784
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
+          "com.apple.developer.siri",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
+          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
+        }
+      },
+      "version": "9.50.2",
+      "versionDate": "2026-12-13T19:48:02-05:00",
+      "versionDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.50.2 | YTMusicUltimate_9.50.2_2.4.1\n\n> [!WARNING]\r\n> - Tweak is outdated by now, so expect bugs and glitches. or use YTMACE instead. \r\n\r\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
+      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa54/YTMusicUltimate_9.50.2_2.4.1.ipa",
+      "size": 109153784
+    },
+    {
       "name": "YouMod",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Tonwalter888",
@@ -409,287 +1062,6 @@
       "versionDescription": "[YouMod] YouTube 21.50.4 | YouMod_21.50.4_2.0.0\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - 🫧 Liquid Glass Support\r\n> - ❕ Restart app after first launch\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
       "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.50.4_2.0.0.ipa",
       "size": 138358228
-    },
-    {
-      "name": "YTMACE",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "itzzace0",
-      "localizedDescription": "YTMACE 0.1.4 | YouTube Music 9.50.2 | YTMACE_0.1.4_YouTubeMusic_9.50.2\n\n⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Built on YouTube Music 9.50\n• Pause and resume downloads from the Downloads list\n• Start From Beginning: play downloads from the start (Downloads settings)\n• YTMACE Compact tab bar option (Liquid Glass › Tab Bar)\n• Explore can be added as a tab (Tabs)\n• Upgrade tab is hidden by default\n• Cast to TVs on sideloaded installs\n\nFixed:\n• Liked Music downloads only got about 20 songs\n• Tab bar is black with OLED on\n• Removed the YouTube tab bar option, which was broken\n\nThe IPA is built on YouTube Music 9.50 and needs iOS 17 or newer.\n\nSource: YouProEXTRA",
-      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
-      "tintColor": "#FF0000",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "9.50.2",
-          "date": "2026-12-13T16:46:08-05:00",
-          "localizedDescription": "YTMACE 0.1.4 | YouTube Music 9.50.2 | YTMACE_0.1.4_YouTubeMusic_9.50.2\n\n⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Built on YouTube Music 9.50\n• Pause and resume downloads from the Downloads list\n• Start From Beginning: play downloads from the start (Downloads settings)\n• YTMACE Compact tab bar option (Liquid Glass › Tab Bar)\n• Explore can be added as a tab (Tabs)\n• Upgrade tab is hidden by default\n• Cast to TVs on sideloaded installs\n\nFixed:\n• Liked Music downloads only got about 20 songs\n• Tab bar is black with OLED on\n• Removed the YouTube tab bar option, which was broken\n\nThe IPA is built on YouTube Music 9.50 and needs iOS 17 or newer.",
-          "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.1.4/YTMACE_0.1.4_YouTubeMusic_9.50.2.ipa",
-          "size": 105209684
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.security.application-groups",
-          "keychain-access-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
-          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
-          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
-        }
-      },
-      "version": "9.50.2",
-      "versionDate": "2026-12-13T16:46:08-05:00",
-      "versionDescription": "YTMACE 0.1.4 | YouTube Music 9.50.2 | YTMACE_0.1.4_YouTubeMusic_9.50.2\n\n⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Built on YouTube Music 9.50\n• Pause and resume downloads from the Downloads list\n• Start From Beginning: play downloads from the start (Downloads settings)\n• YTMACE Compact tab bar option (Liquid Glass › Tab Bar)\n• Explore can be added as a tab (Tabs)\n• Upgrade tab is hidden by default\n• Cast to TVs on sideloaded installs\n\nFixed:\n• Liked Music downloads only got about 20 songs\n• Tab bar is black with OLED on\n• Removed the YouTube tab bar option, which was broken\n\nThe IPA is built on YouTube Music 9.50 and needs iOS 17 or newer.",
-      "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.1.4/YTMACE_0.1.4_YouTubeMusic_9.50.2.ipa",
-      "size": 105209684
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "Native Swift Pixiv client for iPhone and iPad.",
-      "localizedDescription": "Native Swift Pixiv client for iPhone and iPad, built for Liquid Glass.\n\nFeatures:\n- Pure Swift UI, true-black Dark Mode, and iPad layouts\n- Illustrations, manga, auto-playing Ugoira, rankings, and 10+ Pixivision article formats\n- Multi-dimensional tag, AI, and bookmark filtering across artworks and novels\n- CoreText light novel reader with page-turn animations and bilingual reading\n- Offline system translation and optional custom AI translation\n- Reverse image search via SauceNAO, Ascii2D, and Trace.moe\n- Blur/hide content filters, Face ID lock, and local browsing stats\n\nRequires iOS / iPadOS 26.0+. Free and open source under GNU GPL v3.\n\nSource: PixAP",
-      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
-      "tintColor": "#42A5F5",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-01-home.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-02-detail.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-03-search.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-04-ranking.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-05-profile.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-06-novel-bilingual.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-07-stats.jpg",
-            "width": 945,
-            "height": 2052
-          }
-        ],
-        "ipad": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-01-home.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-02-detail.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-03-profile.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-04-novel-bilingual.jpg",
-            "width": 2048,
-            "height": 1536
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.4.0",
-          "buildVersion": "572",
-          "date": "2026-12-13T12:14:43-05:00",
-          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\n**Major Update**: A major refresh for novels, unified history, and smoother everyday performance.\n\n- **Refreshed Novel Experience**: Redesigned novel details, series chapters, and novel search, with automatic last-read tracking per series and smoother page turns and bilingual translation.\n- **Unified History & Privacy Lock**: Illustration and novel history now live in one place with separate clear options, plus new History & Stats Lock and Filter History toggles.\n- **Easier Viewing & Search**: Tap to translate images right from the photo viewer bar, one-tap save all in artwork detail (or long-press a single image), and enjoy a pinned search bar with a quick scroll-to-top button.\n- **Faster & More Reliable**: Noticeably smoother long-manga scrolling, animated artwork playback, feed loading, and cache handling.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
-          "size": 16526416,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.9",
-          "buildVersion": "571",
-          "date": "2026-12-12T09:38:40-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Swipe-to-Switch & Edge Return**: Swipe smoothly through artworks from any list with automatic tail loading; right-edge swipe-back now works seamlessly alongside swipe-to-switch with instant interactive zoom-back from both edges.\n- **Smoother Photo Viewer Paging**: Improved horizontal paging responsiveness whether zoomed in or at 1x, preserving silky panning inertia while making boundary page turns effortless and resetting zoom on page changes.\n- **Reliability & Polish**: Hardened preference migration across upgrades, sped up the multi-page quick-jump guide, and streamlined settings and UI copy.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
-          "size": 15834359,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.7",
-          "buildVersion": "569",
-          "date": "2026-12-10T21:49:16-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Image Translation (Full Release)**: Graduating from experimental to full release with sharper text grounding and cleaner typesetting, rotated text and inline accent colors, and tap-to-peek original comparison. Added **Auto-Translate on Swipe** and configurable **1–5 Page Prefetch** in AI Translation settings for effortless multi-page manga reading, plus automatic on-device offline fallback for specific artworks.\n- **Localized Release Notes & History**: Release notes now automatically adapt to your in-app language (English, Simplified/Traditional Chinese, Japanese, Korean) with instant switching. Added a **Release Notes** entry in *About* and a recent 5-version history section inside the update details sheet.\n- **Single-Paragraph Menu in Novel Reader**: Long-press any paragraph to open a native context menu without accidentally triggering page turns or toggling reader controls.\n- **Widgets & UI Polish**: Fixed Home Screen widget scrim legibility in Clear/Tinted modes and capped archival image memory across sizes; stabilized artist profile header sizing on iPhone/iPad, smoothed comment translation animations, and tightened settings copy.\n\n### Also Included from v2.3.6\n\nIn case you missed v2.3.6, this release also includes:\n\n- **Faster Launch & Search**: Choose the exact Home feed or QuickView tab for *Open on Launch*, and tap the Search tab again while on Search to summon the keyboard.\n- **Reliable Downloads**: Fixed stuck downloads for novel fonts and offline translation packs with live progress and background continuation.\n- **More Controls**: Added widget content filtering, novel keyword muting, and configurable image disk cache limits.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
-          "size": 15831948,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.6",
-          "buildVersion": "568",
-          "date": "2026-12-10T05:54:14-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.6/PixAP-iOS.ipa",
-          "size": 15585762,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.5",
-          "buildVersion": "567",
-          "date": "2026-12-07T10:57:58-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- 优化小说翻页稳定性与已译章节缓存，改善特辑正文翻译体验。\n- 修复大图手势关闭、评论区键盘适配、iPad 布局间距与统计页切后台锁定问题。\n- 补全登录、历史、下载与设置页多语言文案，统一液态玻璃外观切换与外链图标。\n- 用户可以选择参与完全匿名地将用户总数+1\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.5/PixAP-iOS.ipa",
-          "size": 14114656,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Take a photo to run reverse image search via SauceNAO, Ascii2D, or Trace.moe.",
-          "NSFaceIDUsageDescription": "Protect your app, browsing history, and local statistics with Face ID.",
-          "NSPhotoLibraryAddUsageDescription": "Save illustrations and manga pages directly to your Photo Library.",
-          "NSPhotoLibraryUsageDescription": "Access your Photo Library to save artworks, organize albums, and pick images for reverse image search."
-        }
-      },
-      "version": "2.4.0",
-      "versionDate": "2026-12-13T12:14:43-05:00",
-      "versionDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\n**Major Update**: A major refresh for novels, unified history, and smoother everyday performance.\n\n- **Refreshed Novel Experience**: Redesigned novel details, series chapters, and novel search, with automatic last-read tracking per series and smoother page turns and bilingual translation.\n- **Unified History & Privacy Lock**: Illustration and novel history now live in one place with separate clear options, plus new History & Stats Lock and Filter History toggles.\n- **Easier Viewing & Search**: Tap to translate images right from the photo viewer bar, one-tap save all in artwork detail (or long-press a single image), and enjoy a pinned search bar with a quick scroll-to-top button.\n- **Faster & More Reliable**: Noticeably smoother long-manga scrolling, animated artwork playback, feed loading, and cache handling.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
-      "size": 16526416
-    },
-    {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "Your iPhone is the computer now.",
-      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
-      "tintColor": "#4C8DFF",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "2.3.1",
-          "date": "2026-12-13T11:20:55-05:00",
-          "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
-          "size": 12843834,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "2.3.0",
-          "date": "2026-12-13T05:44:34-05:00",
-          "localizedDescription": "## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this on in Settings. AltLoad does everything from Apple first, then waits while you switch to its tunnel. (#33)\n- **Check Loopback.** A button in Settings says whether the tunnel works, who answers it, and what to do when nothing does.\n- **More places to download from.** When a store's source or file doesn't answer, AltLoad tries its other ones.\n\n### altpair\n- **Installs more than AltLoad.** AltStore, SideStore, LiveContainer and others, from its menu or with `--app`.\n- **Works in iSH.** It no longer stops with \"Bad system call\", and it finds the tunnel in WireGuard. (#32)\n- `--pause-vpn` waits while you switch VPNs, and `--no-sign-in` leaves the sign-in out.\n\n### Fixed\n- **Deactivated apps still took a slot.** Deactivating now takes the app off your iPhone. AltLoad saves its data first, and puts it back when you activate it. Data an app shares with others can't be saved, so AltLoad asks before going on. (#31)\n\n### Updating\nYour tunnel from 2.2.0 keeps working in AltLoad. To share one tunnel with SideStore, delete it in WireGuard and add it again in **Settings › VPN**.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
-          "size": 12843797,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-11T15:08:05-05:00",
-          "localizedDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
-          "size": 12655110,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-05T12:07:26-05:00",
-          "localizedDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A nightly install shows as the nightly in Your Apps and on the Install screen. Picking Nightly over the regular build, or the other way round, offers Install instead of Refresh.\n- **\"Couldn't read the pairing file: io on plist\".** Pairing files made on a computer without a Wi-Fi address work, a file that can't be used says why, and imported files are checked before they replace a good one.\n- **Codes by text message.** When Apple won't send a text, sign-in starts once more and asks for the code from one of your devices instead of failing.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
-          "size": 12394782,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-30T03:15:15-05:00",
-          "localizedDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is signed without it.\n- **Sources from .json files**, and `altload://source?url=…` links.\n- **Links** that open AltLoad's tools, such as `altload://pair` and `altload://certificates`.\n- **Routes from KML, GeoJSON, CSV and text files.**\n- **Turkish**, and a language picker in Settings.\n- **Developer Mode.** Settings shows whether it's on, and can show its switch in iOS Settings or turn it on.\n- **Report a Problem** opens the GitHub form with your versions and the error filled in, and copies the log.\n- **Release Notes** in About.\n\n### Changed\n- **Network Extensions** is marked as needing a paid developer account.\n- **The simulated location** stays while AltLoad is in the background.\n- **License 6.0**, with clearer sections.\n\n### Fixed\n- **SideStore's 503 at sign-in.** AltLoad gives SideStore settings Apple accepts when it installs it. For one you already have, use Tools › Pairing Files › Place › Fix SideStore Sign-In.\n- **Pairing port.** When the known ports refuse the connection, AltLoad asks for the advertised one again before giving up.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
-          "size": 13689198,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.9.0",
-          "date": "2026-11-29T04:06:01-05:00",
-          "localizedDescription": "## AltLoad 1.9.0\n\nRefreshes that take seconds, a simpler app, and more ways to connect.\n\n### New\n- **Renew in place.** A refresh now gets a new profile instead of downloading and reinstalling the app. Pick how apps are refreshed in Settings › Refreshing, including from the copy AltLoad already has ([#20](https://github.com/mirazbakis/AltLoad/issues/20)).\n- **Mobile data (beta).** Without Wi-Fi, AltLoad connects in Airplane Mode, then goes on with mobile data.\n- **Another iPhone.** Pair a friend's iPhone and install on it from yours.\n- **Install from a link.** Paste a link to an IPA, or open `altload://install?url=…`.\n- **My Apps.** Every sideloaded app and when it expires.\n- **Export your certificate** as a password-protected .p12.\n- **Location:** saved places and GPX routes.\n- **Paid developer accounts.** A paid team is picked by itself, apps stay on the team that signed them, and reminders fit a one-year signing.\n\n### Changed\n- **Simpler Install and Tools screens.**\n- **Faster installs.** Sign-in and the device link run at the same time, files are uploaded over four connections, and AltLoad no longer waits for slow servers and lookups.\n- **Works from iOS 17.4.** Before iOS 27, import a pairing file made once on a computer. From iOS 26.4 it has to be a remote pairing file. Earlier versions of AltLoad needed iOS 18.\n- **Real icons** for UTM, MeloNX and LiveContainer.\n- **altpair runs in one app.** rootshell isn't needed any more, and there is a build for iSH. Pairing no longer uses multicast, which failed with ENETUNREACH ([#21](https://github.com/mirazbakis/AltLoad/issues/21)).\n- **Apple ID Install is off for now**, because Open Minis was removed from the App Store.\n\n### Fixed\n- **Pairing can be cancelled**, and gives up by itself when the device stalls.\n- **The pairing file goes into StikDebug** under the name it reads.\n- **Sign-in prefers anisette servers Apple accepts.**\n- **Apps with ExtensionKit extensions install.** Those extensions are left out.\n- **Pairing survives calls and AirPods connecting**, and Local Network turned off is noticed in seconds.\n- **An internal error shows a message** instead of closing AltLoad.\n\n### Thanks\nRenewing in place was inspired by hsallyyy's Reloader, and the combined pairing file by nab138's iloader.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
-          "size": 13338108,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.8.1",
-          "date": "2026-11-25T11:11:37-05:00",
-          "localizedDescription": "## AltLoad 1.8.1\n\nA fix release for AltLoad crashing when LocalDevVPN is on.\n\n### Fixed\n- **AltLoad crashed a few seconds after opening, or during an install, while LocalDevVPN was on.** Setting up the connection to the iPhone ran out of stack space in 1.8.0. It now runs on a thread with a larger stack. If you installed 1.6.1 to work around this, you can update now.\n- **Clearer connection errors.** When AltLoad can't connect to the iPhone, the error now lists what to try, in order: turn LocalDevVPN off and on, turn off other VPN or proxy apps, use Wi-Fi instead of mobile data, check Developer Mode, reopen AltLoad, and create a new pairing file. When the iPhone rejects the pairing file, it lists how to make a new one.\n\nIf something still fails, open Settings › Logs, tap Copy and paste it into an issue.\n\n### Changed\n- **altpair has its own repository.** Its source is now at [mirazbakis/AltPair](https://github.com/mirazbakis/AltPair), and AltLoad includes it as a submodule. The tools and the install line are unchanged, and their downloads stay on AltLoad's releases. Its readme has a new troubleshooting section with fixes to try in order.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.1/AltLoad.ipa",
-          "size": 12840783,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.8.0",
-          "date": "2026-11-23T12:20:50-05:00",
-          "localizedDescription": "## AltLoad 1.8.0 [BUG FOUND, UPDATE TO LATEST RELEASE]\r\n\r\nSources, Korean, a name for your certificate, and fixes for installs that timed out while connecting and for the Apple ID install tools.\r\n\r\n### New\r\n- **Sources.** Add AltStore and SideStore sources from the Install tab's **…** menu, then browse their apps, read release notes and install them. Apps from a source show **Update** when a newer version is out, in Sources and in Your Apps, and an app's page lists older versions too. Paste an https link or an `altstore://` / `sidestore://` source link; AltStore, SideStore and Husk are one tap away.\r\n- **Korean.** AltLoad and its readme are now in Korean.\r\n- **Certificate name.** Settings › Certificate Name sets the name AltLoad gives the development certificate it requests, which your Apple ID's certificate list shows. Changing it makes AltLoad request a new certificate on the next install or refresh.\r\n\r\n### Fixed\r\n- **\"Couldn't open a tunnel to this device\" during installs.** When an install and the JIT tab connected to the iPhone at the same moment, both could stall. AltLoad now sets up one connection at a time, and gives up on a setup that hangs instead of blocking the next one. The JIT tab also waits for a running install to finish before it lists apps.\r\n- **Pairing tool stuck at \"Reading ifconfig from stdin...\".** rootshell doesn't always finish sending `if.txt`, so the tool waited forever. It now reads `if.txt` by itself. Download it again with the `curl` line.\r\n- **\"Protocol not available (os error 92)\" in Open Minis.** The installer used socket options that Open Minis doesn't support when it fetched the pairing file and checked LocalDevVPN. It no longer does. Run the install line again to get the new installer.\r\n- Spanish, Japanese and Portuguese (Brazil) are now listed as the app's languages, so iOS offers them in Settings › AltLoad › Language.\r\n\r\n### Changed\r\n- **Logs moved to Settings.** Open them from the gear at the top right, under Logs. They now read like a terminal, oldest at the top and scrolled to the newest line.\r\n- The log no longer repeats the pairing port before every device call, only when it changes.\r\n\r\nIf something still fails, open Settings › Logs, tap Copy and paste it into an issue.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.0/AltLoad.ipa",
-          "size": 12739509,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.6.1",
-          "date": "2026-11-19T06:27:13-05:00",
-          "localizedDescription": "## AltLoad 1.6.1\n\nA fix release for installs, JIT and device tools that stopped with \"Connection refused\" or \"tunnel connect timed out\".\n\n### Fixed\n- **\"Connection refused\" on 10.7.0.1:49152.** AltLoad always connected to port 49152, but iOS doesn't keep its pairing service on a fixed port. It usually gets 49152, but after a restart it can move, and every install then failed. AltLoad now looks up the real port over Bonjour. If that doesn't lead to it, AltLoad checks the iPhone's other ports, which takes a few seconds, and remembers the one it finds.\n- **Installs on iOS 27.2.** Since iOS 27.2, the iPhone closes a tunnel's services when a new connection to it identifies itself differently. AltLoad now uses the same identity every time, so installs, refreshes, JIT and AltServer no longer cut each other off.\n- **Tunnel packet size.** AltLoad now caps the tunnel's packet size, which could make the connection stall on recent iOS versions.\n- **A port that never answers** no longer makes an install hang. AltLoad gives up on it after a few seconds and tries the next one.\n\nThe iOS 27.2 and packet-size fixes come from the latest version of idevice by jkcoxson. altpair uses the same update.\n\nAltLoad may ask for Local Network access again so it can find the pairing service. If installing still fails, open Tools › Support › Logs, tap Copy and paste it into an issue.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.1/AltLoad.ipa",
-          "size": 12517789,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.6.0",
-          "date": "2026-11-18T14:04:04-05:00",
-          "localizedDescription": "## AltLoad 1.6.0\n\nLogs, a choice of developer team, more control over entitlements and JIT, and three new languages.\n\n### New\n- **Logs.** Tools › Support › Logs shows what AltLoad did: installs, refreshes, sign-ins, pairing, JIT, AltServer and LocalDevVPN. Filter by category, show errors only, search, copy, share as a file or clear it. Apple ID emails are masked, and passwords, codes, tokens and pairing files are never logged.\n- **Copy Log.** When an install fails, tap Copy Log to copy the error, your AltLoad and iOS versions and the last lines of the log, ready to paste into an issue.\n- **Developer team.** If your Apple ID belongs to more than one team, pick which one signs your apps in Tools › Certificates. Automatic keeps using the first team. The choice is used for installs, refreshes and certificate actions.\n- **Entitlements per app.** Each installed app can use the shared set or its own. There are presets for emulators and JIT apps and for VPN and network tools, plus search. Capabilities that need a paid team are marked, and are skipped on a free team. A new card shows what the last signed profile actually granted.\n- **JIT.** Pin apps and see recent ones at the top of the JIT screen. A new Shortcuts and Siri action, Open App with JIT, lets you pick the app from a list. Long-press AltLoad on the Home Screen to start JIT for your most recent or pinned apps.\n- **Languages.** AltLoad is now in Spanish, Brazilian Portuguese and Japanese, as well as English, German, French, Italian, Russian and Chinese.\n- **Welcome screen.** A short welcome on first launch, with the official download site.\n\n### Fixed\n- **\"Tunnel connect timed out\" when installing.** AltLoad now retries the connection through LocalDevVPN up to three times. If it still fails, the error says what to try: turn LocalDevVPN off and on, turn off other VPN or proxy apps, and check Developer Mode.\n\n### altpair\n- **Team choice.** `--team <ID>`, or pick from a list when your Apple ID has more than one team. altpair remembers the pick.\n- **More reliable.** Downloads retry and resume, network steps retry, and altpair checks that LocalDevVPN is connected before starting.\n- **Clearer.** Numbered steps, a longer `--help`, `--verbose`, a summary at the end, and errors that say what to do next.\n\nOfficial downloads are only on GitHub and mirazbakis.github.io/AltLoad.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.0/AltLoad.ipa",
-          "size": 12454821,
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
-          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
-        }
-      },
-      "version": "2.3.1",
-      "versionDate": "2026-12-13T11:20:55-05:00",
-      "versionDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
-      "size": 12843834
     },
     {
       "name": "Venera Prime",
@@ -2235,33 +2607,6 @@
       "size": 46345730
     },
     {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "Unknown",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源（国内）",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-10T14:13:44-05:00",
-          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
-          "size": 22719774
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.3.0",
-      "versionDate": "2026-12-10T14:13:44-05:00",
-      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
-      "size": 22719774
-    },
-    {
       "name": "AltStore",
       "bundleIdentifier": "com.rileytestut.AltStore",
       "developerName": "Riley Testut",
@@ -3434,44 +3779,6 @@
       "size": 4414945
     },
     {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11573",
-          "marketingVersion": "3.4.0-alpha.20261208.42bbe8f",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Alpha build 42bbe8f · 2026-12-08\n\nChanges in this build:\n• build(deps): emulator-content-server 0.1.10\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 793567441,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-08T00:00:00-05:00",
-      "versionDescription": "Alpha build 42bbe8f · 2026-12-08\n\nChanges in this build:\n• build(deps): emulator-content-server 0.1.10\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 793567441
-    },
-    {
       "name": "Tools for Autodarts",
       "bundleIdentifier": "com.boltapi.autodarts-tools",
       "developerName": "Tobias Thiele",
@@ -3946,154 +4253,6 @@
       "size": 11208937
     },
     {
-      "name": "SoundCloud++",
-      "bundleIdentifier": "com.soundcloud.TouchApp",
-      "developerName": "VAXMG",
-      "subtitle": "SoundCloud with no ads! Read Description.",
-      "localizedDescription": "Steps to unlock SoundCloud Go+ and Downloading Songs:\n\n1.) Open SoundCloud\n2.) Press and hold the Home button on the bottom-left corner of the tab bar\n3.) Tap Settings ⚙️ on the bottom\n4.) Toggle on: Unlock Plus Subscription, Download Songs\n5.) Tap the checkmark ✔️ icon on the top-right corner and click Restart Now\n\nSteps to Download Songs:\n\n1.) Play any song\n2.) Tap the orange 🟠 Download icon ⬇️ to download the song\n3.) Swipe down to exit the song\n4.) Press and hold the Home button on the bottom-left corner of the tab bar\n5.) Tap the downloaded song to play it\n6.) Swipe down to exit the song\n7.) Swipe from right-to-left on the downloaded song you want to export\n8.) Tap Save to Files, choose where you want to save the song, then tap Save\n\nSource: WuXu's Library",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/36/22f936bd-f61d-d1e1-8227-7352688e9367/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "tintColor": "#0A0A0A",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/5c/b1/555cb18f-d974-428d-9233-e2b6d36f3694/01.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/60/69/a26069d7-2b4a-2405-5643-c7c90338de09/02.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/d7/d6/02d7d6c9-99a5-33ac-3d3b-f0c1d2980398/03.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/f6/38/37f6384f-ae80-8e83-3f2b-806fb6fd4ad2/04.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/99/25/57992551-9713-826b-99d2-698ca86e5532/05.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/44/4a/35444a3a-ccc7-b520-e536-c4f1567cf488/6_U00279.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/a2/5d/6aa25d36-12c5-6772-2bcb-4afb4bea9b60/07.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/1f/4d/c61f4d4f-567a-fc0f-4db9-7e6c197a07c2/08.jpg/320x480bb.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "9.2.1",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "• SoundCloud updated to v9.2.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.2.1.+.NexaSC-b5.ipa",
-          "size": 166904495,
-          "sha256": "ba556e98cdd5af5d50fad9958b8cc17190fbd53d3451ae0231e1e4aabf634ffd"
-        },
-        {
-          "version": "9.1.0",
-          "date": "2026-11-25T00:00:00-05:00",
-          "localizedDescription": "• SoundCloud updated to v9.1.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.1.0.+.NexaSC-b5.ipa",
-          "size": 166748130,
-          "sha256": "da2b2e51decb34103f6ab6e1e9b8f48c3930088e1abb1407517ad9b56cf68954"
-        },
-        {
-          "version": "9.0.0",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "• SoundCloud updated to v9.0.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.0.0.+.NexaSC-b5.ipa",
-          "size": 164248079,
-          "sha256": "cf7be35bd96116789c13ce25bef6cd1f796f5952b2ee776380d270a086c4da68"
-        },
-        {
-          "version": "8.86.0",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "• SoundCloud updated to v8.86.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.86.0.+.NexaSC-b5.ipa",
-          "size": 214716051,
-          "sha256": "3e37c8bef0198262b6b8a936772edfeed19c68ba4e528497dc9f382a117ff660"
-        },
-        {
-          "version": "8.85.0",
-          "date": "2026-11-02T00:00:00-05:00",
-          "localizedDescription": "• SoundCloud updated to v8.85.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.85.0.+.NexaSC.fixed.ipa",
-          "size": 340224194,
-          "sha256": "ca4bd0286bee8bb7fe96eb46532da97842dfff4113bf21d0ca27b2c32af92209"
-        },
-        {
-          "version": "8.84.0",
-          "date": "2026-10-27T00:00:00-04:00",
-          "localizedDescription": "• SoundCloud updated to v8.84.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.84.0.+.NexaSC.ipa",
-          "size": 227577628,
-          "sha256": "ebf631e0b830f5dd54574cbd7d3919f0b019ac5a346892217063038b7a231eeb"
-        },
-        {
-          "version": "8.83.1",
-          "date": "2026-10-25T00:00:00-04:00",
-          "localizedDescription": "• SoundCloud updated to v8.83.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.83.1.NexaSC.ipa",
-          "size": 227742189,
-          "sha256": "f2f986efc8ee5e32127378852cb6f429084e71b344cafadff9ce0d2348e47054"
-        },
-        {
-          "version": "8.83.0",
-          "date": "2026-10-19T00:00:00-04:00",
-          "localizedDescription": "• SoundCloud updated to v8.83.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.83.0.NexaSC.ipa",
-          "size": 227377895,
-          "sha256": "372650e63febf9bd7f5ddf20b7cd7a74d9e038074bcb0fd5928095dd2b21cbb2"
-        },
-        {
-          "version": "8.71.0",
-          "date": "2026-07-28T00:00:00-04:00",
-          "localizedDescription": "• SoundCloud++ updated to v8.71.0\n• Replaced Tweak",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud++.v8.71.0.ipa",
-          "size": 117581520,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.65.4",
-          "date": "2025-03-04T00:00:00-05:00",
-          "localizedDescription": "• Updated SoundCloud to v7.65.4",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v7.65.4.+.SCMusicPlus.v24.9.1-3.ipa",
-          "size": 57600000,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "com.apple.developer.applesignin",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.carplay-audio",
-          "com.apple.developer.mediasetup",
-          "com.apple.developer.siri",
-          "com.apple.developer.team-identifier",
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSBluetoothPeripheralUsageDescription": "SoundCloud would like to use bluetooth.",
-          "NSCameraUsageDescription": "bla-bla-bla",
-          "NSLocalNetworkUsageDescription": "SoundCloud uses the local network to discover Cast-enabled devices on your WiFi network.",
-          "NSMicrophoneUsageDescription": "SoundCloud would like to use the microphone.",
-          "NSPhotoLibraryAddUsageDescription": "SoundCloud would like to access the photos library.",
-          "NSPhotoLibraryUsageDescription": "SoundCloud would like to store a photo.",
-          "NSSiriUsageDescription": "SoundCloud would like to use Siri",
-          "NSUserTrackingUsageDescription": "This helps us personalize your tracks and show ads that match your energy."
-        }
-      },
-      "version": "9.2.1",
-      "versionDate": "2026-12-06T00:00:00-05:00",
-      "versionDescription": "• SoundCloud updated to v9.2.1",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.2.1.+.NexaSC-b5.ipa",
-      "size": 166904495
-    },
-    {
       "name": "LiveContainer (nightly)",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
@@ -4560,44 +4719,6 @@
       "size": 25073464
     },
     {
-      "name": "Andarium",
-      "bundleIdentifier": "com.imxieyi.andarium",
-      "developerName": "imxieyi",
-      "subtitle": "Android on iPhone and iPad",
-      "localizedDescription": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal.\n\nIt needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.\n\nSource: Kernarium",
-      "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "1.2",
-          "buildVersion": "19",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "New: Android fills the whole screen by default, with a Screen area choice on Home. Music and podcasts keep playing after you leave Andarium, and Picture in Picture keeps Android in a small window. JIT turns on by itself when StikDebug attaches, with a Turn on JIT control on Home. Send feedback by email from the Info menu. Side keys that fade when idle, safe mode and a Magisk app reinstall with root on, ADB over network from a terminal app on the device, and a warning when the installation lacks the Increased Memory Limit capability.\n\nFixed: Android failing to start on some devices with iOS 26, some 32-bit apps closing as soon as they open, Android losing the location while the device stays still. Android also starts faster.",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
-          "size": 1269242800,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "16",
-          "date": "2026-11-23T00:00:00-05:00",
-          "localizedDescription": "New: root access with Magisk, Android's system libraries translated ahead of time, 120 Hz on ProMotion devices, Add to Home Screen, VoiceOver support, a frame rate that drops only when the device is very hot, text messages you write, and a notice when a newer version is out.\n\nFixed: Wi-Fi dropping when you return to Andarium, face scans in some apps that use the front camera, connections hanging after a move from Wi-Fi to cellular data, apps failing to reach servers after the network returns. VP9 videos now play with the hardware decoder.",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
-          "size": 1248669708,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2",
-      "versionDate": "2026-12-01T00:00:00-05:00",
-      "versionDescription": "New: Android fills the whole screen by default, with a Screen area choice on Home. Music and podcasts keep playing after you leave Andarium, and Picture in Picture keeps Android in a small window. JIT turns on by itself when StikDebug attaches, with a Turn on JIT control on Home. Send feedback by email from the Info menu. Side keys that fade when idle, safe mode and a Magisk app reinstall with root on, ADB over network from a terminal app on the device, and a warning when the installation lacks the Increased Memory Limit capability.\n\nFixed: Android failing to start on some devices with iOS 26, some 32-bit apps closing as soon as they open, Android losing the location while the device stays still. Android also starts faster.",
-      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
-      "size": 1269242800
-    },
-    {
       "name": "iTorrent",
       "bundleIdentifier": "ru.nonamedude.iTorrent",
       "developerName": "XITRIX",
@@ -5044,110 +5165,6 @@
       "versionDescription": "EhPanda 3.1.0 includes the following improvements.\n\nTags you keep in My Tags are marked in every list and on gallery pages. Add or remove a tag from its menu, and manage your tag sets in Settings.\n\nWebtoons can always be read vertically. Turn it on in Reading settings, and EhPanda switches when a gallery's pages are tall.\n\nWaiting downloads are listed in the order they will run, and each gallery's menu can download it now, next or at another place in the queue.\n\nThe Read button shows the page you will resume at and how far you've read. Lists mark the galleries you've favorited and strike through the date of an expunged gallery. Each E-Hentai setting saves on its own, the Sort Order menu in Favorites shows the order in use, and editing a comment keeps its formatting.\n\nSave a search keyword as a saved search, and get tag suggestions in the saved search editor. Crash reports are sent, with personal details removed, so crashes can be fixed. Plus pointer hover effects on iPad and many fixes.",
       "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
       "size": 21045449
-    },
-    {
-      "name": "PT Mate",
-      "bundleIdentifier": "com.github.justlookatnow.ptmate",
-      "developerName": "JustLookAtNow",
-      "subtitle": "PT private tracker companion",
-      "localizedDescription": "PT Mate is a Flutter-based private tracker client for browsing, searching, and managing downloads across multiple PT sites.\n\nSource: PT Mate",
-      "iconURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/mt.png",
-      "tintColor": "#1D4ED8",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/1.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/2.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/3.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.29.9",
-          "date": "2026-11-30T00:51:16-05:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.29.9\n\n🎉Highlights\n\n- 优化首页、站点选择和种子列表布局，统一多个页面的主题样式。\n\n✨新增功能\n\n- 设置中新增网络超时选项，可分别调整连接、发送和接收的等待时间。\n\n🐛修复问题\n\n- 批量刷新站点状态时，单个站点完成检查后立即保存结果，中途退出也能保留已完成的结果。\n\n🔧性能优化\n\n- 支持图片磁盘缓存，重启应用后仍可复用有效缓存，减少重复下载。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `197`\n- Source commit: `f9f7e783e3ce5a606293cdec48ad7d980a4c9c3b`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.9/pt_mate-2.29.9-unsigned.ipa",
-          "size": 14138482
-        },
-        {
-          "version": "2.29.8",
-          "date": "2026-11-16T03:23:46-05:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.29.8\n\n✨新增功能\n- 封面画廊新增收藏和下载按钮。\n\n🐛修复问题\n- 修复 Android 后台下载更新后无法继续安装的问题，并支持复用已下载的安装包。\n- 修复 WebDAV 错误提示不准确及配置弹窗自动滚动的问题。\n- 修正标签连字符边界判断，补全 VR 标签识别。\n- 改善 Android 安全存储兼容性，新建存储时若加密检测失败，可自动回退明文存储。\n- 记住明文存储警告的确认状态，避免重复提示。\n\n🔧性能优化\n- 缩短种子列表左右滑动的触发距离，让滑动操作更灵敏。\n\n📋其它\n- 完善安全存储失败时的诊断信息，便于排查问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `196`\n- Source commit: `e25012bf15a2ad2460c86f64cc35b799b44534c6`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.8/pt_mate-2.29.8-unsigned.ipa",
-          "size": 14091051
-        },
-        {
-          "version": "2.29.5",
-          "date": "2026-10-21T09:04:16-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.29.5\n\n✨新增功能\n- 种子列表新增“左滑收藏，右滑下载”模式，可在设置中切换。\n- 配置备份与恢复支持保存种子列表滑动方式。\n\n🐛修复问题\n- 修复下载、收藏操作遇到部分超时异常时未能自动重试的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `193`\n- Source commit: `5ae2f84b58ff186ad3250d546e6a2087d437be87`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.5/pt_mate-2.29.5-unsigned.ipa",
-          "size": 14084035
-        },
-        {
-          "version": "2.29.4",
-          "date": "2026-10-18T02:12:52-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.29.4\n\n✨新增功能\n- 优化首页搜索弹框布局及分类、搜索策略选项样式，适配不同屏幕尺寸。\n\n🐛修复问题\n- 修复封面全屏预览双指缩放与滑动翻页的手势冲突。\n- 修复首页排序按钮未使用主题色的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `192`\n- Source commit: `1da123e52e25ad5a6fe4f703d485128b21cc0d81`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.4/pt_mate-2.29.4-unsigned.ipa",
-          "size": 14070391
-        },
-        {
-          "version": "2.29.3",
-          "date": "2026-10-05T02:53:20-04:00",
-          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.3\n\n✨新增功能\n- 聚合搜索整合到首页，可在搜索面板切换当前站点或聚合搜索，搜索结果直接显示在首页。\n\n🐛修复问题\n- 支持在 iOS 种子详情页侧滑返回。\n- 修复标签展示设置未同步控制种子列表项标签的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `191`\n- Source commit: `68651029bd3b7d449b9d01f023f76d84f4768449`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.3/pt_mate-2.29.3-unsigned.ipa",
-          "size": 14072806
-        },
-        {
-          "version": "2.29.2",
-          "date": "2026-09-30T03:37:58-04:00",
-          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.2\n\n✨新增功能\n- 新增“自动添加站点标签”开关，开启后为下载任务自动附加“站点/站点名称”标签，方便分类管理。\n\n🐛修复问题\n- 支持 Android 旧版安全数据迁移，通过备份恢复已有的 Cookie、API Key 和密码。\n- 修复首页切换站点或筛选条件后，旧请求覆盖当前结果的问题。\n- 修复 qBittorrent 分类菜单在小屏幕上显示不全的问题，支持滚动选择分类。\n\n📋其它\n- 将“尝鲜（接收 Beta 版本更新）”开关移至“关于”页面的应用更新区域。\n\n祝大家国庆快乐 🎆🎇\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `190`\n- Source commit: `210497bdece02c72fa3887031abdf57da81f206c`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.2/pt_mate-2.29.2-unsigned.ipa",
-          "size": 14068353
-        },
-        {
-          "version": "2.29.0",
-          "date": "2026-09-11T05:45:54-04:00",
-          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.0\n\n🎉Highlights\n- Android 安全存储全面加固：设备不支持 OAEP+GCM 时自动降级为应用私有目录明文存储，并在设置页明确提示风险，同时提供旧数据恢复与重置入口，解决部分设备凭据完全无法读写的问题。\n\n✨新增功能\n- 封面查看器在原始尺寸下支持垂直滑动翻页：向上滑切换下一张、向下滑切换上一张（放大/平移状态下仍为拖动图片）。\n\n🐛修复问题\n- 修复封面画廊分页加载更多数据后，右翻按钮不显示的问题。\n- 修复从封面画廊查看大图返回后，列表封面小图未刷新的问题。\n- 修复 Android 安全存储事务读取异常、旧版数据恢复校验不通过，导致已保存的 Cookie/API Key/密码无法读取的问题。\n- 完善安全存储失败诊断，恢复页面可显示具体失败阶段与原因，便于定位问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `188`\n- Source commit: `e9cd7fac343b0505d4deebc87b1c1f04881623b8`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.0/pt_mate-2.29.0-unsigned.ipa",
-          "size": 14013799
-        },
-        {
-          "version": "2.28.1",
-          "date": "2026-08-18T07:57:12-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.28.1\n\n🎉Highlights\n- 封面查看器全新升级：支持左右翻页浏览，并与列表滚动智能联动，浏览体验更流畅\n\n✨新增功能\n- 收藏和下载操作新增超时自动重试，弱网环境下更稳定\n- 封面查看器支持左右翻页并联动滚动列表\n\n🐛修复问题\n- 优惠标签支持分钟级倒计时，时间展示更精准\n- 修复分类名称过长时的显示问题，最多显示两行\n- 扩大封面加载失败后的重试点击区域，操作更易触发\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `187`\n- Source commit: `b2972c751a734764bb55a6ce7d38fc3149858c75`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.28.1/pt_mate-2.28.1-unsigned.ipa",
-          "size": 13772453
-        },
-        {
-          "version": "2.28.0",
-          "date": "2026-08-07T03:28:41-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.28.0\n\n🎉Highlights\n\n- 聚合搜索体验升级：统一搜索交互，支持增量结果展示、错误查看及失败站点单独重试。\n- 加固 Android 安全存储保护，并新增异常提示与备份恢复引导。\n\n✨新增功能\n\n- 新增 Jpopsuki、杏坛站点支持及杏坛分类。\n- 新增 VR、8K 标签识别。\n\n🐛修复问题\n\n- 修复 ruTorrent 保存目录不存在导致任务添加失败、302 错误及列表顺序问题。\n- 修复站点设置操作按钮被悬浮按钮遮挡的问题。\n- 修复 Linux 无 Keyring 环境下的安全存储回退问题。\n- 优化首页站点切换按钮显示。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `186`\n- Source commit: `0fe5811acc1481a1590985141d55b6788995da46`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.28.0/pt_mate-2.28.0-unsigned.ipa",
-          "size": 13761318
-        },
-        {
-          "version": "2.27.0",
-          "date": "2026-07-15T09:54:35-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.27.0\n\n🎉Highlights\n- 优化聚合搜索入口与弹窗交互，搜索操作更直观顺手。\n- 改进站点配置排序体验，调整站点顺序时反馈更清晰。\n\n✨新增功能\n- 支持 NexusPHP 仅提供分区分类的站点配置解析。\n\n🐛修复问题\n- 修复部分 NexusPHP 站点分类结构不完整时无法正确识别分类的问题。\n- 优化搜索弹框交互，减少入口与弹窗状态切换中的不一致体验。\n\n📋其它\n- 精简关于页面内容，移除项目能力说明。\n\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.27.0/pt_mate-2.27.0-unsigned.ipa",
-          "size": 13503094
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.29.9",
-      "versionDate": "2026-11-30T00:51:16-05:00",
-      "versionDescription": "Changes in this release\nrelease: 2.29.9\n\n🎉Highlights\n\n- 优化首页、站点选择和种子列表布局，统一多个页面的主题样式。\n\n✨新增功能\n\n- 设置中新增网络超时选项，可分别调整连接、发送和接收的等待时间。\n\n🐛修复问题\n\n- 批量刷新站点状态时，单个站点完成检查后立即保存结果，中途退出也能保留已完成的结果。\n\n🔧性能优化\n\n- 支持图片磁盘缓存，重启应用后仍可复用有效缓存，减少重复下载。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `197`\n- Source commit: `f9f7e783e3ce5a606293cdec48ad7d980a4c9c3b`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-      "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.9/pt_mate-2.29.9-unsigned.ipa",
-      "size": 14138482
     },
     {
       "name": "Aidoku",
@@ -5754,7 +5771,7 @@
           "date": "2026-11-22T19:03:41-05:00",
           "localizedDescription": "iPadn v2.3.4 (49.56 MB) — Sidelix App Store release.",
           "downloadURL": "https://appstore.sidelix.vip/repos/download/132/app_21_nabzclan_sidelix.ipa",
-          "size": 53143603,
+          "size": 53220214,
           "minOSVersion": "16.0"
         },
         {
@@ -5790,7 +5807,7 @@
           "date": "2026-11-20T22:14:48-05:00",
           "localizedDescription": "iPadn v2.3.0 (45.27 MB) — Sidelix App Store release.",
           "downloadURL": "https://appstore.sidelix.vip/repos/download/21/app_21_nabzclan_sidelix.ipa",
-          "size": 53143603,
+          "size": 53220214,
           "minOSVersion": "14.0"
         },
         {
@@ -117547,14 +117564,6 @@
       "title": "1 new app",
       "caption": "Instagram (RyukGram)",
       "date": "2026-12-12T00:00:00-05:00",
-      "tintColor": "#8A5CF5",
-      "notify": false
-    },
-    {
-      "identifier": "new-apps-2026-12-07",
-      "title": "1 new app",
-      "caption": "PixAP",
-      "date": "2026-12-07T00:00:00-05:00",
       "tintColor": "#8A5CF5",
       "notify": false
     }

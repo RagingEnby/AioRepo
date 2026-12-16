@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/15/26 20:58] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[12/16/26 11:46] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -17,6 +17,486 @@
   ],
   "apps": [
     {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.118",
+          "buildVersion": "487",
+          "date": "2026-12-16T10:34:08-05:00",
+          "localizedDescription": "- Settings: after an update, new and changed settings carry a “New” or “Changed” badge, and their page a dot in the menu, until you've seen them.\n- App icons: pick “Twitch”, the Twitch app's own icon, in Settings → General → Appearance.\n- The files on GitHub now have the version number in their name.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-487/TwitchUnblock-Test-1.7.118.ipa",
+          "size": 5444551
+        },
+        {
+          "version": "1.7.117",
+          "buildVersion": "486",
+          "date": "2026-12-16T08:52:58-05:00",
+          "localizedDescription": "- Downloaded VODs resume where you stopped, with a progress bar on their picture",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-486/TwitchUnblock.ipa",
+          "size": 5427397
+        },
+        {
+          "version": "1.7.116",
+          "buildVersion": "485",
+          "date": "2026-12-16T07:59:10-05:00",
+          "localizedDescription": "- Unlisted and deleted VODs resume where you stopped, with a progress bar on their card",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-485/TwitchUnblock.ipa",
+          "size": 5423931
+        },
+        {
+          "version": "1.7.115",
+          "buildVersion": "484",
+          "date": "2026-12-16T07:35:26-05:00",
+          "localizedDescription": "- New relays can now be added to the live sources without an app update\n- A live source order you never changed follows the recommended order; an order you changed keeps your first choice",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-484/TwitchUnblock.ipa",
+          "size": 5421439
+        },
+        {
+          "version": "1.7.114",
+          "buildVersion": "483",
+          "date": "2026-12-15T12:31:19-05:00",
+          "localizedDescription": "- The Bulgaria source is now called Moldova, since its relay runs in Chisinau; your source order is kept\n- The Bulgaria source's relay moved to a new server (now in Moldova, where Twitch places it correctly) and is reached at bg.twitchunblock.tech; lives no longer wait 8 s for the old one\n- When the Bulgaria relay doesn't answer, the app now leaves it aside for 30 minutes instead of waiting for it at every live",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-483/TwitchUnblock.ipa",
+          "size": 5413743
+        },
+        {
+          "version": "1.7.113",
+          "buildVersion": "482",
+          "date": "2026-12-15T12:14:34-05:00",
+          "localizedDescription": "- The Bulgaria source's relay moved to a new server (now in Moldova, where Twitch places it correctly) and is reached at bg.twitchunblock.tech; lives no longer wait 8 s for the old one\n- When the Bulgaria relay doesn't answer, the app now leaves it aside for 30 minutes instead of waiting for it at every live",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-482/TwitchUnblock.ipa",
+          "size": 5412842
+        },
+        {
+          "version": "1.7.112",
+          "buildVersion": "481",
+          "date": "2026-12-12T14:01:20-05:00",
+          "localizedDescription": "- During an ad break, the player now first tries your other source (official Twitch or Bulgaria) in your quality, and only falls back to the 360p preview stream if that one has an ad too\n- The ad-break setting is now called \"During ad breaks: another source or 360p\"\n- Your own channel no longer shows a Follow button (Twitch doesn't let an account follow itself)\n- Other improvements and fixes",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-481/TwitchUnblock.ipa",
+          "size": 5411103
+        },
+        {
+          "version": "1.7.110",
+          "buildVersion": "479",
+          "date": "2026-12-12T13:39:30-05:00",
+          "localizedDescription": "- Opening a clip now says \"Loading clip...\" instead of \"Loading VOD...\"\n- The Playlists tab of a channel page now shows its playlists (Twitch refused the request, so it was always empty)",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-479/TwitchUnblock.ipa",
+          "size": 5404622
+        },
+        {
+          "version": "1.7.109",
+          "buildVersion": "476",
+          "date": "2026-12-12T05:29:30-05:00",
+          "localizedDescription": "- Top streams: filter by tag, like in a category. The Tag button next to the language keeps only the streams carrying every tag you pick, also with Load more.\n- iOS 17: after swiping the player down to the mini bar, the app no longer stops responding to touches.\n- VOD chat: when you scroll up to read older messages, the chat no longer slides down by itself as new messages arrive.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-476/TwitchUnblock.ipa",
+          "size": 5404500
+        },
+        {
+          "version": "1.7.106",
+          "buildVersion": "475",
+          "date": "2026-12-11T06:56:52-05:00",
+          "localizedDescription": "- During an ad break, the live keeps going in 360p: the player switches to Twitch's preview stream, which almost never has ads, then comes back to your quality when the break is over (Settings → Player → During ad breaks: live in 360p, on by default).",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-475/TwitchUnblock.ipa",
+          "size": 5400686
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.118",
+      "versionDate": "2026-12-16T10:34:08-05:00",
+      "versionDescription": "- Settings: after an update, new and changed settings carry a “New” or “Changed” badge, and their page a dot in the menu, until you've seen them.\n- App icons: pick “Twitch”, the Twitch app's own icon, in Settings → General → Appearance.\n- The files on GitHub now have the version number in their name.",
+      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-487/TwitchUnblock-Test-1.7.118.ipa",
+      "size": 5444551
+    },
+    {
+      "name": "YoutubePlus (YTLite)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "dayanch96",
+      "localizedDescription": "[YTLite] YouTube 21.50.4 | YouTubePlus_21.50.4_6.0.2\n\n### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝Floating player bar glitch is fixed now. it might return if liquid glass glitched.\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\n\nSource: YouProEXTRA",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
+      "tintColor": "#FF0000",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "21.50.4",
+          "date": "2026-12-16T05:13:13-05:00",
+          "localizedDescription": "[YTLite] YouTube 21.50.4 | YouTubePlus_21.50.4_6.0.2\n\n### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝Floating player bar glitch is fixed now. it might return if liquid glass glitched.\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
+          "size": 157269119
+        },
+        {
+          "version": "21.49.5",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "• YouTube updated to v21.49.5\n• YTPlus updated to v6.0.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.49.5.+.YTPlus.v6.0.1.ipa",
+          "size": 174074311,
+          "sha256": "ef9b8b0f2aa2ed3683e41ee57bcaf55d06acd0d1c9f8eaab6b19ae944b945ccb"
+        },
+        {
+          "version": "21.47.6",
+          "date": "2026-11-22T00:00:00-05:00",
+          "localizedDescription": "• YouTube updated to v21.47.6",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.47.6.+.YTPlus.6.0.base.ipa",
+          "size": 172278702,
+          "sha256": "f8682c9574b7c86808436d70f7c2ea5ca4083a43403efa89888edf8038ac2a01"
+        },
+        {
+          "version": "21.46.3",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "• YouTube updated to v21.46.3",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.46.3.+.YTPlus.v6.0.ipa",
+          "size": 171073553,
+          "sha256": "365368931b8803efe9b8d7cce0b4124579e0cc4d4bf66c816e033741ddb76077"
+        },
+        {
+          "version": "21.45.4",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "• YouTube updated to v21.45.4\n• YTPlus updated to v6.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.45.4.+.YTPlus.v6.0.ipa",
+          "size": 154505977,
+          "sha256": "5ae8a0e42af439d59d5d0b49d402b9f1118d1c3e642ba42b19ba69afa347e5c7"
+        },
+        {
+          "version": "21.44.4",
+          "date": "2026-11-03T00:00:00-05:00",
+          "localizedDescription": "• YouTube updated to v21.44.4",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.44.4.+.YTPlus.v6.0b2.fixed.ipa",
+          "size": 153444491,
+          "sha256": "20475eb6a09f92fca70121e695c84f955d302926167a1209715e89fb165705a6"
+        },
+        {
+          "version": "21.43.5",
+          "date": "2026-10-27T00:00:00-04:00",
+          "localizedDescription": "• YouTube updated to v21.43.5",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.43.5.+.YTPlus.v6.0b2.ipa",
+          "size": 156330159,
+          "sha256": "fde3ef582080684627a9ae578cabfe4125ebb2cd7d5efab2424476988dfa7371"
+        },
+        {
+          "version": "21.42.4",
+          "date": "2026-10-22T00:00:00-04:00",
+          "localizedDescription": "• YouTube updated to v21.42.4",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.42.4.+.YTPlus.v6.0b2.ipa",
+          "size": 156074761,
+          "sha256": "6c809815d46b88929681f163169244088897f6f7f111470f2523823060a4a050"
+        },
+        {
+          "version": "21.41.5",
+          "date": "2026-10-11T00:00:00-04:00",
+          "localizedDescription": "• YouTube updated to v21.41.5\n• YTPlus updated to v6.0b2",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.41.5.+.YTPlus.v6.0b2.ipa",
+          "size": 159411487,
+          "sha256": "ce6acd806bb657a0c7da3d669fba13f7677828edd490b76176e9bcc331ef1edb"
+        },
+        {
+          "version": "20.09.3",
+          "date": "2025-03-04T00:00:00-05:00",
+          "localizedDescription": "• YouTube updated to v19.39.1\n• YTLite (Full) updated to v5.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Youtube.v20.09.3.+.YTLite.v5.1.Full.ipa",
+          "size": 106000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
+          "com.apple.developer.siri",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth devices.",
+          "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to devices on your local network.",
+          "NSMicrophoneUsageDescription": "Used to record audio for videos.",
+          "NSPhotoLibraryAddUsageDescription": "Used to save videos to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Used to upload photos and videos from your library."
+        }
+      },
+      "version": "21.50.4",
+      "versionDate": "2026-12-16T05:13:13-05:00",
+      "versionDescription": "[YTLite] YouTube 21.50.4 | YouTubePlus_21.50.4_6.0.2\n\n### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝Floating player bar glitch is fixed now. it might return if liquid glass glitched.\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
+      "size": 157269119
+    },
+    {
+      "name": "HomeRoll",
+      "bundleIdentifier": "org.homeroll.app",
+      "developerName": "silentprovider423",
+      "subtitle": "Your Immich library, the Apple Photos way",
+      "localizedDescription": "An iPhone and iPad app for your own Immich server that looks and feels like Apple Photos: library with years, months and days, collections, memories, people, albums, folders, search, editing and automatic backup.\n\nSource: HomeRoll",
+      "iconURL": "https://raw.githubusercontent.com/silentprovider423/HomeRoll/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#0A84FF",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.0.36",
+          "date": "2026-12-16T05:05:30-05:00",
+          "localizedDescription": "## Locked albums, smoother photo view, month cards, frame stepping\n\n- **Face ID for Hidden, Recently Deleted and Locked Folder** (#71): a prompt that iOS cancelled or that got stuck no longer blocks the album. \"Show Album\" always starts a fresh Face ID prompt, and if iOS cancels it (for example right after unlocking the phone), HomeRoll asks again as soon as the app is active.\n- **Opening a photo** (#72): the photo now lands exactly where the photo view shows it, so it no longer jumps down at the end. People, albums, folders, favorites and the other collections use the same fly-out and fly-back as the library.\n- **Months** (#73): one card per month with its main places and the number of items, like in Photos. Years and months are prepared in the background, so the first switch no longer lags.\n- **Videos** (#74): when paused or while scrubbing, the time shows hundredths of a second (0:03.27), and two buttons step one frame back or forward. Save a frame as a photo with … › Save Video Frame as Photo.\n- **Update notice** (#76): HomeRoll tells you when a new version is on GitHub (at most twice a day, can be turned off in Settings).\n- **Widget** (#78, thanks @gregbarbosa): the photo also shows on tinted and clear home screens, and the widget is filled right after launch.\n- **Categories add-on** (#77, thanks @nfs0621): a photo that makes OpenCV fail while reading a QR code no longer stops all tagging.",
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.36/HomeRoll.ipa",
+          "size": 3193670,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.35",
+          "date": "2026-11-30T14:49:41-05:00",
+          "localizedDescription": "## Faster people and albums\n\n- **People** (#70): a person with thousands of photos used to load everything before showing anything (10+ seconds). The first photos now appear right away and the rest loads in the background. The header shows the full count from the start.\n- **Albums**: large albums load the same way.",
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
+          "size": 3214174,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.34",
+          "date": "2026-11-26T14:12:49-05:00",
+          "localizedDescription": "## Smoother opening, recent days\n\n- **Opening a photo** (#63): the photo now flies out of its tile by itself instead of Apple's zoom transition, so the grid behind keeps its size (no white bars on the sides) and nothing jumps when you swipe back down. From other grids the photo view fades in and out.\n- **Recent Days** (#69): also shows photos that are only on the iPhone and not backed up yet, like in Photos.",
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.34/HomeRoll.ipa",
+          "size": 3210140,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.33",
+          "date": "2026-11-25T18:34:48-05:00",
+          "localizedDescription": "## Locked Folder, instant collections, smoother swipe down\n\n- **Locked Folder** (#68): new in Collections → Other. It shows the photos and videos in your Immich Locked Folder. The first time you enter your Immich PIN (or create one), after that Face ID is enough. Move photos in or out from the photo menu (\"Move to Locked Folder\" / \"Remove from Locked Folder\"). The folder locks again when you leave it or the app goes to the background.\n- **Collections show right away** (#69): memories, featured photos and folders are kept on the iPhone, so your section order is there immediately instead of jumping after a few seconds.\n- **Hidden** no longer shows deleted photos (they stay in Recently Deleted).\n- **Swipe down to close** (#63): the photo follows your finger in every direction, also up. When you let go it flies into its tile in the grid, the grid stays the same size and the tile stays empty until the photo lands. The 3D button hides while you drag.",
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.33/HomeRoll.ipa",
+          "size": 3207021,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.32",
+          "date": "2026-11-25T18:13:40-05:00",
+          "localizedDescription": "## Fixes for people, map, rename and hidden album\n\n- **Map no longer freezes** (#67): the map now opens on the area with most photos and builds its pins in the background, also with many thousand photos.\n- **Keyboard shows up when renaming** (#65, #66): renaming a person or a memory title now uses a small sheet with the text field focused, instead of an alert. The current name is filled in.\n- **Link contact works again** (#65): picking a contact for a person opens the system contact picker directly.\n- **People with more than 1000 photos** (#65): albums and people now load all their photos.\n- **Don't feature this person** (#65): in the person menu. Photos of that person no longer show up in memories and featured photos.\n- **Hidden and Recently Deleted** (#69): Face ID is asked right when you open them, with a button to try again and a hint when Face ID is turned off for HomeRoll.\n- **Recent Days** (#69): shows the newest days again.\n- **Translations** (#62): new texts are translated to English and Russian.",
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.32/HomeRoll.ipa",
+          "size": 3215908,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "So only you can open “Hidden” and “Recently Deleted”.",
+          "NSLocalNetworkUsageDescription": "Connection to your photo server on the home network.",
+          "NSPhotoLibraryAddUsageDescription": "So photos from your server can be saved to the iPhone.",
+          "NSPhotoLibraryUsageDescription": "So your photos can be backed up to your own server."
+        }
+      },
+      "version": "1.0.36",
+      "versionDate": "2026-12-16T05:05:30-05:00",
+      "versionDescription": "## Locked albums, smoother photo view, month cards, frame stepping\n\n- **Face ID for Hidden, Recently Deleted and Locked Folder** (#71): a prompt that iOS cancelled or that got stuck no longer blocks the album. \"Show Album\" always starts a fresh Face ID prompt, and if iOS cancels it (for example right after unlocking the phone), HomeRoll asks again as soon as the app is active.\n- **Opening a photo** (#72): the photo now lands exactly where the photo view shows it, so it no longer jumps down at the end. People, albums, folders, favorites and the other collections use the same fly-out and fly-back as the library.\n- **Months** (#73): one card per month with its main places and the number of items, like in Photos. Years and months are prepared in the background, so the first switch no longer lags.\n- **Videos** (#74): when paused or while scrubbing, the time shows hundredths of a second (0:03.27), and two buttons step one frame back or forward. Save a frame as a photo with … › Save Video Frame as Photo.\n- **Update notice** (#76): HomeRoll tells you when a new version is on GitHub (at most twice a day, can be turned off in Settings).\n- **Widget** (#78, thanks @gregbarbosa): the photo also shows on tinted and clear home screens, and the widget is filled right after launch.\n- **Categories add-on** (#77, thanks @nfs0621): a photo that makes OpenCV fail while reading a QR code no longer stops all tagging.",
+      "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.36/HomeRoll.ipa",
+      "size": 3193670
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1317",
+          "date": "2026-12-16T05:00:08-05:00",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1317.ipa",
+          "size": 146106479,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-16T05:00:08-05:00",
+      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1317.ipa",
+      "size": 146106479
+    },
+    {
+      "name": "PokeMMO",
+      "bundleIdentifier": "eu.pokemmo.client",
+      "developerName": "PokeMMO",
+      "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.\n\nSource: PokeMMO",
+      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
+      "tintColor": "#73ACE2",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/c.b5d935d8.png"
+          },
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/b.3a233486.png"
+          },
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/d.4080dd9c.png"
+          },
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png"
+          },
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "35835",
+          "date": "2026-12-16T01:48:15-05:00",
+          "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
+          "size": 134704421
+        },
+        {
+          "version": "31249",
+          "date": "2025-12-24T21:25:32-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31249",
+          "size": 135387770,
+          "sha256": "ae0a09d95c8753c4f1cda9ae442aa9b425967197eb06fb4f990d463d01b30243"
+        },
+        {
+          "version": "31237",
+          "date": "2025-12-24T18:14:37-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31237",
+          "size": 135284931,
+          "sha256": "a59af7f408ca9992ca838a9eb6f639b3eb9766ff38efe323173a912b2d7348c5"
+        },
+        {
+          "version": "31230",
+          "date": "2025-12-24T16:44:41-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31230",
+          "size": 135300124,
+          "sha256": "66088d8de0e7f9fb5009dd932d737efffad716784595ea27b74431bcfbd4a3f7"
+        },
+        {
+          "version": "30989",
+          "date": "2025-12-01T21:03:33-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30989",
+          "size": 135806750,
+          "sha256": "801dcd1e1e3fadc02c9e9e69fd78d62fd38a956c87d8d7b553d892ae80597d01"
+        },
+        {
+          "version": "30987",
+          "date": "2025-12-01T18:38:10-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30987",
+          "size": 135815727,
+          "sha256": "746f3161a487e0ec5b0797c0f103845229ac393d253d025826554bf4eb2d1fb0"
+        },
+        {
+          "version": "30920",
+          "date": "2025-11-06T21:11:25-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30920",
+          "size": 135808526,
+          "sha256": "8108de39c12649755d758d9e5b4e4cfa42b3b2c428bab3526c2bce828fc04f07"
+        },
+        {
+          "version": "30836",
+          "date": "2025-11-04T16:56:32-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30836",
+          "size": 136251574,
+          "sha256": "39de5d9f2686cc6d8801e7a3424e46c46efdbd9cf4ca0ceea4dd9b677e708b77"
+        },
+        {
+          "version": "30807",
+          "date": "2025-11-02T16:09:02-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30807",
+          "size": 136262738,
+          "sha256": "c01995e0c5a33787beedfb93806341d68831529e3b6464f7c043ab8928678d8e"
+        },
+        {
+          "version": "30780",
+          "date": "2025-11-02T00:23:58-04:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30780",
+          "size": 135763398,
+          "sha256": "9ad0a3970f72ad15e37673bb29128d74a824d9fdfb95f77edb626b9a81302f2c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "35835",
+      "versionDate": "2026-12-16T01:48:15-05:00",
+      "versionDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
+      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
+      "size": 134704421
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "Unknown",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源",
+      "iconURL": "https://dl.oneduo.app/douduo/app-icon.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-16T00:03:28-05:00",
+          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://dl.oneduo.app/douduo/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+          "size": 22993980
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.4",
+      "versionDate": "2026-12-16T00:03:28-05:00",
+      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "downloadURL": "https://dl.oneduo.app/douduo/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+      "size": 22993980
+    },
+    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -28,7 +508,7 @@
         {
           "version": "1.8.53",
           "buildVersion": "92",
-          "date": "2026-12-15T20:58:05-05:00",
+          "date": "2026-12-16T00:00:00-05:00",
           "localizedDescription": "• 新增 AetherEngine 播放内核\n• 积分排行榜\n• 所有版本都能通过 Apple 登录\n• 画中画保留字幕和弹幕\n• 发现、收藏和观看记录\n• 播放器、直播和搜索\n• 音乐和小说\n• 其他修复\n\n• AetherEngine Joins the Player Engines\n• Points Leaderboard\n• Sign in with Apple Everywhere\n• Picture in Picture Keeps Subtitles\n• Discover, Favorites and History\n• Player, Live TV and Search\n• Music and Novels\n• Other Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.53/Yingxia-1.8.53-ios.ipa",
           "size": 247477722,
@@ -87,111 +567,48 @@
         }
       },
       "version": "1.8.53",
-      "versionDate": "2026-12-15T20:58:05-05:00",
+      "versionDate": "2026-12-16T00:00:00-05:00",
       "versionDescription": "• 新增 AetherEngine 播放内核\n• 积分排行榜\n• 所有版本都能通过 Apple 登录\n• 画中画保留字幕和弹幕\n• 发现、收藏和观看记录\n• 播放器、直播和搜索\n• 音乐和小说\n• 其他修复\n\n• AetherEngine Joins the Player Engines\n• Points Leaderboard\n• Sign in with Apple Everywhere\n• Picture in Picture Keeps Subtitles\n• Discover, Favorites and History\n• Player, Live TV and Search\n• Music and Novels\n• Other Fixes",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.53/Yingxia-1.8.53-ios.ipa",
       "size": 247477722
     },
     {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
       "versions": [
         {
-          "version": "1.7.114",
-          "buildVersion": "483",
-          "date": "2026-12-15T12:31:19-05:00",
-          "localizedDescription": "- The Bulgaria source is now called Moldova, since its relay runs in Chisinau; your source order is kept\n- The Bulgaria source's relay moved to a new server (now in Moldova, where Twitch places it correctly) and is reached at bg.twitchunblock.tech; lives no longer wait 8 s for the old one\n- When the Bulgaria relay doesn't answer, the app now leaves it aside for 30 minutes instead of waiting for it at every live",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-483/TwitchUnblock.ipa",
-          "size": 5413743
-        },
-        {
-          "version": "1.7.113",
-          "buildVersion": "482",
-          "date": "2026-12-15T12:14:34-05:00",
-          "localizedDescription": "- The Bulgaria source's relay moved to a new server (now in Moldova, where Twitch places it correctly) and is reached at bg.twitchunblock.tech; lives no longer wait 8 s for the old one\n- When the Bulgaria relay doesn't answer, the app now leaves it aside for 30 minutes instead of waiting for it at every live",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-482/TwitchUnblock.ipa",
-          "size": 5412842
-        },
-        {
-          "version": "1.7.112",
-          "buildVersion": "481",
-          "date": "2026-12-12T14:01:20-05:00",
-          "localizedDescription": "- During an ad break, the player now first tries your other source (official Twitch or Bulgaria) in your quality, and only falls back to the 360p preview stream if that one has an ad too\n- The ad-break setting is now called \"During ad breaks: another source or 360p\"\n- Your own channel no longer shows a Follow button (Twitch doesn't let an account follow itself)\n- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-481/TwitchUnblock.ipa",
-          "size": 5411103
-        },
-        {
-          "version": "1.7.110",
-          "buildVersion": "479",
-          "date": "2026-12-12T13:39:30-05:00",
-          "localizedDescription": "- Opening a clip now says \"Loading clip...\" instead of \"Loading VOD...\"\n- The Playlists tab of a channel page now shows its playlists (Twitch refused the request, so it was always empty)",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-479/TwitchUnblock.ipa",
-          "size": 5404622
-        },
-        {
-          "version": "1.7.109",
-          "buildVersion": "476",
-          "date": "2026-12-12T05:29:30-05:00",
-          "localizedDescription": "- Top streams: filter by tag, like in a category. The Tag button next to the language keeps only the streams carrying every tag you pick, also with Load more.\n- iOS 17: after swiping the player down to the mini bar, the app no longer stops responding to touches.\n- VOD chat: when you scroll up to read older messages, the chat no longer slides down by itself as new messages arrive.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-476/TwitchUnblock.ipa",
-          "size": 5404500
-        },
-        {
-          "version": "1.7.106",
-          "buildVersion": "475",
-          "date": "2026-12-11T06:56:52-05:00",
-          "localizedDescription": "- During an ad break, the live keeps going in 360p: the player switches to Twitch's preview stream, which almost never has ads, then comes back to your quality when the break is over (Settings → Player → During ad breaks: live in 360p, on by default).",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-475/TwitchUnblock.ipa",
-          "size": 5400686
-        },
-        {
-          "version": "1.7.105",
-          "buildVersion": "474",
-          "date": "2026-12-11T06:36:58-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-474/TwitchUnblock.ipa",
-          "size": 5381044
-        },
-        {
-          "version": "1.7.104",
-          "buildVersion": "473",
-          "date": "2026-12-08T13:37:29-05:00",
-          "localizedDescription": "- Twitch Recap: when your new recap comes out each December, a card on Home tells you, and “See my recap” opens it. You can hide that card in Settings → Customize.\n- Twitch Recap: tapping a channel now closes Settings and opens its page right away (it used to open only after you closed Settings).",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-473/TwitchUnblock.ipa",
-          "size": 5381046
-        },
-        {
-          "version": "1.7.103",
-          "buildVersion": "472",
-          "date": "2026-12-08T13:18:36-05:00",
-          "localizedDescription": "- Twitch Recap: tapping a channel now closes Settings and opens its page right away (it used to open only after you closed Settings).",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-472/TwitchUnblock.ipa",
-          "size": 5372112
-        },
-        {
-          "version": "1.7.102",
-          "buildVersion": "471",
-          "date": "2026-12-08T12:55:58-05:00",
-          "localizedDescription": "- Twitch Recap (Settings → Twitch Recap): your year on Twitch — hours watched, your most watched channels with their hours, categories, emotes, chat messages, gifted subs — and your streamer recap if you stream. Past years too, and the new one shows up on its own each December. Needs the web session.\n- My reports: new “In test build” status: the fix or feature is already in the test build, not yet in the regular app. “In progress” still means I’m working on it.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-471/TwitchUnblock.ipa",
-          "size": 5367924
+          "version": "3.4.0",
+          "buildVersion": "11671",
+          "marketingVersion": "3.4.0-alpha.20261216.e001dff",
+          "date": "2026-12-16T00:00:00-05:00",
+          "localizedDescription": "Alpha build e001dff · 2026-12-16\n\nChanges in this build:\n• Update the Plus prices in the README (#4041)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 798046326,
+          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
       },
-      "version": "1.7.114",
-      "versionDate": "2026-12-15T12:31:19-05:00",
-      "versionDescription": "- The Bulgaria source is now called Moldova, since its relay runs in Chisinau; your source order is kept\n- The Bulgaria source's relay moved to a new server (now in Moldova, where Twitch places it correctly) and is reached at bg.twitchunblock.tech; lives no longer wait 8 s for the old one\n- When the Bulgaria relay doesn't answer, the app now leaves it aside for 30 minutes instead of waiting for it at every live",
-      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-483/TwitchUnblock.ipa",
-      "size": 5413743
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T00:00:00-05:00",
+      "versionDescription": "Alpha build e001dff · 2026-12-16\n\nChanges in this build:\n• Update the Plus prices in the README (#4041)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 798046326
     },
     {
       "name": "小浣熊阅读",
@@ -244,119 +661,6 @@
       "versionDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
       "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
       "size": 32118834
-    },
-    {
-      "name": "YouTube Plus (iOS17+)",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "dvntm",
-      "subtitle": "YouTube Plus with additional tweaks",
-      "localizedDescription": "This version contains YouTube Plus, Return YouTube Dislikes, DontEatMyContent and Open in Safari extension\n\nFeatures:\n- Download videos, audio (including audio track selection), thumbnails, posts, and profile pictures\n- Copy video, comment, and post information\n- Interface customization: Remove feed elements, reorder tabs, enable OLED mode, and as use Shorts-only mode\n- Player settings: Gestures, default quality, preferred audio track\n- Save, Load and Restore settings. Clear cache once or automatically on app startup\n- Built-in SponsorBlock\n- And much, much more\n\nYouTube Plus preferences can be found in the YouTube settings\n\nSource: Dan's Workshop",
-      "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
-      "tintColor": "#E36678",
-      "category": "photo-video",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr1.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr2.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr3.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr4.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr5.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr6.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr7.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr8.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr9.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "21.50.4",
-          "date": "2026-12-15T09:30:00-05:00",
-          "localizedDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+21.50.4.ipa",
-          "size": 156381888,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.32.4",
-          "date": "2026-12-15T09:30:00-05:00",
-          "localizedDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+21.32.4.ipa",
-          "size": 139034487,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "20.21.6",
-          "date": "2026-12-15T09:30:00-05:00",
-          "localizedDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+20.21.6.ipa",
-          "size": 124746268,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "19.20.2",
-          "date": "2026-12-15T09:30:00-05:00",
-          "localizedDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+19.20.2.ipa",
-          "size": 118958503,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.device-information.user-assigned-device-name",
-          "com.apple.developer.group-session",
-          "com.apple.developer.networking.multicast",
-          "com.apple.developer.networking.wifi-info",
-          "com.apple.developer.siri",
-          "com.apple.developer.storekit.request-data",
-          "com.apple.developer.team-identifier",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.security.application-groups",
-          "get-task-allow",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSFaceIDUsageDescription": "Face ID is required to authenticate.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
-        }
-      },
-      "version": "21.50.4",
-      "versionDate": "2026-12-15T09:30:00-05:00",
-      "versionDescription": "YouTube Plus v6.0.2\n\n- Added App icon selection to Interface settings to change YouTube's app icon for supported devices\n- Added \"Remove past streams\" option to Feed settings to hide recordings of finished live streams from the feed\n- Added \"Sticky tab bar\" option to keep the tab bar visible while scrolling\n- Sleep timer durations are now grouped under \"End after...\"\n- Parental control improvements for latest versions\n- Fixed a crash when opening videos on latest versions\n- Fixed \"Skip content warning\" not working on newer YouTube versions\n- Fixed the native tab bar and Sleep timer/Parental control status bar compatibility\n- Native tab bar option is temporarily unavailable on iPhone Duo (no device)\n- Added \"Share device info\" to YouTube Plus settings: an archive with versions, tweak settings and loaded libraries for bug reports",
-      "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.2+21.50.4.ipa",
-      "size": 156381888
     },
     {
       "name": "Laya",
@@ -535,31 +839,167 @@
       "size": 14261124
     },
     {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "Unknown",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源（国内）",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
+      "name": "X++",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "Densor",
+      "subtitle": "An new tweak for X!",
+      "localizedDescription": "Features:\n\n• Download Videos (even if account private).\n• Replay later feature.\n• Video zoom feature.\n• No history feature.\n• Hide topics tweet feature.\n• Disable video layer caption.\n• Padlock.\n• Font changer.\n• Auto load photos in highest quality feature\n• Undo tweet feature.\n• Reader mode feature.\n• Disable new tweet style (A.K.A edge to edge tweet)\n• Enable voice tweet and voice message in DM.\n• Hide promoted tweet from the timeline.\n• Confirm alert when hit the tweet button.\n• Confirm alert when hit like button.\n• FLEX for debugging.\n\n• And more!\n\nSource: WuXu's Library",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/46/c4/bf46c48e-94bb-c30d-601f-d73ed5a70689/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#030303",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/82/3c/21823c75-d122-f771-fba1-2521b3f3237e/1242x2688-1.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/a8/8e/65a88e08-0c52-8675-0b0e-c7ef2dad4325/1242x2688-2.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/05/b5/f305b570-fe21-58cc-a892-10108e6f162d/1242x2688-3.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/79/0b/af790b7a-d04b-575b-b00f-1aa0b54c9f3e/1242x2688-4.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/a3/90/34a390d6-1cca-d3b1-c330-fc0a019606ba/1242x2688-5.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/da/b3/45dab368-3c35-b8c8-c82d-a706b53667ec/1242x2688-6.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/78/72/1b787247-45dc-8eae-a4be-4a3c4e0de9da/1242x2688-7.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/df/00/79df00e8-bdab-aa97-914e-56b94a4c0a0b/1242x2688-8.jpg/320x480bb.jpg"
+          }
+        ]
+      },
       "versions": [
         {
-          "version": "3.0.3",
-          "date": "2026-12-15T02:51:56-05:00",
-          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
-          "size": 22953725
+          "version": "12.52",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.52\n• NFB updated to v7.4.2",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.52.+.NFB.v7.4.2.ipa",
+          "size": 297162978,
+          "sha256": "02b63a7c02a287c8b6b0acb079299d9e904ee81d2811614a2f33847f92600dd2"
+        },
+        {
+          "version": "12.51",
+          "date": "2026-12-10T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.51",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.51.+.NFB.v7.4.0.ipa",
+          "size": 295368323,
+          "sha256": "8096c8dcec13a0d3ba50f56ffc7ad2fb9cc2e17ac6aa2c3b04de59d7c4474480"
+        },
+        {
+          "version": "12.49",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.49\n• NFB updated to v7.4.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.49.+.NFB.v7.4.0.ipa",
+          "size": 316546471,
+          "sha256": "e97ac1683abd62defb81752c2202c417a8f40ae4c08935b749e56f7031ea30b7"
+        },
+        {
+          "version": "12.46.1",
+          "date": "2026-11-26T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.46.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.1.+.NFB.v7.3.1.ipa",
+          "size": 322433591,
+          "sha256": "843855f72ba3b0bc79f1989764d6b0b696f3fb787bb069119a57af0f3c5e0210"
+        },
+        {
+          "version": "12.46",
+          "date": "2026-11-23T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.46",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.+.NFB.v7.3.1.ipa",
+          "size": 322425556,
+          "sha256": "87e08be939111857657099c5f7c6097dfefe104b1f59a83dcf17c2c9841d1af2"
+        },
+        {
+          "version": "12.45.1",
+          "date": "2026-11-19T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.45.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.45.1.+.NFB.v7.3.1.ipa",
+          "size": 317414110,
+          "sha256": "5ba21ce92815b593d4b2e401d1d91d90bdf95ae172b5ed9822242b94f375179a"
+        },
+        {
+          "version": "12.44",
+          "date": "2026-11-14T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.44",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.44.+.NFB.v7.3.1.ipa",
+          "size": 314822223,
+          "sha256": "81df6cb9c0f9c1603c95d7ffff50142c186d80d009fcc2978aaf4fd7f16bd28d"
+        },
+        {
+          "version": "12.43",
+          "date": "2026-11-11T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.43",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.43.+.NFB.v7.3.1.ipa",
+          "size": 309251326,
+          "sha256": "dfc2e32396418c2a48a4e4a1cae24f4146cff39dede3166665c24a27ed540ab8"
+        },
+        {
+          "version": "12.42.1",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.42.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.42.1.+.NFB.v7.3.1.ipa",
+          "size": 278327800,
+          "sha256": "31db2fd2be302c338feb511dee374d0388539c5eedf6ce5f64240a59e7418e9d"
+        },
+        {
+          "version": "12.42",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.42\n• NFB updated to v7.3.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.42.+.NFB.v7.3.1.ipa",
+          "size": 278110517,
+          "sha256": "82cf2cc5d3a2dde3e94932ef87f4b346be3532e30420b397f837f3a4df447730"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-appclip-app-identifiers",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.devicecheck.appattest-environment",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.networking.carrier-constrained.app-optimized",
+          "com.apple.developer.networking.carrier-constrained.appcategory",
+          "com.apple.developer.pass-type-identifiers",
+          "com.apple.developer.payment-pass-provisioning",
+          "com.apple.developer.siri",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
+          "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
+          "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+          "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+          "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+          "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+          "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+          "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+          "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+          "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll.",
+          "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
+          "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+          "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
+        }
       },
-      "version": "3.0.3",
-      "versionDate": "2026-12-15T02:51:56-05:00",
-      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "downloadURL": "https://gitee.com/remon8/douduo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
-      "size": 22953725
+      "version": "12.52",
+      "versionDate": "2026-12-15T00:00:00-05:00",
+      "versionDescription": "• X updated to v12.52\n• NFB updated to v7.4.2",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.52.+.NFB.v7.4.2.ipa",
+      "size": 297162978
     },
     {
       "name": "Andarium",
@@ -607,6 +1047,131 @@
       "versionDescription": "New: profiles keep several Androids on one device, each with its own apps, accounts and files. Resolution, screen area and 120 Hz now sit together under Display on Home. Send text copied on this device to Android’s clipboard with one tap, reach a server in Android with port forwarding, and use Apple Pencil as a stylus on iPad. Android can now speak with this device’s voices; choose iOS voices in Android’s text-to-speech settings. Android’s security patch level is now November 1, 2026. Stats shows whether Android runs on JIT, and Andarium asks before it starts without a JIT you turned on. Andarium is also in Spanish.\n\nApps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\n\nFixed: apps and files added just before Andarium closed being lost, and sound restarting after a short stall. A start that fails for lack of the Increased Memory Limit capability now says what to do.",
       "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
       "size": 1274099672
+    },
+    {
+      "name": "Reddit++",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "developerName": "Moe",
+      "subtitle": "Reddit with added features!",
+      "localizedDescription": "Features:\n\n• (Coming soon)\n\nSource: WuXu's Library",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/74/9d/a1749d85-1061-a0ac-0731-6ea329d668cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#A24320",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/4b/53/b54b5327-21a6-8edb-e501-1cad4de9be0f/2f5e42be-b39e-4832-afa2-35480ddeab3c_Reddit_SS_5.5_1.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/e5/67/06e5675b-2ac9-726d-d3f5-e4a01e99b280/a69a9c76-db1f-4d3e-8c8a-14728d2a7302_Reddit_SS_5.5_2.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/03/df/dc03dfc4-1a75-58fb-008a-b376ebe0faa4/d6df48a8-9439-40d2-857e-090f02a9e3e7_Reddit_SS_5.5_3.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/90/f0/3e90f04b-3370-8693-9da7-389727269bd1/39c1679e-1446-4ba0-b49d-95337ee04d49_Reddit_SS_5.5_4.jpg/392x696bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/ef/32/cdef3232-e4b6-64ef-0c86-68edc197000b/d4453d1f-b547-44e2-b761-1316d216b3b0_Reddit_SS_5.5_5.jpg/392x696bb.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2026.50.0",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.50.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.50.0.+.RedditFilter.ipa",
+          "size": 150392824,
+          "sha256": "2287b935f46ef8f6432b8bd4a03bbab666314102ab20dbc208e7b8332dc881d9"
+        },
+        {
+          "version": "2026.49.0",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.49.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
+          "size": 149192595,
+          "sha256": "ea97c4e891471fe5513c0f0605444132b98c6e1944e11806057e81668159058c"
+        },
+        {
+          "version": "2026.48.1",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.48.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
+          "size": 148794622,
+          "sha256": "197ebe1d63364c01bbc5bbb548d49fb6f6d346755f12677af88580a05da799c6"
+        },
+        {
+          "version": "2026.46.0",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.46.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.46.0.+.RedditFilter.ipa",
+          "size": 145441527,
+          "sha256": "bf06808efc1c8a0b6d3f76167e1ba164296aa20c390708c29cda54a26baf2ca1"
+        },
+        {
+          "version": "2026.45.1",
+          "date": "2026-11-11T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.45.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.45.1.+.RedditFilter.ipa",
+          "size": 141548252,
+          "sha256": "f7a9a7c4bc79f0133137d64deb03c9063fd67f8fc018fc1dcc8ae82dd8b5b4da"
+        },
+        {
+          "version": "2026.45.0",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.45.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.45.0.+.RedditFilter.ipa",
+          "size": 141506307,
+          "sha256": "4dc4ba7f44949f28385026507a29cce6e31e2c9da366a56874089fff6fb3fec7"
+        },
+        {
+          "version": "2026.44.1",
+          "date": "2026-11-06T00:00:00-05:00",
+          "localizedDescription": "• Reddit updated to v2026.44.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.44.1.+.RedditFilter.fixed.ipa",
+          "size": 146915526,
+          "sha256": "f051115a36c2047694b1bf9df47e54b3a3fc168f6902e2bdf11132f6f2454b7a"
+        },
+        {
+          "version": "2026.44.0",
+          "date": "2026-11-05T00:00:00-05:00",
+          "localizedDescription": "Initial addition.",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.44.0.ipa",
+          "size": 147004450,
+          "sha256": "fbcbfb1429afa8c6d1b5f07b044bc9a3c68b37f76bed2094a40c353f1de1d593",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.networking.multipath",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCalendarsUsageDescription": "Reddit needs access to your calendar to operate the community calendar widget.",
+          "NSCameraUsageDescription": "Use your camera to record videos. See our Privacy Policy for more information.",
+          "NSFaceIDUsageDescription": "Reddit needs access to Face ID to unlock your Vault.",
+          "NSMicrophoneUsageDescription": "Reddit needs access to your microphone to post videos with audio.",
+          "NSPhotoLibraryAddUsageDescription": "Reddit needs permission to save photos and videos to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Reddit needs access to your photo library to post, save, and upload photos or videos.",
+          "NSUserTrackingUsageDescription": "This allows Reddit to provide you with a better ads experience."
+        }
+      },
+      "version": "2026.50.0",
+      "versionDate": "2026-12-15T00:00:00-05:00",
+      "versionDescription": "• Reddit updated to v2026.50.0",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.50.0.+.RedditFilter.ipa",
+      "size": 150392824
     },
     {
       "name": "VortX",
@@ -970,44 +1535,6 @@
       "versionDescription": "See the GitHub release notes for ios-v1.0.121.",
       "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.121/Reticulum-iOS-1.0.121-unsigned.ipa",
       "size": 4097342
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11654",
-          "marketingVersion": "3.4.0-alpha.20261215.5043c06",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "Alpha build 5043c06 · 2026-12-15\n\nChanges in this build:\n• chore(changelog): absorb 2 pending fragment(s) (#4026)\n• Genesis Plus GX source fallback fix; pin PPSSPP 0.1.2, SNES9x 0.1.2, Stella 0.1.7 (#4024)\n• Resume the game after loading a save state from the pause menu (#4023)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798087615,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-15T00:00:00-05:00",
-      "versionDescription": "Alpha build 5043c06 · 2026-12-15\n\nChanges in this build:\n• chore(changelog): absorb 2 pending fragment(s) (#4026)\n• Genesis Plus GX source fallback fix; pin PPSSPP 0.1.2, SNES9x 0.1.2, Stella 0.1.7 (#4024)\n• Resume the game after loading a save state from the pause menu (#4023)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 798087615
     },
     {
       "name": "Empo",
@@ -1687,64 +2214,6 @@
       "versionDescription": "• SoundCloud updated to v9.3.0",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.3.0.+.NexaSC-b5.ipa",
       "size": 168471821
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1287",
-          "date": "2026-12-13T23:45:26-05:00",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
-          "size": 145950803,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-13T23:45:26-05:00",
-      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
-      "size": 145950803
     },
     {
       "name": "Apollo Reborn",
@@ -3482,169 +3951,6 @@
       "size": 22580668
     },
     {
-      "name": "X++",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "Densor",
-      "subtitle": "An new tweak for X!",
-      "localizedDescription": "Features:\n\n• Download Videos (even if account private).\n• Replay later feature.\n• Video zoom feature.\n• No history feature.\n• Hide topics tweet feature.\n• Disable video layer caption.\n• Padlock.\n• Font changer.\n• Auto load photos in highest quality feature\n• Undo tweet feature.\n• Reader mode feature.\n• Disable new tweet style (A.K.A edge to edge tweet)\n• Enable voice tweet and voice message in DM.\n• Hide promoted tweet from the timeline.\n• Confirm alert when hit the tweet button.\n• Confirm alert when hit like button.\n• FLEX for debugging.\n\n• And more!\n\nSource: WuXu's Library",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/46/c4/bf46c48e-94bb-c30d-601f-d73ed5a70689/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
-      "tintColor": "#030303",
-      "category": "social",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/82/3c/21823c75-d122-f771-fba1-2521b3f3237e/1242x2688-1.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/a8/8e/65a88e08-0c52-8675-0b0e-c7ef2dad4325/1242x2688-2.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/05/b5/f305b570-fe21-58cc-a892-10108e6f162d/1242x2688-3.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/79/0b/af790b7a-d04b-575b-b00f-1aa0b54c9f3e/1242x2688-4.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/a3/90/34a390d6-1cca-d3b1-c330-fc0a019606ba/1242x2688-5.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/da/b3/45dab368-3c35-b8c8-c82d-a706b53667ec/1242x2688-6.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/78/72/1b787247-45dc-8eae-a4be-4a3c4e0de9da/1242x2688-7.jpg/320x480bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/df/00/79df00e8-bdab-aa97-914e-56b94a4c0a0b/1242x2688-8.jpg/320x480bb.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "12.51",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.51",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.51.+.NFB.v7.4.0.ipa",
-          "size": 295368323,
-          "sha256": "8096c8dcec13a0d3ba50f56ffc7ad2fb9cc2e17ac6aa2c3b04de59d7c4474480"
-        },
-        {
-          "version": "12.49",
-          "date": "2026-12-02T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.49\n• NFB updated to v7.4.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.49.+.NFB.v7.4.0.ipa",
-          "size": 316546471,
-          "sha256": "e97ac1683abd62defb81752c2202c417a8f40ae4c08935b749e56f7031ea30b7"
-        },
-        {
-          "version": "12.46.1",
-          "date": "2026-11-26T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.46.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.1.+.NFB.v7.3.1.ipa",
-          "size": 322433591,
-          "sha256": "843855f72ba3b0bc79f1989764d6b0b696f3fb787bb069119a57af0f3c5e0210"
-        },
-        {
-          "version": "12.46",
-          "date": "2026-11-23T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.46",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.+.NFB.v7.3.1.ipa",
-          "size": 322425556,
-          "sha256": "87e08be939111857657099c5f7c6097dfefe104b1f59a83dcf17c2c9841d1af2"
-        },
-        {
-          "version": "12.45.1",
-          "date": "2026-11-19T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.45.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.45.1.+.NFB.v7.3.1.ipa",
-          "size": 317414110,
-          "sha256": "5ba21ce92815b593d4b2e401d1d91d90bdf95ae172b5ed9822242b94f375179a"
-        },
-        {
-          "version": "12.44",
-          "date": "2026-11-14T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.44",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.44.+.NFB.v7.3.1.ipa",
-          "size": 314822223,
-          "sha256": "81df6cb9c0f9c1603c95d7ffff50142c186d80d009fcc2978aaf4fd7f16bd28d"
-        },
-        {
-          "version": "12.43",
-          "date": "2026-11-11T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.43",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.43.+.NFB.v7.3.1.ipa",
-          "size": 309251326,
-          "sha256": "dfc2e32396418c2a48a4e4a1cae24f4146cff39dede3166665c24a27ed540ab8"
-        },
-        {
-          "version": "12.42.1",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.42.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.42.1.+.NFB.v7.3.1.ipa",
-          "size": 278327800,
-          "sha256": "31db2fd2be302c338feb511dee374d0388539c5eedf6ce5f64240a59e7418e9d"
-        },
-        {
-          "version": "12.42",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.42\n• NFB updated to v7.3.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.42.+.NFB.v7.3.1.ipa",
-          "size": 278110517,
-          "sha256": "82cf2cc5d3a2dde3e94932ef87f4b346be3532e30420b397f837f3a4df447730"
-        },
-        {
-          "version": "12.41",
-          "date": "2026-11-05T00:00:00-05:00",
-          "localizedDescription": "• X updated to v12.41",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.41.+.NFB.v7.3.1.fixed.ipa",
-          "size": 274889499,
-          "sha256": "13ba6b3d574d7143e778a580f357297f7d143d5c159013468f6ae625a90ba54d"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "com.apple.developer.applesignin",
-          "com.apple.developer.associated-appclip-app-identifiers",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.devicecheck.appattest-environment",
-          "com.apple.developer.kernel.extended-virtual-addressing",
-          "com.apple.developer.kernel.increased-memory-limit",
-          "com.apple.developer.networking.carrier-constrained.app-optimized",
-          "com.apple.developer.networking.carrier-constrained.appcategory",
-          "com.apple.developer.pass-type-identifiers",
-          "com.apple.developer.payment-pass-provisioning",
-          "com.apple.developer.siri",
-          "com.apple.developer.team-identifier",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.security.application-groups",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
-          "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
-          "NSCalendarsUsageDescription": "Add events to your calendar from X.",
-          "NSCameraUsageDescription": "Capture and post photos and videos from X.",
-          "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
-          "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
-          "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
-          "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
-          "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
-          "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
-          "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll.",
-          "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
-          "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
-          "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
-        }
-      },
-      "version": "12.51",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "• X updated to v12.51",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.51.+.NFB.v7.4.0.ipa",
-      "size": 295368323
-    },
-    {
       "name": "Facebook++",
       "bundleIdentifier": "com.facebook.Facebook",
       "developerName": "Michael Lema",
@@ -4039,123 +4345,6 @@
       "versionDescription": "A new app icon, the cat surfing a wave, with 24 more to pick from in Settings, the original among them; the developer's polls on the Boards tab; the Saved tab can show your saves in a random order; and swiping anywhere to go back can be turned off.",
       "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B338/Runner.ipa",
       "size": 177493899
-    },
-    {
-      "name": "Reddit++",
-      "bundleIdentifier": "com.reddit.Reddit",
-      "developerName": "Moe",
-      "subtitle": "Reddit with added features!",
-      "localizedDescription": "Features:\n\n• (Coming soon)\n\nSource: WuXu's Library",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/74/9d/a1749d85-1061-a0ac-0731-6ea329d668cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "tintColor": "#A24320",
-      "category": "lifestyle",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/4b/53/b54b5327-21a6-8edb-e501-1cad4de9be0f/2f5e42be-b39e-4832-afa2-35480ddeab3c_Reddit_SS_5.5_1.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/e5/67/06e5675b-2ac9-726d-d3f5-e4a01e99b280/a69a9c76-db1f-4d3e-8c8a-14728d2a7302_Reddit_SS_5.5_2.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/03/df/dc03dfc4-1a75-58fb-008a-b376ebe0faa4/d6df48a8-9439-40d2-857e-090f02a9e3e7_Reddit_SS_5.5_3.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/90/f0/3e90f04b-3370-8693-9da7-389727269bd1/39c1679e-1446-4ba0-b49d-95337ee04d49_Reddit_SS_5.5_4.jpg/392x696bb.jpg"
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/ef/32/cdef3232-e4b6-64ef-0c86-68edc197000b/d4453d1f-b547-44e2-b761-1316d216b3b0_Reddit_SS_5.5_5.jpg/392x696bb.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2026.49.0",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.49.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
-          "size": 149192595,
-          "sha256": "ea97c4e891471fe5513c0f0605444132b98c6e1944e11806057e81668159058c"
-        },
-        {
-          "version": "2026.48.1",
-          "date": "2026-12-02T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.48.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
-          "size": 148794622,
-          "sha256": "197ebe1d63364c01bbc5bbb548d49fb6f6d346755f12677af88580a05da799c6"
-        },
-        {
-          "version": "2026.46.0",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.46.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.46.0.+.RedditFilter.ipa",
-          "size": 145441527,
-          "sha256": "bf06808efc1c8a0b6d3f76167e1ba164296aa20c390708c29cda54a26baf2ca1"
-        },
-        {
-          "version": "2026.45.1",
-          "date": "2026-11-11T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.45.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.45.1.+.RedditFilter.ipa",
-          "size": 141548252,
-          "sha256": "f7a9a7c4bc79f0133137d64deb03c9063fd67f8fc018fc1dcc8ae82dd8b5b4da"
-        },
-        {
-          "version": "2026.45.0",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.45.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.45.0.+.RedditFilter.ipa",
-          "size": 141506307,
-          "sha256": "4dc4ba7f44949f28385026507a29cce6e31e2c9da366a56874089fff6fb3fec7"
-        },
-        {
-          "version": "2026.44.1",
-          "date": "2026-11-06T00:00:00-05:00",
-          "localizedDescription": "• Reddit updated to v2026.44.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.44.1.+.RedditFilter.fixed.ipa",
-          "size": 146915526,
-          "sha256": "f051115a36c2047694b1bf9df47e54b3a3fc168f6902e2bdf11132f6f2454b7a"
-        },
-        {
-          "version": "2026.44.0",
-          "date": "2026-11-05T00:00:00-05:00",
-          "localizedDescription": "Initial addition.",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.44.0.ipa",
-          "size": 147004450,
-          "sha256": "fbcbfb1429afa8c6d1b5f07b044bc9a3c68b37f76bed2094a40c353f1de1d593",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "com.apple.developer.applesignin",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.icloud-container-identifiers",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.networking.multipath",
-          "com.apple.developer.ubiquity-container-identifiers",
-          "com.apple.security.application-groups",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSCalendarsUsageDescription": "Reddit needs access to your calendar to operate the community calendar widget.",
-          "NSCameraUsageDescription": "Use your camera to record videos. See our Privacy Policy for more information.",
-          "NSFaceIDUsageDescription": "Reddit needs access to Face ID to unlock your Vault.",
-          "NSMicrophoneUsageDescription": "Reddit needs access to your microphone to post videos with audio.",
-          "NSPhotoLibraryAddUsageDescription": "Reddit needs permission to save photos and videos to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Reddit needs access to your photo library to post, save, and upload photos or videos.",
-          "NSUserTrackingUsageDescription": "This allows Reddit to provide you with a better ads experience."
-        }
-      },
-      "version": "2026.49.0",
-      "versionDate": "2026-12-08T00:00:00-05:00",
-      "versionDescription": "• Reddit updated to v2026.49.0",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
-      "size": 149192595
     },
     {
       "name": "HaKa Comic",
@@ -4981,74 +5170,6 @@
       "versionDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/57a2892e) remaining time toggle + orientation lock when lock mode is on by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/758d7a3c) new player engine (airplay, ios pip)  avplayer for ios, exo player for android by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/94f87aca) optional blur control for sheets and dialog by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/22d47e35) before and after full screen preview for shaders and colors by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/e3df4d46) full dns support for bridge as well by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/821c1c84) more translations by @maxcodl\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/413933c6) keyboard closing issue fix by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b5219169) fixed black lines between images by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7e1f13ef) fixed dc rpc issues by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9665368b) fixed scanlator index mismatching issue on chapter section by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/883f1eae) fixed heart icon not updating immediately by @RyanYuuki\n\n\n🎨 Style Changes\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/cc355083) improved ui of episode tiles of all styles by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/afe65236) bump version to v3.2.2 (patch release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/45348044) update bridge plugin ref by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9274a661) ran dart fix by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/51f3ac45) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.2/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
       "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
       "size": 88779730
-    },
-    {
-      "name": "HomeRoll",
-      "bundleIdentifier": "org.homeroll.app",
-      "developerName": "silentprovider423",
-      "subtitle": "Your Immich library, the Apple Photos way",
-      "localizedDescription": "An iPhone and iPad app for your own Immich server that looks and feels like Apple Photos: library with years, months and days, collections, memories, people, albums, folders, search, editing and automatic backup.\n\nSource: HomeRoll",
-      "iconURL": "https://raw.githubusercontent.com/silentprovider423/HomeRoll/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "#0A84FF",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "1.0.35",
-          "date": "2026-11-30T14:49:41-05:00",
-          "localizedDescription": "## Faster people and albums\n\n- **People** (#70): a person with thousands of photos used to load everything before showing anything (10+ seconds). The first photos now appear right away and the rest loads in the background. The header shows the full count from the start.\n- **Albums**: large albums load the same way.",
-          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
-          "size": 3214174,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.34",
-          "date": "2026-11-26T14:12:49-05:00",
-          "localizedDescription": "## Smoother opening, recent days\n\n- **Opening a photo** (#63): the photo now flies out of its tile by itself instead of Apple's zoom transition, so the grid behind keeps its size (no white bars on the sides) and nothing jumps when you swipe back down. From other grids the photo view fades in and out.\n- **Recent Days** (#69): also shows photos that are only on the iPhone and not backed up yet, like in Photos.",
-          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.34/HomeRoll.ipa",
-          "size": 3210140,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.33",
-          "date": "2026-11-25T18:34:48-05:00",
-          "localizedDescription": "## Locked Folder, instant collections, smoother swipe down\n\n- **Locked Folder** (#68): new in Collections → Other. It shows the photos and videos in your Immich Locked Folder. The first time you enter your Immich PIN (or create one), after that Face ID is enough. Move photos in or out from the photo menu (\"Move to Locked Folder\" / \"Remove from Locked Folder\"). The folder locks again when you leave it or the app goes to the background.\n- **Collections show right away** (#69): memories, featured photos and folders are kept on the iPhone, so your section order is there immediately instead of jumping after a few seconds.\n- **Hidden** no longer shows deleted photos (they stay in Recently Deleted).\n- **Swipe down to close** (#63): the photo follows your finger in every direction, also up. When you let go it flies into its tile in the grid, the grid stays the same size and the tile stays empty until the photo lands. The 3D button hides while you drag.",
-          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.33/HomeRoll.ipa",
-          "size": 3207021,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.32",
-          "date": "2026-11-25T18:13:40-05:00",
-          "localizedDescription": "## Fixes for people, map, rename and hidden album\n\n- **Map no longer freezes** (#67): the map now opens on the area with most photos and builds its pins in the background, also with many thousand photos.\n- **Keyboard shows up when renaming** (#65, #66): renaming a person or a memory title now uses a small sheet with the text field focused, instead of an alert. The current name is filled in.\n- **Link contact works again** (#65): picking a contact for a person opens the system contact picker directly.\n- **People with more than 1000 photos** (#65): albums and people now load all their photos.\n- **Don't feature this person** (#65): in the person menu. Photos of that person no longer show up in memories and featured photos.\n- **Hidden and Recently Deleted** (#69): Face ID is asked right when you open them, with a button to try again and a hint when Face ID is turned off for HomeRoll.\n- **Recent Days** (#69): shows the newest days again.\n- **Translations** (#62): new texts are translated to English and Russian.",
-          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.32/HomeRoll.ipa",
-          "size": 3215908,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.31",
-          "date": "2026-11-23T20:29:49-05:00",
-          "localizedDescription": "## Edit memories, spatial scenes for more photos\n\n- **Edit a memory** (#62): in a memory, open all photos and tap Edit. Drag to reorder, delete, or add photos from your library. The order and added photos are kept, also when memories are rebuilt.\n- **Spatial scene for regular photos** (#61): the spatial scene button now also shows for photos without depth data. The subject is lifted in front and the background gets an estimated depth, so tilting the phone gives the same 3D effect as for portrait photos.",
-          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.31/HomeRoll.ipa",
-          "size": 3200426,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSFaceIDUsageDescription": "So only you can open “Hidden” and “Recently Deleted”.",
-          "NSLocalNetworkUsageDescription": "Connection to your photo server on the home network.",
-          "NSPhotoLibraryAddUsageDescription": "So photos from your server can be saved to the iPhone.",
-          "NSPhotoLibraryUsageDescription": "So your photos can be backed up to your own server."
-        }
-      },
-      "version": "1.0.35",
-      "versionDate": "2026-11-30T14:49:41-05:00",
-      "versionDescription": "## Faster people and albums\n\n- **People** (#70): a person with thousands of photos used to load everything before showing anything (10+ seconds). The first photos now appear right away and the rest loads in the background. The header shows the full count from the start.\n- **Albums**: large albums load the same way.",
-      "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
-      "size": 3214174
     },
     {
       "name": "EhPanda",
@@ -6354,114 +6475,6 @@
       "versionDescription": "Reflourished 1.5.5. The carnival hats, two crashes and a choppy seed picker.\n\n• The hats in the Caliginous Carnival take a tap or click again; before, they mostly ignored it.\n• Windows: fixed the game closing by itself during some levels, most often after Retry on the loss screen (Holiday Mashup Day 3 was one).\n• Mac and Windows: fixed a crash when you pressed a seed's key again to put it back and clicked the lawn at the same moment.\n• Mac and Windows: a gaming mouse that reports its position very often no longer floods the game with movements, which could make the Select your Seeds screen choppy on some PCs.",
       "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.5/PvZ2-Reflourished-1.5.0-Darwin-1.5.5-iOS.ipa",
       "size": 55098155
-    },
-    {
-      "name": "PokeMMO",
-      "bundleIdentifier": "eu.pokemmo.client",
-      "developerName": "PokeMMO",
-      "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.\n\nSource: PokeMMO",
-      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
-      "tintColor": "#73ACE2",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/c.b5d935d8.png"
-          },
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/b.3a233486.png"
-          },
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/d.4080dd9c.png"
-          },
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png"
-          },
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "35119",
-          "date": "2026-11-18T20:07:41-05:00",
-          "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35119",
-          "size": 133893685
-        },
-        {
-          "version": "31249",
-          "date": "2025-12-24T21:25:32-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31249",
-          "size": 135387770,
-          "sha256": "ae0a09d95c8753c4f1cda9ae442aa9b425967197eb06fb4f990d463d01b30243"
-        },
-        {
-          "version": "31237",
-          "date": "2025-12-24T18:14:37-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31237",
-          "size": 135284931,
-          "sha256": "a59af7f408ca9992ca838a9eb6f639b3eb9766ff38efe323173a912b2d7348c5"
-        },
-        {
-          "version": "31230",
-          "date": "2025-12-24T16:44:41-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31230",
-          "size": 135300124,
-          "sha256": "66088d8de0e7f9fb5009dd932d737efffad716784595ea27b74431bcfbd4a3f7"
-        },
-        {
-          "version": "30989",
-          "date": "2025-12-01T21:03:33-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30989",
-          "size": 135806750,
-          "sha256": "801dcd1e1e3fadc02c9e9e69fd78d62fd38a956c87d8d7b553d892ae80597d01"
-        },
-        {
-          "version": "30987",
-          "date": "2025-12-01T18:38:10-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30987",
-          "size": 135815727,
-          "sha256": "746f3161a487e0ec5b0797c0f103845229ac393d253d025826554bf4eb2d1fb0"
-        },
-        {
-          "version": "30920",
-          "date": "2025-11-06T21:11:25-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30920",
-          "size": 135808526,
-          "sha256": "8108de39c12649755d758d9e5b4e4cfa42b3b2c428bab3526c2bce828fc04f07"
-        },
-        {
-          "version": "30836",
-          "date": "2025-11-04T16:56:32-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30836",
-          "size": 136251574,
-          "sha256": "39de5d9f2686cc6d8801e7a3424e46c46efdbd9cf4ca0ceea4dd9b677e708b77"
-        },
-        {
-          "version": "30807",
-          "date": "2025-11-02T16:09:02-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30807",
-          "size": 136262738,
-          "sha256": "c01995e0c5a33787beedfb93806341d68831529e3b6464f7c043ab8928678d8e"
-        },
-        {
-          "version": "30780",
-          "date": "2025-11-02T00:23:58-04:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30780",
-          "size": 135763398,
-          "sha256": "9ad0a3970f72ad15e37673bb29128d74a824d9fdfb95f77edb626b9a81302f2c"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "35119",
-      "versionDate": "2026-11-18T20:07:41-05:00",
-      "versionDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
-      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35119",
-      "size": 133893685
     },
     {
       "name": "UTM",

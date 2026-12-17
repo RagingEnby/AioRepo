@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/16/26 11:46] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[12/16/26 23:51] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -16,6 +16,231 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.54",
+          "buildVersion": "93",
+          "date": "2026-12-16T23:51:27-05:00",
+          "localizedDescription": "• 「发现」打开即显示\n• 画中画与 AetherEngine 修复\n• 完整杜比视界（FEL）\n• 夸克和 UC 网盘原画播放\n• 自己命名的来源分组\n• 字幕与声音同步\n• 字幕语言与字幕样式\n• 全屏方向与自动播放\n• 音乐：音源与播放顺序\n• 播放器、直播与内存\n• 其他修复\n\n• Discover Opens Instantly\n• Picture in Picture and AetherEngine Fixes\n• Full Dolby Vision (FEL)\n• Original Quality from Quark and UC\n• Source Groups You Name\n• Subtitle & Sound Sync\n• Subtitle Languages and Style\n• Full Screen Orientation and Play Automatically\n• Music: Audio Source and Play Order\n• Player, Live TV and Memory\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.54/Yingxia-1.8.54-ios.ipa",
+          "size": 248719673,
+          "sha256": "00d95029abfc06137ffe5ce4ab86f1f425b6ae817eaeaedb556d50fba38dd9f8",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.53",
+          "buildVersion": "92",
+          "date": "2026-12-16T00:00:00-05:00",
+          "localizedDescription": "• 新增 AetherEngine 播放内核\n• 积分排行榜\n• 所有版本都能通过 Apple 登录\n• 画中画保留字幕和弹幕\n• 发现、收藏和观看记录\n• 播放器、直播和搜索\n• 音乐和小说\n• 其他修复\n\n• AetherEngine Joins the Player Engines\n• Points Leaderboard\n• Sign in with Apple Everywhere\n• Picture in Picture Keeps Subtitles\n• Discover, Favorites and History\n• Player, Live TV and Search\n• Music and Novels\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.53/Yingxia-1.8.53-ios.ipa",
+          "size": 247477722,
+          "sha256": "fb5748097bbda1ee6dfa51d232e2500d953f15266b2247796f31b2cdea74a170",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.52",
+          "buildVersion": "91",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "• 选择全局搜索要问哪些源\n• RSS 移入点播源\n• 菜单使用 Kubai 图标\n• 播放更顺畅\n• 直播与字幕\n• 点播源、选集与发现\n• 小说与音乐\n• 脚本与人机验证\n• 其他修复\n\n• Choose What Global Search Asks\n• RSS Moves into Sources\n• Kubai Icons in Menus\n• Smoother Playback\n• Live TV and Subtitles\n• Sources, Episodes and Discover\n• Novels and Music\n• Scripts and Human Checks\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.52/Yingxia-1.8.52-ios.ipa",
+          "size": 237041429,
+          "sha256": "111bb591985ac0ea4e4ff4e1f8d6cca5e921f361bf47a3898b2dce51f03f6f9e",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.51",
+          "buildVersion": "90",
+          "date": "2026-12-14T00:00:00-05:00",
+          "localizedDescription": "• mpv 播放内核\n• 音乐源移到点播源页面\n• 为插件源设置 Cookie\n• 搜索与 RSS\n• 小说与漫画\n• 静音网站的人机验证\n• 设置与备份\n• 其他修复\n\n• mpv Player Engine\n• Music Sources on the Sources Page\n• Cookies for Sources\n• Search and RSS\n• Novels and Comics\n• Mute a Site's Human Checks\n• Settings and Backups\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.51/Yingxia-1.8.51-ios.ipa",
+          "size": 236105004,
+          "sha256": "dc99d799bfff40baef2a71e1c6ed016c17e413188d3f0d373403d45d5f423834",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.50",
+          "buildVersion": "89",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "• 朗读\n\n• Read Aloud",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.50/Yingxia-1.8.50-ios.ipa",
+          "size": 234214482,
+          "sha256": "3ba7072400ffdf8b234323d8b51fe66687874253d0240016beb70dc7d89bca0a",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      },
+      "version": "1.8.54",
+      "versionDate": "2026-12-16T23:51:27-05:00",
+      "versionDescription": "• 「发现」打开即显示\n• 画中画与 AetherEngine 修复\n• 完整杜比视界（FEL）\n• 夸克和 UC 网盘原画播放\n• 自己命名的来源分组\n• 字幕与声音同步\n• 字幕语言与字幕样式\n• 全屏方向与自动播放\n• 音乐：音源与播放顺序\n• 播放器、直播与内存\n• 其他修复\n\n• Discover Opens Instantly\n• Picture in Picture and AetherEngine Fixes\n• Full Dolby Vision (FEL)\n• Original Quality from Quark and UC\n• Source Groups You Name\n• Subtitle & Sound Sync\n• Subtitle Languages and Style\n• Full Screen Orientation and Play Automatically\n• Music: Audio Source and Play Order\n• Player, Live TV and Memory\n• Other Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.54/Yingxia-1.8.54-ios.ipa",
+      "size": 248719673
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11673",
+          "marketingVersion": "3.4.0-alpha.20261217.7434f3a",
+          "date": "2026-12-16T23:51:27-05:00",
+          "localizedDescription": "Alpha build 7434f3a · 2026-12-17\n\nChanges in this build:\n• [Agent] test: verify Dolphin CachedInterpreter CPU exceptions are dropped (ICUBE-12R) (#4043)\n• docs: give the 4031 changelog entry its number and correct the plan's store path (#4042)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 798042704,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T23:51:27-05:00",
+      "versionDescription": "Alpha build 7434f3a · 2026-12-17\n\nChanges in this build:\n• [Agent] test: verify Dolphin CachedInterpreter CPU exceptions are dropped (ICUBE-12R) (#4043)\n• docs: give the 4031 changelog entry its number and correct the plan's store path (#4042)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 798042704
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1319",
+          "date": "2026-12-16T23:22:23-05:00",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1319.ipa",
+          "size": 146106461,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-16T23:22:23-05:00",
+      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1319.ipa",
+      "size": 146106461
+    },
+    {
+      "name": "YouMod",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Tonwalter888",
+      "localizedDescription": "[YouMod] YouTube 21.50.4 | YouMod_21.50.4_2.1\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝no release notes yet. pre release build\r\n> - 🫧 Liquid Glass and iPhone Duo Support\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\n\nSource: YouProEXTRA",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
+      "tintColor": "#FF0000",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "21.50.4",
+          "date": "2026-12-16T19:07:22-05:00",
+          "localizedDescription": "[YouMod] YouTube 21.50.4 | YouMod_21.50.4_2.1\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝no release notes yet. pre release build\r\n> - 🫧 Liquid Glass and iPhone Duo Support\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.50.4_2.1.ipa",
+          "size": 161246209
+        },
+        {
+          "version": "21.47.6",
+          "date": "2026-11-24T00:00:00-05:00",
+          "localizedDescription": "https://t.me/+rvcObIvOpctiMDI9\n\nA modified version of Youtube",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
+          "size": 130097628
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
+          "com.apple.developer.siri",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth devices.",
+          "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to devices on your local network.",
+          "NSMicrophoneUsageDescription": "Used to record audio for videos.",
+          "NSPhotoLibraryAddUsageDescription": "Used to save videos to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Used to upload photos and videos from your library."
+        }
+      },
+      "version": "21.50.4",
+      "versionDate": "2026-12-16T19:07:22-05:00",
+      "versionDescription": "[YouMod] YouTube 21.50.4 | YouMod_21.50.4_2.1\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝no release notes yet. pre release build\r\n> - 🫧 Liquid Glass and iPhone Duo Support\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.50.4_2.1.ipa",
+      "size": 161246209
+    },
     {
       "name": "TU Test",
       "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
@@ -118,124 +343,6 @@
       "size": 5444551
     },
     {
-      "name": "YoutubePlus (YTLite)",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "dayanch96",
-      "localizedDescription": "[YTLite] YouTube 21.50.4 | YouTubePlus_21.50.4_6.0.2\n\n### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝Floating player bar glitch is fixed now. it might return if liquid glass glitched.\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\n\nSource: YouProEXTRA",
-      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
-      "tintColor": "#FF0000",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "21.50.4",
-          "date": "2026-12-16T05:13:13-05:00",
-          "localizedDescription": "[YTLite] YouTube 21.50.4 | YouTubePlus_21.50.4_6.0.2\n\n### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝Floating player bar glitch is fixed now. it might return if liquid glass glitched.\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
-          "size": 157269119
-        },
-        {
-          "version": "21.49.5",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "• YouTube updated to v21.49.5\n• YTPlus updated to v6.0.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.49.5.+.YTPlus.v6.0.1.ipa",
-          "size": 174074311,
-          "sha256": "ef9b8b0f2aa2ed3683e41ee57bcaf55d06acd0d1c9f8eaab6b19ae944b945ccb"
-        },
-        {
-          "version": "21.47.6",
-          "date": "2026-11-22T00:00:00-05:00",
-          "localizedDescription": "• YouTube updated to v21.47.6",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.47.6.+.YTPlus.6.0.base.ipa",
-          "size": 172278702,
-          "sha256": "f8682c9574b7c86808436d70f7c2ea5ca4083a43403efa89888edf8038ac2a01"
-        },
-        {
-          "version": "21.46.3",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "• YouTube updated to v21.46.3",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.46.3.+.YTPlus.v6.0.ipa",
-          "size": 171073553,
-          "sha256": "365368931b8803efe9b8d7cce0b4124579e0cc4d4bf66c816e033741ddb76077"
-        },
-        {
-          "version": "21.45.4",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "• YouTube updated to v21.45.4\n• YTPlus updated to v6.0",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.45.4.+.YTPlus.v6.0.ipa",
-          "size": 154505977,
-          "sha256": "5ae8a0e42af439d59d5d0b49d402b9f1118d1c3e642ba42b19ba69afa347e5c7"
-        },
-        {
-          "version": "21.44.4",
-          "date": "2026-11-03T00:00:00-05:00",
-          "localizedDescription": "• YouTube updated to v21.44.4",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.44.4.+.YTPlus.v6.0b2.fixed.ipa",
-          "size": 153444491,
-          "sha256": "20475eb6a09f92fca70121e695c84f955d302926167a1209715e89fb165705a6"
-        },
-        {
-          "version": "21.43.5",
-          "date": "2026-10-27T00:00:00-04:00",
-          "localizedDescription": "• YouTube updated to v21.43.5",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.43.5.+.YTPlus.v6.0b2.ipa",
-          "size": 156330159,
-          "sha256": "fde3ef582080684627a9ae578cabfe4125ebb2cd7d5efab2424476988dfa7371"
-        },
-        {
-          "version": "21.42.4",
-          "date": "2026-10-22T00:00:00-04:00",
-          "localizedDescription": "• YouTube updated to v21.42.4",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.42.4.+.YTPlus.v6.0b2.ipa",
-          "size": 156074761,
-          "sha256": "6c809815d46b88929681f163169244088897f6f7f111470f2523823060a4a050"
-        },
-        {
-          "version": "21.41.5",
-          "date": "2026-10-11T00:00:00-04:00",
-          "localizedDescription": "• YouTube updated to v21.41.5\n• YTPlus updated to v6.0b2",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.41.5.+.YTPlus.v6.0b2.ipa",
-          "size": 159411487,
-          "sha256": "ce6acd806bb657a0c7da3d669fba13f7677828edd490b76176e9bcc331ef1edb"
-        },
-        {
-          "version": "20.09.3",
-          "date": "2025-03-04T00:00:00-05:00",
-          "localizedDescription": "• YouTube updated to v19.39.1\n• YTLite (Full) updated to v5.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Youtube.v20.09.3.+.YTLite.v5.1.Full.ipa",
-          "size": 106000000,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.security.application-groups",
-          "keychain-access-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
-          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth devices.",
-          "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to devices on your local network.",
-          "NSMicrophoneUsageDescription": "Used to record audio for videos.",
-          "NSPhotoLibraryAddUsageDescription": "Used to save videos to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Used to upload photos and videos from your library."
-        }
-      },
-      "version": "21.50.4",
-      "versionDate": "2026-12-16T05:13:13-05:00",
-      "versionDescription": "[YTLite] YouTube 21.50.4 | YouTubePlus_21.50.4_6.0.2\n\n### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝Floating player bar glitch is fixed now. it might return if liquid glass glitched.\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
-      "size": 157269119
-    },
-    {
       "name": "HomeRoll",
       "bundleIdentifier": "org.homeroll.app",
       "developerName": "silentprovider423",
@@ -302,64 +409,6 @@
       "versionDescription": "## Locked albums, smoother photo view, month cards, frame stepping\n\n- **Face ID for Hidden, Recently Deleted and Locked Folder** (#71): a prompt that iOS cancelled or that got stuck no longer blocks the album. \"Show Album\" always starts a fresh Face ID prompt, and if iOS cancels it (for example right after unlocking the phone), HomeRoll asks again as soon as the app is active.\n- **Opening a photo** (#72): the photo now lands exactly where the photo view shows it, so it no longer jumps down at the end. People, albums, folders, favorites and the other collections use the same fly-out and fly-back as the library.\n- **Months** (#73): one card per month with its main places and the number of items, like in Photos. Years and months are prepared in the background, so the first switch no longer lags.\n- **Videos** (#74): when paused or while scrubbing, the time shows hundredths of a second (0:03.27), and two buttons step one frame back or forward. Save a frame as a photo with … › Save Video Frame as Photo.\n- **Update notice** (#76): HomeRoll tells you when a new version is on GitHub (at most twice a day, can be turned off in Settings).\n- **Widget** (#78, thanks @gregbarbosa): the photo also shows on tinted and clear home screens, and the widget is filled right after launch.\n- **Categories add-on** (#77, thanks @nfs0621): a photo that makes OpenCV fail while reading a QR code no longer stops all tagging.",
       "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.36/HomeRoll.ipa",
       "size": 3193670
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1317",
-          "date": "2026-12-16T05:00:08-05:00",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1317.ipa",
-          "size": 146106479,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-16T05:00:08-05:00",
-      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1317.ipa",
-      "size": 146106479
     },
     {
       "name": "PokeMMO",
@@ -495,120 +544,6 @@
       "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
       "downloadURL": "https://dl.oneduo.app/douduo/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
       "size": 22993980
-    },
-    {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.53",
-          "buildVersion": "92",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "• 新增 AetherEngine 播放内核\n• 积分排行榜\n• 所有版本都能通过 Apple 登录\n• 画中画保留字幕和弹幕\n• 发现、收藏和观看记录\n• 播放器、直播和搜索\n• 音乐和小说\n• 其他修复\n\n• AetherEngine Joins the Player Engines\n• Points Leaderboard\n• Sign in with Apple Everywhere\n• Picture in Picture Keeps Subtitles\n• Discover, Favorites and History\n• Player, Live TV and Search\n• Music and Novels\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.53/Yingxia-1.8.53-ios.ipa",
-          "size": 247477722,
-          "sha256": "fb5748097bbda1ee6dfa51d232e2500d953f15266b2247796f31b2cdea74a170",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.52",
-          "buildVersion": "91",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "• 选择全局搜索要问哪些源\n• RSS 移入点播源\n• 菜单使用 Kubai 图标\n• 播放更顺畅\n• 直播与字幕\n• 点播源、选集与发现\n• 小说与音乐\n• 脚本与人机验证\n• 其他修复\n\n• Choose What Global Search Asks\n• RSS Moves into Sources\n• Kubai Icons in Menus\n• Smoother Playback\n• Live TV and Subtitles\n• Sources, Episodes and Discover\n• Novels and Music\n• Scripts and Human Checks\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.52/Yingxia-1.8.52-ios.ipa",
-          "size": 237041429,
-          "sha256": "111bb591985ac0ea4e4ff4e1f8d6cca5e921f361bf47a3898b2dce51f03f6f9e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.51",
-          "buildVersion": "90",
-          "date": "2026-12-14T00:00:00-05:00",
-          "localizedDescription": "• mpv 播放内核\n• 音乐源移到点播源页面\n• 为插件源设置 Cookie\n• 搜索与 RSS\n• 小说与漫画\n• 静音网站的人机验证\n• 设置与备份\n• 其他修复\n\n• mpv Player Engine\n• Music Sources on the Sources Page\n• Cookies for Sources\n• Search and RSS\n• Novels and Comics\n• Mute a Site's Human Checks\n• Settings and Backups\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.51/Yingxia-1.8.51-ios.ipa",
-          "size": 236105004,
-          "sha256": "dc99d799bfff40baef2a71e1c6ed016c17e413188d3f0d373403d45d5f423834",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.50",
-          "buildVersion": "89",
-          "date": "2026-12-13T00:00:00-05:00",
-          "localizedDescription": "• 朗读\n\n• Read Aloud",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.50/Yingxia-1.8.50-ios.ipa",
-          "size": 234214482,
-          "sha256": "3ba7072400ffdf8b234323d8b51fe66687874253d0240016beb70dc7d89bca0a",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.49",
-          "buildVersion": "88",
-          "date": "2026-12-13T00:00:00-05:00",
-          "localizedDescription": "• 映匣热评\n• RSS 订阅\n• 全局搜索更快\n• 加密脚本\n• 音乐播放器更简洁\n• YouTube 4K 等播放改进\n• 其他修复\n\n• Most Commented on Yingxia\n• RSS Feeds\n• Faster Global Search\n• Encrypt a Script\n• Tidier Music Player\n• YouTube in 4K, and More\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.49/Yingxia-1.8.49-ios.ipa",
-          "size": 217172139,
-          "sha256": "3738f467ee8cd95800be6143def8d5de91d84787563d4c52636ce65e600ee420",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
-        }
-      },
-      "version": "1.8.53",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "• 新增 AetherEngine 播放内核\n• 积分排行榜\n• 所有版本都能通过 Apple 登录\n• 画中画保留字幕和弹幕\n• 发现、收藏和观看记录\n• 播放器、直播和搜索\n• 音乐和小说\n• 其他修复\n\n• AetherEngine Joins the Player Engines\n• Points Leaderboard\n• Sign in with Apple Everywhere\n• Picture in Picture Keeps Subtitles\n• Discover, Favorites and History\n• Player, Live TV and Search\n• Music and Novels\n• Other Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.53/Yingxia-1.8.53-ios.ipa",
-      "size": 247477722
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11671",
-          "marketingVersion": "3.4.0-alpha.20261216.e001dff",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Alpha build e001dff · 2026-12-16\n\nChanges in this build:\n• Update the Plus prices in the README (#4041)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798046326,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "Alpha build e001dff · 2026-12-16\n\nChanges in this build:\n• Update the Plus prices in the README (#4041)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 798046326
     },
     {
       "name": "小浣熊阅读",

@@ -1,12 +1,37 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/17/26 16:50] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/17/26 23:11] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "AdobeFresco",
+      "bundleIdentifier": "com.adobe.fresco.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.fresco.ios.png",
+      "versions": [
+        {
+          "version": "8.3.0",
+          "date": "2026-12-17T23:11:09-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/AdobeFresco_8.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 840961325
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.3.0",
+      "versionDate": "2026-12-17T23:11:09-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/AdobeFresco_8.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 840961325
+    },
     {
       "name": "Drafts",
       "bundleIdentifier": "com.agiletortoise.Drafts5",
@@ -16,7 +41,7 @@
       "versions": [
         {
           "version": "56.0.1",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Drafts_56.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 52026627
@@ -27,7 +52,7 @@
         "privacy": {}
       },
       "version": "56.0.1",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Drafts_56.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 52026627
@@ -41,7 +66,7 @@
       "versions": [
         {
           "version": "1.31",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/CoinID_1.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 64367758
@@ -52,10 +77,85 @@
         "privacy": {}
       },
       "version": "1.31",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/CoinID_1.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 64367758
+    },
+    {
+      "name": "UnifiedDictionary",
+      "bundleIdentifier": "com.bravolol.bravoLang.chineseDictionary",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bravolol.bravoLang.chineseDictionary.png",
+      "versions": [
+        {
+          "version": "36.8",
+          "date": "2026-12-17T23:11:09-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/UnifiedDictionary_36.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 14969485
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "36.8",
+      "versionDate": "2026-12-17T23:11:09-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/UnifiedDictionary_36.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 14969485
+    },
+    {
+      "name": "HappyScale",
+      "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+      "versions": [
+        {
+          "version": "2026.10",
+          "date": "2026-12-17T23:11:09-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/HappyScale_2026.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 44195989
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2026.10",
+      "versionDate": "2026-12-17T23:11:09-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/HappyScale_2026.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 44195989
+    },
+    {
+      "name": "Action",
+      "bundleIdentifier": "com.future.kapi",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
+      "versions": [
+        {
+          "version": "4.51.0",
+          "date": "2026-12-17T23:11:09-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Action_4.51.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 118465330
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.51.0",
+      "versionDate": "2026-12-17T23:11:09-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Action_4.51.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 118465330
     },
     {
       "name": "Lyfta",
@@ -66,7 +166,7 @@
       "versions": [
         {
           "version": "1.176",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Lyfta_1.176_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 90098001
@@ -77,7 +177,7 @@
         "privacy": {}
       },
       "version": "1.176",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Lyfta_1.176_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 90098001
@@ -91,7 +191,7 @@
       "versions": [
         {
           "version": "1.11.5",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/JSCodePad_1.11.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 59779204
@@ -102,10 +202,35 @@
         "privacy": {}
       },
       "version": "1.11.5",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/JSCodePad_1.11.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 59779204
+    },
+    {
+      "name": "SnapEdit",
+      "bundleIdentifier": "com.sfun.snapedit",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
+      "versions": [
+        {
+          "version": "6.34",
+          "date": "2026-12-17T23:11:09-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SnapEdit_6.34_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 109215700
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.34",
+      "versionDate": "2026-12-17T23:11:09-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SnapEdit_6.34_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 109215700
     },
     {
       "name": "SODA",
@@ -116,7 +241,7 @@
       "versions": [
         {
           "version": "10.6.0",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SODA_10.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 195454462
@@ -127,7 +252,7 @@
         "privacy": {}
       },
       "version": "10.6.0",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SODA_10.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 195454462
@@ -141,7 +266,7 @@
       "versions": [
         {
           "version": "2.6.0",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Pro",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
           "size": 237709804
@@ -152,7 +277,7 @@
         "privacy": {}
       },
       "version": "2.6.0",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 237709804
@@ -166,7 +291,7 @@
       "versions": [
         {
           "version": "7.4",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/ProCCD_7.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 306437191
@@ -177,7 +302,7 @@
         "privacy": {}
       },
       "version": "7.4",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/ProCCD_7.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 306437191
@@ -191,7 +316,7 @@
       "versions": [
         {
           "version": "5.1.1",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/VDIT_5.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 233949508
@@ -202,7 +327,7 @@
         "privacy": {}
       },
       "version": "5.1.1",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/VDIT_5.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 233949508
@@ -216,7 +341,7 @@
       "versions": [
         {
           "version": "4.6.0",
-          "date": "2026-12-17T16:50:35-05:00",
+          "date": "2026-12-17T23:11:09-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 104722944
@@ -227,10 +352,35 @@
         "privacy": {}
       },
       "version": "4.6.0",
-      "versionDate": "2026-12-17T16:50:35-05:00",
+      "versionDate": "2026-12-17T23:11:09-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 104722944
+    },
+    {
+      "name": "MDClock",
+      "bundleIdentifier": "tech.miidii.MDClock",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
+      "versions": [
+        {
+          "version": "2.79.1",
+          "date": "2026-12-17T23:11:09-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/MDClock_2.79.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 291368716
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.79.1",
+      "versionDate": "2026-12-17T23:11:09-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/MDClock_2.79.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 291368716
     },
     {
       "name": "Labbet",
@@ -3002,31 +3152,6 @@
       "size": 106628277
     },
     {
-      "name": "SnapEdit",
-      "bundleIdentifier": "com.sfun.snapedit",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
-      "versions": [
-        {
-          "version": "6.33.1",
-          "date": "2026-12-13T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/SnapEdit_6.33.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 138522290
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.33.1",
-      "versionDate": "2026-12-13T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/SnapEdit_6.33.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 138522290
-    },
-    {
       "name": "Shapr3D",
       "bundleIdentifier": "com.shapr3d.shapr",
       "developerName": "Unknown",
@@ -3202,31 +3327,6 @@
       "size": 186785932
     },
     {
-      "name": "Action",
-      "bundleIdentifier": "com.future.kapi",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
-      "versions": [
-        {
-          "version": "4.50.0",
-          "date": "2026-12-12T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Action_4.50.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 116088891
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.50.0",
-      "versionDate": "2026-12-12T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Action_4.50.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 116088891
-    },
-    {
       "name": "RunGo",
       "bundleIdentifier": "com.leapingcoyote.rungo",
       "developerName": "Unknown",
@@ -3300,31 +3400,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Dazz_2.18.2_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 123492598
-    },
-    {
-      "name": "MDClock",
-      "bundleIdentifier": "tech.miidii.MDClock",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
-      "versions": [
-        {
-          "version": "2.79",
-          "date": "2026-12-12T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/MDClock_2.79_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 291292952
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.79",
-      "versionDate": "2026-12-12T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/MDClock_2.79_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 291292952
     },
     {
       "name": "Homeworkouts",
@@ -4155,31 +4230,6 @@
       "size": 701044326
     },
     {
-      "name": "AdobeFresco",
-      "bundleIdentifier": "com.adobe.fresco.ios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.fresco.ios.png",
-      "versions": [
-        {
-          "version": "8.2.1",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/AdobeFresco_8.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 849166669
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "8.2.1",
-      "versionDate": "2026-12-08T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/AdobeFresco_8.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 849166669
-    },
-    {
       "name": "Phocus",
       "bundleIdentifier": "com.ahmetserdarkaradeniz.Phocus",
       "developerName": "Unknown",
@@ -4630,31 +4680,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Clarity_5.5.29_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 173585816
-    },
-    {
-      "name": "Mori",
-      "bundleIdentifier": "com.mori.downloader",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
-      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.mori.downloader.png",
-      "versions": [
-        {
-          "version": "5.5.1-custom.1",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "Injected with Nothing",
-          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/Mori_5.5.1-custom.1/Mori_5.5.1-custom.1_Nothing_%40repo.owo.network.ipa",
-          "size": 1301030
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.5.1-custom.1",
-      "versionDate": "2026-12-06T00:00:00-05:00",
-      "versionDescription": "Injected with Nothing",
-      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/Mori_5.5.1-custom.1/Mori_5.5.1-custom.1_Nothing_%40repo.owo.network.ipa",
-      "size": 1301030
     },
     {
       "name": "NeoServer",
@@ -5436,31 +5461,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/AlightMotion_6.2.62_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 131589494
-    },
-    {
-      "name": "HappyScale",
-      "bundleIdentifier": "com.frontpocketsoftware.happyscale",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
-      "versions": [
-        {
-          "version": "2026.9.2",
-          "date": "2026-11-30T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/HappyScale_2026.9.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 43180851
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2026.9.2",
-      "versionDate": "2026-11-30T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/HappyScale_2026.9.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 43180851
     },
     {
       "name": "Moment",
@@ -10174,31 +10174,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Analogue_1.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 76072084
-    },
-    {
-      "name": "UnifiedDictionary",
-      "bundleIdentifier": "com.bravolol.bravoLang.chineseDictionary",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bravolol.bravoLang.chineseDictionary.png",
-      "versions": [
-        {
-          "version": "36.7",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/UnifiedDictionary_36.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 13674548
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "36.7",
-      "versionDate": "2026-11-28T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/UnifiedDictionary_36.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 13674548
     },
     {
       "name": "Dehancer",
@@ -19992,31 +19967,6 @@
       "size": 17701140
     },
     {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
-      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.example.piliplus.png",
-      "versions": [
-        {
-          "version": "2.2.1",
-          "date": "2026-11-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Nothing",
-          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.1/PiliPlus_2.2.1_Nothing_%40repo.owo.network.ipa",
-          "size": 25053075
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.2.1",
-      "versionDate": "2026-11-14T00:00:00-05:00",
-      "versionDescription": "Injected with Nothing",
-      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.1/PiliPlus_2.2.1_Nothing_%40repo.owo.network.ipa",
-      "size": 25053075
-    },
-    {
       "name": "AIRetouch",
       "bundleIdentifier": "com.picretouch.photoeditor",
       "developerName": "Unknown",
@@ -21841,6 +21791,33 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-07-2026/TravelBoast_2.44_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 465644335
+    },
+    {
+      "name": "CloverPit-1.4.8",
+      "bundleIdentifier": "com.PanikArcade.CloverPit",
+      "developerName": "CloverPit-1.4.8 x CyPwn",
+      "subtitle": "A rogue-lite slot machine nightmare",
+      "localizedDescription": "A rogue-lite slot machine nightmare\n\nSource: ryP0",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/CloverPit-1.4.8.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.4.8",
+          "buildVersion": "8",
+          "date": "2026-07-06T20:00:00-04:00",
+          "downloadURL": "https://ipa.cypwn.xyz/ipas/CloverPit-1.4.8.ipa",
+          "size": 146330883,
+          "sha256": "cd55968e6f6b7f170572e2a86237ca62226ac8a7f7be099d44174553bc4fa732"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.4.8",
+      "versionDate": "2026-07-06T20:00:00-04:00",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/CloverPit-1.4.8.ipa",
+      "size": 146330883
     },
     {
       "name": "MacroFactor",
@@ -25493,6 +25470,33 @@
       "versionDescription": "Injected with IAP",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-02-2026/FilmCamPublic_1.0.8_IAP_%40thisismanpreets_apptesters.org.ipa",
       "size": 70141640
+    },
+    {
+      "name": "Vesc_Tool_6.06.2",
+      "bundleIdentifier": "com.vesc-project.vesc-tool",
+      "developerName": "Vesc_Tool_6.06.2 x CyPwn",
+      "subtitle": "Configure your VESC Ecosystem",
+      "localizedDescription": "Configure your VESC Ecosystem\n\nSource: ryP0",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Vesc_Tool_6.06.2.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "6.06.2",
+          "buildVersion": "6.06.2",
+          "date": "2026-02-19T19:00:00-05:00",
+          "downloadURL": "https://ipa.cypwn.xyz/ipas/Vesc_Tool_6.06.2.ipa",
+          "size": 90446319,
+          "sha256": "888b2fda381cb40344b0b6ae8f3f5bb8a7ec615fb64176ed6a1e1c0d7dce08db"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.06.2",
+      "versionDate": "2026-02-19T19:00:00-05:00",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Vesc_Tool_6.06.2.ipa",
+      "size": 90446319
     },
     {
       "name": "PictureThis",
@@ -30043,31 +30047,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-09-2025/ByePhotos_1.15.1_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 31508495
-    },
-    {
-      "name": "Asspp",
-      "bundleIdentifier": "wiki.qaq.Asspp",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
-      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/wiki.qaq.Asspp.png",
-      "versions": [
-        {
-          "version": "2.2",
-          "date": "2025-09-15T00:00:00-04:00",
-          "localizedDescription": "Injected with Nothing",
-          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-09-15/Asspp_2.2_Nothing_%40repo.owo.network.ipa",
-          "size": 7032503
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.2",
-      "versionDate": "2025-09-15T00:00:00-04:00",
-      "versionDescription": "Injected with Nothing",
-      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-09-15/Asspp_2.2_Nothing_%40repo.owo.network.ipa",
-      "size": 7032503
     },
     {
       "name": "FishingPoints",

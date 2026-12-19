@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/18/26 23:05] Every single repo I could find, united.",
+  "subtitle": "[12/19/26 06:34] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 151 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -17,6 +17,591 @@
   ],
   "apps": [
     {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1443",
+          "date": "2026-12-19T06:10:06-05:00",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1443.ipa",
+          "size": 146193262,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-19T06:10:06-05:00",
+      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1443.ipa",
+      "size": 146193262
+    },
+    {
+      "name": "Laya",
+      "bundleIdentifier": "com.music.laya",
+      "developerName": "impin2rex",
+      "subtitle": "GitHub project request: impin2rex/Laya.",
+      "localizedDescription": "GitHub project request: impin2rex/Laya.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.music.laya-c820009ce869.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "v1.10.1",
+          "buildVersion": "41",
+          "date": "2026-12-19T05:54:07-05:00",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
+          "size": 58150512,
+          "sha256": "1cb0b34a1b77f0cf02bb5ca98fac04b057bb88348ef44c54f86a2ed01aea9112"
+        },
+        {
+          "version": "1.10.1",
+          "buildVersion": "41",
+          "date": "2026-12-19T04:49:34-05:00",
+          "localizedDescription": "- Added **Local Music**, an **Import music** picker and a music folder setting (see Highlights).\n- Added the **Export compatible downloads** switch. When on, new downloads are saved as \"Artist - Title\" in the Files app under On My iPhone > Laya.\n- Downloads now carry title, artist, album, cover and lyrics in the file, as on Android.\n- Local Music files are treated like downloads: no quality upgrade, no Revert to original, and they aren't cast.\n- Fixed every song failing after one slow HiRes FLAC until the app was restarted. Slow FLAC starts now fall back to the next source.\n- A source that fails to play now falls to the next-ranked one (JioSaavn, say) before YouTube.\n- YouTube Premium audio plays on iPhone too, and downloads with it are saved as MP4.\n- Fixed the cover art landing off screen in right-to-left languages such as Hebrew. Playback controls and the seek bar now stay left to right in every language.\n- Add songs on a device playlist now adds them to that playlist, instead of sending them to YouTube Music.\n- Add songs now appears in card menus.\n\n\n- **Double-tap to like:** double-tap a Preview video to like the song, with a heart that pops where you tapped. The heart button still unlikes, and a single tap still pauses.\n- The feed now learns from your YouTube and Spotify playlists, liked songs and listening history, and mixes styles across each batch. What it learned resets when you sign out.\n- A surprise pick, the top song from a chart or genre, lands every 5–8 songs. Holding on one brings the next sooner; skipping pushes it back.\n- New discoveries start around song 12 instead of after song 19.\n- Opening an artist from Preview and going back returns you to the same song.\n- **Hide tabs from the nav bar:** Appearance settings can now hide Preview, Explore and Radio from the nav bar. A hidden Preview stops loading songs ahead.",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
+          "size": 58150512,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "v1.9.9",
+          "buildVersion": "40",
+          "date": "2026-12-15T11:04:15-05:00",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.9/Laya-1.9.9-ios.ipa",
+          "size": 57678605,
+          "sha256": "6e01a3912e73e81e47f96482c1fdb989e0f0f772e4d15c9b46fc1d364d1d4482"
+        },
+        {
+          "version": "1.9.9",
+          "buildVersion": "40",
+          "date": "2026-12-15T09:09:59-05:00",
+          "localizedDescription": "- Added Play/Pause and Preview controls for Control Center (iOS 18+) (#96).\n- Added Preview to the app icon's long-press menu.\n- Animated cover art on the iOS 26 lock screen (#90).\n- Listen Together now reads the live playback position, keeping iPhone as tightly in sync as Android.\n- Fixed the party member list going stale after the app sat idle while paused. The iPhone now keeps its place in the party for up to 10 minutes while suspended, and reconnects as soon as you open the app.\n- Fixed sheets and dialogs keeping their old size after rotating or resizing on iPad (#89).\n- Lock screen and widget hearts work with Spotify like sync alone.\n- No longer says \"Added\" when no song matched.\n- Built with Xcode 27.2, so the app fills iPhone Duo's inner display.\n- Full-bleed cover art on album and playlist pages (#94).",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.9/Laya-1.9.9-ios.ipa",
+          "size": 57678605,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "v1.9.8",
+          "buildVersion": "39",
+          "date": "2026-12-10T10:37:22-05:00",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.8/Laya-1.9.8-ios.ipa",
+          "size": 83643625,
+          "sha256": "350ea5e424f944f4f6c7dcd01cff633e17aea53f465f9724ca9579915b8c69be"
+        },
+        {
+          "version": "1.9.8",
+          "buildVersion": "39",
+          "date": "2026-12-10T09:25:25-05:00",
+          "localizedDescription": "- Added native iPad support with all orientations, Split View, and Stage Manager (#80).\n- Added **Download Manager**, including download indicators, session download history, and Download all for playlists and albums (#72).\n- Added new song and playlist menus with long-press actions and additional playlist management options.\n- Added playlist creation for YouTube Music and Spotify, including custom Spotify cover photos.\n- Added the ability to start radio directly from the song menu.\n- Added **Lyrics Sources** page with drag-and-drop provider ordering and Prioritize Syllable Lyrics (#12, #69).\n- Keyboard now closes when tapping outside text fields in search boxes and forms.\n- Sleep timer now displays a countdown.\n- Fixed downloaded songs displaying double their actual duration and playing silence after the music (#77).\n- Fixed incorrect downloaded song durations and total download duration calculations.",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.8/Laya-1.9.8-ios.ipa",
+          "size": 83643625,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "v1.9.7",
+          "buildVersion": "38",
+          "date": "2026-11-28T12:49:59-05:00",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
+          "size": 82507595,
+          "sha256": "a5234925f240e9f2f104c557132b4a48e9e88738557c146d94155881f72082c7"
+        },
+        {
+          "version": "1.9.7",
+          "buildVersion": "38",
+          "date": "2026-11-28T12:01:25-05:00",
+          "localizedDescription": "*   **Tidal now plays on iPhone**, lossless, alongside Qobuz. Songs start in a second or two, the equaliser and reverb join a moment later, and Automix and karaoke work with it.\n*   **Tidal downloads save as real .flac files.**\n*   **Direct Source Stream**: a song queued from YouTube plays from your best source (Tidal, Qobuz, JioSaavn…) from the first note. Falls back to YouTube after 15 seconds.\n*   **A new Home**: Speed Dial and Artists pages, a lucky dice tile, a History tile, pins, and mood chips that filter Home.\n*   **Splash screen and colour background**: an animated logo on launch and the playing song's colours behind every page. Both can be turned off.\n*   **Settings in categories**: Look, Listening, App, About.\n*   **Radio tab**: your stations, your mixes and mood shelves; mood stations when signed out.\n*   **Best Part**: a button that jumps to the most replayed part of a song. Off by default.\n*   **The cover changes with the music** during an Automix blend, in the player and mini player.\n*   **Lyrics video**: pick synced lines, tap Share, choose Video, and share an animated lyrics video with the song.\n*   **Automix mixes into a video's audio release** when Prefer music-only version is on.\n*   **Hide AI-generated songs**, on by default, with an AI badge on songs from those channels.\n*   **Queue**: swipe to remove, undo, swipe to queue, and add several songs to a playlist at once.\n*   **Remove from history** in the account history page's song menu.\n*   **YouTube Music's timed lyrics.**\n*   **Storage settings**: a song cache limit, Clear song cache, Clear image cache, and Clear all cache. Downloads are kept.\n*   **Lossless session reminders**: a notification 60 and 30 minutes before a Tidal or Qobuz session expires; tap it to renew.\n*   **Addons search** finds Tidal and Qobuz songs too.\n*   **Artist clips are cached**, so they play again without downloading.\n*   **Siri, Shortcuts and widgets** now speak your language, along with about 3,200 newly translated lines across the app.\n*   Fixed: artist photos no longer show a namesake's picture.\n*   Fixed: synced lyrics are no longer replaced by plain ones that happened to load first.\n*   Fixed: a lyrics provider you picked by hand stays picked when you come back to the song.",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
+          "size": 82507595,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "v1.9.6",
+          "buildVersion": "37",
+          "date": "2026-11-21T08:07:56-05:00",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.6/Laya-1.9.6-ios.ipa",
+          "size": 81003405,
+          "sha256": "cbca0e1b640d5322ffa318c817874f2c2cbfa46869e68920da0518e10d9dc5dc"
+        },
+        {
+          "version": "1.9.6",
+          "buildVersion": "37",
+          "date": "2026-11-21T07:17:46-05:00",
+          "localizedDescription": "*   **Tidal and Qobuz are now sources of their own.** Turn one on in **Settings → Sources**, verify once, and Laya streams FLAC straight from it. No addon, nothing to install.\n*   Verification lasts a while and says so: each source reads **Verified · until \\<time\\>**.\n*   Laya now checks that in the background, so an expired source switches itself off with a notice instead of failing silently the next time you press play.\n*   On iOS, **Qobuz only** — Tidal's streams are a format the iOS player can't play.\n\n*   **Last.fm and ListenBrainz scrobbling**, the same as Android, set up from the **Account** page. Track changes, pauses and resumes all count.",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.6/Laya-1.9.6-ios.ipa",
+          "size": 81003405,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.10.1",
+      "versionDate": "2026-12-19T05:54:07-05:00",
+      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
+      "size": 58150512
+    },
+    {
+      "name": "NekoSurf",
+      "bundleIdentifier": "com.wrngwrld.Chanyan",
+      "developerName": "wrngwrld",
+      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
+      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
+      "iconURL": "https://raw.githubusercontent.com/NekoSurf/NekoSurf/main/assets/icons/icon.png",
+      "tintColor": "#6DD4EC",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://i.imgur.com/B40QWPl.png"
+          },
+          {
+            "imageURL": "https://i.imgur.com/IAfnXoA.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "buildVersion": "342",
+          "date": "2026-12-19T05:08:59-05:00",
+          "localizedDescription": "Polls on the Boards tab can now ask a question you answer in your own words, which only the developer reads.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B342/Runner.ipa",
+          "size": 177583723,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "308",
+          "date": "2026-11-13T11:12:46-05:00",
+          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
+          "size": 34224809,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.1",
+          "buildVersion": "300",
+          "date": "2026-11-09T15:33:00-05:00",
+          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
+          "size": 33419927,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.0",
+          "buildVersion": "293",
+          "date": "2026-10-29T06:38:10-04:00",
+          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
+          "size": 33123987,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.11.5",
+          "buildVersion": "286",
+          "date": "2026-10-16T18:13:00-04:00",
+          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
+          "size": 32500000,
+          "minOSVersion": "17.6"
+        },
+        {
+          "version": "0.11.4",
+          "buildVersion": "64",
+          "date": "2026-05-27T14:00:00-04:00",
+          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
+          "size": 42600000,
+          "minOSVersion": "17.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.13.1",
+      "versionDate": "2026-12-19T05:08:59-05:00",
+      "versionDescription": "Polls on the Boards tab can now ask a question you answer in your own words, which only the developer reads.",
+      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B342/Runner.ipa",
+      "size": 177583723
+    },
+    {
+      "name": "ico-pc",
+      "bundleIdentifier": "com.defnf.icopc",
+      "developerName": "nathanialf",
+      "localizedDescription": "ico-pc\n\nSource: ryP0",
+      "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.12.6",
+          "buildVersion": "0.12.6",
+          "date": "2026-12-19T02:49:18-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
+          "size": 11654356,
+          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
+        },
+        {
+          "version": "2601abb634d3d086a8ab5c6e6f96968331812102",
+          "buildVersion": "0.12.6",
+          "date": "2026-12-19T02:39:44-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-2601abb634d3d086a8ab5c6e6f96968331812102-66594e0571c9.ipa",
+          "size": 11654356,
+          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
+        },
+        {
+          "version": "v0.12.5",
+          "buildVersion": "0.12.5",
+          "date": "2026-12-15T07:28:59-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
+          "size": 11639890,
+          "sha256": "711f762e40f1604a981695e1bf00119d6668076bc5fa9ba3636c70c960a7c949"
+        },
+        {
+          "version": "v0.12.4",
+          "buildVersion": "0.12.4",
+          "date": "2026-12-12T15:04:15-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.4/ico-pc-v0.12.4-ios-unsigned.ipa",
+          "size": 11561074,
+          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
+        },
+        {
+          "version": "9c8a8461a8aecf8b7a94e2320bf91205ba284864",
+          "buildVersion": "0.12.4",
+          "date": "2026-12-12T14:53:44-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-9c8a8461a8aecf8b7a94e2320bf91205ba284864-3391e204b6c3.ipa",
+          "size": 11561074,
+          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
+        },
+        {
+          "version": "v0.12.3",
+          "buildVersion": "0.12.3",
+          "date": "2026-12-10T18:27:13-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-ios-unsigned.ipa",
+          "size": 11537410,
+          "sha256": "ce5e6d8e3a0f5e223d95b2b712006cda009c9d4cbd95a621a8e3b9e45f3b0ac3"
+        },
+        {
+          "version": "v0.12.2",
+          "buildVersion": "0.12.2",
+          "date": "2026-12-08T10:24:22-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-ios-unsigned.ipa",
+          "size": 11483617,
+          "sha256": "dbadac5816eb8abf9ce00578b370fe5e98ae589d3b4fad4c293132f35517dc02"
+        },
+        {
+          "version": "v0.12.1",
+          "buildVersion": "0.12.1",
+          "date": "2026-12-07T02:39:22-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
+          "size": 11349965,
+          "sha256": "0cdb992be6d4a91f4daf144a76926387322659ce33701c17ce67ba98c79d67bf"
+        },
+        {
+          "version": "v0.12.0",
+          "buildVersion": "0.12.0",
+          "date": "2026-12-03T14:34:31-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
+          "size": 11131948,
+          "sha256": "9cceddc5fdfce3a2350423783b3482fd0f18ad786bd1a701e602e6a580f393eb"
+        },
+        {
+          "version": "b25a043a053cc37fcb8290076843f4994391f465",
+          "buildVersion": "0.12.0",
+          "date": "2026-12-03T14:25:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-b25a043a053cc37fcb8290076843f4994391f465-9cceddc5fdfc.ipa",
+          "size": 11131948,
+          "sha256": "9cceddc5fdfce3a2350423783b3482fd0f18ad786bd1a701e602e6a580f393eb"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.12.6",
+      "versionDate": "2026-12-19T02:49:18-05:00",
+      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
+      "size": 11654356
+    },
+    {
+      "name": "MusicSimp",
+      "bundleIdentifier": "com.maxrave.simpmusic",
+      "developerName": "maxrave-dev",
+      "subtitle": "A cross-platform music app using YouTube Music for backend",
+      "localizedDescription": "A cross-platform music app using YouTube Music for backend\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.maxrave.simpmusic-febd13a14e62.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "v2.9.0",
+          "buildVersion": "66",
+          "date": "2026-12-19T01:24:45-05:00",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+          "size": 34695327,
+          "sha256": "1006997a44e1b7139a0803e9cc005783baf18bbac75c30114cba17a2b2f78031"
+        },
+        {
+          "version": "2.8.0",
+          "buildVersion": "65",
+          "date": "2026-12-12T05:26:05-05:00",
+          "localizedDescription": "### Full changelogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v280",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
+          "size": 33894555,
+          "sha256": "febd13a14e62648188767b30246319f07a8352ecc65c1e9cb3bbdd14ad82931c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v2.9.0",
+      "versionDate": "2026-12-19T01:24:45-05:00",
+      "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+      "size": 34695327
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "Your iPhone is the computer now.",
+      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
+      "tintColor": "#4C8DFF",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-19T00:55:12-05:00",
+          "localizedDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.6.0",
+          "buildVersion": "25",
+          "date": "2026-12-19T00:55:12-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "sha256": "f876fd25ae6ab58c9a68197991fafd7530ffae77b4b918f2e8851cba0efdc68e"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-18T00:28:34-05:00",
+          "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect, the button is right there on the error screen.\n- **altpair 3.0 beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **Installs on mobile data were refused** when a Personal Hotspot or cable connection was taken for Wi-Fi. AltLoad now checks for real Wi-Fi, and goes through the Airplane Mode steps when it's needed. (#37)\n- **Connecting fails less often.** When the first try doesn't connect, AltLoad restarts its end of the tunnel, looks for the iPhone's port again and tries once more, without asking for a new code.\n- **The log says why a sign-in server was left**, when AltLoad moves on to the next one and Apple asks for a second code.\n\n### Updating\nIf you're on the 2.5.0 beta, install this one from [altload.org](https://altload.org) to get back on the regular releases.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.5.0",
+          "buildVersion": "24",
+          "date": "2026-12-18T00:28:34-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "sha256": "dcf320b61ce32daa8d37658e4f5e4e9adeb4dc61d209cffb9fff15b4d94c5bb3"
+        },
+        {
+          "version": "v2.5.0-beta.1",
+          "buildVersion": "24",
+          "date": "2026-12-15T10:49:36-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0-beta.1/AltLoad.ipa",
+          "size": 13199004,
+          "sha256": "3f483572aae43d093cadb8b80c95c44720fbf378620f90595ae9157da11b60aa"
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-12-14T12:18:48-05:00",
+          "localizedDescription": "## AltLoad 2.4.0\n\nA button that finds what's wrong with your connection, backups, downloads that carry on, and a new Settings.\n\n### New\n- **Fix My Connection.** In Settings. It checks the internet, VPN, pairing, Developer Mode, Apple ID and anisette server, says what's wrong and helps you fix it.\n- **Backup & Restore.** Save your settings, sources, Apple ID emails and JIT scripts to a file, and bring them back later. Passwords, certificates and pairing files are never in it.\n- **Downloads that carry on.** When a download breaks off, or AltLoad is closed, it goes on from where it stopped, if the server allows it.\n- **A new Settings.** Everything has its own page, and the list shows what's on and what's chosen.\n\n### Fixed\n- **Saved Apple IDs disappeared** when switching between them. AltLoad brings back the ones it lost, if their password was saved. (#36)\n- **Sign-in stopped with a 503.** Apple refuses the sign-in data of some anisette servers with the same error it uses for \"busy\". AltLoad now goes on to the next server instead of making you wait. (#34)\n- **\"Nothing answered as the pairing service\".** When the iPhone's pairing service is slow to answer, AltLoad tries it again. If it still fails, the error says more about why. (#35)",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
+          "size": 12985681,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.4.0",
+          "buildVersion": "23",
+          "date": "2026-12-14T12:18:48-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
+          "size": 12985681,
+          "sha256": "f3c4a630c346dd24b5ef84768a3cdc341ad467e3003e402bfc627a40d4151a44"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-12-13T11:20:55-05:00",
+          "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
+          "size": 12843834,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.3.1",
+          "buildVersion": "22",
+          "date": "2026-12-13T11:20:55-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
+          "size": 12843834,
+          "sha256": "391ed19b53d5e0f7cd3fffb66141e7ceee404e74a51e2d43ea12b77c19e640c9"
+        },
+        {
+          "version": "v2.3.0",
+          "buildVersion": "21",
+          "date": "2026-12-13T10:44:55-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
+          "size": 12843797,
+          "sha256": "65e2771632131264d478bfa5dac656b4432c338c115c042b2d6dab6544a9230e"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
+          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
+        }
+      },
+      "version": "2.6.0",
+      "versionDate": "2026-12-19T00:55:12-05:00",
+      "versionDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+      "size": 13624072
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "GitHub project request: Predidit/Kazumi.",
+      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
+          "buildVersion": "20500",
+          "date": "2026-12-19T00:17:46-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
+          "size": 31564396,
+          "sha256": "f5a4ba8eb5549a779d75bfbc7338bdbab8c3646070da1e7057543edda43c9302"
+        },
+        {
+          "version": "7a85ff32103d0ab0912addd3f5fabc9223354c57",
+          "buildVersion": "20500",
+          "date": "2026-12-18T23:43:30-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
+          "size": 31564297,
+          "sha256": "ca380ad990a08d5e76e8fca1c1722f5fe304142d8728e4a41e3392361d944ad3"
+        },
+        {
+          "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
+          "buildVersion": "20500",
+          "date": "2026-12-17T23:15:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
+          "size": 30667113,
+          "sha256": "c81fad38cac1df3bdcd03aa15b422c5abdb8fa3dbeaa3f5945db81d27b29feb9"
+        },
+        {
+          "version": "d6bd84698b29ce9a4b49909b504427ef5369c68f",
+          "buildVersion": "20500",
+          "date": "2026-12-14T00:08:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
+          "size": 30683296,
+          "sha256": "83969ce446904f81abc39abe51e8ca330c2329486184bad2c81379a961004b02"
+        },
+        {
+          "version": "eaabbe8ee4c8474b77bda76080ce5414ccb23497",
+          "buildVersion": "20500",
+          "date": "2026-12-13T12:13:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-eaabbe8ee4c8474b77bda76080ce5414ccb23497-b3c7f38de8c6.ipa",
+          "size": 30683077,
+          "sha256": "b3c7f38de8c61fc0c1635f9f7b7f71b5dfec82fd2ddba0b3a910541798f09e49"
+        },
+        {
+          "version": "af4374704539f7a5702fed786660fa0b36969b5c",
+          "buildVersion": "20500",
+          "date": "2026-12-13T10:05:21-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-af4374704539f7a5702fed786660fa0b36969b5c-fd96e6390026.ipa",
+          "size": 30687616,
+          "sha256": "fd96e639002638136b9b9ba7b87acfb26b60b5ab0d2f71a55f6123904bc9c5ef"
+        },
+        {
+          "version": "2.5.0",
+          "buildVersion": "20500",
+          "date": "2026-12-13T06:51:25-05:00",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
+        },
+        {
+          "version": "83bf3eea9f7e5ab47c079ccd95b6e0085d50de94",
+          "buildVersion": "20409",
+          "date": "2026-12-12T19:55:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-83bf3eea9f7e5ab47c079ccd95b6e0085d50de94-702131dab862.ipa",
+          "size": 30560204,
+          "sha256": "702131dab86277e317fde24551d4e3ad9c6b55748e166c7a80e5a31a78536cbb"
+        },
+        {
+          "version": "9464c740e698ae18f812b5146a57536f1ec8410d",
+          "buildVersion": "20409",
+          "date": "2026-12-12T19:39:16-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-9464c740e698ae18f812b5146a57536f1ec8410d-fde63749a262.ipa",
+          "size": 30555610,
+          "sha256": "fde63749a2625c71ba71eceb242c4bd2f2be6870fa49ef6aceb74ab1ddc85202"
+        },
+        {
+          "version": "6fe5e7fb422db0b91c0c0342c6495040d4eb2d84",
+          "buildVersion": "20409",
+          "date": "2026-12-12T10:54:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-6fe5e7fb422db0b91c0c0342c6495040d4eb2d84-16aac353d85c.ipa",
+          "size": 30551942,
+          "sha256": "16aac353d85c05d9e87888f198aa7707659d0e314f047ef67ed87d221f0608a6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
+      "versionDate": "2026-12-19T00:17:46-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
+      "size": 31564396
+    },
+    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -26,9 +611,19 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.57",
+          "buildVersion": "96",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
+          "size": 250325534,
+          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.56",
           "buildVersion": "95",
-          "date": "2026-12-18T23:05:15-05:00",
+          "date": "2026-12-19T00:00:00-05:00",
           "localizedDescription": "• 影片推荐语和全新推荐页\n• “现在观看”显示 TMDB 横幅\n• 更省内存，更少闪退\n• 点播源页面不再卡死\n• mpv 和 AetherEngine 也能播 HLS 和 MP4\n• 每个用户有自己的漫画\n• 网盘\n• 刷新 B 站推荐\n• 播放修复\n• 音乐：前往歌手和专辑\n• 其他修复\n\n• Notes on a Title and a New Recommend Page\n• Watch Now Shows TMDB Art\n• Less Memory, Fewer Quits\n• Sources Page No Longer Freezes\n• mpv and AetherEngine Play HLS and MP4\n• Comics for Each Profile\n• Cloud Drives\n• Refresh Bilibili Recommendations\n• Playback Fixes\n• Music: Go to Artist and Album\n• Other Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
           "size": 250201118,
@@ -64,16 +659,6 @@
           "size": 247477722,
           "sha256": "fb5748097bbda1ee6dfa51d232e2500d953f15266b2247796f31b2cdea74a170",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.52",
-          "buildVersion": "91",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "• 选择全局搜索要问哪些源\n• RSS 移入点播源\n• 菜单使用 Kubai 图标\n• 播放更顺畅\n• 直播与字幕\n• 点播源、选集与发现\n• 小说与音乐\n• 脚本与人机验证\n• 其他修复\n\n• Choose What Global Search Asks\n• RSS Moves into Sources\n• Kubai Icons in Menus\n• Smoother Playback\n• Live TV and Subtitles\n• Sources, Episodes and Discover\n• Novels and Music\n• Scripts and Human Checks\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.52/Yingxia-1.8.52-ios.ipa",
-          "size": 237041429,
-          "sha256": "111bb591985ac0ea4e4ff4e1f8d6cca5e921f361bf47a3898b2dce51f03f6f9e",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -86,11 +671,11 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
         }
       },
-      "version": "1.8.56",
-      "versionDate": "2026-12-18T23:05:15-05:00",
-      "versionDescription": "• 影片推荐语和全新推荐页\n• “现在观看”显示 TMDB 横幅\n• 更省内存，更少闪退\n• 点播源页面不再卡死\n• mpv 和 AetherEngine 也能播 HLS 和 MP4\n• 每个用户有自己的漫画\n• 网盘\n• 刷新 B 站推荐\n• 播放修复\n• 音乐：前往歌手和专辑\n• 其他修复\n\n• Notes on a Title and a New Recommend Page\n• Watch Now Shows TMDB Art\n• Less Memory, Fewer Quits\n• Sources Page No Longer Freezes\n• mpv and AetherEngine Play HLS and MP4\n• Comics for Each Profile\n• Cloud Drives\n• Refresh Bilibili Recommendations\n• Playback Fixes\n• Music: Go to Artist and Album\n• Other Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
-      "size": 250201118
+      "version": "1.8.57",
+      "versionDate": "2026-12-19T00:00:00-05:00",
+      "versionDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
+      "size": 250325534
     },
     {
       "name": "Provenance Alpha",
@@ -104,12 +689,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11691",
-          "marketingVersion": "3.4.0-alpha.20261219.483a38a",
-          "date": "2026-12-18T23:05:15-05:00",
-          "localizedDescription": "Alpha build 483a38a · 2026-12-19\n\nChanges in this build:\n• Use MacDesktopKit from its own repo (#4056)\n• feat: Catalyst libretro cores, runtime JIT, window resizing and keyboard controls (#4061)\n• [Agent] build(deps): update shared packages (#4060)\n• [Agent] chore: pin Unrar.swift to 0.5.5 (#4059)\n• [Agent] build(deps): update Sentry Cocoa to 9.37.1 (#4058)\n• chore(changelog): absorb 1 pending fragment(s) (#4057)\n• feat(mac): keyboard shortcuts in the library (⌘F, Page Up/Down, Home/End, Esc) (#4052)\n• [Agent] build: add Mac Catalyst internal TestFlight lane (#4054)\n• [Agent] build(deps): update shared packages (#4055)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11692",
+          "marketingVersion": "3.4.0-alpha.20261219.4c56e2f",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "Alpha build 4c56e2f · 2026-12-19\n\nChanges in this build:\n• bump dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798918314,
+          "size": 798273687,
           "minOSVersion": "17.0"
         }
       ],
@@ -125,10 +710,37 @@
         }
       },
       "version": "3.4.0",
-      "versionDate": "2026-12-18T23:05:15-05:00",
-      "versionDescription": "Alpha build 483a38a · 2026-12-19\n\nChanges in this build:\n• Use MacDesktopKit from its own repo (#4056)\n• feat: Catalyst libretro cores, runtime JIT, window resizing and keyboard controls (#4061)\n• [Agent] build(deps): update shared packages (#4060)\n• [Agent] chore: pin Unrar.swift to 0.5.5 (#4059)\n• [Agent] build(deps): update Sentry Cocoa to 9.37.1 (#4058)\n• chore(changelog): absorb 1 pending fragment(s) (#4057)\n• feat(mac): keyboard shortcuts in the library (⌘F, Page Up/Down, Home/End, Esc) (#4052)\n• [Agent] build: add Mac Catalyst internal TestFlight lane (#4054)\n• [Agent] build(deps): update shared packages (#4055)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "versionDate": "2026-12-19T00:00:00-05:00",
+      "versionDescription": "Alpha build 4c56e2f · 2026-12-19\n\nChanges in this build:\n• bump dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 798918314
+      "size": 798273687
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "Unknown",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源",
+      "iconURL": "https://dl.oneduo.app/douduo/app-icon.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "3.0.6",
+          "date": "2026-12-18T23:20:14-05:00",
+          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://dl.oneduo.app/douduo/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+          "size": 24494370
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.6",
+      "versionDate": "2026-12-18T23:20:14-05:00",
+      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "downloadURL": "https://dl.oneduo.app/douduo/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+      "size": 24494370
     },
     {
       "name": "APP",
@@ -228,64 +840,6 @@
       "versionDate": "2026-12-18T22:56:37-05:00",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
       "size": 70320106
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1388",
-          "date": "2026-12-18T22:22:29-05:00",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1388.ipa",
-          "size": 146168527,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-18T22:22:29-05:00",
-      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1388.ipa",
-      "size": 146168527
     },
     {
       "name": "Cyanide",
@@ -1610,33 +2164,6 @@
       "size": 9576766
     },
     {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "Unknown",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源",
-      "iconURL": "https://dl.oneduo.app/douduo/app-icon.png",
-      "tintColor": "#FE2C55",
-      "versions": [
-        {
-          "version": "3.0.5",
-          "date": "2026-12-18T02:54:37-05:00",
-          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://dl.oneduo.app/douduo/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-          "size": 22991448
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.5",
-      "versionDate": "2026-12-18T02:54:37-05:00",
-      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "downloadURL": "https://dl.oneduo.app/douduo/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-      "size": 22991448
-    },
-    {
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
       "developerName": "bggRGjQaUbCoE",
@@ -1733,111 +2260,6 @@
       "versionDate": "2026-12-18T02:01:47-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-72422c23d816e7d0b227f43f8917b04a1e2c2dd2-728f985227e4.ipa",
       "size": 25125360
-    },
-    {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "Your iPhone is the computer now.",
-      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
-      "tintColor": "#4C8DFF",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-18T00:28:34-05:00",
-          "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect, the button is right there on the error screen.\n- **altpair 3.0 beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **Installs on mobile data were refused** when a Personal Hotspot or cable connection was taken for Wi-Fi. AltLoad now checks for real Wi-Fi, and goes through the Airplane Mode steps when it's needed. (#37)\n- **Connecting fails less often.** When the first try doesn't connect, AltLoad restarts its end of the tunnel, looks for the iPhone's port again and tries once more, without asking for a new code.\n- **The log says why a sign-in server was left**, when AltLoad moves on to the next one and Apple asks for a second code.\n\n### Updating\nIf you're on the 2.5.0 beta, install this one from [altload.org](https://altload.org) to get back on the regular releases.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-          "size": 13204286,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.5.0",
-          "buildVersion": "24",
-          "date": "2026-12-18T00:28:34-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-          "size": 13204286,
-          "sha256": "dcf320b61ce32daa8d37658e4f5e4e9adeb4dc61d209cffb9fff15b4d94c5bb3"
-        },
-        {
-          "version": "v2.5.0-beta.1",
-          "buildVersion": "24",
-          "date": "2026-12-15T10:49:36-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0-beta.1/AltLoad.ipa",
-          "size": 13199004,
-          "sha256": "3f483572aae43d093cadb8b80c95c44720fbf378620f90595ae9157da11b60aa"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-12-14T12:18:48-05:00",
-          "localizedDescription": "## AltLoad 2.4.0\n\nA button that finds what's wrong with your connection, backups, downloads that carry on, and a new Settings.\n\n### New\n- **Fix My Connection.** In Settings. It checks the internet, VPN, pairing, Developer Mode, Apple ID and anisette server, says what's wrong and helps you fix it.\n- **Backup & Restore.** Save your settings, sources, Apple ID emails and JIT scripts to a file, and bring them back later. Passwords, certificates and pairing files are never in it.\n- **Downloads that carry on.** When a download breaks off, or AltLoad is closed, it goes on from where it stopped, if the server allows it.\n- **A new Settings.** Everything has its own page, and the list shows what's on and what's chosen.\n\n### Fixed\n- **Saved Apple IDs disappeared** when switching between them. AltLoad brings back the ones it lost, if their password was saved. (#36)\n- **Sign-in stopped with a 503.** Apple refuses the sign-in data of some anisette servers with the same error it uses for \"busy\". AltLoad now goes on to the next server instead of making you wait. (#34)\n- **\"Nothing answered as the pairing service\".** When the iPhone's pairing service is slow to answer, AltLoad tries it again. If it still fails, the error says more about why. (#35)",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
-          "size": 12985681,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.4.0",
-          "buildVersion": "23",
-          "date": "2026-12-14T12:18:48-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
-          "size": 12985681,
-          "sha256": "f3c4a630c346dd24b5ef84768a3cdc341ad467e3003e402bfc627a40d4151a44"
-        },
-        {
-          "version": "2.3.1",
-          "date": "2026-12-13T11:20:55-05:00",
-          "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
-          "size": 12843834,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.3.1",
-          "buildVersion": "22",
-          "date": "2026-12-13T11:20:55-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
-          "size": 12843834,
-          "sha256": "391ed19b53d5e0f7cd3fffb66141e7ceee404e74a51e2d43ea12b77c19e640c9"
-        },
-        {
-          "version": "v2.3.0",
-          "buildVersion": "21",
-          "date": "2026-12-13T10:44:55-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
-          "size": 12843797,
-          "sha256": "65e2771632131264d478bfa5dac656b4432c338c115c042b2d6dab6544a9230e"
-        },
-        {
-          "version": "2.3.0",
-          "date": "2026-12-13T05:44:34-05:00",
-          "localizedDescription": "## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this on in Settings. AltLoad does everything from Apple first, then waits while you switch to its tunnel. (#33)\n- **Check Loopback.** A button in Settings says whether the tunnel works, who answers it, and what to do when nothing does.\n- **More places to download from.** When a store's source or file doesn't answer, AltLoad tries its other ones.\n\n### altpair\n- **Installs more than AltLoad.** AltStore, SideStore, LiveContainer and others, from its menu or with `--app`.\n- **Works in iSH.** It no longer stops with \"Bad system call\", and it finds the tunnel in WireGuard. (#32)\n- `--pause-vpn` waits while you switch VPNs, and `--no-sign-in` leaves the sign-in out.\n\n### Fixed\n- **Deactivated apps still took a slot.** Deactivating now takes the app off your iPhone. AltLoad saves its data first, and puts it back when you activate it. Data an app shares with others can't be saved, so AltLoad asks before going on. (#31)\n\n### Updating\nYour tunnel from 2.2.0 keeps working in AltLoad. To share one tunnel with SideStore, delete it in WireGuard and add it again in **Settings › VPN**.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
-          "size": 12843797,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-11T15:08:05-05:00",
-          "localizedDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
-          "size": 12655110,
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
-          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
-        }
-      },
-      "version": "2.5.0",
-      "versionDate": "2026-12-18T00:28:34-05:00",
-      "versionDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect, the button is right there on the error screen.\n- **altpair 3.0 beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **Installs on mobile data were refused** when a Personal Hotspot or cable connection was taken for Wi-Fi. AltLoad now checks for real Wi-Fi, and goes through the Airplane Mode steps when it's needed. (#37)\n- **Connecting fails less often.** When the first try doesn't connect, AltLoad restarts its end of the tunnel, looks for the iPhone's port again and tries once more, without asking for a new code.\n- **The log says why a sign-in server was left**, when AltLoad moves on to the next one and Apple asks for a second code.\n\n### Updating\nIf you're on the 2.5.0 beta, install this one from [altload.org](https://altload.org) to get back on the regular releases.",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-      "size": 13204286
     },
     {
       "name": "VeneraNext",
@@ -1943,6 +2365,110 @@
       "size": 22168163
     },
     {
+      "name": "BuildBox",
+      "bundleIdentifier": "com.mikevillarroel.buildbox",
+      "developerName": "MikeBuilds",
+      "subtitle": "Compile, sign and install iOS apps from your iPhone",
+      "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.\n\nSource: WuXu's Library",
+      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
+      "tintColor": "#2F7CF6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.2.0",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+          "size": 28376493,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.9",
+          "date": "2026-11-28T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.1.9",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size": 27614211,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.8",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.1.8",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
+          "size": 25079319,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.7",
+          "date": "2026-11-07T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.1.7",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.7/BuildBox-2.1.7.ipa",
+          "size": 15942746,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.6",
+          "date": "2026-11-06T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.1.6",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.6/BuildBox-2.1.6.ipa",
+          "size": 15597600,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.5",
+          "date": "2026-11-05T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.1.5",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.5/BuildBox-2.1.5.ipa",
+          "size": 15597885,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.4",
+          "date": "2026-11-02T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.1.4",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.4/BuildBox-2.1.4.ipa",
+          "size": 15595926,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.3",
+          "date": "2026-11-02T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.1.3",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.3/BuildBox-2.1.3.ipa",
+          "size": 15651369,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-11-02T00:00:00-05:00",
+          "localizedDescription": "• BuildBox updated to v2.1.1",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.1/BuildBox-2.1.1.ipa",
+          "size": 16290025,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-11-02T00:00:00-05:00",
+          "localizedDescription": "Catalog-first redesign (Catalog home tab, Sources as a sheet, restyled Signed tab), signing fixed (release apps open again, catalog signing no longer closes the app), Catalog refresh, Clear All logs, matching page titles; requires iOS 18+.",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/BuildBox.v2.1.0.ipa",
+          "size": 17956353,
+          "sha256": "3c33a63f15589add88f7fd8d965192f37ef20005b7a3e959a2a7a5e65b746df8",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "BuildBox pairs with your own iPhone over the local network so it can open the tunnel to this device and install apps signed with a free Apple ID."
+        }
+      },
+      "version": "2.2.0",
+      "versionDate": "2026-12-18T00:00:00-05:00",
+      "versionDescription": "• BuildBox updated to v2.2.0",
+      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+      "size": 28376493
+    },
+    {
       "name": "iFly",
       "bundleIdentifier": "com.provenance.ifly",
       "developerName": "Provenance Emu",
@@ -1980,6 +2506,15 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.0.0+1797634388",
+          "buildVersion": "1797634388",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797634388) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797634388/iFly-1.0.0-1797634388.ipa",
+          "size": 111298945,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0+1797624023",
           "buildVersion": "1797624023",
@@ -2060,26 +2595,17 @@
           "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796957344/iFly-1.0.0-1796957344.ipa",
           "size": 111205113,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796951279",
-          "buildVersion": "1796951279",
-          "date": "2026-12-11T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796951279) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796951279/iFly-1.0.0-1796951279.ipa",
-          "size": 111356522,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.0+1797624023",
+      "version": "1.0.0+1797634388",
       "versionDate": "2026-12-18T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1797624023) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797624023/iFly-1.0.0-1797624023.ipa",
-      "size": 111296276
+      "versionDescription": "iFly 1.0.0 (build 1797634388) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797634388/iFly-1.0.0-1797634388.ipa",
+      "size": 111298945
     },
     {
       "name": "VortX",
@@ -2473,105 +2999,6 @@
       "size": 4155441
     },
     {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "GitHub project request: Predidit/Kazumi.",
-      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
-          "buildVersion": "20500",
-          "date": "2026-12-17T23:15:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
-          "size": 30667113,
-          "sha256": "c81fad38cac1df3bdcd03aa15b422c5abdb8fa3dbeaa3f5945db81d27b29feb9"
-        },
-        {
-          "version": "d6bd84698b29ce9a4b49909b504427ef5369c68f",
-          "buildVersion": "20500",
-          "date": "2026-12-14T00:08:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
-          "size": 30683296,
-          "sha256": "83969ce446904f81abc39abe51e8ca330c2329486184bad2c81379a961004b02"
-        },
-        {
-          "version": "eaabbe8ee4c8474b77bda76080ce5414ccb23497",
-          "buildVersion": "20500",
-          "date": "2026-12-13T12:13:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-eaabbe8ee4c8474b77bda76080ce5414ccb23497-b3c7f38de8c6.ipa",
-          "size": 30683077,
-          "sha256": "b3c7f38de8c61fc0c1635f9f7b7f71b5dfec82fd2ddba0b3a910541798f09e49"
-        },
-        {
-          "version": "af4374704539f7a5702fed786660fa0b36969b5c",
-          "buildVersion": "20500",
-          "date": "2026-12-13T10:05:21-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-af4374704539f7a5702fed786660fa0b36969b5c-fd96e6390026.ipa",
-          "size": 30687616,
-          "sha256": "fd96e639002638136b9b9ba7b87acfb26b60b5ab0d2f71a55f6123904bc9c5ef"
-        },
-        {
-          "version": "2.5.0",
-          "buildVersion": "20500",
-          "date": "2026-12-13T06:51:25-05:00",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
-        },
-        {
-          "version": "83bf3eea9f7e5ab47c079ccd95b6e0085d50de94",
-          "buildVersion": "20409",
-          "date": "2026-12-12T19:55:38-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-83bf3eea9f7e5ab47c079ccd95b6e0085d50de94-702131dab862.ipa",
-          "size": 30560204,
-          "sha256": "702131dab86277e317fde24551d4e3ad9c6b55748e166c7a80e5a31a78536cbb"
-        },
-        {
-          "version": "9464c740e698ae18f812b5146a57536f1ec8410d",
-          "buildVersion": "20409",
-          "date": "2026-12-12T19:39:16-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-9464c740e698ae18f812b5146a57536f1ec8410d-fde63749a262.ipa",
-          "size": 30555610,
-          "sha256": "fde63749a2625c71ba71eceb242c4bd2f2be6870fa49ef6aceb74ab1ddc85202"
-        },
-        {
-          "version": "6fe5e7fb422db0b91c0c0342c6495040d4eb2d84",
-          "buildVersion": "20409",
-          "date": "2026-12-12T10:54:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-6fe5e7fb422db0b91c0c0342c6495040d4eb2d84-16aac353d85c.ipa",
-          "size": 30551942,
-          "sha256": "16aac353d85c05d9e87888f198aa7707659d0e314f047ef67ed87d221f0608a6"
-        },
-        {
-          "version": "4f30294674c3d8c08d41eb61d35242ce0c458692",
-          "buildVersion": "20409",
-          "date": "2026-12-11T00:50:24-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4f30294674c3d8c08d41eb61d35242ce0c458692-4cab432a3192.ipa",
-          "size": 30526050,
-          "sha256": "4cab432a3192093310ba9a51c34b6c2619a63faca64d7c0d319442c9d5d3f424"
-        },
-        {
-          "version": "4c2e8c2122a62eba4daa8bbd7e8aa1ecb5598e73",
-          "buildVersion": "20409",
-          "date": "2026-12-09T00:06:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4c2e8c2122a62eba4daa8bbd7e8aa1ecb5598e73-a9b2676121cf.ipa",
-          "size": 30528342,
-          "sha256": "a9b2676121cf4fc849bd519e2db02fa82096c9417bb752a211d0a7e6351ea7ab"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
-      "versionDate": "2026-12-17T23:15:22-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
-      "size": 30667113
-    },
-    {
       "name": "AnimeFlow",
       "bundleIdentifier": "com.ligg.animeflow",
       "developerName": "openAnimeFlow",
@@ -2773,91 +3200,6 @@
       "versionDate": "2026-12-17T19:11:13-05:00",
       "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
       "size": 37094188
-    },
-    {
-      "name": "NekoSurf",
-      "bundleIdentifier": "com.wrngwrld.Chanyan",
-      "developerName": "wrngwrld",
-      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
-      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
-      "iconURL": "https://raw.githubusercontent.com/NekoSurf/NekoSurf/main/assets/icons/icon.png",
-      "tintColor": "#6DD4EC",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://i.imgur.com/B40QWPl.png"
-          },
-          {
-            "imageURL": "https://i.imgur.com/IAfnXoA.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.13.1",
-          "buildVersion": "341",
-          "date": "2026-12-17T16:12:45-05:00",
-          "localizedDescription": "Threads saved for offline get their new posts, images and videos by themselves when you open the app, on Wi-Fi or always, and update all at once from the Saved for offline page.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B341/Runner.ipa",
-          "size": 177580269,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.13.0",
-          "buildVersion": "308",
-          "date": "2026-11-13T11:12:46-05:00",
-          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
-          "size": 34224809,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.1",
-          "buildVersion": "300",
-          "date": "2026-11-09T15:33:00-05:00",
-          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
-          "size": 33419927,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.0",
-          "buildVersion": "293",
-          "date": "2026-10-29T06:38:10-04:00",
-          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
-          "size": 33123987,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.11.5",
-          "buildVersion": "286",
-          "date": "2026-10-16T18:13:00-04:00",
-          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
-          "size": 32500000,
-          "minOSVersion": "17.6"
-        },
-        {
-          "version": "0.11.4",
-          "buildVersion": "64",
-          "date": "2026-05-27T14:00:00-04:00",
-          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
-          "size": 42600000,
-          "minOSVersion": "17.6"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.13.1",
-      "versionDate": "2026-12-17T16:12:45-05:00",
-      "versionDescription": "Threads saved for offline get their new posts, images and videos by themselves when you open the app, on Wi-Fi or always, and update all at once from the Saved for offline page.",
-      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B341/Runner.ipa",
-      "size": 177580269
     },
     {
       "name": "TwitchUnblock TV",
@@ -4942,110 +5284,6 @@
       "size": 17399661
     },
     {
-      "name": "Laya",
-      "bundleIdentifier": "com.music.laya",
-      "developerName": "impin2rex",
-      "subtitle": "GitHub project request: impin2rex/Laya.",
-      "localizedDescription": "GitHub project request: impin2rex/Laya.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.music.laya-c820009ce869.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "v1.9.9",
-          "buildVersion": "40",
-          "date": "2026-12-15T11:04:15-05:00",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.9/Laya-1.9.9-ios.ipa",
-          "size": 57678605,
-          "sha256": "6e01a3912e73e81e47f96482c1fdb989e0f0f772e4d15c9b46fc1d364d1d4482"
-        },
-        {
-          "version": "1.9.9",
-          "buildVersion": "40",
-          "date": "2026-12-15T09:09:59-05:00",
-          "localizedDescription": "- Added Play/Pause and Preview controls for Control Center (iOS 18+) (#96).\n- Added Preview to the app icon's long-press menu.\n- Animated cover art on the iOS 26 lock screen (#90).\n- Listen Together now reads the live playback position, keeping iPhone as tightly in sync as Android.\n- Fixed the party member list going stale after the app sat idle while paused. The iPhone now keeps its place in the party for up to 10 minutes while suspended, and reconnects as soon as you open the app.\n- Fixed sheets and dialogs keeping their old size after rotating or resizing on iPad (#89).\n- Lock screen and widget hearts work with Spotify like sync alone.\n- No longer says \"Added\" when no song matched.\n- Built with Xcode 27.2, so the app fills iPhone Duo's inner display.\n- Full-bleed cover art on album and playlist pages (#94).",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.9/Laya-1.9.9-ios.ipa",
-          "size": 57678605,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "v1.9.8",
-          "buildVersion": "39",
-          "date": "2026-12-10T10:37:22-05:00",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.8/Laya-1.9.8-ios.ipa",
-          "size": 83643625,
-          "sha256": "350ea5e424f944f4f6c7dcd01cff633e17aea53f465f9724ca9579915b8c69be"
-        },
-        {
-          "version": "1.9.8",
-          "buildVersion": "39",
-          "date": "2026-12-10T09:25:25-05:00",
-          "localizedDescription": "- Added native iPad support with all orientations, Split View, and Stage Manager (#80).\n- Added **Download Manager**, including download indicators, session download history, and Download all for playlists and albums (#72).\n- Added new song and playlist menus with long-press actions and additional playlist management options.\n- Added playlist creation for YouTube Music and Spotify, including custom Spotify cover photos.\n- Added the ability to start radio directly from the song menu.\n- Added **Lyrics Sources** page with drag-and-drop provider ordering and Prioritize Syllable Lyrics (#12, #69).\n- Keyboard now closes when tapping outside text fields in search boxes and forms.\n- Sleep timer now displays a countdown.\n- Fixed downloaded songs displaying double their actual duration and playing silence after the music (#77).\n- Fixed incorrect downloaded song durations and total download duration calculations.",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.8/Laya-1.9.8-ios.ipa",
-          "size": 83643625,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "v1.9.7",
-          "buildVersion": "38",
-          "date": "2026-11-28T12:49:59-05:00",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
-          "size": 82507595,
-          "sha256": "a5234925f240e9f2f104c557132b4a48e9e88738557c146d94155881f72082c7"
-        },
-        {
-          "version": "1.9.7",
-          "buildVersion": "38",
-          "date": "2026-11-28T12:01:25-05:00",
-          "localizedDescription": "*   **Tidal now plays on iPhone**, lossless, alongside Qobuz. Songs start in a second or two, the equaliser and reverb join a moment later, and Automix and karaoke work with it.\n*   **Tidal downloads save as real .flac files.**\n*   **Direct Source Stream**: a song queued from YouTube plays from your best source (Tidal, Qobuz, JioSaavn…) from the first note. Falls back to YouTube after 15 seconds.\n*   **A new Home**: Speed Dial and Artists pages, a lucky dice tile, a History tile, pins, and mood chips that filter Home.\n*   **Splash screen and colour background**: an animated logo on launch and the playing song's colours behind every page. Both can be turned off.\n*   **Settings in categories**: Look, Listening, App, About.\n*   **Radio tab**: your stations, your mixes and mood shelves; mood stations when signed out.\n*   **Best Part**: a button that jumps to the most replayed part of a song. Off by default.\n*   **The cover changes with the music** during an Automix blend, in the player and mini player.\n*   **Lyrics video**: pick synced lines, tap Share, choose Video, and share an animated lyrics video with the song.\n*   **Automix mixes into a video's audio release** when Prefer music-only version is on.\n*   **Hide AI-generated songs**, on by default, with an AI badge on songs from those channels.\n*   **Queue**: swipe to remove, undo, swipe to queue, and add several songs to a playlist at once.\n*   **Remove from history** in the account history page's song menu.\n*   **YouTube Music's timed lyrics.**\n*   **Storage settings**: a song cache limit, Clear song cache, Clear image cache, and Clear all cache. Downloads are kept.\n*   **Lossless session reminders**: a notification 60 and 30 minutes before a Tidal or Qobuz session expires; tap it to renew.\n*   **Addons search** finds Tidal and Qobuz songs too.\n*   **Artist clips are cached**, so they play again without downloading.\n*   **Siri, Shortcuts and widgets** now speak your language, along with about 3,200 newly translated lines across the app.\n*   Fixed: artist photos no longer show a namesake's picture.\n*   Fixed: synced lyrics are no longer replaced by plain ones that happened to load first.\n*   Fixed: a lyrics provider you picked by hand stays picked when you come back to the song.",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
-          "size": 82507595,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "v1.9.6",
-          "buildVersion": "37",
-          "date": "2026-11-21T08:07:56-05:00",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.6/Laya-1.9.6-ios.ipa",
-          "size": 81003405,
-          "sha256": "cbca0e1b640d5322ffa318c817874f2c2cbfa46869e68920da0518e10d9dc5dc"
-        },
-        {
-          "version": "1.9.6",
-          "buildVersion": "37",
-          "date": "2026-11-21T07:17:46-05:00",
-          "localizedDescription": "*   **Tidal and Qobuz are now sources of their own.** Turn one on in **Settings → Sources**, verify once, and Laya streams FLAC straight from it. No addon, nothing to install.\n*   Verification lasts a while and says so: each source reads **Verified · until \\<time\\>**.\n*   Laya now checks that in the background, so an expired source switches itself off with a notice instead of failing silently the next time you press play.\n*   On iOS, **Qobuz only** — Tidal's streams are a format the iOS player can't play.\n\n*   **Last.fm and ListenBrainz scrobbling**, the same as Android, set up from the **Account** page. Track changes, pauses and resumes all count.",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.6/Laya-1.9.6-ios.ipa",
-          "size": 81003405,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "v1.9.5",
-          "buildVersion": "36",
-          "date": "2026-11-17T10:59:05-05:00",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.5/Laya-1.9.5-ios.ipa",
-          "size": 80749709,
-          "sha256": "da29738da75a1a88c5dae19f1c4b7d16bd25db003a76efcf880afd8a42b2da40"
-        },
-        {
-          "version": "1.9.5",
-          "buildVersion": "36",
-          "date": "2026-11-17T10:13:42-05:00",
-          "localizedDescription": "- **Control Center control** to recognize from anywhere (iOS 18 and later).\n- **Live Activity** on the lock screen and in the Dynamic Island while Laya listens, with a Cancel button.\n- The result arrives as a notification, with **Try again** when it couldn't recognize the song.\n- **Long-press the Laya icon** for new **Search** and **Recognize music** shortcuts.\n- Your music stays on the speaker or your AirPods while Laya listens.",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.5/Laya-1.9.5-ios.ipa",
-          "size": 80749709,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.9.9",
-      "versionDate": "2026-12-15T11:04:15-05:00",
-      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.9/Laya-1.9.9-ios.ipa",
-      "size": 57678605
-    },
-    {
       "name": "reynard-browser",
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
@@ -5143,104 +5381,6 @@
       "versionDate": "2026-12-15T10:21:21-05:00",
       "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
       "size": 111193083
-    },
-    {
-      "name": "ico-pc",
-      "bundleIdentifier": "com.defnf.icopc",
-      "developerName": "nathanialf",
-      "localizedDescription": "ico-pc\n\nSource: ryP0",
-      "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.12.5",
-          "buildVersion": "0.12.5",
-          "date": "2026-12-15T07:28:59-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
-          "size": 11639890,
-          "sha256": "711f762e40f1604a981695e1bf00119d6668076bc5fa9ba3636c70c960a7c949"
-        },
-        {
-          "version": "v0.12.4",
-          "buildVersion": "0.12.4",
-          "date": "2026-12-12T15:04:15-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.4/ico-pc-v0.12.4-ios-unsigned.ipa",
-          "size": 11561074,
-          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
-        },
-        {
-          "version": "9c8a8461a8aecf8b7a94e2320bf91205ba284864",
-          "buildVersion": "0.12.4",
-          "date": "2026-12-12T14:53:44-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-9c8a8461a8aecf8b7a94e2320bf91205ba284864-3391e204b6c3.ipa",
-          "size": 11561074,
-          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
-        },
-        {
-          "version": "v0.12.3",
-          "buildVersion": "0.12.3",
-          "date": "2026-12-10T18:27:13-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-ios-unsigned.ipa",
-          "size": 11537410,
-          "sha256": "ce5e6d8e3a0f5e223d95b2b712006cda009c9d4cbd95a621a8e3b9e45f3b0ac3"
-        },
-        {
-          "version": "v0.12.2",
-          "buildVersion": "0.12.2",
-          "date": "2026-12-08T10:24:22-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-ios-unsigned.ipa",
-          "size": 11483617,
-          "sha256": "dbadac5816eb8abf9ce00578b370fe5e98ae589d3b4fad4c293132f35517dc02"
-        },
-        {
-          "version": "v0.12.1",
-          "buildVersion": "0.12.1",
-          "date": "2026-12-07T02:39:22-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
-          "size": 11349965,
-          "sha256": "0cdb992be6d4a91f4daf144a76926387322659ce33701c17ce67ba98c79d67bf"
-        },
-        {
-          "version": "v0.12.0",
-          "buildVersion": "0.12.0",
-          "date": "2026-12-03T14:34:31-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
-          "size": 11131948,
-          "sha256": "9cceddc5fdfce3a2350423783b3482fd0f18ad786bd1a701e602e6a580f393eb"
-        },
-        {
-          "version": "b25a043a053cc37fcb8290076843f4994391f465",
-          "buildVersion": "0.12.0",
-          "date": "2026-12-03T14:25:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-b25a043a053cc37fcb8290076843f4994391f465-9cceddc5fdfc.ipa",
-          "size": 11131948,
-          "sha256": "9cceddc5fdfce3a2350423783b3482fd0f18ad786bd1a701e602e6a580f393eb"
-        },
-        {
-          "version": "v0.11.16",
-          "buildVersion": "0.11.16",
-          "date": "2026-11-25T14:37:03-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.11.16/ico-pc-v0.11.16-ios-unsigned.ipa",
-          "size": 9930827,
-          "sha256": "16524b14987314e5c0564f4bf6a534768523f3dedea56a85b9447967db3d0ac7"
-        },
-        {
-          "version": "v0.11.15",
-          "buildVersion": "0.11.15",
-          "date": "2026-11-23T22:39:48-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.11.15/ico-pc-v0.11.15-ios-unsigned.ipa",
-          "size": 9889116,
-          "sha256": "7df83b7383e833b6739e30f060f2d7677427c00d1b59ba310eb9edcd79577e7e"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.12.5",
-      "versionDate": "2026-12-15T07:28:59-05:00",
-      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
-      "size": 11639890
     },
     {
       "name": "Tools for Autodarts",
@@ -8027,35 +8167,6 @@
       "versionDate": "2026-12-12T07:32:00-05:00",
       "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
       "size": 23663604
-    },
-    {
-      "name": "MusicSimp",
-      "bundleIdentifier": "com.maxrave.simpmusic",
-      "developerName": "maxrave-dev",
-      "subtitle": "A cross-platform music app using YouTube Music for backend",
-      "localizedDescription": "A cross-platform music app using YouTube Music for backend\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.maxrave.simpmusic-febd13a14e62.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "2.8.0",
-          "buildVersion": "65",
-          "date": "2026-12-12T05:26:05-05:00",
-          "localizedDescription": "### Full changelogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v280",
-          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
-          "size": 33894555,
-          "sha256": "febd13a14e62648188767b30246319f07a8352ecc65c1e9cb3bbdd14ad82931c"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.8.0",
-      "versionDate": "2026-12-12T05:26:05-05:00",
-      "versionDescription": "### Full changelogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v280",
-      "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
-      "size": 33894555
     },
     {
       "name": "Resonus",
@@ -11808,102 +11919,6 @@
       "versionDescription": "Halo 3 on iPhone and iPad, built on [halo-3-recomp](https://github.com/george0815/halo-3-recomp) (static recompilation of the Xbox 360 game).",
       "downloadURL": "https://github.com/DevZer0D4Y/Halo3-iOS/releases/download/ios-v0.1.0/Halo3.ipa",
       "size": 15250976
-    },
-    {
-      "name": "BuildBox",
-      "bundleIdentifier": "com.mikevillarroel.buildbox",
-      "developerName": "MikeBuilds",
-      "subtitle": "Compile, sign and install iOS apps from your iPhone",
-      "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.\n\nSource: WuXu's Library",
-      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
-      "tintColor": "#2F7CF6",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.1.9",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "• BuildBox updated to v2.1.9",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
-          "size": 27614211,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.8",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "• BuildBox updated to v2.1.8",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
-          "size": 25079319,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.7",
-          "date": "2026-11-07T00:00:00-05:00",
-          "localizedDescription": "• BuildBox updated to v2.1.7",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.7/BuildBox-2.1.7.ipa",
-          "size": 15942746,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.6",
-          "date": "2026-11-06T00:00:00-05:00",
-          "localizedDescription": "• BuildBox updated to v2.1.6",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.6/BuildBox-2.1.6.ipa",
-          "size": 15597600,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.5",
-          "date": "2026-11-05T00:00:00-05:00",
-          "localizedDescription": "• BuildBox updated to v2.1.5",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.5/BuildBox-2.1.5.ipa",
-          "size": 15597885,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.4",
-          "date": "2026-11-02T00:00:00-05:00",
-          "localizedDescription": "• BuildBox updated to v2.1.4",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.4/BuildBox-2.1.4.ipa",
-          "size": 15595926,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.3",
-          "date": "2026-11-02T00:00:00-05:00",
-          "localizedDescription": "• BuildBox updated to v2.1.3",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.3/BuildBox-2.1.3.ipa",
-          "size": 15651369,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-11-02T00:00:00-05:00",
-          "localizedDescription": "• BuildBox updated to v2.1.1",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.1/BuildBox-2.1.1.ipa",
-          "size": 16290025,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-11-02T00:00:00-05:00",
-          "localizedDescription": "Catalog-first redesign (Catalog home tab, Sources as a sheet, restyled Signed tab), signing fixed (release apps open again, catalog signing no longer closes the app), Catalog refresh, Clear All logs, matching page titles; requires iOS 18+.",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/BuildBox.v2.1.0.ipa",
-          "size": 17956353,
-          "sha256": "3c33a63f15589add88f7fd8d965192f37ef20005b7a3e959a2a7a5e65b746df8",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "BuildBox pairs with your own iPhone over the local network so it can open the tunnel to this device and install apps signed with a free Apple ID."
-        }
-      },
-      "version": "2.1.9",
-      "versionDate": "2026-11-28T00:00:00-05:00",
-      "versionDescription": "• BuildBox updated to v2.1.9",
-      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
-      "size": 27614211
     },
     {
       "name": "Layers",

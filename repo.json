@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/19/26 11:37] Every single repo I could find, united.",
+  "subtitle": "[12/19/26 15:56] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 151 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -17,6 +17,82 @@
   ],
   "apps": [
     {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.58",
+          "buildVersion": "97",
+          "date": "2026-12-19T15:56:05-05:00",
+          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
+          "size": 251686438,
+          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.57",
+          "buildVersion": "96",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
+          "size": 250325534,
+          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.56",
+          "buildVersion": "95",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "• 影片推荐语和全新推荐页\n• “现在观看”显示 TMDB 横幅\n• 更省内存，更少闪退\n• 点播源页面不再卡死\n• mpv 和 AetherEngine 也能播 HLS 和 MP4\n• 每个用户有自己的漫画\n• 网盘\n• 刷新 B 站推荐\n• 播放修复\n• 音乐：前往歌手和专辑\n• 其他修复\n\n• Notes on a Title and a New Recommend Page\n• Watch Now Shows TMDB Art\n• Less Memory, Fewer Quits\n• Sources Page No Longer Freezes\n• mpv and AetherEngine Play HLS and MP4\n• Comics for Each Profile\n• Cloud Drives\n• Refresh Bilibili Recommendations\n• Playback Fixes\n• Music: Go to Artist and Album\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
+          "size": 250201118,
+          "sha256": "f459d8e5569e732cd3229f69573d9c556f4ce6c0214cb86bea66d11f20e6ba7e",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.55",
+          "buildVersion": "94",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "• 把设置一键搬到 Apple TV\n• 用拼音查找点播源\n• 收藏：搜索、排序、置顶和收藏夹\n• Emby 和 Jellyfin 媒体库\n• “网盘文件”支持阿里云盘和迅雷\n• 已看剧集标记和按画质排序\n• 预缓冲和网速显示\n• 直播：合并频道和检测线路\n• 翻译内嵌字幕和简介\n• 歌手页面和歌曲缓存\n• 书架和朗读\n• 离线缓存和快捷指令\n• 其他修复\n\n• Copy Your Setup to Apple TV\n• Find Sources by Pinyin\n• Favorites: Search, Sort, Pins and Folders\n• Emby and Jellyfin Libraries\n• Aliyun Drive and Xunlei in Cloud Files\n• Watched Episodes and Sort by Quality\n• Buffer Ahead and Network Speed\n• Live TV: Merge Channels and Check Lines\n• Translate Built-in Subtitles and Synopses\n• Artist Pages and Song Cache\n• Bookshelf and Read Aloud\n• Offline Cache and Shortcuts\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.55/Yingxia-1.8.55-ios.ipa",
+          "size": 249832869,
+          "sha256": "d546e34a69671771d9d2c9a7dfa07a4739c63f2eb956c6f8428898779f77b4ae",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.54",
+          "buildVersion": "93",
+          "date": "2026-12-17T00:00:00-05:00",
+          "localizedDescription": "• 「发现」打开即显示\n• 画中画与 AetherEngine 修复\n• 完整杜比视界（FEL）\n• 夸克和 UC 网盘原画播放\n• 自己命名的来源分组\n• 字幕与声音同步\n• 字幕语言与字幕样式\n• 全屏方向与自动播放\n• 音乐：音源与播放顺序\n• 播放器、直播与内存\n• 其他修复\n\n• Discover Opens Instantly\n• Picture in Picture and AetherEngine Fixes\n• Full Dolby Vision (FEL)\n• Original Quality from Quark and UC\n• Source Groups You Name\n• Subtitle & Sound Sync\n• Subtitle Languages and Style\n• Full Screen Orientation and Play Automatically\n• Music: Audio Source and Play Order\n• Player, Live TV and Memory\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.54/Yingxia-1.8.54-ios.ipa",
+          "size": 248719673,
+          "sha256": "00d95029abfc06137ffe5ce4ab86f1f425b6ae817eaeaedb556d50fba38dd9f8",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      },
+      "version": "1.8.58",
+      "versionDate": "2026-12-19T15:56:05-05:00",
+      "versionDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
+      "size": 251686438
+    },
+    {
       "name": "Neroli",
       "bundleIdentifier": "org.jmillz269.neroli",
       "developerName": "JMillz269",
@@ -24,6 +100,46 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "category": "other",
       "versions": [
+        {
+          "version": "4f69d8010f999dc7f84b34b4927d80c94c1c3f33",
+          "buildVersion": "0",
+          "date": "2026-12-19T14:13:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-4f69d8010f999dc7f84b34b4927d80c94c1c3f33-2121fecaf73b.ipa",
+          "size": 12545955,
+          "sha256": "2121fecaf73bc1a0fc38413ea7f0545e279fa16dd7153108bb2f62630b2eea90"
+        },
+        {
+          "version": "c3625df3ffef08755189cdf059d17bc5e2b03b3c",
+          "buildVersion": "0",
+          "date": "2026-12-19T13:25:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c3625df3ffef08755189cdf059d17bc5e2b03b3c-256219f7bfd3.ipa",
+          "size": 12545112,
+          "sha256": "256219f7bfd32ddf34b7ddeb47b461cbe30f863431e2df48cdba81c6d3c31767"
+        },
+        {
+          "version": "8c1e3bbe984bcec8886d27749e1ca58825cbb5b9",
+          "buildVersion": "0",
+          "date": "2026-12-19T12:36:23-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-8c1e3bbe984bcec8886d27749e1ca58825cbb5b9-4615185b2b3e.ipa",
+          "size": 12545633,
+          "sha256": "4615185b2b3e9112350998da7347052b53a6b9409129a98776726a5392d23427"
+        },
+        {
+          "version": "6ff17d5d3eb82e8ef710004c004ee5fdc13d095b",
+          "buildVersion": "0",
+          "date": "2026-12-19T11:46:01-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-6ff17d5d3eb82e8ef710004c004ee5fdc13d095b-087c1fb3741a.ipa",
+          "size": 12543637,
+          "sha256": "087c1fb3741a41b3c3439d238c6d199858296472e9adcb83725b40f71f169bce"
+        },
+        {
+          "version": "253c9c5207770be529f0a34caf09c3e623217e12",
+          "buildVersion": "0",
+          "date": "2026-12-19T11:18:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-253c9c5207770be529f0a34caf09c3e623217e12-986a7b897079.ipa",
+          "size": 12544782,
+          "sha256": "986a7b8970790cc3343948b35a0f2012037ddfba899c356785e3c3b5cef16ddc"
+        },
         {
           "version": "1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96",
           "buildVersion": "0",
@@ -63,56 +179,459 @@
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-4ba40a5a5dfb84be5bcfa7cd550cc212c6ea464f-aba974045d84.ipa",
           "size": 12497937,
           "sha256": "aba974045d8438046a866b2b88e389e8b513488bf1dcd01e07f790cac3a9fad3"
-        },
-        {
-          "version": "1.2.1",
-          "buildVersion": "1.2.1",
-          "date": "2026-12-06T13:20:14-05:00",
-          "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.1/Neroli-1.2.1.ipa",
-          "size": 12494921,
-          "sha256": "4ce01bbeb70105cc604b86229bb4f060d0e0ece7620cbb06393d2a3610fc2013"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "1.2.0",
-          "date": "2026-12-06T12:53:45-05:00",
-          "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.0/Neroli-1.2.0.ipa",
-          "size": 12281603,
-          "sha256": "c537c8769adf21d3cec2ab9d7ffc6b31e974fe9ceedecb04c42bd8995ff31c5a"
-        },
-        {
-          "version": "471591c47a4e18a61ae0c2c0b86236fc47cb9305",
-          "buildVersion": "0",
-          "date": "2026-12-06T11:00:13-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-471591c47a4e18a61ae0c2c0b86236fc47cb9305-7bdfa5e184af.ipa",
-          "size": 12503747,
-          "sha256": "7bdfa5e184af5dac309f96751af608385896593a15dc8b47129e7b6890a45bf9"
-        },
-        {
-          "version": "3d4792ff218ba7c48dcb0867400659f9ecc678ed",
-          "buildVersion": "0",
-          "date": "2026-12-06T00:01:33-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3d4792ff218ba7c48dcb0867400659f9ecc678ed-579b55c2edba.ipa",
-          "size": 12482232,
-          "sha256": "579b55c2edba40cd44d2125a404f780c3aea221fdb113822e3f5b316c7b0b32c"
-        },
-        {
-          "version": "128b90dd611e80458a6eb9dda4f1b4e484f97eb7",
-          "buildVersion": "0",
-          "date": "2026-12-05T23:01:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-128b90dd611e80458a6eb9dda4f1b4e484f97eb7-533db1462e22.ipa",
-          "size": 12480002,
-          "sha256": "533db1462e2265c9228659fd5ea49b927cb96962d0f4c494ebcab2b635a615b2"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96",
-      "versionDate": "2026-12-19T10:37:56-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96-4ae5e77962f3.ipa",
-      "size": 12540975
+      "version": "4f69d8010f999dc7f84b34b4927d80c94c1c3f33",
+      "versionDate": "2026-12-19T14:13:38-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-4f69d8010f999dc7f84b34b4927d80c94c1c3f33-2121fecaf73b.ipa",
+      "size": 12545955
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "Your iPhone is the computer now.",
+      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
+      "tintColor": "#4C8DFF",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-19T13:54:08-05:00",
+          "localizedDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.7.0",
+          "buildVersion": "26",
+          "date": "2026-12-19T13:54:08-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775,
+          "sha256": "af14e3f7965794a24dac2b4c6097aa311f244ca5b5a7a1ac0c4c0d001dfe2d22"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-12-19T00:55:12-05:00",
+          "localizedDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.6.0",
+          "buildVersion": "25",
+          "date": "2026-12-19T00:55:12-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "sha256": "f876fd25ae6ab58c9a68197991fafd7530ffae77b4b918f2e8851cba0efdc68e"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-18T00:28:34-05:00",
+          "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect, the button is right there on the error screen.\n- **altpair 3.0 beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **Installs on mobile data were refused** when a Personal Hotspot or cable connection was taken for Wi-Fi. AltLoad now checks for real Wi-Fi, and goes through the Airplane Mode steps when it's needed. (#37)\n- **Connecting fails less often.** When the first try doesn't connect, AltLoad restarts its end of the tunnel, looks for the iPhone's port again and tries once more, without asking for a new code.\n- **The log says why a sign-in server was left**, when AltLoad moves on to the next one and Apple asks for a second code.\n\n### Updating\nIf you're on the 2.5.0 beta, install this one from [altload.org](https://altload.org) to get back on the regular releases.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.5.0",
+          "buildVersion": "24",
+          "date": "2026-12-18T00:28:34-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "sha256": "dcf320b61ce32daa8d37658e4f5e4e9adeb4dc61d209cffb9fff15b4d94c5bb3"
+        },
+        {
+          "version": "v2.5.0-beta.1",
+          "buildVersion": "24",
+          "date": "2026-12-15T10:49:36-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0-beta.1/AltLoad.ipa",
+          "size": 13199004,
+          "sha256": "3f483572aae43d093cadb8b80c95c44720fbf378620f90595ae9157da11b60aa"
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-12-14T12:18:48-05:00",
+          "localizedDescription": "## AltLoad 2.4.0\n\nA button that finds what's wrong with your connection, backups, downloads that carry on, and a new Settings.\n\n### New\n- **Fix My Connection.** In Settings. It checks the internet, VPN, pairing, Developer Mode, Apple ID and anisette server, says what's wrong and helps you fix it.\n- **Backup & Restore.** Save your settings, sources, Apple ID emails and JIT scripts to a file, and bring them back later. Passwords, certificates and pairing files are never in it.\n- **Downloads that carry on.** When a download breaks off, or AltLoad is closed, it goes on from where it stopped, if the server allows it.\n- **A new Settings.** Everything has its own page, and the list shows what's on and what's chosen.\n\n### Fixed\n- **Saved Apple IDs disappeared** when switching between them. AltLoad brings back the ones it lost, if their password was saved. (#36)\n- **Sign-in stopped with a 503.** Apple refuses the sign-in data of some anisette servers with the same error it uses for \"busy\". AltLoad now goes on to the next server instead of making you wait. (#34)\n- **\"Nothing answered as the pairing service\".** When the iPhone's pairing service is slow to answer, AltLoad tries it again. If it still fails, the error says more about why. (#35)",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
+          "size": 12985681,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.4.0",
+          "buildVersion": "23",
+          "date": "2026-12-14T12:18:48-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
+          "size": 12985681,
+          "sha256": "f3c4a630c346dd24b5ef84768a3cdc341ad467e3003e402bfc627a40d4151a44"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-12-13T11:20:55-05:00",
+          "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
+          "size": 12843834,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
+          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
+        }
+      },
+      "version": "2.7.0",
+      "versionDate": "2026-12-19T13:54:08-05:00",
+      "versionDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+      "size": 13782775
+    },
+    {
+      "name": "Factorio",
+      "bundleIdentifier": "pl.adrian.FactorioPad",
+      "developerName": "MyNameIsArko",
+      "localizedDescription": "Factorio\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/pl.adrian.FactorioPad-f1da14c96d0e.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v2.4.0",
+          "buildVersion": "16",
+          "date": "2026-12-19T13:29:48-05:00",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
+          "size": 3338639,
+          "sha256": "98b3822b0319dad21f81ff76e38fe7632f5ba9924f33fc2bf6d658d9ea8b9007"
+        },
+        {
+          "version": "v2.3.0",
+          "buildVersion": "15",
+          "date": "2026-11-22T13:04:42-05:00",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.3.0/FactorioPad-template.ipa",
+          "size": 367407,
+          "sha256": "f3729f8e5f9b60fc126f25b4d9afe9823d29e7b1e59ccacc2f4d0d79bec3366d"
+        },
+        {
+          "version": "v2.2.4",
+          "buildVersion": "14",
+          "date": "2026-10-31T09:50:26-04:00",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.4/FactorioPad-template.ipa",
+          "size": 2961693,
+          "sha256": "446a4701b31e67ecfd3d25c0eee821e9aedf13067cbe1072d7861d012402d157"
+        },
+        {
+          "version": "v2.2.3",
+          "buildVersion": "13",
+          "date": "2026-10-26T17:18:23-04:00",
+          "localizedDescription": "Add hold-to-drop and compact Pad controls",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.3/FactorioPad-template.ipa",
+          "size": 2961562,
+          "sha256": "3c77c51adae682ef42d2569a7381573bd02ec1f474b240765bf13a89ed979d8d"
+        },
+        {
+          "version": "v2.2.2",
+          "buildVersion": "12",
+          "date": "2026-10-24T05:00:55-04:00",
+          "localizedDescription": "Move the touch toggle and fix release version handling",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.2/FactorioPad-template.ipa",
+          "size": 2957931,
+          "sha256": "4bd888826b9d8912c78bd7b0a3d675d332bdfa2fdda05745f7ce37e9c81902e7"
+        },
+        {
+          "version": "v2.2.1",
+          "buildVersion": "11",
+          "date": "2026-10-21T15:44:37-04:00",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.1/FactorioPad-template.ipa",
+          "size": 2958824,
+          "sha256": "27e810df636962796e997a249e66f3f068f4ae2e32a3bf25674a6c2cfe4e0272"
+        },
+        {
+          "version": "v2.2.0",
+          "buildVersion": "11",
+          "date": "2026-10-16T16:23:38-04:00",
+          "localizedDescription": "Added touch controls for iPhone and iPad with automatic gamepad detection. Medium graphics is now the default to reduce memory use",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.0/FactorioPad-template.ipa",
+          "size": 2958312,
+          "sha256": "bb8629344d6f00d0d62513dacb0711fb899e5316ac6514cd5836be051932e75f"
+        },
+        {
+          "version": "v2.1.3",
+          "buildVersion": "9",
+          "date": "2026-10-10T13:40:38-04:00",
+          "localizedDescription": "- Added support for other Factorio versions (fixed math lib that was preventing this) - Added native controller input as a choice - Added graphical selection for weaker devices",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.3/FactorioPad-template.ipa",
+          "size": 2901399,
+          "sha256": "dabb1071bcea8838234ee74ccf3f3099c4cc185eb12a7e986ea694be1f2b4a27"
+        },
+        {
+          "version": "v2.1.2",
+          "buildVersion": "8",
+          "date": "2026-10-07T11:30:49-04:00",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.2/FactorioPad-template.ipa",
+          "size": 2884088,
+          "sha256": "2758e5dbfd52b83a67df1e040499fd8b28dbab81c2860b77a065246352a961a6"
+        },
+        {
+          "version": "v2.1.1",
+          "buildVersion": "7",
+          "date": "2026-10-06T12:36:22-04:00",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.1/FactorioPad-template.ipa",
+          "size": 2884063,
+          "sha256": "f1da14c96d0e8bf85d8b213da86da1e926ccc0f0279bfe0085d8747239728c03"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v2.4.0",
+      "versionDate": "2026-12-19T13:29:48-05:00",
+      "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
+      "size": 3338639
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "Native Swift Pixiv client for iPhone and iPad.",
+      "localizedDescription": "Native Swift Pixiv client for iPhone and iPad, built for Liquid Glass.\n\nFeatures:\n- Pure Swift UI, true-black Dark Mode, and iPad layouts\n- Illustrations, manga, auto-playing Ugoira, rankings, and 10+ Pixivision article formats\n- Multi-dimensional tag, AI, and bookmark filtering across artworks and novels\n- CoreText light novel reader with page-turn animations and bilingual reading\n- Offline system translation and optional custom AI translation\n- Reverse image search via SauceNAO, Ascii2D, and Trace.moe\n- Blur/hide content filters, Face ID lock, and local browsing stats\n\nRequires iOS / iPadOS 26.0+. Free and open source under GNU GPL v3.\n\nSource: PixAP",
+      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
+      "tintColor": "#42A5F5",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-01-home.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-02-detail.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-03-search.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-04-ranking.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-05-profile.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-06-novel-bilingual.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-07-stats.jpg",
+            "width": 945,
+            "height": 2052
+          }
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-01-home.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-02-detail.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-03-profile.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-04-novel-bilingual.jpg",
+            "width": 2048,
+            "height": 1536
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.4.3",
+          "buildVersion": "575",
+          "date": "2026-12-19T12:08:53-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
+          "size": 17129605,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.4.1",
+          "buildVersion": "573",
+          "date": "2026-12-14T08:43:36-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+          "size": 16942510,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.4.0",
+          "buildVersion": "572",
+          "date": "2026-12-13T12:14:43-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\n**Major Update**: A major refresh for novels, unified history, and smoother everyday performance.\n\n- **Refreshed Novel Experience**: Redesigned novel details, series chapters, and novel search, with automatic last-read tracking per series and smoother page turns and bilingual translation.\n- **Unified History & Privacy Lock**: Illustration and novel history now live in one place with separate clear options, plus new History & Stats Lock and Filter History toggles.\n- **Easier Viewing & Search**: Tap to translate images right from the photo viewer bar, one-tap save all in artwork detail (or long-press a single image), and enjoy a pinned search bar with a quick scroll-to-top button.\n- **Faster & More Reliable**: Noticeably smoother long-manga scrolling, animated artwork playback, feed loading, and cache handling.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
+          "size": 16526416,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.3.9",
+          "buildVersion": "571",
+          "date": "2026-12-12T09:38:40-05:00",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Swipe-to-Switch & Edge Return**: Swipe smoothly through artworks from any list with automatic tail loading; right-edge swipe-back now works seamlessly alongside swipe-to-switch with instant interactive zoom-back from both edges.\n- **Smoother Photo Viewer Paging**: Improved horizontal paging responsiveness whether zoomed in or at 1x, preserving silky panning inertia while making boundary page turns effortless and resetting zoom on page changes.\n- **Reliability & Polish**: Hardened preference migration across upgrades, sped up the multi-page quick-jump guide, and streamlined settings and UI copy.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
+          "size": 15834359,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.3.7",
+          "buildVersion": "569",
+          "date": "2026-12-10T21:49:16-05:00",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Image Translation (Full Release)**: Graduating from experimental to full release with sharper text grounding and cleaner typesetting, rotated text and inline accent colors, and tap-to-peek original comparison. Added **Auto-Translate on Swipe** and configurable **1–5 Page Prefetch** in AI Translation settings for effortless multi-page manga reading, plus automatic on-device offline fallback for specific artworks.\n- **Localized Release Notes & History**: Release notes now automatically adapt to your in-app language (English, Simplified/Traditional Chinese, Japanese, Korean) with instant switching. Added a **Release Notes** entry in *About* and a recent 5-version history section inside the update details sheet.\n- **Single-Paragraph Menu in Novel Reader**: Long-press any paragraph to open a native context menu without accidentally triggering page turns or toggling reader controls.\n- **Widgets & UI Polish**: Fixed Home Screen widget scrim legibility in Clear/Tinted modes and capped archival image memory across sizes; stabilized artist profile header sizing on iPhone/iPad, smoothed comment translation animations, and tightened settings copy.\n\n### Also Included from v2.3.6\n\nIn case you missed v2.3.6, this release also includes:\n\n- **Faster Launch & Search**: Choose the exact Home feed or QuickView tab for *Open on Launch*, and tap the Search tab again while on Search to summon the keyboard.\n- **Reliable Downloads**: Fixed stuck downloads for novel fonts and offline translation packs with live progress and background continuation.\n- **More Controls**: Added widget content filtering, novel keyword muting, and configurable image disk cache limits.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
+          "size": 15831948,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Take a photo to run reverse image search via SauceNAO, Ascii2D, or Trace.moe.",
+          "NSFaceIDUsageDescription": "Protect your app, browsing history, and local statistics with Face ID.",
+          "NSPhotoLibraryAddUsageDescription": "Save illustrations and manga pages directly to your Photo Library.",
+          "NSPhotoLibraryUsageDescription": "Access your Photo Library to save artworks, organize albums, and pick images for reverse image search."
+        }
+      },
+      "version": "2.4.3",
+      "versionDate": "2026-12-19T12:08:53-05:00",
+      "versionDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
+      "size": 17129605
+    },
+    {
+      "name": "Xenios",
+      "bundleIdentifier": "com.xenios.app",
+      "developerName": "Xenios",
+      "localizedDescription": "Xenios XBOX360 emulator port for iOS.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
+      "tintColor": "#FF5733",
+      "category": "games",
+      "versions": [
+        {
+          "version": "release-v2.4.2-build-12542",
+          "buildVersion": "12542",
+          "date": "2026-12-19T11:40:45-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.2-build-12542-0bce818378d0.ipa",
+          "size": 46409091,
+          "sha256": "0bce818378d06359e1c8a756e9885431d81a4c3b846308aad23759bc748baf46"
+        },
+        {
+          "version": "release-v2.4.1-build-12502",
+          "buildVersion": "12502",
+          "date": "2026-12-18T08:12:50-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.1-build-12502-82df54a4e47a.ipa",
+          "size": 46291771,
+          "sha256": "82df54a4e47a8036da7ce8e6dc08f1d83c0305513747a27089de0db5acb596e2"
+        },
+        {
+          "version": "0f5a12441c2c871f7d880044d80bea5fc7cb6931",
+          "buildVersion": "12437",
+          "date": "2026-12-17T08:25:59-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-0f5a12441c2c871f7d880044d80bea5fc7cb6931-ca9705e575f5.ipa",
+          "size": 46116525,
+          "sha256": "ca9705e575f5e11a489801500c0f10c6669cac25bf6bbe144d1f78d6f6914266"
+        },
+        {
+          "version": "18cb3a1890b06d9837c2c52a485e5a74bb6641cc",
+          "buildVersion": "12436",
+          "date": "2026-12-17T07:55:27-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-18cb3a1890b06d9837c2c52a485e5a74bb6641cc-1dd590635f91.ipa",
+          "size": 46116551,
+          "sha256": "1dd590635f91b698bab6b1ac2cf8c6bff8381f557f89aa791a5d83ee99a1074f"
+        },
+        {
+          "version": "release-v2.4.0-build-12434",
+          "buildVersion": "12434",
+          "date": "2026-12-17T07:40:14-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12434-dbd5c090f014.ipa",
+          "size": 46116535,
+          "sha256": "dbd5c090f014c2d64adf4586d6356a5a9b519961ad3bbda209f47df5d102e833"
+        },
+        {
+          "version": "release-v2.4.0-build-12433",
+          "buildVersion": "12433",
+          "date": "2026-12-17T05:10:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12433-be7f3ce0e56f.ipa",
+          "size": 46117319,
+          "sha256": "be7f3ce0e56f6f84d9237d518a04c0985e737aae7cf6e4e435592c57d3c197b6"
+        },
+        {
+          "version": "release-v2.4.0-build-12426",
+          "buildVersion": "12426",
+          "date": "2026-12-17T01:45:00-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12426-07e884ae17fe.ipa",
+          "size": 46116679,
+          "sha256": "07e884ae17fe1f1594d1252994e5201840e7307be33d1ba2195a48641a0b0ebf"
+        },
+        {
+          "version": "release-v2.3.5-build-12326",
+          "buildVersion": "12326",
+          "date": "2026-11-26T09:30:13-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.3.5-build-12326-d5f30d9cf8d7.ipa",
+          "size": 41096850,
+          "sha256": "d5f30d9cf8d78748fd0ad767f3570744ac98551bcae0ace586cc89d318646fad"
+        },
+        {
+          "version": "release-v2.3.3-build-11940",
+          "buildVersion": "11940",
+          "date": "2026-11-15T05:21:49-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/xenios-release-v2.3.3-build-11940-de943a84026d.ipa",
+          "size": 49667563,
+          "sha256": "de943a84026d0d93ebd059843e1496080dde0b2761a285c76ff5a6f0474cf158"
+        },
+        {
+          "version": "release-v2.3.2-build-11934",
+          "buildVersion": "11934",
+          "date": "2026-11-12T10:28:59-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/xenios-release-v2.3.2-build-11934-3f80bb1506cb.ipa",
+          "size": 49641629,
+          "sha256": "3f80bb1506cb1876d85cf714bd24080325821a3b8c279a9e87d47e98c9fa415a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "local.sandboxed-jit"
+        ],
+        "privacy": {}
+      },
+      "version": "release-v2.4.2-build-12542",
+      "versionDate": "2026-12-19T11:40:45-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.2-build-12542-0bce818378d0.ipa",
+      "size": 46409091
     },
     {
       "name": "TU Test",
@@ -1186,187 +1705,6 @@
       "versionDate": "2026-12-19T01:24:45-05:00",
       "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
       "size": 34695327
-    },
-    {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "Your iPhone is the computer now.",
-      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
-      "tintColor": "#4C8DFF",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "2.6.0",
-          "date": "2026-12-19T00:55:12-05:00",
-          "localizedDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-          "size": 13624072,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.6.0",
-          "buildVersion": "25",
-          "date": "2026-12-19T00:55:12-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-          "size": 13624072,
-          "sha256": "f876fd25ae6ab58c9a68197991fafd7530ffae77b4b918f2e8851cba0efdc68e"
-        },
-        {
-          "version": "2.5.0",
-          "date": "2026-12-18T00:28:34-05:00",
-          "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect, the button is right there on the error screen.\n- **altpair 3.0 beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **Installs on mobile data were refused** when a Personal Hotspot or cable connection was taken for Wi-Fi. AltLoad now checks for real Wi-Fi, and goes through the Airplane Mode steps when it's needed. (#37)\n- **Connecting fails less often.** When the first try doesn't connect, AltLoad restarts its end of the tunnel, looks for the iPhone's port again and tries once more, without asking for a new code.\n- **The log says why a sign-in server was left**, when AltLoad moves on to the next one and Apple asks for a second code.\n\n### Updating\nIf you're on the 2.5.0 beta, install this one from [altload.org](https://altload.org) to get back on the regular releases.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-          "size": 13204286,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.5.0",
-          "buildVersion": "24",
-          "date": "2026-12-18T00:28:34-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-          "size": 13204286,
-          "sha256": "dcf320b61ce32daa8d37658e4f5e4e9adeb4dc61d209cffb9fff15b4d94c5bb3"
-        },
-        {
-          "version": "v2.5.0-beta.1",
-          "buildVersion": "24",
-          "date": "2026-12-15T10:49:36-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0-beta.1/AltLoad.ipa",
-          "size": 13199004,
-          "sha256": "3f483572aae43d093cadb8b80c95c44720fbf378620f90595ae9157da11b60aa"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-12-14T12:18:48-05:00",
-          "localizedDescription": "## AltLoad 2.4.0\n\nA button that finds what's wrong with your connection, backups, downloads that carry on, and a new Settings.\n\n### New\n- **Fix My Connection.** In Settings. It checks the internet, VPN, pairing, Developer Mode, Apple ID and anisette server, says what's wrong and helps you fix it.\n- **Backup & Restore.** Save your settings, sources, Apple ID emails and JIT scripts to a file, and bring them back later. Passwords, certificates and pairing files are never in it.\n- **Downloads that carry on.** When a download breaks off, or AltLoad is closed, it goes on from where it stopped, if the server allows it.\n- **A new Settings.** Everything has its own page, and the list shows what's on and what's chosen.\n\n### Fixed\n- **Saved Apple IDs disappeared** when switching between them. AltLoad brings back the ones it lost, if their password was saved. (#36)\n- **Sign-in stopped with a 503.** Apple refuses the sign-in data of some anisette servers with the same error it uses for \"busy\". AltLoad now goes on to the next server instead of making you wait. (#34)\n- **\"Nothing answered as the pairing service\".** When the iPhone's pairing service is slow to answer, AltLoad tries it again. If it still fails, the error says more about why. (#35)",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
-          "size": 12985681,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.4.0",
-          "buildVersion": "23",
-          "date": "2026-12-14T12:18:48-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
-          "size": 12985681,
-          "sha256": "f3c4a630c346dd24b5ef84768a3cdc341ad467e3003e402bfc627a40d4151a44"
-        },
-        {
-          "version": "2.3.1",
-          "date": "2026-12-13T11:20:55-05:00",
-          "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
-          "size": 12843834,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.3.1",
-          "buildVersion": "22",
-          "date": "2026-12-13T11:20:55-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
-          "size": 12843834,
-          "sha256": "391ed19b53d5e0f7cd3fffb66141e7ceee404e74a51e2d43ea12b77c19e640c9"
-        },
-        {
-          "version": "v2.3.0",
-          "buildVersion": "21",
-          "date": "2026-12-13T10:44:55-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
-          "size": 12843797,
-          "sha256": "65e2771632131264d478bfa5dac656b4432c338c115c042b2d6dab6544a9230e"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
-          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
-        }
-      },
-      "version": "2.6.0",
-      "versionDate": "2026-12-19T00:55:12-05:00",
-      "versionDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-      "size": 13624072
-    },
-    {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.57",
-          "buildVersion": "96",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
-          "size": 250325534,
-          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.56",
-          "buildVersion": "95",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "• 影片推荐语和全新推荐页\n• “现在观看”显示 TMDB 横幅\n• 更省内存，更少闪退\n• 点播源页面不再卡死\n• mpv 和 AetherEngine 也能播 HLS 和 MP4\n• 每个用户有自己的漫画\n• 网盘\n• 刷新 B 站推荐\n• 播放修复\n• 音乐：前往歌手和专辑\n• 其他修复\n\n• Notes on a Title and a New Recommend Page\n• Watch Now Shows TMDB Art\n• Less Memory, Fewer Quits\n• Sources Page No Longer Freezes\n• mpv and AetherEngine Play HLS and MP4\n• Comics for Each Profile\n• Cloud Drives\n• Refresh Bilibili Recommendations\n• Playback Fixes\n• Music: Go to Artist and Album\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
-          "size": 250201118,
-          "sha256": "f459d8e5569e732cd3229f69573d9c556f4ce6c0214cb86bea66d11f20e6ba7e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.55",
-          "buildVersion": "94",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "• 把设置一键搬到 Apple TV\n• 用拼音查找点播源\n• 收藏：搜索、排序、置顶和收藏夹\n• Emby 和 Jellyfin 媒体库\n• “网盘文件”支持阿里云盘和迅雷\n• 已看剧集标记和按画质排序\n• 预缓冲和网速显示\n• 直播：合并频道和检测线路\n• 翻译内嵌字幕和简介\n• 歌手页面和歌曲缓存\n• 书架和朗读\n• 离线缓存和快捷指令\n• 其他修复\n\n• Copy Your Setup to Apple TV\n• Find Sources by Pinyin\n• Favorites: Search, Sort, Pins and Folders\n• Emby and Jellyfin Libraries\n• Aliyun Drive and Xunlei in Cloud Files\n• Watched Episodes and Sort by Quality\n• Buffer Ahead and Network Speed\n• Live TV: Merge Channels and Check Lines\n• Translate Built-in Subtitles and Synopses\n• Artist Pages and Song Cache\n• Bookshelf and Read Aloud\n• Offline Cache and Shortcuts\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.55/Yingxia-1.8.55-ios.ipa",
-          "size": 249832869,
-          "sha256": "d546e34a69671771d9d2c9a7dfa07a4739c63f2eb956c6f8428898779f77b4ae",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.54",
-          "buildVersion": "93",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "• 「发现」打开即显示\n• 画中画与 AetherEngine 修复\n• 完整杜比视界（FEL）\n• 夸克和 UC 网盘原画播放\n• 自己命名的来源分组\n• 字幕与声音同步\n• 字幕语言与字幕样式\n• 全屏方向与自动播放\n• 音乐：音源与播放顺序\n• 播放器、直播与内存\n• 其他修复\n\n• Discover Opens Instantly\n• Picture in Picture and AetherEngine Fixes\n• Full Dolby Vision (FEL)\n• Original Quality from Quark and UC\n• Source Groups You Name\n• Subtitle & Sound Sync\n• Subtitle Languages and Style\n• Full Screen Orientation and Play Automatically\n• Music: Audio Source and Play Order\n• Player, Live TV and Memory\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.54/Yingxia-1.8.54-ios.ipa",
-          "size": 248719673,
-          "sha256": "00d95029abfc06137ffe5ce4ab86f1f425b6ae817eaeaedb556d50fba38dd9f8",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.53",
-          "buildVersion": "92",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "• 新增 AetherEngine 播放内核\n• 积分排行榜\n• 所有版本都能通过 Apple 登录\n• 画中画保留字幕和弹幕\n• 发现、收藏和观看记录\n• 播放器、直播和搜索\n• 音乐和小说\n• 其他修复\n\n• AetherEngine Joins the Player Engines\n• Points Leaderboard\n• Sign in with Apple Everywhere\n• Picture in Picture Keeps Subtitles\n• Discover, Favorites and History\n• Player, Live TV and Search\n• Music and Novels\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.53/Yingxia-1.8.53-ios.ipa",
-          "size": 247477722,
-          "sha256": "fb5748097bbda1ee6dfa51d232e2500d953f15266b2247796f31b2cdea74a170",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
-        }
-      },
-      "version": "1.8.57",
-      "versionDate": "2026-12-19T00:00:00-05:00",
-      "versionDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
-      "size": 250325534
     },
     {
       "name": "iFly",
@@ -2471,106 +2809,6 @@
       "versionDate": "2026-12-18T08:47:58-05:00",
       "downloadURL": "https://cdn.atlasclient.net/ios/launcher/latest",
       "size": 23238614
-    },
-    {
-      "name": "Xenios",
-      "bundleIdentifier": "com.xenios.app",
-      "developerName": "Xenios",
-      "localizedDescription": "Xenios XBOX360 emulator port for iOS.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
-      "tintColor": "#FF5733",
-      "category": "games",
-      "versions": [
-        {
-          "version": "release-v2.4.1-build-12502",
-          "buildVersion": "12502",
-          "date": "2026-12-18T08:12:50-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.1-build-12502-82df54a4e47a.ipa",
-          "size": 46291771,
-          "sha256": "82df54a4e47a8036da7ce8e6dc08f1d83c0305513747a27089de0db5acb596e2"
-        },
-        {
-          "version": "0f5a12441c2c871f7d880044d80bea5fc7cb6931",
-          "buildVersion": "12437",
-          "date": "2026-12-17T08:25:59-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-0f5a12441c2c871f7d880044d80bea5fc7cb6931-ca9705e575f5.ipa",
-          "size": 46116525,
-          "sha256": "ca9705e575f5e11a489801500c0f10c6669cac25bf6bbe144d1f78d6f6914266"
-        },
-        {
-          "version": "18cb3a1890b06d9837c2c52a485e5a74bb6641cc",
-          "buildVersion": "12436",
-          "date": "2026-12-17T07:55:27-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-18cb3a1890b06d9837c2c52a485e5a74bb6641cc-1dd590635f91.ipa",
-          "size": 46116551,
-          "sha256": "1dd590635f91b698bab6b1ac2cf8c6bff8381f557f89aa791a5d83ee99a1074f"
-        },
-        {
-          "version": "release-v2.4.0-build-12434",
-          "buildVersion": "12434",
-          "date": "2026-12-17T07:40:14-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12434-dbd5c090f014.ipa",
-          "size": 46116535,
-          "sha256": "dbd5c090f014c2d64adf4586d6356a5a9b519961ad3bbda209f47df5d102e833"
-        },
-        {
-          "version": "release-v2.4.0-build-12433",
-          "buildVersion": "12433",
-          "date": "2026-12-17T05:10:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12433-be7f3ce0e56f.ipa",
-          "size": 46117319,
-          "sha256": "be7f3ce0e56f6f84d9237d518a04c0985e737aae7cf6e4e435592c57d3c197b6"
-        },
-        {
-          "version": "release-v2.4.0-build-12426",
-          "buildVersion": "12426",
-          "date": "2026-12-17T01:45:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12426-07e884ae17fe.ipa",
-          "size": 46116679,
-          "sha256": "07e884ae17fe1f1594d1252994e5201840e7307be33d1ba2195a48641a0b0ebf"
-        },
-        {
-          "version": "release-v2.3.5-build-12326",
-          "buildVersion": "12326",
-          "date": "2026-11-26T09:30:13-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.3.5-build-12326-d5f30d9cf8d7.ipa",
-          "size": 41096850,
-          "sha256": "d5f30d9cf8d78748fd0ad767f3570744ac98551bcae0ace586cc89d318646fad"
-        },
-        {
-          "version": "release-v2.3.3-build-11940",
-          "buildVersion": "11940",
-          "date": "2026-11-15T05:21:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/xenios-release-v2.3.3-build-11940-de943a84026d.ipa",
-          "size": 49667563,
-          "sha256": "de943a84026d0d93ebd059843e1496080dde0b2761a285c76ff5a6f0474cf158"
-        },
-        {
-          "version": "release-v2.3.2-build-11934",
-          "buildVersion": "11934",
-          "date": "2026-11-12T10:28:59-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/xenios-release-v2.3.2-build-11934-3f80bb1506cb.ipa",
-          "size": 49641629,
-          "sha256": "3f80bb1506cb1876d85cf714bd24080325821a3b8c279a9e87d47e98c9fa415a"
-        },
-        {
-          "version": "release-v2.3.1-build-11662",
-          "date": "2026-11-07T21:49:21-05:00",
-          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.3.1-build-11662/xenios_ios_iphone_ipad.ipa",
-          "size": 49156698
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "get-task-allow",
-          "local.sandboxed-jit"
-        ],
-        "privacy": {}
-      },
-      "version": "release-v2.4.1-build-12502",
-      "versionDate": "2026-12-18T08:12:50-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.1-build-12502-82df54a4e47a.ipa",
-      "size": 46291771
     },
     {
       "name": "iBuilder",
@@ -6599,140 +6837,6 @@
       "versionDate": "2026-12-14T19:00:00-05:00",
       "downloadURL": "https://ipogo.app/download/ipogo-4.8.2.ipa",
       "size": 148606630
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "Native Swift Pixiv client for iPhone and iPad.",
-      "localizedDescription": "Native Swift Pixiv client for iPhone and iPad, built for Liquid Glass.\n\nFeatures:\n- Pure Swift UI, true-black Dark Mode, and iPad layouts\n- Illustrations, manga, auto-playing Ugoira, rankings, and 10+ Pixivision article formats\n- Multi-dimensional tag, AI, and bookmark filtering across artworks and novels\n- CoreText light novel reader with page-turn animations and bilingual reading\n- Offline system translation and optional custom AI translation\n- Reverse image search via SauceNAO, Ascii2D, and Trace.moe\n- Blur/hide content filters, Face ID lock, and local browsing stats\n\nRequires iOS / iPadOS 26.0+. Free and open source under GNU GPL v3.\n\nSource: PixAP",
-      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
-      "tintColor": "#42A5F5",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-01-home.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-02-detail.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-03-search.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-04-ranking.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-05-profile.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-06-novel-bilingual.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-07-stats.jpg",
-            "width": 945,
-            "height": 2052
-          }
-        ],
-        "ipad": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-01-home.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-02-detail.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-03-profile.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-04-novel-bilingual.jpg",
-            "width": 2048,
-            "height": 1536
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.4.1",
-          "buildVersion": "573",
-          "date": "2026-12-14T08:43:36-05:00",
-          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
-          "size": 16942510,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.4.0",
-          "buildVersion": "572",
-          "date": "2026-12-13T12:14:43-05:00",
-          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\n**Major Update**: A major refresh for novels, unified history, and smoother everyday performance.\n\n- **Refreshed Novel Experience**: Redesigned novel details, series chapters, and novel search, with automatic last-read tracking per series and smoother page turns and bilingual translation.\n- **Unified History & Privacy Lock**: Illustration and novel history now live in one place with separate clear options, plus new History & Stats Lock and Filter History toggles.\n- **Easier Viewing & Search**: Tap to translate images right from the photo viewer bar, one-tap save all in artwork detail (or long-press a single image), and enjoy a pinned search bar with a quick scroll-to-top button.\n- **Faster & More Reliable**: Noticeably smoother long-manga scrolling, animated artwork playback, feed loading, and cache handling.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
-          "size": 16526416,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.9",
-          "buildVersion": "571",
-          "date": "2026-12-12T09:38:40-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Swipe-to-Switch & Edge Return**: Swipe smoothly through artworks from any list with automatic tail loading; right-edge swipe-back now works seamlessly alongside swipe-to-switch with instant interactive zoom-back from both edges.\n- **Smoother Photo Viewer Paging**: Improved horizontal paging responsiveness whether zoomed in or at 1x, preserving silky panning inertia while making boundary page turns effortless and resetting zoom on page changes.\n- **Reliability & Polish**: Hardened preference migration across upgrades, sped up the multi-page quick-jump guide, and streamlined settings and UI copy.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
-          "size": 15834359,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.7",
-          "buildVersion": "569",
-          "date": "2026-12-10T21:49:16-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Image Translation (Full Release)**: Graduating from experimental to full release with sharper text grounding and cleaner typesetting, rotated text and inline accent colors, and tap-to-peek original comparison. Added **Auto-Translate on Swipe** and configurable **1–5 Page Prefetch** in AI Translation settings for effortless multi-page manga reading, plus automatic on-device offline fallback for specific artworks.\n- **Localized Release Notes & History**: Release notes now automatically adapt to your in-app language (English, Simplified/Traditional Chinese, Japanese, Korean) with instant switching. Added a **Release Notes** entry in *About* and a recent 5-version history section inside the update details sheet.\n- **Single-Paragraph Menu in Novel Reader**: Long-press any paragraph to open a native context menu without accidentally triggering page turns or toggling reader controls.\n- **Widgets & UI Polish**: Fixed Home Screen widget scrim legibility in Clear/Tinted modes and capped archival image memory across sizes; stabilized artist profile header sizing on iPhone/iPad, smoothed comment translation animations, and tightened settings copy.\n\n### Also Included from v2.3.6\n\nIn case you missed v2.3.6, this release also includes:\n\n- **Faster Launch & Search**: Choose the exact Home feed or QuickView tab for *Open on Launch*, and tap the Search tab again while on Search to summon the keyboard.\n- **Reliable Downloads**: Fixed stuck downloads for novel fonts and offline translation packs with live progress and background continuation.\n- **More Controls**: Added widget content filtering, novel keyword muting, and configurable image disk cache limits.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
-          "size": 15831948,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.6",
-          "buildVersion": "568",
-          "date": "2026-12-10T05:54:14-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.6/PixAP-iOS.ipa",
-          "size": 15585762,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Take a photo to run reverse image search via SauceNAO, Ascii2D, or Trace.moe.",
-          "NSFaceIDUsageDescription": "Protect your app, browsing history, and local statistics with Face ID.",
-          "NSPhotoLibraryAddUsageDescription": "Save illustrations and manga pages directly to your Photo Library.",
-          "NSPhotoLibraryUsageDescription": "Access your Photo Library to save artworks, organize albums, and pick images for reverse image search."
-        }
-      },
-      "version": "2.4.1",
-      "versionDate": "2026-12-14T08:43:36-05:00",
-      "versionDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
-      "size": 16942510
     },
     {
       "name": "PT Mate",
@@ -12789,109 +12893,6 @@
       "versionDate": "2026-11-23T07:39:02-05:00",
       "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
       "size": 1462076
-    },
-    {
-      "name": "Factorio",
-      "bundleIdentifier": "pl.adrian.FactorioPad",
-      "developerName": "MyNameIsArko",
-      "localizedDescription": "Factorio\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/pl.adrian.FactorioPad-f1da14c96d0e.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v2.3.0",
-          "buildVersion": "15",
-          "date": "2026-11-22T13:04:42-05:00",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.3.0/FactorioPad-template.ipa",
-          "size": 367407,
-          "sha256": "f3729f8e5f9b60fc126f25b4d9afe9823d29e7b1e59ccacc2f4d0d79bec3366d"
-        },
-        {
-          "version": "v2.2.4",
-          "buildVersion": "14",
-          "date": "2026-10-31T09:50:26-04:00",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.4/FactorioPad-template.ipa",
-          "size": 2961693,
-          "sha256": "446a4701b31e67ecfd3d25c0eee821e9aedf13067cbe1072d7861d012402d157"
-        },
-        {
-          "version": "v2.2.3",
-          "buildVersion": "13",
-          "date": "2026-10-26T17:18:23-04:00",
-          "localizedDescription": "Add hold-to-drop and compact Pad controls",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.3/FactorioPad-template.ipa",
-          "size": 2961562,
-          "sha256": "3c77c51adae682ef42d2569a7381573bd02ec1f474b240765bf13a89ed979d8d"
-        },
-        {
-          "version": "v2.2.2",
-          "buildVersion": "12",
-          "date": "2026-10-24T05:00:55-04:00",
-          "localizedDescription": "Move the touch toggle and fix release version handling",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.2/FactorioPad-template.ipa",
-          "size": 2957931,
-          "sha256": "4bd888826b9d8912c78bd7b0a3d675d332bdfa2fdda05745f7ce37e9c81902e7"
-        },
-        {
-          "version": "v2.2.1",
-          "buildVersion": "11",
-          "date": "2026-10-21T15:44:37-04:00",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.1/FactorioPad-template.ipa",
-          "size": 2958824,
-          "sha256": "27e810df636962796e997a249e66f3f068f4ae2e32a3bf25674a6c2cfe4e0272"
-        },
-        {
-          "version": "v2.2.0",
-          "buildVersion": "11",
-          "date": "2026-10-16T16:23:38-04:00",
-          "localizedDescription": "Added touch controls for iPhone and iPad with automatic gamepad detection. Medium graphics is now the default to reduce memory use",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.2.0/FactorioPad-template.ipa",
-          "size": 2958312,
-          "sha256": "bb8629344d6f00d0d62513dacb0711fb899e5316ac6514cd5836be051932e75f"
-        },
-        {
-          "version": "v2.1.3",
-          "buildVersion": "9",
-          "date": "2026-10-10T13:40:38-04:00",
-          "localizedDescription": "- Added support for other Factorio versions (fixed math lib that was preventing this) - Added native controller input as a choice - Added graphical selection for weaker devices",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.3/FactorioPad-template.ipa",
-          "size": 2901399,
-          "sha256": "dabb1071bcea8838234ee74ccf3f3099c4cc185eb12a7e986ea694be1f2b4a27"
-        },
-        {
-          "version": "v2.1.2",
-          "buildVersion": "8",
-          "date": "2026-10-07T11:30:49-04:00",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.2/FactorioPad-template.ipa",
-          "size": 2884088,
-          "sha256": "2758e5dbfd52b83a67df1e040499fd8b28dbab81c2860b77a065246352a961a6"
-        },
-        {
-          "version": "v2.1.1",
-          "buildVersion": "7",
-          "date": "2026-10-06T12:36:22-04:00",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.1/FactorioPad-template.ipa",
-          "size": 2884063,
-          "sha256": "f1da14c96d0e8bf85d8b213da86da1e926ccc0f0279bfe0085d8747239728c03"
-        },
-        {
-          "version": "v2.1",
-          "buildVersion": "6",
-          "date": "2026-10-05T15:51:07-04:00",
-          "localizedDescription": "Moved app files to Documents for easy access to saves and mods WARNING: Back up your saves and mods before updating because v2.1 does not migrate existing data. (Or use cloud save sync)",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1/FactorioPad-template.ipa",
-          "size": 2884327,
-          "sha256": "ca18577b9d1e33f9e1f208bf1b964e24c92f5f33883234f77ae3621df72b4881"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v2.3.0",
-      "versionDate": "2026-11-22T13:04:42-05:00",
-      "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.3.0/FactorioPad-template.ipa",
-      "size": 367407
     },
     {
       "name": "Locus",

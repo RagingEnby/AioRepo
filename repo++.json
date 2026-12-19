@@ -1,12 +1,37 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/19/26 11:37] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/19/26 15:56] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "AdobeExpress",
+      "bundleIdentifier": "com.adobe.post",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.post.png",
+      "versions": [
+        {
+          "version": "31.3.3",
+          "date": "2026-12-19T15:56:05-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/AdobeExpress_31.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 155358477
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "31.3.3",
+      "versionDate": "2026-12-19T15:56:05-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/AdobeExpress_31.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 155358477
+    },
     {
       "name": "Widgy",
       "bundleIdentifier": "boomer.Smart-Video",
@@ -31,31 +56,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Widgy_27.1_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 80448900
-    },
-    {
-      "name": "AdobeExpress",
-      "bundleIdentifier": "com.adobe.post",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.post.png",
-      "versions": [
-        {
-          "version": "31.3.2",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/AdobeExpress_31.3.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 155357270
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "31.3.2",
-      "versionDate": "2026-12-19T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/AdobeExpress_31.3.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 155357270
     },
     {
       "name": "Drafts",

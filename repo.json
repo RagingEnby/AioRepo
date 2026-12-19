@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/19/26 06:34] Every single repo I could find, united.",
+  "subtitle": "[12/19/26 11:37] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 151 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -16,6 +16,796 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "Neroli",
+      "bundleIdentifier": "org.jmillz269.neroli",
+      "developerName": "JMillz269",
+      "localizedDescription": "Neroli\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96",
+          "buildVersion": "0",
+          "date": "2026-12-19T10:37:56-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96-4ae5e77962f3.ipa",
+          "size": 12540975,
+          "sha256": "4ae5e77962f3da362c87acacccd8c37113758476e6b8c0b91e6fd6f56c8391ac"
+        },
+        {
+          "version": "c2ee3b7644e9f962190d927a6c9546ec1443e551",
+          "buildVersion": "0",
+          "date": "2026-12-18T20:07:30-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c2ee3b7644e9f962190d927a6c9546ec1443e551-8971d5ae357b.ipa",
+          "size": 12533312,
+          "sha256": "8971d5ae357ba9218bbde8809082cdb0560ff3538ab316e195898b6f0eba818c"
+        },
+        {
+          "version": "d9245690744755464fd810cb8379f84c7a6d9c96",
+          "buildVersion": "0",
+          "date": "2026-12-18T18:45:46-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d9245690744755464fd810cb8379f84c7a6d9c96-e4d3918e8d6d.ipa",
+          "size": 12532742,
+          "sha256": "e4d3918e8d6d235b70bb51781c26a3c9d2899106f4c3522f7449142a3ff366a5"
+        },
+        {
+          "version": "c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7",
+          "buildVersion": "0",
+          "date": "2026-12-08T00:12:10-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7-d9f7da6142a5.ipa",
+          "size": 12495850,
+          "sha256": "d9f7da6142a564971e2faf085acb12ddc9f8f6e3bc481efbc9fb43be8801a24f"
+        },
+        {
+          "version": "4ba40a5a5dfb84be5bcfa7cd550cc212c6ea464f",
+          "buildVersion": "0",
+          "date": "2026-12-07T21:03:27-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-4ba40a5a5dfb84be5bcfa7cd550cc212c6ea464f-aba974045d84.ipa",
+          "size": 12497937,
+          "sha256": "aba974045d8438046a866b2b88e389e8b513488bf1dcd01e07f790cac3a9fad3"
+        },
+        {
+          "version": "1.2.1",
+          "buildVersion": "1.2.1",
+          "date": "2026-12-06T13:20:14-05:00",
+          "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.1/Neroli-1.2.1.ipa",
+          "size": 12494921,
+          "sha256": "4ce01bbeb70105cc604b86229bb4f060d0e0ece7620cbb06393d2a3610fc2013"
+        },
+        {
+          "version": "1.2.0",
+          "buildVersion": "1.2.0",
+          "date": "2026-12-06T12:53:45-05:00",
+          "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.0/Neroli-1.2.0.ipa",
+          "size": 12281603,
+          "sha256": "c537c8769adf21d3cec2ab9d7ffc6b31e974fe9ceedecb04c42bd8995ff31c5a"
+        },
+        {
+          "version": "471591c47a4e18a61ae0c2c0b86236fc47cb9305",
+          "buildVersion": "0",
+          "date": "2026-12-06T11:00:13-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-471591c47a4e18a61ae0c2c0b86236fc47cb9305-7bdfa5e184af.ipa",
+          "size": 12503747,
+          "sha256": "7bdfa5e184af5dac309f96751af608385896593a15dc8b47129e7b6890a45bf9"
+        },
+        {
+          "version": "3d4792ff218ba7c48dcb0867400659f9ecc678ed",
+          "buildVersion": "0",
+          "date": "2026-12-06T00:01:33-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3d4792ff218ba7c48dcb0867400659f9ecc678ed-579b55c2edba.ipa",
+          "size": 12482232,
+          "sha256": "579b55c2edba40cd44d2125a404f780c3aea221fdb113822e3f5b316c7b0b32c"
+        },
+        {
+          "version": "128b90dd611e80458a6eb9dda4f1b4e484f97eb7",
+          "buildVersion": "0",
+          "date": "2026-12-05T23:01:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-128b90dd611e80458a6eb9dda4f1b4e484f97eb7-533db1462e22.ipa",
+          "size": 12480002,
+          "sha256": "533db1462e2265c9228659fd5ea49b927cb96962d0f4c494ebcab2b635a615b2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96",
+      "versionDate": "2026-12-19T10:37:56-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96-4ae5e77962f3.ipa",
+      "size": 12540975
+    },
+    {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.125",
+          "buildVersion": "495",
+          "date": "2026-12-19T10:11:31-05:00",
+          "localizedDescription": "- Discover → Following: the same feed with only the channels you follow that are live.\n- A live channel's page plays a muted preview over its thumbnail, like on Twitch (Settings → Player to turn it off).",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-495/TwitchUnblock-Test-1.7.125.ipa",
+          "size": 5508518
+        },
+        {
+          "version": "1.7.124",
+          "buildVersion": "494",
+          "date": "2026-12-19T09:38:59-05:00",
+          "localizedDescription": "- Downloads: ads that Twitch stitches into a VOD (in some countries) are left out of the downloaded file.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-494/TwitchUnblock-Test-1.7.124.ipa",
+          "size": 5493353
+        },
+        {
+          "version": "1.7.123",
+          "buildVersion": "493",
+          "date": "2026-12-19T08:43:07-05:00",
+          "localizedDescription": "- Settings → Chat → Turn off chat: video only. The chat and its button disappear, and double-tapping no longer brings it back.\n- VODs: when Twitch stitches ads into a VOD (seen in some countries), the app now removes them and plays the VOD without them.\n- Clips play again in every quality: Twitch changed where clip files live.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-493/TwitchUnblock-Test-1.7.123.ipa",
+          "size": 5493711
+        },
+        {
+          "version": "1.7.122",
+          "buildVersion": "492",
+          "date": "2026-12-19T08:36:04-05:00",
+          "localizedDescription": "- VODs: when Twitch stitches ads into a VOD (seen in some countries), the app now removes them and plays the VOD without them.\n- Clips play again in every quality: Twitch changed where clip files live.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-492/TwitchUnblock-Test-1.7.122.ipa",
+          "size": 5492746
+        },
+        {
+          "version": "1.7.121",
+          "buildVersion": "491",
+          "date": "2026-12-19T08:03:26-05:00",
+          "localizedDescription": "- Settings → About: the Arabic translator is now listed among the contributors.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-491/TwitchUnblock-Test-1.7.121.ipa",
+          "size": 5487502
+        },
+        {
+          "version": "1.7.120",
+          "buildVersion": "490",
+          "date": "2026-12-19T07:46:36-05:00",
+          "localizedDescription": "- The app is now available in Arabic: pick العربية in Settings → General → App language. For now, the layout stays left to right.\n- Apple TV app: Arabic too, in Account → Settings → Language.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-490/TwitchUnblock-Test-1.7.120.ipa",
+          "size": 5487450
+        },
+        {
+          "version": "1.7.119",
+          "buildVersion": "488",
+          "date": "2026-12-17T09:56:29-05:00",
+          "localizedDescription": "- Swipe up on the video to go full screen, like on YouTube. Swiping down still shrinks the player.\n- Ads: when Twitch chains several ad breaks, the app keeps switching to an ad-free stream instead of giving up for the rest of the live.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-488/TwitchUnblock-Test-1.7.119.ipa",
+          "size": 5448003
+        },
+        {
+          "version": "1.7.118",
+          "buildVersion": "487",
+          "date": "2026-12-16T10:34:08-05:00",
+          "localizedDescription": "- Settings: after an update, new and changed settings carry a “New” or “Changed” badge, and their page a dot in the menu, until you've seen them.\n- App icons: pick “Twitch”, the Twitch app's own icon, in Settings → General → Appearance.\n- The files on GitHub now have the version number in their name.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-487/TwitchUnblock-Test-1.7.118.ipa",
+          "size": 5444551
+        },
+        {
+          "version": "1.7.117",
+          "buildVersion": "486",
+          "date": "2026-12-16T08:52:58-05:00",
+          "localizedDescription": "- Downloaded VODs resume where you stopped, with a progress bar on their picture",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-486/TwitchUnblock.ipa",
+          "size": 5427397
+        },
+        {
+          "version": "1.7.116",
+          "buildVersion": "485",
+          "date": "2026-12-16T07:59:10-05:00",
+          "localizedDescription": "- Unlisted and deleted VODs resume where you stopped, with a progress bar on their card",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-485/TwitchUnblock.ipa",
+          "size": 5423931
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.125",
+      "versionDate": "2026-12-19T10:11:31-05:00",
+      "versionDescription": "- Discover → Following: the same feed with only the channels you follow that are live.\n- A live channel's page plays a muted preview over its thumbnail, like on Twitch (Settings → Player to turn it off).",
+      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-495/TwitchUnblock-Test-1.7.125.ipa",
+      "size": 5508518
+    },
+    {
+      "name": "Dartotsu-Downloader",
+      "bundleIdentifier": "ani.aayush262.dartotsu",
+      "developerName": "grayankit",
+      "subtitle": "GitHub project request: grayankit/Dartotsu-Downloader.",
+      "localizedDescription": "GitHub project request: grayankit/Dartotsu-Downloader.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ani.aayush262.dartotsu-61061fb157a4.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "cd6d1ab",
+          "buildVersion": "1.2.2",
+          "date": "2026-12-19T10:07:45-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/cd6d1ab/Dartotsu-iOS-main.ipa",
+          "size": 89213572,
+          "sha256": "9ad748e59d7bcce5b415e90cd4b3d493d4cc2ef75974a7bdde8358b890a8c5e0"
+        },
+        {
+          "version": "0e2d7ab",
+          "buildVersion": "1.2.2",
+          "date": "2026-12-14T09:54:33-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/0e2d7ab/Dartotsu-iOS-main.ipa",
+          "size": 89069719,
+          "sha256": "cb4fa2722da231d79949ece57531bed5dd92e0e3768384cff47865e66502f536"
+        },
+        {
+          "version": "46438e9",
+          "buildVersion": "1.2.2",
+          "date": "2026-11-27T15:41:49-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/46438e9/Dartotsu-iOS-main.ipa",
+          "size": 88985079,
+          "sha256": "442c3238fc1e2de3eb5977461871ae5efedcdf3a4085890cfbddd6029b5f4224"
+        },
+        {
+          "version": "dc621c1",
+          "buildVersion": "1.2.1",
+          "date": "2026-11-24T10:48:02-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/dc621c1/Dartotsu-iOS-main.ipa",
+          "size": 88927984,
+          "sha256": "6a2e23d446049a80ad02428b274078908dff29f3eb2155a3abb25cdbf51cd773"
+        },
+        {
+          "version": "ec78b99",
+          "buildVersion": "1.2.1",
+          "date": "2026-11-22T13:20:35-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/ec78b99/Dartotsu-iOS-main.ipa",
+          "size": 87334687,
+          "sha256": "ceb6c1533dc095b61ef979c713dd2e7f88434d8b2a4f079610c526d03d939801"
+        },
+        {
+          "version": "a9bd474",
+          "buildVersion": "1.2.1",
+          "date": "2026-11-21T14:00:05-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/a9bd474/Dartotsu-iOS-main.ipa",
+          "size": 87334862,
+          "sha256": "cb3524bcc9000a9309f1b846df60e3033fa0d6574896ac0bdcd66e30153158db"
+        },
+        {
+          "version": "372f642",
+          "buildVersion": "1.2.1",
+          "date": "2026-11-21T06:19:03-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/372f642/Dartotsu-iOS-main.ipa",
+          "size": 87329871,
+          "sha256": "f17608d67d5fc74f896901f71e5ca1a2068cc099884749bb52da9504c0aef9b7"
+        },
+        {
+          "version": "32dd720",
+          "buildVersion": "1.2.1",
+          "date": "2026-11-18T12:38:54-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/32dd720/Dartotsu-iOS-main.ipa",
+          "size": 87325274,
+          "sha256": "1a8bc151f600f44121dbfb61fb4f8113e5151c9aec173ee7f9053ae98d9fbd37"
+        },
+        {
+          "version": "0fc3062",
+          "buildVersion": "1.2.1",
+          "date": "2026-11-17T05:46:00-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/0fc3062/Dartotsu-iOS-main.ipa",
+          "size": 87320327,
+          "sha256": "09045760f61e834bdd90565cd640e817239235506f05936d547b02458c0b61ad"
+        },
+        {
+          "version": "4d73c59",
+          "buildVersion": "1.2.1",
+          "date": "2026-11-16T14:41:30-05:00",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/4d73c59/Dartotsu-iOS-main.ipa",
+          "size": 87358800,
+          "sha256": "80a4021b34362dcf7c447c2e370422b8f177617e73c4a15f09f306e4aee02078"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "cd6d1ab",
+      "versionDate": "2026-12-19T10:07:45-05:00",
+      "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/cd6d1ab/Dartotsu-iOS-main.ipa",
+      "size": 89213572
+    },
+    {
+      "name": "Regitela",
+      "bundleIdentifier": "com.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "localizedDescription": "Regitela\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ichitaso.regitela-581577627113.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-19T09:19:51-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+          "size": 4147230,
+          "sha256": "408b1470b88ed93fd90c3a8a8f05bd6f538519e60d376601635c8159d39043c9"
+        },
+        {
+          "version": "v1.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-13T16:39:13-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
+          "size": 4098466,
+          "sha256": "316e0a2344a75d7b63cc61ff5373bfb00745934bee302485d848ee1724bab60e"
+        },
+        {
+          "version": "v1.0.9",
+          "buildVersion": "1",
+          "date": "2026-12-06T15:19:06-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
+          "size": 3863425,
+          "sha256": "4a32d52025732024cfe92b3e701a816359c1a9c93da2b293c7c11565c3b850bd"
+        },
+        {
+          "version": "v1.0.8",
+          "buildVersion": "1",
+          "date": "2026-12-06T14:29:16-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.8/Regitela_1.0.8.ipa",
+          "size": 3859106,
+          "sha256": "665a0565a9ad481a0784ceb462e78bea714fdf1fea2b364837f1854d061f1b17"
+        },
+        {
+          "version": "v1.0.7",
+          "buildVersion": "1",
+          "date": "2026-11-22T08:13:43-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.7/Regitela_1.0.7.ipa",
+          "size": 3785530,
+          "sha256": "d295bac8b985ba0c97b8f8aebe6d4d4c54e8e4919a4fa03fc97e73622926d73a"
+        },
+        {
+          "version": "v1.0.6",
+          "buildVersion": "1",
+          "date": "2026-11-20T15:33:32-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.6/Regitela_1.0.6.ipa",
+          "size": 3784869,
+          "sha256": "004bd1b1f63648d1b868987a908d156c6c43a256e9a6731e147177319299c70a"
+        },
+        {
+          "version": "v1.0.5",
+          "buildVersion": "1",
+          "date": "2026-11-17T18:07:30-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.5/Regitela_1.0.5.ipa",
+          "size": 3782806,
+          "sha256": "40c25dca5f6d12c61450a2d01ccdf9b18ac38d8232349874502a6210c74e841a"
+        },
+        {
+          "version": "v1.0.4",
+          "buildVersion": "1",
+          "date": "2026-11-17T02:11:54-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.4/Regitela_1.0.4.ipa",
+          "size": 3782768,
+          "sha256": "af3421b88ee2699cc07aa58d2b687655b15a033d595832967937a55ed607646a"
+        },
+        {
+          "version": "v1.0.3",
+          "buildVersion": "1",
+          "date": "2026-11-14T11:29:35-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.3/Regitela_1.0.3.ipa",
+          "size": 3777792,
+          "sha256": "6a6c1c53a607978e818a64f32c1c87520dc22d1ed5fdb500fe9c5abd5594c2b9"
+        },
+        {
+          "version": "v1.0.2",
+          "buildVersion": "1",
+          "date": "2026-11-13T07:09:20-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.2/Regitela_1.0.2.ipa",
+          "size": 3584428,
+          "sha256": "ea4a486cd5bb620b4263b3bf13c4140d2425179011c790ca91836ff18ec7c1a5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.1.1",
+      "versionDate": "2026-12-19T09:19:51-05:00",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+      "size": 4147230
+    },
+    {
+      "name": "Air",
+      "bundleIdentifier": "com.air-devs.air",
+      "developerName": "herbrine8403",
+      "localizedDescription": "Air\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.air-devs.air-4b7ef4e2f050.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "5f6879fb294ff00c655d3eb9ba8e4365686eff02",
+          "buildVersion": "6.0.0",
+          "date": "2026-12-19T08:58:40-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-5f6879fb294ff00c655d3eb9ba8e4365686eff02-80a18e131025.ipa",
+          "size": 239058846,
+          "sha256": "80a18e1310252045f4f05e1d8cd2d04a2872768859445cf38b73e036e872a2e8"
+        },
+        {
+          "version": "da5602eb922d6bc56af4b3576412132edd77e4f0",
+          "buildVersion": "6.0.0",
+          "date": "2026-12-19T07:43:12-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-da5602eb922d6bc56af4b3576412132edd77e4f0-8b696bdd2820.ipa",
+          "size": 255596969,
+          "sha256": "8b696bdd2820f345c4b36edc17811620f1936e94a0b048d9662f2acf0cc49c75"
+        },
+        {
+          "version": "76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca",
+          "buildVersion": "6.0.0",
+          "date": "2026-12-13T05:36:06-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca-a8c5ac36c5d6.ipa",
+          "size": 256050757,
+          "sha256": "a8c5ac36c5d673dfa0bb6709511edd47954bea3a75259fccc2587fdc9f38c24e"
+        },
+        {
+          "version": "58ad83dcd1ef958b45590ce391da84f7ce86d1d6",
+          "buildVersion": "6.0.0",
+          "date": "2026-12-13T04:27:15-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-58ad83dcd1ef958b45590ce391da84f7ce86d1d6-7780a3297f04.ipa",
+          "size": 256050901,
+          "sha256": "7780a3297f04481a5826ed0abcb46f08f5c9cf62c115e5ad1097cee7ce7e5a5b"
+        },
+        {
+          "version": "46946297bbdba84da6653ecc9ca71998c4f13a26",
+          "buildVersion": "6.0.0",
+          "date": "2026-12-12T02:40:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-46946297bbdba84da6653ecc9ca71998c4f13a26-4e773fe74479.ipa",
+          "size": 255502888,
+          "sha256": "4e773fe744799f378da752d2eb1e6e1193c6e04d7363802f3826e6281aa7f61f"
+        },
+        {
+          "version": "599db032d7f9fbe84e3329fd926039bc5d1644db",
+          "buildVersion": "6.0.0",
+          "date": "2026-12-11T07:22:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-599db032d7f9fbe84e3329fd926039bc5d1644db-4bc7e3d6ebd8.ipa",
+          "size": 255500736,
+          "sha256": "4bc7e3d6ebd8213f0bee6abfbbd9c4d3a294a1cee718b3cc7e211c3e16dacc99"
+        },
+        {
+          "version": "c4797387ca9a81f31fdcdd2723ec1050ca35fdb3",
+          "buildVersion": "6.0.0",
+          "date": "2026-10-07T01:38:09-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-c4797387ca9a81f31fdcdd2723ec1050ca35fdb3-c4e03c185919.ipa",
+          "size": 252649503,
+          "sha256": "c4e03c185919a06cc416cf570a3f56082665412eedd024df18c0189305800007"
+        },
+        {
+          "version": "37a952a4d6a3aa79b760ab84a750438037b3db0e",
+          "buildVersion": "6.0.0",
+          "date": "2026-10-07T00:19:12-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-37a952a4d6a3aa79b760ab84a750438037b3db0e-0645d9c79019.ipa",
+          "size": 252633926,
+          "sha256": "0645d9c79019189773e6fdc6b638bbd24e4556603d6b1fae190e820665350ada"
+        },
+        {
+          "version": "e2e0517d684021b91bc71a7cc6c31fba2c4587d7",
+          "buildVersion": "6.0.0",
+          "date": "2026-10-06T23:48:09-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-e2e0517d684021b91bc71a7cc6c31fba2c4587d7-de2cab30d45e.ipa",
+          "size": 252631945,
+          "sha256": "de2cab30d45e666a364c7c1f5007907fb39eaf7fafe84bf1418fb2fb20e7c446"
+        },
+        {
+          "version": "87bb2c86c3607932c583b308f136f39a053c70b6",
+          "buildVersion": "6.0.0",
+          "date": "2026-10-06T22:20:49-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-87bb2c86c3607932c583b308f136f39a053c70b6-e04a1682f0e8.ipa",
+          "size": 252632509,
+          "sha256": "e04a1682f0e84029f099e7eed67c25a7914ca6cb5a9f33938d0ea5203f5ee68c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5f6879fb294ff00c655d3eb9ba8e4365686eff02",
+      "versionDate": "2026-12-19T08:58:40-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-5f6879fb294ff00c655d3eb9ba8e4365686eff02-80a18e131025.ipa",
+      "size": 239058846
+    },
+    {
+      "name": "HermesEnabler",
+      "bundleIdentifier": "com.example.HermesEnabler",
+      "developerName": "pookjw",
+      "localizedDescription": "HermesEnabler\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.HermesEnabler-b8cf1cfaa129.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.7",
+          "buildVersion": "1",
+          "date": "2026-12-19T07:41:28-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.7/HermesEnabler.ipa",
+          "size": 1054007,
+          "sha256": "5123c69cb638aabd78a721904cf958ab13ab6335c0d980636ae3851a269c790a"
+        },
+        {
+          "version": "1.6.6",
+          "buildVersion": "1",
+          "date": "2026-11-30T10:21:19-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
+          "size": 964996,
+          "sha256": "50afd920e0bd9e3599c4529429d93482bd619a165677967d746174cae4cd5e3a"
+        },
+        {
+          "version": "1.6.5",
+          "buildVersion": "1",
+          "date": "2026-11-30T09:08:15-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.5/HermesEnabler.ipa",
+          "size": 964468,
+          "sha256": "ed2218ccea88e464389a0473812545abd8ec03b652dbca6b5389e6e1c646ac9b"
+        },
+        {
+          "version": "1.6.4",
+          "buildVersion": "1",
+          "date": "2026-11-29T02:34:30-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.4/HermesEnabler.ipa",
+          "size": 964401,
+          "sha256": "33f44c8b742bbdebf0f1d02d464207377d19962754781882dfbf6fcfd58a3636"
+        },
+        {
+          "version": "1.6.3",
+          "buildVersion": "1",
+          "date": "2026-11-18T21:24:27-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.3/HermesEnabler.ipa",
+          "size": 964226,
+          "sha256": "c4e88d5b815790de18890fc80dfd9f1abaea085ae8b58977921237d59dbc6bc5"
+        },
+        {
+          "version": "1.6.2",
+          "buildVersion": "1",
+          "date": "2026-11-16T04:22:09-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.2/HermesEnabler.ipa",
+          "size": 963892,
+          "sha256": "2ae55b59fec025dc6b78bb84d25784cedb6ef3114558847d97f4075643ddd0d5"
+        },
+        {
+          "version": "1.6.1",
+          "buildVersion": "1",
+          "date": "2026-11-15T17:47:19-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.1/HermesEnabler.ipa",
+          "size": 960931,
+          "sha256": "100769373fd9b6d3f27423ff06e1e2f4c1ef4821f065e0aa03def73594a8193a"
+        },
+        {
+          "version": "1.6",
+          "buildVersion": "1",
+          "date": "2026-11-15T12:51:13-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6/HermesEnabler.ipa",
+          "size": 960023,
+          "sha256": "26ed72d20b51d528480175280fb22259e2675f9581ff4f352f00bfc7f7cd34e2"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-12T23:21:43-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.5.4/HermesEnabler.ipa",
+          "size": 959386,
+          "sha256": "b8cf1cfaa129a61411fc0b7780fe85d2b2f8dab070d01eb8596cf45d883a43f9"
+        },
+        {
+          "version": "1.5.3",
+          "buildVersion": "1",
+          "date": "2026-11-12T20:34:13-05:00",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.5.3/HermesEnabler.ipa",
+          "size": 948383,
+          "sha256": "c997d50b6aa6baafe6a03e07473f3d7d3f9ff33bf5323ced733fe91d7788bc1b"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7",
+      "versionDate": "2026-12-19T07:41:28-05:00",
+      "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.7/HermesEnabler.ipa",
+      "size": 1054007
+    },
+    {
+      "name": "BCD",
+      "bundleIdentifier": "com.thebcd69.bcd",
+      "developerName": "thebcd69",
+      "subtitle": "He’s",
+      "localizedDescription": "He’s\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.thebcd69.bcd-4e179192cfcd.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.1.1023",
+          "buildVersion": "1023",
+          "date": "2026-12-19T07:40:38-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+          "size": 266956739,
+          "sha256": "1526944023f800c0ab8663c8cb4bfab2bc77e097cddb430fcb8793fc1f0cf9e2"
+        },
+        {
+          "version": "v0.1.1014",
+          "buildVersion": "1014",
+          "date": "2026-12-16T02:59:10-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "size": 240701010,
+          "sha256": "a42aff559b049ba549add00d3d217f434c0b69888064e5fb4d6406ace3818e29"
+        },
+        {
+          "version": "v0.1.1012",
+          "buildVersion": "1012",
+          "date": "2026-12-14T07:09:20-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
+          "size": 240217760,
+          "sha256": "9297586e31c755b109caa48ad15784c7a8b785e383f256c3a6da4a8de56a65c5"
+        },
+        {
+          "version": "v0.1.1009",
+          "buildVersion": "1009",
+          "date": "2026-12-10T14:28:06-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
+          "size": 239668237,
+          "sha256": "15e19fe2bcb64c94526044d477da19e7a68574754cf6ffaebe6e4ec0d0a11f76"
+        },
+        {
+          "version": "v0.1.1005",
+          "buildVersion": "1005",
+          "date": "2026-12-08T00:15:35-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa",
+          "size": 239422382,
+          "sha256": "cc0ce6fb9a6a4d4d858558600d9446e6affdf9b403c3d72adc2244503de68880"
+        },
+        {
+          "version": "v0.1.1000",
+          "buildVersion": "1000",
+          "date": "2026-12-03T23:32:18-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
+          "size": 239041250,
+          "sha256": "bcb88793d8cd3468ee8773c2f03da8b0b2c03220ab843f709228552a828f83d3"
+        },
+        {
+          "version": "v0.1.724",
+          "buildVersion": "724",
+          "date": "2026-11-30T04:42:15-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa",
+          "size": 236294165,
+          "sha256": "6a85ef2006b1210c8ec63ca350cfccf2b4f33cb3a2b3b5b646dabc38fb905d15"
+        },
+        {
+          "version": "v0.1.721",
+          "buildVersion": "721",
+          "date": "2026-11-25T07:50:48-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.721/BCD.ipa",
+          "size": 231480629,
+          "sha256": "986a1f945efc9d6508f6a208d55ce36049c88e75ca828fcfe5e7e0354ec536f3"
+        },
+        {
+          "version": "v0.1.712",
+          "buildVersion": "712",
+          "date": "2026-11-22T23:08:21-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.712/BCD.ipa",
+          "size": 230491268,
+          "sha256": "c7fd6e94b7a22cde2d2cd6baeba8f852f34fc50d52db00c44aeb1ad92a20c0be"
+        },
+        {
+          "version": "v0.1.686",
+          "buildVersion": "686",
+          "date": "2026-11-20T13:34:54-05:00",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.686/BCD.ipa",
+          "size": 224574618,
+          "sha256": "432be858367175a7dc12c4336431caf152536fa62f64511808c25f4080fc6e87"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.1.1023",
+      "versionDate": "2026-12-19T07:40:38-05:00",
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+      "size": 266956739
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "GitHub project request: Predidit/Kazumi.",
+      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "853831cbaf549a2589ead3ac5c41b281cbee0ac3",
+          "buildVersion": "20500",
+          "date": "2026-12-19T07:24:58-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-853831cbaf549a2589ead3ac5c41b281cbee0ac3-61593342bfd7.ipa",
+          "size": 31581623,
+          "sha256": "61593342bfd77bd3a32df8b74239e7ad5cffd496676c108c9cc682b0c980065a"
+        },
+        {
+          "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
+          "buildVersion": "20500",
+          "date": "2026-12-19T00:17:46-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
+          "size": 31564396,
+          "sha256": "f5a4ba8eb5549a779d75bfbc7338bdbab8c3646070da1e7057543edda43c9302"
+        },
+        {
+          "version": "7a85ff32103d0ab0912addd3f5fabc9223354c57",
+          "buildVersion": "20500",
+          "date": "2026-12-18T23:43:30-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
+          "size": 31564297,
+          "sha256": "ca380ad990a08d5e76e8fca1c1722f5fe304142d8728e4a41e3392361d944ad3"
+        },
+        {
+          "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
+          "buildVersion": "20500",
+          "date": "2026-12-17T23:15:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
+          "size": 30667113,
+          "sha256": "c81fad38cac1df3bdcd03aa15b422c5abdb8fa3dbeaa3f5945db81d27b29feb9"
+        },
+        {
+          "version": "d6bd84698b29ce9a4b49909b504427ef5369c68f",
+          "buildVersion": "20500",
+          "date": "2026-12-14T00:08:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
+          "size": 30683296,
+          "sha256": "83969ce446904f81abc39abe51e8ca330c2329486184bad2c81379a961004b02"
+        },
+        {
+          "version": "eaabbe8ee4c8474b77bda76080ce5414ccb23497",
+          "buildVersion": "20500",
+          "date": "2026-12-13T12:13:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-eaabbe8ee4c8474b77bda76080ce5414ccb23497-b3c7f38de8c6.ipa",
+          "size": 30683077,
+          "sha256": "b3c7f38de8c61fc0c1635f9f7b7f71b5dfec82fd2ddba0b3a910541798f09e49"
+        },
+        {
+          "version": "af4374704539f7a5702fed786660fa0b36969b5c",
+          "buildVersion": "20500",
+          "date": "2026-12-13T10:05:21-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-af4374704539f7a5702fed786660fa0b36969b5c-fd96e6390026.ipa",
+          "size": 30687616,
+          "sha256": "fd96e639002638136b9b9ba7b87acfb26b60b5ab0d2f71a55f6123904bc9c5ef"
+        },
+        {
+          "version": "2.5.0",
+          "buildVersion": "20500",
+          "date": "2026-12-13T06:51:25-05:00",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
+        },
+        {
+          "version": "83bf3eea9f7e5ab47c079ccd95b6e0085d50de94",
+          "buildVersion": "20409",
+          "date": "2026-12-12T19:55:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-83bf3eea9f7e5ab47c079ccd95b6e0085d50de94-702131dab862.ipa",
+          "size": 30560204,
+          "sha256": "702131dab86277e317fde24551d4e3ad9c6b55748e166c7a80e5a31a78536cbb"
+        },
+        {
+          "version": "9464c740e698ae18f812b5146a57536f1ec8410d",
+          "buildVersion": "20409",
+          "date": "2026-12-12T19:39:16-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-9464c740e698ae18f812b5146a57536f1ec8410d-fde63749a262.ipa",
+          "size": 30555610,
+          "sha256": "fde63749a2625c71ba71eceb242c4bd2f2be6870fa49ef6aceb74ab1ddc85202"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "853831cbaf549a2589ead3ac5c41b281cbee0ac3",
+      "versionDate": "2026-12-19T07:24:58-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-853831cbaf549a2589ead3ac5c41b281cbee0ac3-61593342bfd7.ipa",
+      "size": 31581623
+    },
     {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
@@ -56,11 +846,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1443",
-          "date": "2026-12-19T06:10:06-05:00",
+          "buildVersion": "1445",
+          "date": "2026-12-19T06:43:40-05:00",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1443.ipa",
-          "size": 146193262,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1445.ipa",
+          "size": 146193283,
           "minOSVersion": "17.0"
         }
       ],
@@ -69,10 +859,10 @@
         "privacy": {}
       },
       "version": "1.0.0",
-      "versionDate": "2026-12-19T06:10:06-05:00",
+      "versionDate": "2026-12-19T06:43:40-05:00",
       "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1443.ipa",
-      "size": 146193262
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1445.ipa",
+      "size": 146193283
     },
     {
       "name": "Laya",
@@ -503,105 +1293,6 @@
       "size": 13624072
     },
     {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "GitHub project request: Predidit/Kazumi.",
-      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
-          "buildVersion": "20500",
-          "date": "2026-12-19T00:17:46-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
-          "size": 31564396,
-          "sha256": "f5a4ba8eb5549a779d75bfbc7338bdbab8c3646070da1e7057543edda43c9302"
-        },
-        {
-          "version": "7a85ff32103d0ab0912addd3f5fabc9223354c57",
-          "buildVersion": "20500",
-          "date": "2026-12-18T23:43:30-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
-          "size": 31564297,
-          "sha256": "ca380ad990a08d5e76e8fca1c1722f5fe304142d8728e4a41e3392361d944ad3"
-        },
-        {
-          "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
-          "buildVersion": "20500",
-          "date": "2026-12-17T23:15:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
-          "size": 30667113,
-          "sha256": "c81fad38cac1df3bdcd03aa15b422c5abdb8fa3dbeaa3f5945db81d27b29feb9"
-        },
-        {
-          "version": "d6bd84698b29ce9a4b49909b504427ef5369c68f",
-          "buildVersion": "20500",
-          "date": "2026-12-14T00:08:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
-          "size": 30683296,
-          "sha256": "83969ce446904f81abc39abe51e8ca330c2329486184bad2c81379a961004b02"
-        },
-        {
-          "version": "eaabbe8ee4c8474b77bda76080ce5414ccb23497",
-          "buildVersion": "20500",
-          "date": "2026-12-13T12:13:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-eaabbe8ee4c8474b77bda76080ce5414ccb23497-b3c7f38de8c6.ipa",
-          "size": 30683077,
-          "sha256": "b3c7f38de8c61fc0c1635f9f7b7f71b5dfec82fd2ddba0b3a910541798f09e49"
-        },
-        {
-          "version": "af4374704539f7a5702fed786660fa0b36969b5c",
-          "buildVersion": "20500",
-          "date": "2026-12-13T10:05:21-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-af4374704539f7a5702fed786660fa0b36969b5c-fd96e6390026.ipa",
-          "size": 30687616,
-          "sha256": "fd96e639002638136b9b9ba7b87acfb26b60b5ab0d2f71a55f6123904bc9c5ef"
-        },
-        {
-          "version": "2.5.0",
-          "buildVersion": "20500",
-          "date": "2026-12-13T06:51:25-05:00",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
-        },
-        {
-          "version": "83bf3eea9f7e5ab47c079ccd95b6e0085d50de94",
-          "buildVersion": "20409",
-          "date": "2026-12-12T19:55:38-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-83bf3eea9f7e5ab47c079ccd95b6e0085d50de94-702131dab862.ipa",
-          "size": 30560204,
-          "sha256": "702131dab86277e317fde24551d4e3ad9c6b55748e166c7a80e5a31a78536cbb"
-        },
-        {
-          "version": "9464c740e698ae18f812b5146a57536f1ec8410d",
-          "buildVersion": "20409",
-          "date": "2026-12-12T19:39:16-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-9464c740e698ae18f812b5146a57536f1ec8410d-fde63749a262.ipa",
-          "size": 30555610,
-          "sha256": "fde63749a2625c71ba71eceb242c4bd2f2be6870fa49ef6aceb74ab1ddc85202"
-        },
-        {
-          "version": "6fe5e7fb422db0b91c0c0342c6495040d4eb2d84",
-          "buildVersion": "20409",
-          "date": "2026-12-12T10:54:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-6fe5e7fb422db0b91c0c0342c6495040d4eb2d84-16aac353d85c.ipa",
-          "size": 30551942,
-          "sha256": "16aac353d85c05d9e87888f198aa7707659d0e314f047ef67ed87d221f0608a6"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
-      "versionDate": "2026-12-19T00:17:46-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
-      "size": 31564396
-    },
-    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -678,6 +1369,145 @@
       "size": 250325534
     },
     {
+      "name": "iFly",
+      "bundleIdentifier": "com.provenance.ifly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#FF6900",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0+1797662592",
+          "buildVersion": "1797662592",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797662592) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797662592/iFly-1.0.0-1797662592.ipa",
+          "size": 111302664,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797660870",
+          "buildVersion": "1797660870",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797660870) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797660870/iFly-1.0.0-1797660870.ipa",
+          "size": 111298929,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797634388",
+          "buildVersion": "1797634388",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797634388) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797634388/iFly-1.0.0-1797634388.ipa",
+          "size": 111298945,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797624023",
+          "buildVersion": "1797624023",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797624023) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797624023/iFly-1.0.0-1797624023.ipa",
+          "size": 111296276,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797576549",
+          "buildVersion": "1797576549",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797576549) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797576549/iFly-1.0.0-1797576549.ipa",
+          "size": 111264271,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797572265",
+          "buildVersion": "1797572265",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797572265) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797572265/iFly-1.0.0-1797572265.ipa",
+          "size": 111260629,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797567068",
+          "buildVersion": "1797567068",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797567068) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797567068/iFly-1.0.0-1797567068.ipa",
+          "size": 111260659,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797564007",
+          "buildVersion": "1797564007",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797564007) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797564007/iFly-1.0.0-1797564007.ipa",
+          "size": 111260637,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797495084",
+          "buildVersion": "1797495084",
+          "date": "2026-12-17T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797495084) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797495084/iFly-1.0.0-1797495084.ipa",
+          "size": 111260626,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0+1797491400",
+          "buildVersion": "1797491400",
+          "date": "2026-12-17T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1797491400) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797491400/iFly-1.0.0-1797491400.ipa",
+          "size": 111245900,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0+1797662592",
+      "versionDate": "2026-12-19T00:00:00-05:00",
+      "versionDescription": "iFly 1.0.0 (build 1797662592) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797662592/iFly-1.0.0-1797662592.ipa",
+      "size": 111302664
+    },
+    {
       "name": "Provenance Alpha",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
       "developerName": "Provenance-EMU",
@@ -689,12 +1519,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11692",
-          "marketingVersion": "3.4.0-alpha.20261219.4c56e2f",
+          "buildVersion": "11694",
+          "marketingVersion": "3.4.0-alpha.20261219.093f85e",
           "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "Alpha build 4c56e2f · 2026-12-19\n\nChanges in this build:\n• bump dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build 093f85e · 2026-12-19\n\nChanges in this build:\n• build: pin Dolphin 49d6cfdc1f with the Metal and Auto resolution fixes\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798273687,
+          "size": 798220388,
           "minOSVersion": "17.0"
         }
       ],
@@ -711,9 +1541,9 @@
       },
       "version": "3.4.0",
       "versionDate": "2026-12-19T00:00:00-05:00",
-      "versionDescription": "Alpha build 4c56e2f · 2026-12-19\n\nChanges in this build:\n• bump dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "versionDescription": "Alpha build 093f85e · 2026-12-19\n\nChanges in this build:\n• build: pin Dolphin 49d6cfdc1f with the Metal and Auto resolution fixes\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 798273687
+      "size": 798220388
     },
     {
       "name": "抖多",
@@ -939,104 +1769,6 @@
       "versionDate": "2026-12-18T20:09:22-05:00",
       "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test2/Cyanide-1.42.0.ipa",
       "size": 7391420
-    },
-    {
-      "name": "Neroli",
-      "bundleIdentifier": "org.jmillz269.neroli",
-      "developerName": "JMillz269",
-      "localizedDescription": "Neroli\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "c2ee3b7644e9f962190d927a6c9546ec1443e551",
-          "buildVersion": "0",
-          "date": "2026-12-18T20:07:30-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c2ee3b7644e9f962190d927a6c9546ec1443e551-8971d5ae357b.ipa",
-          "size": 12533312,
-          "sha256": "8971d5ae357ba9218bbde8809082cdb0560ff3538ab316e195898b6f0eba818c"
-        },
-        {
-          "version": "d9245690744755464fd810cb8379f84c7a6d9c96",
-          "buildVersion": "0",
-          "date": "2026-12-18T18:45:46-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d9245690744755464fd810cb8379f84c7a6d9c96-e4d3918e8d6d.ipa",
-          "size": 12532742,
-          "sha256": "e4d3918e8d6d235b70bb51781c26a3c9d2899106f4c3522f7449142a3ff366a5"
-        },
-        {
-          "version": "c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7",
-          "buildVersion": "0",
-          "date": "2026-12-08T00:12:10-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7-d9f7da6142a5.ipa",
-          "size": 12495850,
-          "sha256": "d9f7da6142a564971e2faf085acb12ddc9f8f6e3bc481efbc9fb43be8801a24f"
-        },
-        {
-          "version": "4ba40a5a5dfb84be5bcfa7cd550cc212c6ea464f",
-          "buildVersion": "0",
-          "date": "2026-12-07T21:03:27-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-4ba40a5a5dfb84be5bcfa7cd550cc212c6ea464f-aba974045d84.ipa",
-          "size": 12497937,
-          "sha256": "aba974045d8438046a866b2b88e389e8b513488bf1dcd01e07f790cac3a9fad3"
-        },
-        {
-          "version": "1.2.1",
-          "buildVersion": "1.2.1",
-          "date": "2026-12-06T13:20:14-05:00",
-          "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.1/Neroli-1.2.1.ipa",
-          "size": 12494921,
-          "sha256": "4ce01bbeb70105cc604b86229bb4f060d0e0ece7620cbb06393d2a3610fc2013"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "1.2.0",
-          "date": "2026-12-06T12:53:45-05:00",
-          "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.0/Neroli-1.2.0.ipa",
-          "size": 12281603,
-          "sha256": "c537c8769adf21d3cec2ab9d7ffc6b31e974fe9ceedecb04c42bd8995ff31c5a"
-        },
-        {
-          "version": "471591c47a4e18a61ae0c2c0b86236fc47cb9305",
-          "buildVersion": "0",
-          "date": "2026-12-06T11:00:13-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-471591c47a4e18a61ae0c2c0b86236fc47cb9305-7bdfa5e184af.ipa",
-          "size": 12503747,
-          "sha256": "7bdfa5e184af5dac309f96751af608385896593a15dc8b47129e7b6890a45bf9"
-        },
-        {
-          "version": "3d4792ff218ba7c48dcb0867400659f9ecc678ed",
-          "buildVersion": "0",
-          "date": "2026-12-06T00:01:33-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3d4792ff218ba7c48dcb0867400659f9ecc678ed-579b55c2edba.ipa",
-          "size": 12482232,
-          "sha256": "579b55c2edba40cd44d2125a404f780c3aea221fdb113822e3f5b316c7b0b32c"
-        },
-        {
-          "version": "128b90dd611e80458a6eb9dda4f1b4e484f97eb7",
-          "buildVersion": "0",
-          "date": "2026-12-05T23:01:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-128b90dd611e80458a6eb9dda4f1b4e484f97eb7-533db1462e22.ipa",
-          "size": 12480002,
-          "sha256": "533db1462e2265c9228659fd5ea49b927cb96962d0f4c494ebcab2b635a615b2"
-        },
-        {
-          "version": "91ce55e4143d2b715fc6bf6bb5bd88b0865df634",
-          "buildVersion": "0",
-          "date": "2026-12-05T21:54:19-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-91ce55e4143d2b715fc6bf6bb5bd88b0865df634-09a11c6e66c3.ipa",
-          "size": 12479605,
-          "sha256": "09a11c6e66c33580bf8d297c6e16d7295d5fa5c23d3f6366bc92ebae2e844495"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "c2ee3b7644e9f962190d927a6c9546ec1443e551",
-      "versionDate": "2026-12-18T20:07:30-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c2ee3b7644e9f962190d927a6c9546ec1443e551-8971d5ae357b.ipa",
-      "size": 12533312
     },
     {
       "name": "alink-apps-plus",
@@ -2469,145 +3201,6 @@
       "size": 28376493
     },
     {
-      "name": "iFly",
-      "bundleIdentifier": "com.provenance.ifly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#FF6900",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0+1797634388",
-          "buildVersion": "1797634388",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1797634388) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797634388/iFly-1.0.0-1797634388.ipa",
-          "size": 111298945,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1797624023",
-          "buildVersion": "1797624023",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1797624023) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797624023/iFly-1.0.0-1797624023.ipa",
-          "size": 111296276,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1797576549",
-          "buildVersion": "1797576549",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1797576549) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797576549/iFly-1.0.0-1797576549.ipa",
-          "size": 111264271,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1797572265",
-          "buildVersion": "1797572265",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1797572265) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797572265/iFly-1.0.0-1797572265.ipa",
-          "size": 111260629,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1797567068",
-          "buildVersion": "1797567068",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1797567068) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797567068/iFly-1.0.0-1797567068.ipa",
-          "size": 111260659,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1797564007",
-          "buildVersion": "1797564007",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1797564007) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797564007/iFly-1.0.0-1797564007.ipa",
-          "size": 111260637,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1797495084",
-          "buildVersion": "1797495084",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1797495084) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797495084/iFly-1.0.0-1797495084.ipa",
-          "size": 111260626,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1797491400",
-          "buildVersion": "1797491400",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1797491400) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797491400/iFly-1.0.0-1797491400.ipa",
-          "size": 111245900,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796967011",
-          "buildVersion": "1796967011",
-          "date": "2026-12-11T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796967011) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796967011/iFly-1.0.0-1796967011.ipa",
-          "size": 111204963,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0+1796957344",
-          "buildVersion": "1796957344",
-          "date": "2026-12-11T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1796957344) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796957344/iFly-1.0.0-1796957344.ipa",
-          "size": 111205113,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0+1797634388",
-      "versionDate": "2026-12-18T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1797634388) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797634388/iFly-1.0.0-1797634388.ipa",
-      "size": 111298945
-    },
-    {
       "name": "VortX",
       "bundleIdentifier": "com.stremiox.app.native",
       "developerName": "Mamaclapper",
@@ -3544,107 +4137,6 @@
       "versionDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size ([#131](https://github.com/verback2308/Opaline/issues/131)). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles ([#133](https://github.com/verback2308/Opaline/issues/133)). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left ([#132](https://github.com/verback2308/Opaline/issues/132)). If you speak it and something reads wrong, please open an issue.\n\n**Fixes**\n\n- The picture no longer freezes while the sound plays on ([#111](https://github.com/verback2308/Opaline/issues/111)). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds ([#127](https://github.com/verback2308/Opaline/issues/127)). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption ([#126](https://github.com/verback2308/Opaline/issues/126)). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation ([#129](https://github.com/verback2308/Opaline/issues/129)).\n- A channel leaves Subscriptions as soon as you unsubscribe ([#130](https://github.com/verback2308/Opaline/issues/130)).\n- The description opens as text again, not as the word \"...more\" ([#134](https://github.com/verback2308/Opaline/issues/134)).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home ([#135](https://github.com/verback2308/Opaline/issues/135)).\n- The clock and battery are readable on the launch screen on iOS 12 ([#142](https://github.com/verback2308/Opaline/issues/142)).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\n**Also**\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.",
       "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
       "size": 6760457
-    },
-    {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.119",
-          "buildVersion": "488",
-          "date": "2026-12-17T09:56:29-05:00",
-          "localizedDescription": "- Swipe up on the video to go full screen, like on YouTube. Swiping down still shrinks the player.\n- Ads: when Twitch chains several ad breaks, the app keeps switching to an ad-free stream instead of giving up for the rest of the live.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-488/TwitchUnblock-Test-1.7.119.ipa",
-          "size": 5448003
-        },
-        {
-          "version": "1.7.118",
-          "buildVersion": "487",
-          "date": "2026-12-16T10:34:08-05:00",
-          "localizedDescription": "- Settings: after an update, new and changed settings carry a “New” or “Changed” badge, and their page a dot in the menu, until you've seen them.\n- App icons: pick “Twitch”, the Twitch app's own icon, in Settings → General → Appearance.\n- The files on GitHub now have the version number in their name.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-487/TwitchUnblock-Test-1.7.118.ipa",
-          "size": 5444551
-        },
-        {
-          "version": "1.7.117",
-          "buildVersion": "486",
-          "date": "2026-12-16T08:52:58-05:00",
-          "localizedDescription": "- Downloaded VODs resume where you stopped, with a progress bar on their picture",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-486/TwitchUnblock.ipa",
-          "size": 5427397
-        },
-        {
-          "version": "1.7.116",
-          "buildVersion": "485",
-          "date": "2026-12-16T07:59:10-05:00",
-          "localizedDescription": "- Unlisted and deleted VODs resume where you stopped, with a progress bar on their card",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-485/TwitchUnblock.ipa",
-          "size": 5423931
-        },
-        {
-          "version": "1.7.115",
-          "buildVersion": "484",
-          "date": "2026-12-16T07:35:26-05:00",
-          "localizedDescription": "- New relays can now be added to the live sources without an app update\n- A live source order you never changed follows the recommended order; an order you changed keeps your first choice",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-484/TwitchUnblock.ipa",
-          "size": 5421439
-        },
-        {
-          "version": "1.7.114",
-          "buildVersion": "483",
-          "date": "2026-12-15T12:31:19-05:00",
-          "localizedDescription": "- The Bulgaria source is now called Moldova, since its relay runs in Chisinau; your source order is kept\n- The Bulgaria source's relay moved to a new server (now in Moldova, where Twitch places it correctly) and is reached at bg.twitchunblock.tech; lives no longer wait 8 s for the old one\n- When the Bulgaria relay doesn't answer, the app now leaves it aside for 30 minutes instead of waiting for it at every live",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-483/TwitchUnblock.ipa",
-          "size": 5413743
-        },
-        {
-          "version": "1.7.113",
-          "buildVersion": "482",
-          "date": "2026-12-15T12:14:34-05:00",
-          "localizedDescription": "- The Bulgaria source's relay moved to a new server (now in Moldova, where Twitch places it correctly) and is reached at bg.twitchunblock.tech; lives no longer wait 8 s for the old one\n- When the Bulgaria relay doesn't answer, the app now leaves it aside for 30 minutes instead of waiting for it at every live",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-482/TwitchUnblock.ipa",
-          "size": 5412842
-        },
-        {
-          "version": "1.7.112",
-          "buildVersion": "481",
-          "date": "2026-12-12T14:01:20-05:00",
-          "localizedDescription": "- During an ad break, the player now first tries your other source (official Twitch or Bulgaria) in your quality, and only falls back to the 360p preview stream if that one has an ad too\n- The ad-break setting is now called \"During ad breaks: another source or 360p\"\n- Your own channel no longer shows a Follow button (Twitch doesn't let an account follow itself)\n- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-481/TwitchUnblock.ipa",
-          "size": 5411103
-        },
-        {
-          "version": "1.7.110",
-          "buildVersion": "479",
-          "date": "2026-12-12T13:39:30-05:00",
-          "localizedDescription": "- Opening a clip now says \"Loading clip...\" instead of \"Loading VOD...\"\n- The Playlists tab of a channel page now shows its playlists (Twitch refused the request, so it was always empty)",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-479/TwitchUnblock.ipa",
-          "size": 5404622
-        },
-        {
-          "version": "1.7.109",
-          "buildVersion": "476",
-          "date": "2026-12-12T05:29:30-05:00",
-          "localizedDescription": "- Top streams: filter by tag, like in a category. The Tag button next to the language keeps only the streams carrying every tag you pick, also with Load more.\n- iOS 17: after swiping the player down to the mini bar, the app no longer stops responding to touches.\n- VOD chat: when you scroll up to read older messages, the chat no longer slides down by itself as new messages arrive.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-476/TwitchUnblock.ipa",
-          "size": 5404500
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.119",
-      "versionDate": "2026-12-17T09:56:29-05:00",
-      "versionDescription": "- Swipe up on the video to go full screen, like on YouTube. Swiping down still shrinks the player.\n- Ads: when Twitch chains several ad breaks, the app keeps switching to an ad-free stream instead of giving up for the rest of the live.",
-      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-488/TwitchUnblock-Test-1.7.119.ipa",
-      "size": 5448003
     },
     {
       "name": "Harbor",
@@ -4594,105 +5086,6 @@
       "versionDate": "2026-12-16T03:42:45-05:00",
       "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.3/CarCanvas-v3.0.3-unsigned.ipa",
       "size": 871922
-    },
-    {
-      "name": "BCD",
-      "bundleIdentifier": "com.thebcd69.bcd",
-      "developerName": "thebcd69",
-      "subtitle": "He’s",
-      "localizedDescription": "He’s\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.thebcd69.bcd-4e179192cfcd.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.1.1014",
-          "buildVersion": "1014",
-          "date": "2026-12-16T02:59:10-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
-          "size": 240701010,
-          "sha256": "a42aff559b049ba549add00d3d217f434c0b69888064e5fb4d6406ace3818e29"
-        },
-        {
-          "version": "v0.1.1012",
-          "buildVersion": "1012",
-          "date": "2026-12-14T07:09:20-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
-          "size": 240217760,
-          "sha256": "9297586e31c755b109caa48ad15784c7a8b785e383f256c3a6da4a8de56a65c5"
-        },
-        {
-          "version": "v0.1.1009",
-          "buildVersion": "1009",
-          "date": "2026-12-10T14:28:06-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
-          "size": 239668237,
-          "sha256": "15e19fe2bcb64c94526044d477da19e7a68574754cf6ffaebe6e4ec0d0a11f76"
-        },
-        {
-          "version": "v0.1.1005",
-          "buildVersion": "1005",
-          "date": "2026-12-08T00:15:35-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa",
-          "size": 239422382,
-          "sha256": "cc0ce6fb9a6a4d4d858558600d9446e6affdf9b403c3d72adc2244503de68880"
-        },
-        {
-          "version": "v0.1.1000",
-          "buildVersion": "1000",
-          "date": "2026-12-03T23:32:18-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
-          "size": 239041250,
-          "sha256": "bcb88793d8cd3468ee8773c2f03da8b0b2c03220ab843f709228552a828f83d3"
-        },
-        {
-          "version": "v0.1.724",
-          "buildVersion": "724",
-          "date": "2026-11-30T04:42:15-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa",
-          "size": 236294165,
-          "sha256": "6a85ef2006b1210c8ec63ca350cfccf2b4f33cb3a2b3b5b646dabc38fb905d15"
-        },
-        {
-          "version": "v0.1.721",
-          "buildVersion": "721",
-          "date": "2026-11-25T07:50:48-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.721/BCD.ipa",
-          "size": 231480629,
-          "sha256": "986a1f945efc9d6508f6a208d55ce36049c88e75ca828fcfe5e7e0354ec536f3"
-        },
-        {
-          "version": "v0.1.712",
-          "buildVersion": "712",
-          "date": "2026-11-22T23:08:21-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.712/BCD.ipa",
-          "size": 230491268,
-          "sha256": "c7fd6e94b7a22cde2d2cd6baeba8f852f34fc50d52db00c44aeb1ad92a20c0be"
-        },
-        {
-          "version": "v0.1.686",
-          "buildVersion": "686",
-          "date": "2026-11-20T13:34:54-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.686/BCD.ipa",
-          "size": 224574618,
-          "sha256": "432be858367175a7dc12c4336431caf152536fa62f64511808c25f4080fc6e87"
-        },
-        {
-          "version": "v0.1.682",
-          "buildVersion": "682",
-          "date": "2026-11-20T01:44:03-05:00",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.682/BCD.ipa",
-          "size": 224532521,
-          "sha256": "96cf3001e88ab79557da26c4db846148ad84f03d235b4bdfbcf4050083f19302"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.1.1014",
-      "versionDate": "2026-12-16T02:59:10-05:00",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
-      "size": 240701010
     },
     {
       "name": "PokeMMO",
@@ -6208,105 +6601,6 @@
       "size": 148606630
     },
     {
-      "name": "Dartotsu-Downloader",
-      "bundleIdentifier": "ani.aayush262.dartotsu",
-      "developerName": "grayankit",
-      "subtitle": "GitHub project request: grayankit/Dartotsu-Downloader.",
-      "localizedDescription": "GitHub project request: grayankit/Dartotsu-Downloader.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ani.aayush262.dartotsu-61061fb157a4.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0e2d7ab",
-          "buildVersion": "1.2.2",
-          "date": "2026-12-14T09:54:33-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/0e2d7ab/Dartotsu-iOS-main.ipa",
-          "size": 89069719,
-          "sha256": "cb4fa2722da231d79949ece57531bed5dd92e0e3768384cff47865e66502f536"
-        },
-        {
-          "version": "46438e9",
-          "buildVersion": "1.2.2",
-          "date": "2026-11-27T15:41:49-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/46438e9/Dartotsu-iOS-main.ipa",
-          "size": 88985079,
-          "sha256": "442c3238fc1e2de3eb5977461871ae5efedcdf3a4085890cfbddd6029b5f4224"
-        },
-        {
-          "version": "dc621c1",
-          "buildVersion": "1.2.1",
-          "date": "2026-11-24T10:48:02-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/dc621c1/Dartotsu-iOS-main.ipa",
-          "size": 88927984,
-          "sha256": "6a2e23d446049a80ad02428b274078908dff29f3eb2155a3abb25cdbf51cd773"
-        },
-        {
-          "version": "ec78b99",
-          "buildVersion": "1.2.1",
-          "date": "2026-11-22T13:20:35-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/ec78b99/Dartotsu-iOS-main.ipa",
-          "size": 87334687,
-          "sha256": "ceb6c1533dc095b61ef979c713dd2e7f88434d8b2a4f079610c526d03d939801"
-        },
-        {
-          "version": "a9bd474",
-          "buildVersion": "1.2.1",
-          "date": "2026-11-21T14:00:05-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/a9bd474/Dartotsu-iOS-main.ipa",
-          "size": 87334862,
-          "sha256": "cb3524bcc9000a9309f1b846df60e3033fa0d6574896ac0bdcd66e30153158db"
-        },
-        {
-          "version": "372f642",
-          "buildVersion": "1.2.1",
-          "date": "2026-11-21T06:19:03-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/372f642/Dartotsu-iOS-main.ipa",
-          "size": 87329871,
-          "sha256": "f17608d67d5fc74f896901f71e5ca1a2068cc099884749bb52da9504c0aef9b7"
-        },
-        {
-          "version": "32dd720",
-          "buildVersion": "1.2.1",
-          "date": "2026-11-18T12:38:54-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/32dd720/Dartotsu-iOS-main.ipa",
-          "size": 87325274,
-          "sha256": "1a8bc151f600f44121dbfb61fb4f8113e5151c9aec173ee7f9053ae98d9fbd37"
-        },
-        {
-          "version": "0fc3062",
-          "buildVersion": "1.2.1",
-          "date": "2026-11-17T05:46:00-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/0fc3062/Dartotsu-iOS-main.ipa",
-          "size": 87320327,
-          "sha256": "09045760f61e834bdd90565cd640e817239235506f05936d547b02458c0b61ad"
-        },
-        {
-          "version": "4d73c59",
-          "buildVersion": "1.2.1",
-          "date": "2026-11-16T14:41:30-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/4d73c59/Dartotsu-iOS-main.ipa",
-          "size": 87358800,
-          "sha256": "80a4021b34362dcf7c447c2e370422b8f177617e73c4a15f09f306e4aee02078"
-        },
-        {
-          "version": "09982ab",
-          "buildVersion": "1.2.1",
-          "date": "2026-11-16T13:45:56-05:00",
-          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/09982ab/Dartotsu-iOS-main.ipa",
-          "size": 87356319,
-          "sha256": "38511aca430d949e602db6c65574ae7ac7888fb61f5be0260ed44f481f28b9d2"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0e2d7ab",
-      "versionDate": "2026-12-14T09:54:33-05:00",
-      "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/0e2d7ab/Dartotsu-iOS-main.ipa",
-      "size": 89069719
-    },
-    {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
@@ -7487,104 +7781,6 @@
       "size": 35310911
     },
     {
-      "name": "Regitela",
-      "bundleIdentifier": "com.ichitaso.regitela",
-      "developerName": "ichitaso",
-      "localizedDescription": "Regitela\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ichitaso.regitela-581577627113.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-13T16:39:13-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
-          "size": 4098466,
-          "sha256": "316e0a2344a75d7b63cc61ff5373bfb00745934bee302485d848ee1724bab60e"
-        },
-        {
-          "version": "v1.0.9",
-          "buildVersion": "1",
-          "date": "2026-12-06T15:19:06-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
-          "size": 3863425,
-          "sha256": "4a32d52025732024cfe92b3e701a816359c1a9c93da2b293c7c11565c3b850bd"
-        },
-        {
-          "version": "v1.0.8",
-          "buildVersion": "1",
-          "date": "2026-12-06T14:29:16-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.8/Regitela_1.0.8.ipa",
-          "size": 3859106,
-          "sha256": "665a0565a9ad481a0784ceb462e78bea714fdf1fea2b364837f1854d061f1b17"
-        },
-        {
-          "version": "v1.0.7",
-          "buildVersion": "1",
-          "date": "2026-11-22T08:13:43-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.7/Regitela_1.0.7.ipa",
-          "size": 3785530,
-          "sha256": "d295bac8b985ba0c97b8f8aebe6d4d4c54e8e4919a4fa03fc97e73622926d73a"
-        },
-        {
-          "version": "v1.0.6",
-          "buildVersion": "1",
-          "date": "2026-11-20T15:33:32-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.6/Regitela_1.0.6.ipa",
-          "size": 3784869,
-          "sha256": "004bd1b1f63648d1b868987a908d156c6c43a256e9a6731e147177319299c70a"
-        },
-        {
-          "version": "v1.0.5",
-          "buildVersion": "1",
-          "date": "2026-11-17T18:07:30-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.5/Regitela_1.0.5.ipa",
-          "size": 3782806,
-          "sha256": "40c25dca5f6d12c61450a2d01ccdf9b18ac38d8232349874502a6210c74e841a"
-        },
-        {
-          "version": "v1.0.4",
-          "buildVersion": "1",
-          "date": "2026-11-17T02:11:54-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.4/Regitela_1.0.4.ipa",
-          "size": 3782768,
-          "sha256": "af3421b88ee2699cc07aa58d2b687655b15a033d595832967937a55ed607646a"
-        },
-        {
-          "version": "v1.0.3",
-          "buildVersion": "1",
-          "date": "2026-11-14T11:29:35-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.3/Regitela_1.0.3.ipa",
-          "size": 3777792,
-          "sha256": "6a6c1c53a607978e818a64f32c1c87520dc22d1ed5fdb500fe9c5abd5594c2b9"
-        },
-        {
-          "version": "v1.0.2",
-          "buildVersion": "1",
-          "date": "2026-11-13T07:09:20-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.2/Regitela_1.0.2.ipa",
-          "size": 3584428,
-          "sha256": "ea4a486cd5bb620b4263b3bf13c4140d2425179011c790ca91836ff18ec7c1a5"
-        },
-        {
-          "version": "v1.0.1",
-          "buildVersion": "1",
-          "date": "2026-11-12T01:25:19-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.1/Regitela_1.0.1.ipa",
-          "size": 3533022,
-          "sha256": "8a2985098436103b6b19198912de8760bb4e39d406c2747ec94a5f2dbe241ff4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.1.0",
-      "versionDate": "2026-12-13T16:39:13-05:00",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
-      "size": 4098466
-    },
-    {
       "name": "ForceDuoApp",
       "bundleIdentifier": "com.34306.forceDuo",
       "developerName": "34306",
@@ -7627,104 +7823,6 @@
       "versionDate": "2026-12-13T12:56:08-05:00",
       "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
       "size": 534724
-    },
-    {
-      "name": "Air",
-      "bundleIdentifier": "com.air-devs.air",
-      "developerName": "herbrine8403",
-      "localizedDescription": "Air\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.air-devs.air-4b7ef4e2f050.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca",
-          "buildVersion": "6.0.0",
-          "date": "2026-12-13T05:36:06-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca-a8c5ac36c5d6.ipa",
-          "size": 256050757,
-          "sha256": "a8c5ac36c5d673dfa0bb6709511edd47954bea3a75259fccc2587fdc9f38c24e"
-        },
-        {
-          "version": "58ad83dcd1ef958b45590ce391da84f7ce86d1d6",
-          "buildVersion": "6.0.0",
-          "date": "2026-12-13T04:27:15-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-58ad83dcd1ef958b45590ce391da84f7ce86d1d6-7780a3297f04.ipa",
-          "size": 256050901,
-          "sha256": "7780a3297f04481a5826ed0abcb46f08f5c9cf62c115e5ad1097cee7ce7e5a5b"
-        },
-        {
-          "version": "46946297bbdba84da6653ecc9ca71998c4f13a26",
-          "buildVersion": "6.0.0",
-          "date": "2026-12-12T02:40:38-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-46946297bbdba84da6653ecc9ca71998c4f13a26-4e773fe74479.ipa",
-          "size": 255502888,
-          "sha256": "4e773fe744799f378da752d2eb1e6e1193c6e04d7363802f3826e6281aa7f61f"
-        },
-        {
-          "version": "599db032d7f9fbe84e3329fd926039bc5d1644db",
-          "buildVersion": "6.0.0",
-          "date": "2026-12-11T07:22:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-599db032d7f9fbe84e3329fd926039bc5d1644db-4bc7e3d6ebd8.ipa",
-          "size": 255500736,
-          "sha256": "4bc7e3d6ebd8213f0bee6abfbbd9c4d3a294a1cee718b3cc7e211c3e16dacc99"
-        },
-        {
-          "version": "c4797387ca9a81f31fdcdd2723ec1050ca35fdb3",
-          "buildVersion": "6.0.0",
-          "date": "2026-10-07T01:38:09-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-c4797387ca9a81f31fdcdd2723ec1050ca35fdb3-c4e03c185919.ipa",
-          "size": 252649503,
-          "sha256": "c4e03c185919a06cc416cf570a3f56082665412eedd024df18c0189305800007"
-        },
-        {
-          "version": "37a952a4d6a3aa79b760ab84a750438037b3db0e",
-          "buildVersion": "6.0.0",
-          "date": "2026-10-07T00:19:12-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-37a952a4d6a3aa79b760ab84a750438037b3db0e-0645d9c79019.ipa",
-          "size": 252633926,
-          "sha256": "0645d9c79019189773e6fdc6b638bbd24e4556603d6b1fae190e820665350ada"
-        },
-        {
-          "version": "e2e0517d684021b91bc71a7cc6c31fba2c4587d7",
-          "buildVersion": "6.0.0",
-          "date": "2026-10-06T23:48:09-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-e2e0517d684021b91bc71a7cc6c31fba2c4587d7-de2cab30d45e.ipa",
-          "size": 252631945,
-          "sha256": "de2cab30d45e666a364c7c1f5007907fb39eaf7fafe84bf1418fb2fb20e7c446"
-        },
-        {
-          "version": "87bb2c86c3607932c583b308f136f39a053c70b6",
-          "buildVersion": "6.0.0",
-          "date": "2026-10-06T22:20:49-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-87bb2c86c3607932c583b308f136f39a053c70b6-e04a1682f0e8.ipa",
-          "size": 252632509,
-          "sha256": "e04a1682f0e84029f099e7eed67c25a7914ca6cb5a9f33938d0ea5203f5ee68c"
-        },
-        {
-          "version": "8bc784897fe573ca1d76df7971c0b8eb63e4c1b3",
-          "buildVersion": "6.0.0",
-          "date": "2026-10-06T22:20:08-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-8bc784897fe573ca1d76df7971c0b8eb63e4c1b3-6ef14181f68c.ipa",
-          "size": 252632830,
-          "sha256": "6ef14181f68cf80d56c871c5c564b48a145c21a26a2eadf525ea79cb7d7650ec"
-        },
-        {
-          "version": "80afca7fe68fc5541b6025e5877da482f726e091",
-          "buildVersion": "5.1.0",
-          "date": "2026-10-06T22:09:02-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-80afca7fe68fc5541b6025e5877da482f726e091-2bba58394986.ipa",
-          "size": 252631708,
-          "sha256": "2bba5839498641861ba2434f133eb6f2b08cf6964d3cce88146a82b448fcefd3"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca",
-      "versionDate": "2026-12-13T05:36:06-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca-a8c5ac36c5d6.ipa",
-      "size": 256050757
     },
     {
       "name": "BlueWake",
@@ -11393,104 +11491,6 @@
       "versionDate": "2026-11-30T15:04:01-05:00",
       "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
       "size": 88779730
-    },
-    {
-      "name": "HermesEnabler",
-      "bundleIdentifier": "com.example.HermesEnabler",
-      "developerName": "pookjw",
-      "localizedDescription": "HermesEnabler\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.HermesEnabler-b8cf1cfaa129.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "1.6.6",
-          "buildVersion": "1",
-          "date": "2026-11-30T10:21:19-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
-          "size": 964996,
-          "sha256": "50afd920e0bd9e3599c4529429d93482bd619a165677967d746174cae4cd5e3a"
-        },
-        {
-          "version": "1.6.5",
-          "buildVersion": "1",
-          "date": "2026-11-30T09:08:15-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.5/HermesEnabler.ipa",
-          "size": 964468,
-          "sha256": "ed2218ccea88e464389a0473812545abd8ec03b652dbca6b5389e6e1c646ac9b"
-        },
-        {
-          "version": "1.6.4",
-          "buildVersion": "1",
-          "date": "2026-11-29T02:34:30-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.4/HermesEnabler.ipa",
-          "size": 964401,
-          "sha256": "33f44c8b742bbdebf0f1d02d464207377d19962754781882dfbf6fcfd58a3636"
-        },
-        {
-          "version": "1.6.3",
-          "buildVersion": "1",
-          "date": "2026-11-18T21:24:27-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.3/HermesEnabler.ipa",
-          "size": 964226,
-          "sha256": "c4e88d5b815790de18890fc80dfd9f1abaea085ae8b58977921237d59dbc6bc5"
-        },
-        {
-          "version": "1.6.2",
-          "buildVersion": "1",
-          "date": "2026-11-16T04:22:09-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.2/HermesEnabler.ipa",
-          "size": 963892,
-          "sha256": "2ae55b59fec025dc6b78bb84d25784cedb6ef3114558847d97f4075643ddd0d5"
-        },
-        {
-          "version": "1.6.1",
-          "buildVersion": "1",
-          "date": "2026-11-15T17:47:19-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.1/HermesEnabler.ipa",
-          "size": 960931,
-          "sha256": "100769373fd9b6d3f27423ff06e1e2f4c1ef4821f065e0aa03def73594a8193a"
-        },
-        {
-          "version": "1.6",
-          "buildVersion": "1",
-          "date": "2026-11-15T12:51:13-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6/HermesEnabler.ipa",
-          "size": 960023,
-          "sha256": "26ed72d20b51d528480175280fb22259e2675f9581ff4f352f00bfc7f7cd34e2"
-        },
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-11-12T23:21:43-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.5.4/HermesEnabler.ipa",
-          "size": 959386,
-          "sha256": "b8cf1cfaa129a61411fc0b7780fe85d2b2f8dab070d01eb8596cf45d883a43f9"
-        },
-        {
-          "version": "1.5.3",
-          "buildVersion": "1",
-          "date": "2026-11-12T20:34:13-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.5.3/HermesEnabler.ipa",
-          "size": 948383,
-          "sha256": "c997d50b6aa6baafe6a03e07473f3d7d3f9ff33bf5323ced733fe91d7788bc1b"
-        },
-        {
-          "version": "1.5.2",
-          "buildVersion": "1",
-          "date": "2026-11-12T09:49:08-05:00",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.5.2/HermesEnabler.ipa",
-          "size": 948274,
-          "sha256": "7a086d091231a9e520a6dd8648fc7fbc56776c5f7920585f5088811ac3bb206d"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.6.6",
-      "versionDate": "2026-11-30T10:21:19-05:00",
-      "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
-      "size": 964996
     },
     {
       "name": "MCXONE-iOS",

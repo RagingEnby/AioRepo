@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/20/26 11:54] Every single repo I could find, united.",
+  "subtitle": "[12/20/26 16:09] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -16,6 +16,709 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.59",
+          "buildVersion": "98",
+          "date": "2026-12-20T16:09:48-05:00",
+          "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+          "size": 255200387,
+          "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.58",
+          "buildVersion": "97",
+          "date": "2026-12-20T00:00:00-05:00",
+          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
+          "size": 251686438,
+          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.57",
+          "buildVersion": "96",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
+          "size": 250325534,
+          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.56",
+          "buildVersion": "95",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "• 影片推荐语和全新推荐页\n• “现在观看”显示 TMDB 横幅\n• 更省内存，更少闪退\n• 点播源页面不再卡死\n• mpv 和 AetherEngine 也能播 HLS 和 MP4\n• 每个用户有自己的漫画\n• 网盘\n• 刷新 B 站推荐\n• 播放修复\n• 音乐：前往歌手和专辑\n• 其他修复\n\n• Notes on a Title and a New Recommend Page\n• Watch Now Shows TMDB Art\n• Less Memory, Fewer Quits\n• Sources Page No Longer Freezes\n• mpv and AetherEngine Play HLS and MP4\n• Comics for Each Profile\n• Cloud Drives\n• Refresh Bilibili Recommendations\n• Playback Fixes\n• Music: Go to Artist and Album\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
+          "size": 250201118,
+          "sha256": "f459d8e5569e732cd3229f69573d9c556f4ce6c0214cb86bea66d11f20e6ba7e",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.55",
+          "buildVersion": "94",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "• 把设置一键搬到 Apple TV\n• 用拼音查找点播源\n• 收藏：搜索、排序、置顶和收藏夹\n• Emby 和 Jellyfin 媒体库\n• “网盘文件”支持阿里云盘和迅雷\n• 已看剧集标记和按画质排序\n• 预缓冲和网速显示\n• 直播：合并频道和检测线路\n• 翻译内嵌字幕和简介\n• 歌手页面和歌曲缓存\n• 书架和朗读\n• 离线缓存和快捷指令\n• 其他修复\n\n• Copy Your Setup to Apple TV\n• Find Sources by Pinyin\n• Favorites: Search, Sort, Pins and Folders\n• Emby and Jellyfin Libraries\n• Aliyun Drive and Xunlei in Cloud Files\n• Watched Episodes and Sort by Quality\n• Buffer Ahead and Network Speed\n• Live TV: Merge Channels and Check Lines\n• Translate Built-in Subtitles and Synopses\n• Artist Pages and Song Cache\n• Bookshelf and Read Aloud\n• Offline Cache and Shortcuts\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.55/Yingxia-1.8.55-ios.ipa",
+          "size": 249832869,
+          "sha256": "d546e34a69671771d9d2c9a7dfa07a4739c63f2eb956c6f8428898779f77b4ae",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      },
+      "version": "1.8.59",
+      "versionDate": "2026-12-20T16:09:48-05:00",
+      "versionDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+      "size": 255200387
+    },
+    {
+      "name": "Mangatan",
+      "bundleIdentifier": "com.selxo.mangatan",
+      "developerName": "Mangatan contributors",
+      "subtitle": "Read manga, novels, and watch anime",
+      "localizedDescription": "Mangatan is an open-source Flutter app for reading manga and novels, watching anime, and language learning.\n\nSource: Mangatan",
+      "iconURL": "https://raw.githubusercontent.com/1Selxo/Mangatan/refs/heads/main/repo/images/icons/icon_default.webp",
+      "tintColor": "#EF4444",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/1Selxo/Mangatan/refs/heads/main/repo/images/screenshots/image_0_default.webp"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/1Selxo/Mangatan/refs/heads/main/repo/images/screenshots/image_1_default.webp"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/1Selxo/Mangatan/refs/heads/main/repo/images/screenshots/image_2_default.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.3.4",
+          "date": "2026-12-20T15:11:15-05:00",
+          "localizedDescription": "Mangatan 1.3.4 (build 226)\n\nJimaku subtitles\n\nWhen an anime and a live-action series share a title, Mangatan now downloads matching SRT tracks from both. For example, open *Hana Yori Dango* S01E01 and use Search Jimaku to find the anime subtitles and both versions of the live-action subtitles. Choose the track that matches your video in the subtitle menu.\n\n• Multiple matches get [Anime] or [Live action] labels. Files with the same name stay separate, including in offline downloads.\n• Mangatan checks the season when it can identify one, including Japanese drama filenames such as \"花より男子２nd ＃01.srt\".\n• If a subtitle download fails, the other successful tracks remain available.\n\nSubtitle appearance and lookup\n\n• Open Settings → Player → Subtitles & Jimaku to adjust font weight from 100 to 900, set shadow thickness or turn off automatic outlines and set the thickness yourself.\n• In Subtitle regex, preview changes as you remove speaker names, music symbols and bracketed text, combine lines or enter a custom pattern.\n• Desktop subtitles sit closer to the bottom of the video. Moving the pointer to a word for lookup keeps the subtitles in place and the playback controls out of the way.\n\nOpen local videos\n\nOpen MP4, MKV and other supported files from your file manager. You can use subtitles and word lookup without adding the video to your library or watch history. Visit Settings → Player → Default video player for setup instructions or follow the [guide for your device](https://github.com/1Selxo/Mangatan/blob/v1.3.4/docs/default-video-player.md).\n\nAppearance\n\nThe [Komikku](https://github.com/komikku-app/komikku) layout and color themes now extend across phone, tablet and desktop views. The theme picker keeps your saved color choice. Library covers, chapter lists, navigation and settings adapt to the available space.",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.4/Mangatan-v1.3.4-build.226-c19ca30-ios.ipa",
+          "size": 139757890
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-12-20T09:07:28-05:00",
+          "localizedDescription": "Mangatan 1.3.3 (build 225)\n\nBefore upgrading, back up your local dictionary folder if you may return to an older version. The updated HoshiDicts engine builds \"phf.table\" on first use and removes the old \"hash.table\" and \"bloom.filter\" indexes. Older releases may need the backup to read those dictionaries.\n\nLight novels and EPUBs\n\n• Online chapters, downloaded chapters and imported EPUBs now share a [Hoshi Reader](https://github.com/Manhhao/Hoshi-Reader-Desktop)–inspired reader. Use horizontal or vertical writing with pages or continuous scrolling. Switch layouts without losing your place.\n• Tap or click a word to look it up with the surrounding sentence and mine it to Anki. Selection follows the main text through ruby readings and inline formatting. Swiping to turn a page avoids an accidental lookup.\n• Search, return to a saved passage and follow the active text during speech. Highlights and notes remembers the exact occurrence of a repeated word and keeps each imported volume’s notes separate.\n• Open Illustrations to browse thumbnails, zoom, save or share an image.\n• In Paragraphs and audio, use word lookup, highlighting, directional swipes and optional tap-to-advance or fade-in. Choose 1, 2, 3 or 5 sentences per page. Timed audio keeps whole paragraphs aligned.\n• On Android and iOS, enable volume-button page turns and optionally reverse the buttons. The foreground reader handles them and releases them when the app pauses.\n\nDictionary lookup and Anki\n\n• The popup now uses [Hoshi Reader Android’s selection and gesture code](https://github.com/HuangAntimony/Hoshi-Reader-Android/tree/65ed5cf214a817fa5e6d21b17e0b5975897d430b/app/src/main/assets/hoshi-web). It supports Japanese, Chinese, Korean and English selection, nested lookups, kanji, pitch graphs, on-demand glossary images, swipe dismissal, paged scrolling and E Ink mode. Standalone search has back and forward navigation.\n• In More → Settings → Dictionaries & audio → Dictionary categories, choose Monolingual, Bilingual, None or Exclude per profile. The new Anki fields \"{monolingual-definition}\" and \"{bilingual-definition}\" use the first matching enabled dictionary in each category. Reorder dictionaries to change priority. Category choices also work with Chimahon settings.\n• [HoshiDicts](https://github.com/Manhhao/hoshidicts/compare/e6af33e1ab3241e16b885ec81f048f05d81f766b...34074bdfabd46f18195fc085cd56659871a12cd9) now indexes metadata during import and improves Japanese matches for historical kana, emphatic っ, middle dots, katakana boundaries and forms such as 食べやしない and 食べやしません. Your choice of dictionary content stays the same.\n\nShare a Hachidori library\n\nThanks to @bee-san for [#106](https://github.com/1Selxo/Mangatan/pull/106). Run [Hachidori](https://github.com/bee-san/hachidori) in your browser with [Hachidori Relay for Anki](https://github.com/bee-san/hachidori-anki). In Dictionaries & audio, enter the host address, choose Test connection, then Link library. On the same computer, use \"127.0.0.1\". The default port is \"8771\". Use network sharing only on a trusted network.\n\n• Reader popups and standalone search can use the shared library without a local import. Term and dictionary-specific lookups, kanji, styles, frequency, pitch and images come from the host.\n• The link is read-only. Manage imports, updates, ordering and enabled dictionaries in Hachidori. Mangatan reconnects when the host returns and keeps remote results separate from local ones. Unlink restores the local library and controls. [Setup guide](https://github.com/1Selxo/Mangatan/blob/v1.3.3/docs/hachidori_shared_library.md)\n\nLibrary, History and Browse\n\n• The [Komikku](https://github.com/komikku-app/komikku)–inspired refresh covers phone and tablet navigation, library covers and titles, series banners, genre chips, the More screen and theme styling. Updates and History get separate destinations when there is room.\n• History and Updates share a cover-and-date layout. History shows when you last read or watched a chapter or episode and how far you got. Filter by unread, read, bookmarked or in-library entries. Long-press to select, select all, invert or remove specific entries. Tap a cover to open the series.\n• Browse keeps Latest, Pin and dictionary profile actions in a compact source menu on narrow screens. Dictionary search remains available from More when hidden from the main navigation.\n\nDesktop extensions\n\nOn a new supported desktop installation, Mangatan downloads [M-Extension-Server](https://github.com/1Selxo/M-Extension-Server) and its Java runtime in the background. It checks for stable updates on subsequent launches. Downloads are verified before activation, and the previous working runtime is kept if an update fails. External servers, package-managed installations and custom Java paths stay under your control.\n\nLinux playback and reading\n\n• Fixed a crash path when mpv cannot report video dimensions during startup or a stream change. The [video plugin](https://github.com/1Selxo/media-kit/commit/3cb8516f1262d6ce6ca80fbe7ae1f8038a8c09f6) combines redundant redraws, handles rotation and cleans up pending software frames when the player closes.\n• Video sizing follows the visible physical viewport and source resolution. Window resizing causes fewer texture changes, and custom shader configurations can still use upscaling.\n• The Linux launcher prefers the system exception unwinder when available. On Void Linux with glibc, extract the entire archive and run \"Start-Mangatan\" to use the bundled startup workaround.\n• WebKitGTK 4.1 (2.40 or newer) powers the embedded novel reader, dictionary popups and standalone search. A Flutter fallback handles pages that fail to load. Video playback uses the system \"libmpv.so.2\".\n\nBuild and integration\n\nNative builds now fetch the dictionary submodule in CI. The iOS build prepares its embedded Mihon runtime, Windows builds use shorter paths for native dependencies, and Apple local-network prompts explain shared dictionary access. Regression coverage includes mobile layouts, the Linux render queue, dictionary categories, server updates and a live Hachidori relay check.\n\n[All changes since 1.3.2](https://github.com/1Selxo/Mangatan/compare/v1.3.2...v1.3.3)",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.3/Mangatan-v1.3.3-build.225-153ab0f-ios.ipa",
+          "size": 139744118
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-18T04:45:38-05:00",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.2/Mangatan-v1.3.2-build.224-1fa3e29-ios.ipa",
+          "size": 139595369
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-18T02:57:27-05:00",
+          "localizedDescription": "Mangatan 1.3.1 (build 223)\n\nExtension browsing\n\n• Fixed a startup hang that could leave LNReader sources showing an empty loading grid. Multiple requests now share the same startup process.\n• Fixed relative links and search URLs in LNReader plugins. Kakuyomu's Popular tab now reads rankings from the site's current page data.\n• Manga, anime and novel sources now report stalled Popular, Latest, search and filter requests so you can retry. The timeout is 40 seconds, or 60 seconds for Mihon sources to allow for server startup.\n• Only Mihon sources start the extension server when browsing.\n\nNo server update is required for this patch. Desktop users can keep [M-Extension-Server v1.0.10.0](https://github.com/1Selxo/M-Extension-Server/releases/tag/v1.0.10.0). The iOS sideload build includes [runtime v19](https://github.com/1Selxo/M-Extension-Server/releases/tag/ios-runtime-v19).",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.1/Mangatan-v1.3.1-build.223-dd3071a-ios.ipa",
+          "size": 139519578
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-18T01:41:49-05:00",
+          "localizedDescription": "Mangatan 1.3.0 (build 222)\n\nReading and watching\n\n• In the manga reader, open Series controls to customize the tap grid, detect a reading layout, fit a panel on double tap, or magnify a page while holding it. High-quality scaling and optional sharpening are available on supported renderers.\n• Continuous reading remembers progress inside a page. The reader adjusts preloading to connection speed and memory pressure.\n• In video settings, open Playback to select a second subtitle track, step through frames, view stream statistics or use picture in picture on supported devices. Choose a preferred resolution and a limit for advertised bitrates.\n• The player remembers series preferences, tries alternate streams after failures or long stalls, and prepares the next episode when autoplay is on.\n• Web novels now support colored highlights, notes, chapter and download search, ruby readings, illustrated chapters and a paragraph view. Pair local audio with a matching timed transcript to follow the text. Book preferences include a high-contrast palette, text sizing, pronunciation rules and voices for narration and quoted dialogue. Notes and series preferences stay on this device and are outside library backups.\n\nLibrary and extensions\n\n• Open More → Activity and diagnostics to continue unfinished titles, check sources, see migration suggestions and review performance. Source checks run on request. You choose any replacement source.\n• The download queue can start work within a daily window and pause at a storage limit. Mangatan must be running. Active transfers can finish and existing files are kept.\n• Restore checks the archive and selected sections before writing a Mangatan backup. Error messages now suggest recovery steps for common connection and storage issues.\n• Add LNReader v3, manga or anime repositories under Settings → Browse. New compatibility work covers repository indexes, source identities, image headers, extension loading and Android compatibility.\n\nDesktop users can install [M-Extension-Server v1.0.10.0](https://github.com/1Selxo/M-Extension-Server/releases/tag/v1.0.10.0). The iOS sideload build includes the matching [embedded runtime v19](https://github.com/1Selxo/M-Extension-Server/releases/tag/ios-runtime-v19). Some extensions need a server address, sign-in, or Android-specific functionality.\n\nInstallation notes\n\n• The Windows installer and portable ZIP are for x64. The macOS disk image is for Apple silicon.\n• Linux x86_64 requires a working audio mixer. In a virtual desktop with no sound card, configure an ALSA-compatible audio service such as PulseAudio before starting the app.\n• The iOS IPA requires sideloading and signing. It was built from [4b36f4f](https://github.com/1Selxo/Mangatan/commit/4b36f4fbe3998efe51430f2154f87d644a5275ce), which includes the CocoaPods fix to use the bundled runtime. The app code matches the [desktop tag](https://github.com/1Selxo/Mangatan/compare/v1.3.0...4b36f4fbe3998efe51430f2154f87d644a5275ce).",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.0/Mangatan-v1.3.0-build.222-4b36f4f-ios.ipa",
+          "size": 139534044
+        },
+        {
+          "version": "1.2.26",
+          "date": "2026-10-18T18:02:42-04:00",
+          "localizedDescription": "Mangatan v1.2.26 (build 214)\n\nPerformance, reliability and sync-safety release.\n\n• Measure common flows with a perf harness and speed them up without changing\n  behavior: library unread badges, global search, downloads queueing,\n  extension repository refresh, backup restore, startup settings reads and the\n  Chimahon pre-upload safety audit.\n• Fix Chimahon sync false positives and anime duplicates, and add Chimahon 2.4\n  compatibility with safer sync and restore.\n• Anime: lay out seasons like Anikku and Animiru, fix YouTube timeouts and\n  player robustness, and keep Jellyfin entries working when a source is renamed.\n• Reader: sturdier local imports, downloads and page cropping; track the\n  pointer from Flutter for novel dictionary lookups.\n• Mining: dictionaries, OCR and card export now fail safely.\n• Statistics: never erase history after a failed storage open.\n• Categories: close the order gap when a category is deleted.\n• Extensions: harden extension settings, repositories and uninstall, and manage\n  the desktop extension server's lifetime.\n• iOS: keep the embedded Mihon bridge from crashing the app. Bump the build\n  number to 214.\n\nKnown issues\n\n• Anime seasons are not fully restored by Chimahon or Anikku. Their sync\n  restorer restores each season entry with base data only, so episodes, watch\n  progress, seen state, categories and tracking set on a season in Mangatan\n  reach the synced backup but do not appear in those apps. This is an upstream\n  bug; Chimahon-side changes still sync to Mangatan, and standalone entries\n  sync both ways. Details: [Chimahon sync compatibility](https://github.com/1Selxo/Mangatan/blob/main/docs/chimahon_sync_compatibility.md#known-upstream-issues).\n• Tracking does not work on season entries yet. Tracker linking and\n  progress updates do not currently apply to anime season entries in Mangatan.\n\nFull changelog: [v1.2.25...v1.2.26](https://github.com/1Selxo/Mangatan/compare/v1.2.25...v1.2.26).",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.26/Mangatan-v1.2.26-build.214-f32c5de-ios.ipa",
+          "size": 180264855
+        },
+        {
+          "version": "1.2.25",
+          "date": "2026-10-06T22:58:46-04:00",
+          "localizedDescription": "Mangatan v1.2.25 (build 213)\n\nFix an APKBridge compatibility regression introduced in v1.2.24. Opening Mihon\nsources could fail with HTTP 500 and \"Unrecognized field \"lang\"\".\n\n• Remove unsupported top-level \"lang\" and \"sourceId\" fields from extension\n  requests. Preserve source selection through the supported bridge preferences\n  context, using the real JVM source ID rather than the local database ID.\n• Add manga and anime regression tests against the pinned server's strict\n  \"DataBody\" schema, covering catalogue, details, chapters, pages, videos, and\n  seasons.\n• Preserve existing release notes when the build workflow uploads packages.\n• Bump the iOS build number to 213.\n\nThis is an app-side fix; the pinned embedded runtime and extension server are\nunchanged. Physical device verification remains necessary after installing the\nnew build.\n\nValidation: all 45 Mihon and embedded-bridge tests passed, including strict\nrequest-schema tests for both manga and anime. Static analysis of the changed\nservice and regression test reported zero errors; formatting and whitespace\nchecks passed.\n\nFull changelog: [v1.2.24...v1.2.25](https://github.com/1Selxo/Mangatan/compare/v1.2.24...v1.2.25).",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.25/Mangatan-v1.2.25-build.213-b399d66-ios.ipa",
+          "size": 180109929
+        },
+        {
+          "version": "1.2.24",
+          "date": "2026-10-06T18:40:08-04:00",
+          "localizedDescription": "Mangatan v1.2.24 — build 212\n\nThis release integrates [Mangayomi v0.9.8](https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.8) while preserving Mangatan's custom reader, player, OCR, dictionary lookup, subtitle mining, Anki export, EPUB support, Chimahon sync, and embedded iOS Mihon runtime.\n\nChangelog\n\nLocal manga and reading\n• Fix the Windows crash showing “Null check operator used on a null value” when opening local image-folder manga. Folder pages now retain their file paths instead of requiring image bytes.\n• Allow local folders and archives to open without remote source/language metadata.\n• Resolve completed downloads from disk before contacting an extension, so downloaded chapters can open offline or with the extension unavailable.\n• Move chapter page URL caching to disk, clear the cache when retrying a chapter, and refresh expired Mihon proxy URLs.\n• Calculate reader progress from the loaded chapter's page count.\n\nLinux playback\n• Include and pin the complete renderer backport of [Predidit's X11 hardware-rendering fix](https://github.com/Predidit/media-kit/commit/df5a969e617a1ce038d5cca46bedcfa1970a7dc6).\n• Use native X11/Wayland EGL display discovery and a dedicated rendering thread with an isolated EGL context.\n• Defer texture deletion until it can run in the correct rendering context.\n• Retain Mangatan's system libmpv integration.\n\nDownloads and OCR\n• Preserve download progress, queue ordering, and preferred video streams.\n• Improve interrupted video retries, including range requests and servers that respond with a full file instead.\n• Improve video OCR text sizing and character hit testing while retaining the translucent overlay appearance.\n\nUpstream improvements\n• Add scheduled library refresh support and Linux window-position/size persistence.\n• Improve AniList rate-limit retries and Trakt tracking, including season mapping and watchlist sections; prioritize series in the Trakt library.\n• Merge compatible LNReader extension, HTTP, source-handling, and shared utility improvements.\n• Update dependencies and translations, including Korean localization.\n• Adapt file selection to the updated file-picker API and defer Windows WebView initialization until after the app window starts.\n\nMihon and iOS\n• Improve multi-source extension request routing and Cloudflare proxy handling while retaining Mangatan's bridge retries and image/media proxy behavior.\n• Preserve lazy OpenJDK Zero startup, foreground listener suspension/restart, and explicit Android Proxy Server support.\n• Bump the iOS build number to 212.\n\nDownloads and validation\n\nWindows installer and portable ZIP, Linux archive, macOS ARM64 DMG, and the sideloadable iOS IPA are attached below. Both release-build workflows completed successfully. Windows/Linux Chimahon sync contract checks and CI analysis also passed; the separate debug-build CI jobs failed.\n\nLocal static analysis reports zero errors, and the affected bridge, local chapter, archive, download, Mihon, backup, queue, novel, and Chimahon regression checks passed after fixes. Physical X11 playback and iPhone startup still need device validation. Ten LNReader tests remain unverified locally because the native QuickJS DLL was unavailable.\n\nSource commit: [\"28e8cf77\"](https://github.com/1Selxo/Mangatan/commit/28e8cf773461293a3920e940b1275c0ea369e77c).\n\nFull changelog: [v1.2.23…v1.2.24](https://github.com/1Selxo/Mangatan/compare/v1.2.23...v1.2.24)",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.24/Mangatan-v1.2.24-build.212-28e8cf7-ios.ipa",
+          "size": 180110491
+        },
+        {
+          "version": "1.2.23",
+          "date": "2026-09-20T02:21:12-04:00",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.23/Mangatan-v1.2.23-build.211-1f74d2e-ios.ipa",
+          "size": 179216763
+        },
+        {
+          "version": "1.2.22",
+          "date": "2026-09-13T08:58:18-04:00",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.22/Mangatan-v1.2.22-build.209-63d747f-ios.ipa",
+          "size": 179041178
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.associated-domains",
+          "keychain-access-groups",
+          "aps-environment"
+        ],
+        "privacy": {}
+      },
+      "version": "1.3.4",
+      "versionDate": "2026-12-20T15:11:15-05:00",
+      "versionDescription": "Mangatan 1.3.4 (build 226)\n\nJimaku subtitles\n\nWhen an anime and a live-action series share a title, Mangatan now downloads matching SRT tracks from both. For example, open *Hana Yori Dango* S01E01 and use Search Jimaku to find the anime subtitles and both versions of the live-action subtitles. Choose the track that matches your video in the subtitle menu.\n\n• Multiple matches get [Anime] or [Live action] labels. Files with the same name stay separate, including in offline downloads.\n• Mangatan checks the season when it can identify one, including Japanese drama filenames such as \"花より男子２nd ＃01.srt\".\n• If a subtitle download fails, the other successful tracks remain available.\n\nSubtitle appearance and lookup\n\n• Open Settings → Player → Subtitles & Jimaku to adjust font weight from 100 to 900, set shadow thickness or turn off automatic outlines and set the thickness yourself.\n• In Subtitle regex, preview changes as you remove speaker names, music symbols and bracketed text, combine lines or enter a custom pattern.\n• Desktop subtitles sit closer to the bottom of the video. Moving the pointer to a word for lookup keeps the subtitles in place and the playback controls out of the way.\n\nOpen local videos\n\nOpen MP4, MKV and other supported files from your file manager. You can use subtitles and word lookup without adding the video to your library or watch history. Visit Settings → Player → Default video player for setup instructions or follow the [guide for your device](https://github.com/1Selxo/Mangatan/blob/v1.3.4/docs/default-video-player.md).\n\nAppearance\n\nThe [Komikku](https://github.com/komikku-app/komikku) layout and color themes now extend across phone, tablet and desktop views. The theme picker keeps your saved color choice. Library covers, chapter lists, navigation and settings adapt to the available space.",
+      "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.4/Mangatan-v1.3.4-build.226-c19ca30-ios.ipa",
+      "size": 139757890
+    },
+    {
+      "name": "LatentJam",
+      "bundleIdentifier": "io.github.nikitasud.latentjam.kmp",
+      "developerName": "LatentJam Project",
+      "subtitle": "Local music player with an on-device recommender. No account, no network.",
+      "localizedDescription": "LatentJam is a music player for the files on your phone that understands what your library sounds like. A small neural model runs on the device and listens to your tracks in the background, so SMART mode can queue the next song from your own collection. There is no account, no catalogue and no network permission: nothing about your listening leaves the phone.\n\n\nSMART queue: the next track picked from your library by sound, by its tags and by what a compact offline pack knows about 350,000 artists — their language, era and style. The queue avoids big jumps in energy.\nFor You: rows for this time of day, the phase you are in, one wildcard, and a sonic journey across the library.\nSearch that ranks like you expect: title, artist, album and genre first, then the lyrics in your files, then meaning, in any of twenty languages. A year or decade in the query (\"80s\", \"1985\") keeps results to those years.\nA map of your library: clusters are your genres as the model hears them.\nA player built for touch: the cover flips to the track's facts, holds for actions and swipes between tracks; a live seek bar with fine scrubbing and the lyric line under the handle; pause and resume fade instead of cutting.\nLyrics: timed lyrics follow the song, and a tap on a line seeks there.\nEvery tag the file carries: all genres, credited artists and the original release year, read from FLAC, Opus and mp3. Albums play in disc and track order, and a collaboration is listed under every artist it names.\nA real player underneath: playlists with M3U import and export and independent custom and recently added track orders, album, artist, genre and folder browsing behind an A–Z rail, with folders also as a tree, crossfade and volume normalization, a duplicate finder that says which copy to keep, statistics, tag editing, local backup and restore.\nOn the home screen and in the car: three widgets, a Quick Settings tile and an Android Auto browse tree.\nYour pages, your order: show, hide and reorder the browsing pages, and choose the one it opens on.\n18 languages, including Russian, Romanian, Arabic, Hebrew, Chinese, Japanese and Korean.\n\n\nSMART gets good once a chunk of your library has been analysed in the background; leaving the phone charging overnight speeds that up.\n\nSource: LatentJam",
+      "iconURL": "https://raw.githubusercontent.com/Nikita-sud/latentjam/main/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "#8E24AA",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.9.9",
+          "buildVersion": "50",
+          "date": "2026-12-20T14:28:09-05:00",
+          "localizedDescription": "AAC and M4A files that stuttered on some Android versions now play through a decoder of LatentJam's own, the equaliser's graph behaves, and playback needs less memory on phones with a small heap. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.9/LatentJam-v0.9.9-unsigned.ipa",
+          "size": 46349315,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "0.9.8",
+          "date": "2026-12-10T15:15:25-05:00",
+          "localizedDescription": "Any audio file can be opened and played without adding it to the library, each output gets its own level for sensitive headphones, and the equaliser keeps the presets you save. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.8/LatentJam-v0.9.8-unsigned.ipa",
+          "size": 46345730
+        },
+        {
+          "version": "0.9.7",
+          "date": "2026-12-01T01:57:39-05:00",
+          "localizedDescription": "Folders can be albums again, the sound of a video can become a track, moved files keep their history on Android 11+, and SMART builds its queues with a new engine. Plus a long list of fixes on Android and iOS. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.7/LatentJam-v0.9.7-unsigned.ipa",
+          "size": 46134642
+        },
+        {
+          "version": "0.9.6",
+          "date": "2026-11-24T13:55:09-05:00",
+          "localizedDescription": "A release of fixes: more than a hundred of them, across playback, history, the library, tags, backups and analysis, on Android and on iOS. Two things are new: a smart crossfade, and albums that play without gaps on iPhone. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.6/LatentJam-v0.9.6-unsigned.ipa",
+          "size": 46300119
+        },
+        {
+          "version": "0.9.5",
+          "date": "2026-11-15T06:26:57-05:00",
+          "localizedDescription": "SMART can now be switched off, so LatentJam also works as a plain music player. Apple Lossless files play and are analysed on Android, playlists show how long they play and can be pinned to the home screen, and a deleted playlist can be brought back. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.5/LatentJam-v0.9.5-unsigned.ipa",
+          "size": 46155628
+        },
+        {
+          "version": "0.9.4",
+          "date": "2026-11-05T03:52:50-05:00",
+          "localizedDescription": "Your Last.fm history imported straight from a CSV file, sorting by date added and date modified, and SMART queues that fit better: cleaner, with artist names merged and every genre and language of a track counted. Crossfade no longer restarts the next song. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.4/LatentJam-v0.9.4-unsigned.ipa",
+          "size": 46060442
+        },
+        {
+          "version": "0.9.3",
+          "date": "2026-10-29T09:58:59-04:00",
+          "localizedDescription": "Crossfades that really overlap, a SMART engine retrained on licence-clean data that can now learn from your own habits, and your ListenBrainz history imported in one go. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.3/LatentJam-v0.9.3-unsigned.ipa",
+          "size": 41746122
+        },
+        {
+          "version": "0.9.2",
+          "date": "2026-10-21T12:28:31-04:00",
+          "localizedDescription": "Make LatentJam look the way you like: your own accent colour, pure black, rounder or sharper shapes, five page-header styles and a left-handed layout. Statistics now show how you listen, not only how much, several playlists import at once, and seeks and skips no longer click. Still fully on-device: no account, no catalogue, no network. Nothing about your listening leaves the phone.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.2/LatentJam-v0.9.2-unsigned.ipa",
+          "size": 45104282
+        },
+        {
+          "version": "0.9.1",
+          "date": "2026-10-16T00:48:43-04:00",
+          "localizedDescription": "A fixes release for 0.9.0: the equalizer and bass boost no longer depend on the phone's own audio effects, skipped songs stop counting as plays, playlists from Windows tools import in full, and the Map no longer crashes under a screen reader. Still fully on-device: no account, no catalogue, no network. Nothing about your listening leaves the phone.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.1/LatentJam-v0.9.1-unsigned.ipa",
+          "size": 44653991
+        },
+        {
+          "version": "0.9.0",
+          "date": "2026-10-12T10:29:10-04:00",
+          "localizedDescription": "Browse your folders as a tree, sort any playlist, heart a whole selection at once, and bring playlists over from other players with far fewer misses. SMART now plans without its two learned models, Refresh finds music Android had not indexed, and the app needs less memory. Still fully on-device: no account, no catalogue, no network — nothing about your listening leaves the phone.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.0/LatentJam-v0.9.0-unsigned.ipa",
+          "size": 40716138
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "LatentJam uses your on-device music library to organize tracks and make private recommendations locally."
+        }
+      },
+      "version": "0.9.9",
+      "versionDate": "2026-12-20T14:28:09-05:00",
+      "versionDescription": "AAC and M4A files that stuttered on some Android versions now play through a decoder of LatentJam's own, the equaliser's graph behaves, and playback needs less memory on phones with a small heap. Still fully on-device: no account, no catalogue, no network.",
+      "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.9/LatentJam-v0.9.9-unsigned.ipa",
+      "size": 46349315
+    },
+    {
+      "name": "AnymeX",
+      "bundleIdentifier": "com.ryan.anymex",
+      "developerName": "RyanYuuki",
+      "subtitle": "GitHub project request: RyanYuuki/AnymeX.",
+      "localizedDescription": "GitHub project request: RyanYuuki/AnymeX.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ryan.anymex-b844eba2cde7.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v3.2.3",
+          "buildVersion": "45",
+          "date": "2026-12-20T13:53:33-05:00",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+          "size": 91007343,
+          "sha256": "13af49187ffedd3781bc800ad0ed95d0457bf6da0caf34e217817b0e63e7945a"
+        },
+        {
+          "version": "3.2.3",
+          "date": "2026-12-20T13:53:13-05:00",
+          "localizedDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7bb5ecbd) add local image attachments and improve KLIPY picker (711) by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/d83c1c43) add pdf, md, and fb2 support for novels and clean chapter names by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/d9181396) clean up offline home, refresh, and default tabs by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7c133e7b) improve add local entry page, tabs, and picked file saving by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/a5472ea0) add tracker service keyboard shortcuts by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7fe57a2c) customizable keyboard shortcuts for desktop by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/fdcae53c) separate AniList background notifications toggle and tap navigation (678) by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/86756d96) add translation support for synopses, cast & profile bios, and comments (681) by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b955b3a1) add cross-platform auto backup (682) by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/20481fd6) redesign selection tiles with expressive grouping, animations, and tab icon support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8466e54c) add unified Service Settings with customizable home lists, carousels, and title overrides by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/ebb6b1d7) Redesigned Extension Testing page and updated Extension Settings tab bar by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/ed45f0f4) Added expressive spring pill animations and more compact tab bars by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/275f70f8) Redesigned Search page with new filter pane, trending searches, and floating controls by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/a2dd0d3b) background AniList notifications via WorkManager and AlarmManager (674) by @Shebyyy\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9047a2b9) keep picked files after adding a new local entry by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/1ed63712) show right chapter progress and book icon for novel cards by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/4b5eb45d) Fixed desktop titlebar spacing and refreshed reader, player, and extension headers by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/d55b8859) fixed bridge resetting every boot by @RyanYuuki\n\n\n🔧 Refactors\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/aaece4a5) streamline Settings screen by merging related categories by @RyanYuuki\n\n\n🚀 Performance Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/57c43f6e) Cached filter metadata and reduced redundant AniList API requests by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/77d1aef2) bump version to v3.2.3 (patch release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/a1978a65) sync anymex_extension_runtime_bridge to f6bc2c by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6637ab07) analyzer speedup by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b288bd5d) plugin ref update by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b3ee303f) UI polish across media details, profiles, cards, and dependencies by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/2b052e96) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.3/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+          "size": 91007343
+        },
+        {
+          "version": "v3.2.2",
+          "buildVersion": "44",
+          "date": "2026-11-30T15:04:01-05:00",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
+          "size": 88779730,
+          "sha256": "66529b3023e4d2995974da5878b109f5566c67a2f2457240874e3edf81b8e4a3"
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-11-30T15:03:43-05:00",
+          "localizedDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/57a2892e) remaining time toggle + orientation lock when lock mode is on by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/758d7a3c) new player engine (airplay, ios pip)  avplayer for ios, exo player for android by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/94f87aca) optional blur control for sheets and dialog by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/22d47e35) before and after full screen preview for shaders and colors by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/e3df4d46) full dns support for bridge as well by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/821c1c84) more translations by @maxcodl\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/413933c6) keyboard closing issue fix by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b5219169) fixed black lines between images by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7e1f13ef) fixed dc rpc issues by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9665368b) fixed scanlator index mismatching issue on chapter section by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/883f1eae) fixed heart icon not updating immediately by @RyanYuuki\n\n\n🎨 Style Changes\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/cc355083) improved ui of episode tiles of all styles by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/afe65236) bump version to v3.2.2 (patch release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/45348044) update bridge plugin ref by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9274a661) ran dart fix by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/51f3ac45) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.2/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
+          "size": 88779730
+        },
+        {
+          "version": "v3.2.1",
+          "buildVersion": "43",
+          "date": "2026-11-25T12:43:31-05:00",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.1/AnymeX-iOS-v3.2.1.ipa",
+          "size": 84925840,
+          "sha256": "19ba689dc4ef51662d879566e4082237a3bcce519290fcebb43b4aae876528ee"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-11-25T12:09:16-05:00",
+          "localizedDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5acc212c) better visuals presets by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/1a9a3a5f) crash detector, safe mode, better logging by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5c0f2bae) more translations and added remaining translation keys across app by @maxcodl\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/423ef65a) anilist story support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9cd45cb7) seek preview, chapters for anime opening and endings by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/04e23044) episode metadata provider by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/20ec00b2) tile icon shape changer by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8701dad0) logger improved and proper screen for logger by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6b05f1d3) multi language support by @maxcodl\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/560ad9d9) ui and functionality improvement of player sheets by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b6caa16c) manga image upscaler support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/29b7d9b9) ui enhancements throughout the entire app by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5e588653) player comp preview, reader comp previews, reorganized settings by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6c000890) notification settings for anilist by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/72581993) card customization by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/2d15377a) partial anilist notification support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/2ff00737) ui improvements on details page, performance improved, animation jank fixes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6d57989f) tons of ui settings for details page and animations added by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/819c19d3) mesh blur, blur customization of details page by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/57e1b1c7) liquid nav bar theme (experimental) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/4f1751f5) option for clearing cache cookies etc for individual sources by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7831546b) details page customization by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7b6643a9) dynamic settings search by @RyanYuuki\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/04205cee) filler detection for some episodes where title says [filler] by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/af9ed0f2) fixed dialog scroll not working by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/127055d4) story viewer page fixes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9327fe3f) player seek preview getting stuck fixed by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/42e83243) fixed lnreader, anizen stream method pulls by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9ed60154) fixed crash on player due to ram alloc by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/c50705e7) fixed monitor brightness fuckery by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/18960f99) fixed login issues by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/800ecd67) fixed dotfile being dropped due to agp tantrum by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/621850e3) fixed an issue with .env being excluded on android by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/dc8142e8) fixed non transparent window on details page and lags during navigation by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8a747a48) fixed crashing on details page by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/bc597aa8) path sanitization causing errors on windows by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/033b3883) attempt at fixing crashes due to lib conflicts and undefined methods by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8337d4ed) fixed anilist ratelimit issues with cold caches, interceptor for waiting by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/c58a2af3) fixed inaccurate liquid background preview & useless commentum calls by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7a43bb77) fixed broken media color by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/ac376905) copy exact pattern from build.yml by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/0b5a99cd) use python to write envnew file by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8498aa81) use echo instead of heredoc for env export by @Shebyyy\n\n\n🔧 Refactors\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/84f463e0) organized refresh rate option by @RyanYuuki\n\n\n🎨 Style Changes\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/1c11e21a) some ui enhancement on manga settings sheet by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/e94d425a) fixed a minor overflow by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b0adcac1) ui ux improvement of player settings and cast by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/308922fd) bad radius on tiles and details page chips improvement, seasons card improvement by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/36b5f04f) fixed list editor having trash paddings by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/d4ff4f85) anilist profile page enhancement by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8b13904a) ui enhancements on details page by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/60b6a952) ux improvement for source manager page by @RyanYuuki\n\n\n🚀 Performance Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/bb01e0f4) fixed lag on keyboard popup by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/4d01d233) performance gain on details page, carousel, proper caching on anilist by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/37c47097) performance improvement by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/3fca1f5a) minor performance improvements by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8b220d4a) bump version to v3.2.1 (patch release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/e6aa531c) misc ui, reader, details, and extension settings updates by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/458af2c5) migrated to kotlin dsl by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/18faff6d) flutter update to latest stable (build error fixed) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/89ee9072) remove env export workflow by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/ae581510) one-time env export by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b4550268) update sideloading source by @ghost\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b96519f5) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.1/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.1/AnymeX-iOS-v3.2.1.ipa",
+          "size": 84925840
+        },
+        {
+          "version": "v3.2.0",
+          "buildVersion": "42",
+          "date": "2026-10-27T15:37:12-04:00",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.0/AnymeX-iOS-v3.2.0.ipa",
+          "size": 80589346,
+          "sha256": "2f354bd40d7abba9ac078696401951a390d840ff2749a27780c8919757c5b396"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-10-27T14:49:08-04:00",
+          "localizedDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6beae5c1) url nav, deeplink support for fcm by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/3bb0908d) torrent file selector in player by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b61e9b75) cf bypass and webview support for linux by @RyanYuuki\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9975e4c0) fixed a grey screen when accessing released media on different services by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6db545c5) fixed visibility issues on light mode by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/ac97c83d) fixed rhttp disposing causing network reqs to fail by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/20fb3809) fixed torrent broken on mobile by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/fc84a627) fixed login and webview on desktops by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8f979177) bump version to v3.2.0 (minor release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/afbcc1b3) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.0/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.0/AnymeX-iOS-v3.2.0.ipa",
+          "size": 80589346
+        },
+        {
+          "version": "8f97917728bb372e87dc658bfca872bc2b7d2883",
+          "buildVersion": "42",
+          "date": "2026-10-27T14:27:48-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-8db2c3605eae44bc87ee9ea3d15d9c43-8f97917728bb372e87dc658bfca872bc2b7d2883-f39b172a0739.ipa",
+          "size": 80589367,
+          "sha256": "f39b172a0739f87ff9fc94a964015b17318a516f8afb39c9dcfc79002675a3b9"
+        },
+        {
+          "version": "v3.1.9",
+          "buildVersion": "41",
+          "date": "2026-10-25T15:44:00-04:00",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.1.9/AnymeX-iOS-v3.1.9.ipa",
+          "size": 81113053,
+          "sha256": "057dbcd47f9e6c56ce57d88934450c7557b4d4c848e731961466cb79a1615b1d"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v3.2.3",
+      "versionDate": "2026-12-20T13:53:33-05:00",
+      "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+      "size": 91007343
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "localizedDescription": "SideInstaller\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
+      "tintColor": "#FF2D55",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v2.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T13:52:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.6.0-25a2f47785e1.ipa",
+          "size": 13030842,
+          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346"
+        },
+        {
+          "version": "v2.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-10T06:15:15-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+          "size": 12088921,
+          "sha256": "0f684287ff18635673c1df88bc355944ca88edf0ed62703b099b386f402b24bf"
+        },
+        {
+          "version": "v2.4.2",
+          "buildVersion": "1",
+          "date": "2026-12-07T04:15:00-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
+          "size": 12014652,
+          "sha256": "fefb1eb935a8f0e11f1a821fd7cdf97bdc76f60783bcd5554aa25d84bb4f6385"
+        },
+        {
+          "version": "v2.4.1",
+          "buildVersion": "1",
+          "date": "2026-12-04T03:36:13-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
+          "size": 11996821,
+          "sha256": "620a204073f98705288ad9d29e4b61d312a3579d7daef83fc8d6dc0adcb0627b"
+        },
+        {
+          "version": "v2.4.0",
+          "buildVersion": "1",
+          "date": "2026-11-30T17:11:26-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
+          "size": 11989802,
+          "sha256": "197548951227d01af31a3b40015084fdd90da712247b50136d83cf2465ff4f32"
+        },
+        {
+          "version": "v2.1.0",
+          "buildVersion": "1",
+          "date": "2026-11-16T13:27:35-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
+          "size": 10860622,
+          "sha256": "5b69089fa88d00d18c4ae8ce8ed5d665d8a15220e06aad953b13446cb3d4a529"
+        },
+        {
+          "version": "v2.0.1",
+          "buildVersion": "1",
+          "date": "2026-11-12T15:00:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
+          "size": 10770716,
+          "sha256": "7637cdf901bfd7d8c553530065852c8d1cca5019a706709227ab7ec673cfadc0"
+        },
+        {
+          "version": "v2.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-12T11:22:11-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
+          "size": 10634541,
+          "sha256": "f07738dc8bd16607bcf150a131c730e77b0f1c539bdcf857aaa565c2f8db182e"
+        },
+        {
+          "version": "v1.7.0",
+          "buildVersion": "1",
+          "date": "2026-11-09T12:55:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
+          "size": 10739837,
+          "sha256": "47b88cb666a400a51e8f3fc601c07a8299a384bb4685e7287d59d131152cbeb1"
+        },
+        {
+          "version": "v1.6.5",
+          "buildVersion": "1",
+          "date": "2026-11-02T17:21:12-05:00",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
+          "size": 10380171,
+          "sha256": "0ae47fc35e8024d14438feccfb5e990851a15795494fe6b6f7aa8afe2dc4a4e2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v2.6.0",
+      "versionDate": "2026-12-20T13:52:22-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.6.0-25a2f47785e1.ipa",
+      "size": 13030842
+    },
+    {
+      "name": "Neroli",
+      "bundleIdentifier": "org.jmillz269.neroli",
+      "developerName": "JMillz269",
+      "localizedDescription": "Neroli\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "06d247bd892bebe3e933435a1a39d73ebcac2718",
+          "buildVersion": "0",
+          "date": "2026-12-20T13:49:05-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-06d247bd892bebe3e933435a1a39d73ebcac2718-4430ea76badf.ipa",
+          "size": 12557771,
+          "sha256": "4430ea76badf8ddce6c0eb74364f611fbf6c5124b9a2c8476a0039fa1923577c"
+        },
+        {
+          "version": "38afab4692969ef8b7b46e7f83dc1c993d9e9b73",
+          "buildVersion": "0",
+          "date": "2026-12-20T12:01:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-38afab4692969ef8b7b46e7f83dc1c993d9e9b73-8f4e7208ed35.ipa",
+          "size": 12561527,
+          "sha256": "8f4e7208ed35705af153d05c84ebad143752c0e3185f55fcf308be1dcffdcce6"
+        },
+        {
+          "version": "a1e0b7332bd7482cc9c4fd6429d0283e124aad2f",
+          "buildVersion": "0",
+          "date": "2026-12-20T10:17:27-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a1e0b7332bd7482cc9c4fd6429d0283e124aad2f-524dbe35f31c.ipa",
+          "size": 12558205,
+          "sha256": "524dbe35f31c969f63408ae7e80a2c3a91c9d764eb25be72c42663f36fe8eb46"
+        },
+        {
+          "version": "f4c3598e41a8d04caa51d3845fd97a5daea1b243",
+          "buildVersion": "0",
+          "date": "2026-12-20T09:52:52-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-f4c3598e41a8d04caa51d3845fd97a5daea1b243-2ada3027067e.ipa",
+          "size": 12552623,
+          "sha256": "2ada3027067e88011cedfbcc66d7e9d8a2b17b2ea61856b7778194ff6040670d"
+        },
+        {
+          "version": "43dd41d5b1875ded4cab11632e2990d77b9f3ea0",
+          "buildVersion": "0",
+          "date": "2026-12-19T20:27:24-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-43dd41d5b1875ded4cab11632e2990d77b9f3ea0-86b8012ca4a4.ipa",
+          "size": 12551997,
+          "sha256": "86b8012ca4a4e4ba75cd2a9324f6d723808bf293e4a61895c7b683daeb7ad9b5"
+        },
+        {
+          "version": "a56df626bc93a5113406797ad9f1315e0bc9354b",
+          "buildVersion": "0",
+          "date": "2026-12-19T20:01:08-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a56df626bc93a5113406797ad9f1315e0bc9354b-a81e8485ba51.ipa",
+          "size": 12550348,
+          "sha256": "a81e8485ba51f35375220fdc74a747b5f35955678f87fb41fe24887329b4c0f0"
+        },
+        {
+          "version": "709bba2a0effbb2fb9f3220c29023f3eddc7da25",
+          "buildVersion": "0",
+          "date": "2026-12-19T19:29:55-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-709bba2a0effbb2fb9f3220c29023f3eddc7da25-143d497c49cb.ipa",
+          "size": 12550481,
+          "sha256": "143d497c49cb69750748fcede4830ef3c801f54e939daa0fc52ab6f01d6e5a06"
+        },
+        {
+          "version": "fd8d9cd27a3a34758b8be45f4fd69f72e920ccb5",
+          "buildVersion": "0",
+          "date": "2026-12-19T18:26:08-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-fd8d9cd27a3a34758b8be45f4fd69f72e920ccb5-f83b470fdca8.ipa",
+          "size": 12544814,
+          "sha256": "f83b470fdca823ddb0f2cc923cb3ea0ffc27cdc46ccd981b2397227744b26391"
+        },
+        {
+          "version": "9e8498c112f5222759dca0fa16be800d635d0ba1",
+          "buildVersion": "0",
+          "date": "2026-12-19T17:57:40-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-9e8498c112f5222759dca0fa16be800d635d0ba1-7b5291012dab.ipa",
+          "size": 12545693,
+          "sha256": "7b5291012dabfc05cead3da096fd14cd1e88d3d506bfa062c224df9a16888e1b"
+        },
+        {
+          "version": "076eff671429f7923e5deffe9ccd9b3000cd1152",
+          "buildVersion": "0",
+          "date": "2026-12-19T17:01:01-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-076eff671429f7923e5deffe9ccd9b3000cd1152-e39f2eb4f3cc.ipa",
+          "size": 12547059,
+          "sha256": "e39f2eb4f3cc16240dc42e02b1595d41b4f33a0aecf2b5cc077dd0dce9572571"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "06d247bd892bebe3e933435a1a39d73ebcac2718",
+      "versionDate": "2026-12-20T13:49:05-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-06d247bd892bebe3e933435a1a39d73ebcac2718-4430ea76badf.ipa",
+      "size": 12557771
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "Native Swift Pixiv client for iPhone and iPad.",
+      "localizedDescription": "Native Swift Pixiv client for iPhone and iPad, built for Liquid Glass.\n\nFeatures:\n- Pure Swift UI, true-black Dark Mode, and iPad layouts\n- Illustrations, manga, auto-playing Ugoira, rankings, and 10+ Pixivision article formats\n- Multi-dimensional tag, AI, and bookmark filtering across artworks and novels\n- CoreText light novel reader with page-turn animations and bilingual reading\n- Offline system translation and optional custom AI translation\n- Reverse image search via SauceNAO, Ascii2D, and Trace.moe\n- Blur/hide content filters, Face ID lock, and local browsing stats\n\nRequires iOS / iPadOS 26.0+. Free and open source under GNU GPL v3.\n\nSource: PixAP",
+      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
+      "tintColor": "#42A5F5",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-01-home.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-02-detail.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-03-search.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-04-ranking.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-05-profile.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-06-novel-bilingual.jpg",
+            "width": 945,
+            "height": 2052
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-07-stats.jpg",
+            "width": 945,
+            "height": 2052
+          }
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-01-home.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-02-detail.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-03-profile.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-04-novel-bilingual.jpg",
+            "width": 2048,
+            "height": 1536
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.4.4",
+          "buildVersion": "576",
+          "date": "2026-12-20T12:30:08-05:00",
+          "localizedDescription": "- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
+          "size": 17240268,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.4.3",
+          "buildVersion": "575",
+          "date": "2026-12-19T12:08:53-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
+          "size": 17129605,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.4.1",
+          "buildVersion": "573",
+          "date": "2026-12-14T08:43:36-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+          "size": 16942510,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.4.0",
+          "buildVersion": "572",
+          "date": "2026-12-13T12:14:43-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\n**Major Update**: A major refresh for novels, unified history, and smoother everyday performance.\n\n- **Refreshed Novel Experience**: Redesigned novel details, series chapters, and novel search, with automatic last-read tracking per series and smoother page turns and bilingual translation.\n- **Unified History & Privacy Lock**: Illustration and novel history now live in one place with separate clear options, plus new History & Stats Lock and Filter History toggles.\n- **Easier Viewing & Search**: Tap to translate images right from the photo viewer bar, one-tap save all in artwork detail (or long-press a single image), and enjoy a pinned search bar with a quick scroll-to-top button.\n- **Faster & More Reliable**: Noticeably smoother long-manga scrolling, animated artwork playback, feed loading, and cache handling.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
+          "size": 16526416,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.3.9",
+          "buildVersion": "571",
+          "date": "2026-12-12T09:38:40-05:00",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Swipe-to-Switch & Edge Return**: Swipe smoothly through artworks from any list with automatic tail loading; right-edge swipe-back now works seamlessly alongside swipe-to-switch with instant interactive zoom-back from both edges.\n- **Smoother Photo Viewer Paging**: Improved horizontal paging responsiveness whether zoomed in or at 1x, preserving silky panning inertia while making boundary page turns effortless and resetting zoom on page changes.\n- **Reliability & Polish**: Hardened preference migration across upgrades, sped up the multi-page quick-jump guide, and streamlined settings and UI copy.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
+          "size": 15834359,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Take a photo to run reverse image search via SauceNAO, Ascii2D, or Trace.moe.",
+          "NSFaceIDUsageDescription": "Protect your app, browsing history, and local statistics with Face ID.",
+          "NSPhotoLibraryAddUsageDescription": "Save illustrations and manga pages directly to your Photo Library.",
+          "NSPhotoLibraryUsageDescription": "Access your Photo Library to save artworks, organize albums, and pick images for reverse image search."
+        }
+      },
+      "version": "2.4.4",
+      "versionDate": "2026-12-20T12:30:08-05:00",
+      "versionDescription": "- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
+      "size": 17240268
+    },
     {
       "name": "Madeira",
       "bundleIdentifier": "com.willfaust.madeora",
@@ -213,104 +916,6 @@
       "size": 4250537
     },
     {
-      "name": "Neroli",
-      "bundleIdentifier": "org.jmillz269.neroli",
-      "developerName": "JMillz269",
-      "localizedDescription": "Neroli\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "a1e0b7332bd7482cc9c4fd6429d0283e124aad2f",
-          "buildVersion": "0",
-          "date": "2026-12-20T10:17:27-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a1e0b7332bd7482cc9c4fd6429d0283e124aad2f-524dbe35f31c.ipa",
-          "size": 12558205,
-          "sha256": "524dbe35f31c969f63408ae7e80a2c3a91c9d764eb25be72c42663f36fe8eb46"
-        },
-        {
-          "version": "f4c3598e41a8d04caa51d3845fd97a5daea1b243",
-          "buildVersion": "0",
-          "date": "2026-12-20T09:52:52-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-f4c3598e41a8d04caa51d3845fd97a5daea1b243-2ada3027067e.ipa",
-          "size": 12552623,
-          "sha256": "2ada3027067e88011cedfbcc66d7e9d8a2b17b2ea61856b7778194ff6040670d"
-        },
-        {
-          "version": "43dd41d5b1875ded4cab11632e2990d77b9f3ea0",
-          "buildVersion": "0",
-          "date": "2026-12-19T20:27:24-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-43dd41d5b1875ded4cab11632e2990d77b9f3ea0-86b8012ca4a4.ipa",
-          "size": 12551997,
-          "sha256": "86b8012ca4a4e4ba75cd2a9324f6d723808bf293e4a61895c7b683daeb7ad9b5"
-        },
-        {
-          "version": "a56df626bc93a5113406797ad9f1315e0bc9354b",
-          "buildVersion": "0",
-          "date": "2026-12-19T20:01:08-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a56df626bc93a5113406797ad9f1315e0bc9354b-a81e8485ba51.ipa",
-          "size": 12550348,
-          "sha256": "a81e8485ba51f35375220fdc74a747b5f35955678f87fb41fe24887329b4c0f0"
-        },
-        {
-          "version": "709bba2a0effbb2fb9f3220c29023f3eddc7da25",
-          "buildVersion": "0",
-          "date": "2026-12-19T19:29:55-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-709bba2a0effbb2fb9f3220c29023f3eddc7da25-143d497c49cb.ipa",
-          "size": 12550481,
-          "sha256": "143d497c49cb69750748fcede4830ef3c801f54e939daa0fc52ab6f01d6e5a06"
-        },
-        {
-          "version": "fd8d9cd27a3a34758b8be45f4fd69f72e920ccb5",
-          "buildVersion": "0",
-          "date": "2026-12-19T18:26:08-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-fd8d9cd27a3a34758b8be45f4fd69f72e920ccb5-f83b470fdca8.ipa",
-          "size": 12544814,
-          "sha256": "f83b470fdca823ddb0f2cc923cb3ea0ffc27cdc46ccd981b2397227744b26391"
-        },
-        {
-          "version": "9e8498c112f5222759dca0fa16be800d635d0ba1",
-          "buildVersion": "0",
-          "date": "2026-12-19T17:57:40-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-9e8498c112f5222759dca0fa16be800d635d0ba1-7b5291012dab.ipa",
-          "size": 12545693,
-          "sha256": "7b5291012dabfc05cead3da096fd14cd1e88d3d506bfa062c224df9a16888e1b"
-        },
-        {
-          "version": "076eff671429f7923e5deffe9ccd9b3000cd1152",
-          "buildVersion": "0",
-          "date": "2026-12-19T17:01:01-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-076eff671429f7923e5deffe9ccd9b3000cd1152-e39f2eb4f3cc.ipa",
-          "size": 12547059,
-          "sha256": "e39f2eb4f3cc16240dc42e02b1595d41b4f33a0aecf2b5cc077dd0dce9572571"
-        },
-        {
-          "version": "60bf4282b120e31090ced84c08284d8bd6c63345",
-          "buildVersion": "0",
-          "date": "2026-12-19T16:34:09-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-60bf4282b120e31090ced84c08284d8bd6c63345-1c85bd711432.ipa",
-          "size": 12545053,
-          "sha256": "1c85bd71143271756f7232fa7d7f6cd6f51dd0ea8d84056adc2f75b71b170ce4"
-        },
-        {
-          "version": "7bcb765765f8a46f9bd3dcf5c747e428c965ee22",
-          "buildVersion": "0",
-          "date": "2026-12-19T15:32:55-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-7bcb765765f8a46f9bd3dcf5c747e428c965ee22-d5ff32db4398.ipa",
-          "size": 12545604,
-          "sha256": "d5ff32db4398e4cdd2cb7101a3c257d1729cd6255776b37e75e76bcace94cade"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "a1e0b7332bd7482cc9c4fd6429d0283e124aad2f",
-      "versionDate": "2026-12-20T10:17:27-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a1e0b7332bd7482cc9c4fd6429d0283e124aad2f-524dbe35f31c.ipa",
-      "size": 12558205
-    },
-    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -408,112 +1013,6 @@
       "versionDate": "2026-12-20T09:50:23-05:00",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
       "size": 70396121
-    },
-    {
-      "name": "Mangatan",
-      "bundleIdentifier": "com.selxo.mangatan",
-      "developerName": "Mangatan contributors",
-      "subtitle": "Read manga, novels, and watch anime",
-      "localizedDescription": "Mangatan is an open-source Flutter app for reading manga and novels, watching anime, and language learning.\n\nSource: Mangatan",
-      "iconURL": "https://raw.githubusercontent.com/1Selxo/Mangatan/refs/heads/main/repo/images/icons/icon_default.webp",
-      "tintColor": "#EF4444",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/1Selxo/Mangatan/refs/heads/main/repo/images/screenshots/image_0_default.webp"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/1Selxo/Mangatan/refs/heads/main/repo/images/screenshots/image_1_default.webp"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/1Selxo/Mangatan/refs/heads/main/repo/images/screenshots/image_2_default.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.3.3",
-          "date": "2026-12-20T09:07:28-05:00",
-          "localizedDescription": "Mangatan 1.3.3 (build 225)\n\n**Before upgrading, back up your local dictionary folder** if you may return to an older version. The updated HoshiDicts engine builds \"phf.table\" on first use and removes the old \"hash.table\" and \"bloom.filter\" indexes. Older releases may need the backup to read those dictionaries.\n\nLight novels and EPUBs\n\n• Online chapters, downloaded chapters and imported EPUBs now share a [Hoshi Reader](https://github.com/Manhhao/Hoshi•Reader•Desktop)–inspired reader. Use horizontal or vertical writing with pages or continuous scrolling. Switch layouts without losing your place.\n• Tap or click a word to look it up with the surrounding sentence and mine it to Anki. Selection follows the main text through ruby readings and inline formatting. Swiping to turn a page avoids an accidental lookup.\n• Search, return to a saved passage and follow the active text during speech. **Highlights and notes** remembers the exact occurrence of a repeated word and keeps each imported volume’s notes separate.\n• Open **Illustrations** to browse thumbnails, zoom, save or share an image.\n• In **Paragraphs and audio**, use word lookup, highlighting, directional swipes and optional tap•to•advance or fade•in. Choose 1, 2, 3 or 5 sentences per page. Timed audio keeps whole paragraphs aligned.\n• On Android and iOS, enable volume•button page turns and optionally reverse the buttons. The foreground reader handles them and releases them when the app pauses.\n\nDictionary lookup and Anki\n\n• The popup now uses [Hoshi Reader Android’s selection and gesture code](https://github.com/HuangAntimony/Hoshi•Reader•Android/tree/65ed5cf214a817fa5e6d21b17e0b5975897d430b/app/src/main/assets/hoshi•web). It supports Japanese, Chinese, Korean and English selection, nested lookups, kanji, pitch graphs, on•demand glossary images, swipe dismissal, paged scrolling and E Ink mode. Standalone search has back and forward navigation.\n• In **More → Settings → Dictionaries & audio → Dictionary categories**, choose Monolingual, Bilingual, None or Exclude per profile. The new Anki fields \"{monolingual•definition}\" and \"{bilingual•definition}\" use the first matching enabled dictionary in each category. Reorder dictionaries to change priority. Category choices also work with Chimahon settings.\n• [HoshiDicts](https://github.com/Manhhao/hoshidicts/compare/e6af33e1ab3241e16b885ec81f048f05d81f766b...34074bdfabd46f18195fc085cd56659871a12cd9) now indexes metadata during import and improves Japanese matches for historical kana, emphatic っ, middle dots, katakana boundaries and forms such as 食べやしない and 食べやしません. Your choice of dictionary content stays the same.\n\nShare a Hachidori library\n\nThanks to @bee•san for [106](https://github.com/1Selxo/Mangatan/pull/106). Run [Hachidori](https://github.com/bee•san/hachidori) in your browser with [Hachidori Relay for Anki](https://github.com/bee•san/hachidori•anki). In **Dictionaries & audio**, enter the host address, choose **Test connection**, then **Link library**. On the same computer, use \"127.0.0.1\". The default port is \"8771\". Use network sharing only on a trusted network.\n\n• Reader popups and standalone search can use the shared library without a local import. Term and dictionary•specific lookups, kanji, styles, frequency, pitch and images come from the host.\n• The link is read•only. Manage imports, updates, ordering and enabled dictionaries in Hachidori. Mangatan reconnects when the host returns and keeps remote results separate from local ones. **Unlink** restores the local library and controls. [Setup guide](https://github.com/1Selxo/Mangatan/blob/v1.3.3/docs/hachidori_shared_library.md)\n\nLibrary, History and Browse\n\n• The [Komikku](https://github.com/komikku•app/komikku)–inspired refresh covers phone and tablet navigation, library covers and titles, series banners, genre chips, the More screen and theme styling. Updates and History get separate destinations when there is room.\n• History and Updates share a cover•and•date layout. History shows when you last read or watched a chapter or episode and how far you got. Filter by unread, read, bookmarked or in•library entries. Long•press to select, select all, invert or remove specific entries. Tap a cover to open the series.\n• Browse keeps Latest, Pin and dictionary profile actions in a compact source menu on narrow screens. Dictionary search remains available from More when hidden from the main navigation.\n\nDesktop extensions\n\nOn a new supported desktop installation, Mangatan downloads [M•Extension•Server](https://github.com/1Selxo/M•Extension•Server) and its Java runtime in the background. It checks for stable updates on subsequent launches. Downloads are verified before activation, and the previous working runtime is kept if an update fails. External servers, package•managed installations and custom Java paths stay under your control.\n\nLinux playback and reading\n\n• Fixed a crash path when mpv cannot report video dimensions during startup or a stream change. The [video plugin](https://github.com/1Selxo/media•kit/commit/3cb8516f1262d6ce6ca80fbe7ae1f8038a8c09f6) combines redundant redraws, handles rotation and cleans up pending software frames when the player closes.\n• Video sizing follows the visible physical viewport and source resolution. Window resizing causes fewer texture changes, and custom shader configurations can still use upscaling.\n• The Linux launcher prefers the system exception unwinder when available. On Void Linux with glibc, extract the entire archive and run \"Start•Mangatan\" to use the bundled startup workaround.\n• WebKitGTK 4.1 (2.40 or newer) powers the embedded novel reader, dictionary popups and standalone search. A Flutter fallback handles pages that fail to load. Video playback uses the system \"libmpv.so.2\".\n\nBuild and integration\n\nNative builds now fetch the dictionary submodule in CI. The iOS build prepares its embedded Mihon runtime, Windows builds use shorter paths for native dependencies, and Apple local•network prompts explain shared dictionary access. Regression coverage includes mobile layouts, the Linux render queue, dictionary categories, server updates and a live Hachidori relay check.\n\n[All changes since 1.3.2](https://github.com/1Selxo/Mangatan/compare/v1.3.2...v1.3.3)",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.3/Mangatan-v1.3.3-build.225-153ab0f-ios.ipa",
-          "size": 139744118
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-18T04:45:38-05:00",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.2/Mangatan-v1.3.2-build.224-1fa3e29-ios.ipa",
-          "size": 139595369
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-12-18T02:57:27-05:00",
-          "localizedDescription": "Mangatan 1.3.1 (build 223)\n\nExtension browsing\n\n• Fixed a startup hang that could leave LNReader sources showing an empty loading grid. Multiple requests now share the same startup process.\n• Fixed relative links and search URLs in LNReader plugins. Kakuyomu's Popular tab now reads rankings from the site's current page data.\n• Manga, anime and novel sources now report stalled Popular, Latest, search and filter requests so you can retry. The timeout is 40 seconds, or 60 seconds for Mihon sources to allow for server startup.\n• Only Mihon sources start the extension server when browsing.\n\nNo server update is required for this patch. Desktop users can keep [M•Extension•Server v1.0.10.0](https://github.com/1Selxo/M•Extension•Server/releases/tag/v1.0.10.0). The iOS sideload build includes [runtime v19](https://github.com/1Selxo/M•Extension•Server/releases/tag/ios•runtime•v19).",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.1/Mangatan-v1.3.1-build.223-dd3071a-ios.ipa",
-          "size": 139519578
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-18T01:41:49-05:00",
-          "localizedDescription": "Mangatan 1.3.0 (build 222)\n\nReading and watching\n\n• In the manga reader, open **Series controls** to customize the tap grid, detect a reading layout, fit a panel on double tap, or magnify a page while holding it. High•quality scaling and optional sharpening are available on supported renderers.\n• Continuous reading remembers progress inside a page. The reader adjusts preloading to connection speed and memory pressure.\n• In video settings, open **Playback** to select a second subtitle track, step through frames, view stream statistics or use picture in picture on supported devices. Choose a preferred resolution and a limit for advertised bitrates.\n• The player remembers series preferences, tries alternate streams after failures or long stalls, and prepares the next episode when autoplay is on.\n• Web novels now support colored highlights, notes, chapter and download search, ruby readings, illustrated chapters and a paragraph view. Pair local audio with a matching timed transcript to follow the text. Book preferences include a high•contrast palette, text sizing, pronunciation rules and voices for narration and quoted dialogue. Notes and series preferences stay on this device and are outside library backups.\n\nLibrary and extensions\n\n• Open **More → Activity and diagnostics** to continue unfinished titles, check sources, see migration suggestions and review performance. Source checks run on request. You choose any replacement source.\n• The download queue can start work within a daily window and pause at a storage limit. Mangatan must be running. Active transfers can finish and existing files are kept.\n• Restore checks the archive and selected sections before writing a Mangatan backup. Error messages now suggest recovery steps for common connection and storage issues.\n• Add LNReader v3, manga or anime repositories under **Settings → Browse**. New compatibility work covers repository indexes, source identities, image headers, extension loading and Android compatibility.\n\nDesktop users can install [M•Extension•Server v1.0.10.0](https://github.com/1Selxo/M•Extension•Server/releases/tag/v1.0.10.0). The iOS sideload build includes the matching [embedded runtime v19](https://github.com/1Selxo/M•Extension•Server/releases/tag/ios•runtime•v19). Some extensions need a server address, sign•in, or Android•specific functionality.\n\nInstallation notes\n\n• The Windows installer and portable ZIP are for x64. The macOS disk image is for Apple silicon.\n• Linux x86_64 requires a working audio mixer. In a virtual desktop with no sound card, configure an ALSA•compatible audio service such as PulseAudio before starting the app.\n• The iOS IPA requires sideloading and signing. It was built from [4b36f4f](https://github.com/1Selxo/Mangatan/commit/4b36f4fbe3998efe51430f2154f87d644a5275ce), which includes the CocoaPods fix to use the bundled runtime. The app code matches the [desktop tag](https://github.com/1Selxo/Mangatan/compare/v1.3.0...4b36f4fbe3998efe51430f2154f87d644a5275ce).",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.0/Mangatan-v1.3.0-build.222-4b36f4f-ios.ipa",
-          "size": 139534044
-        },
-        {
-          "version": "1.2.26",
-          "date": "2026-10-18T18:02:42-04:00",
-          "localizedDescription": "Mangatan v1.2.26 (build 214)\n\nPerformance, reliability and sync•safety release.\n\n• Measure common flows with a perf harness and speed them up without changing\n  behavior: library unread badges, global search, downloads queueing,\n  extension repository refresh, backup restore, startup settings reads and the\n  Chimahon pre•upload safety audit.\n• Fix Chimahon sync false positives and anime duplicates, and add Chimahon 2.4\n  compatibility with safer sync and restore.\n• Anime: lay out seasons like Anikku and Animiru, fix YouTube timeouts and\n  player robustness, and keep Jellyfin entries working when a source is renamed.\n• Reader: sturdier local imports, downloads and page cropping; track the\n  pointer from Flutter for novel dictionary lookups.\n• Mining: dictionaries, OCR and card export now fail safely.\n• Statistics: never erase history after a failed storage open.\n• Categories: close the order gap when a category is deleted.\n• Extensions: harden extension settings, repositories and uninstall, and manage\n  the desktop extension server's lifetime.\n• iOS: keep the embedded Mihon bridge from crashing the app. Bump the build\n  number to 214.\n\nKnown issues\n\n• **Anime seasons are not fully restored by Chimahon or Anikku.** Their sync\n  restorer restores each season entry with base data only, so episodes, watch\n  progress, seen state, categories and tracking set on a season in Mangatan\n  reach the synced backup but do not appear in those apps. This is an upstream\n  bug; Chimahon•side changes still sync to Mangatan, and standalone entries\n  sync both ways. Details: [Chimahon sync compatibility](https://github.com/1Selxo/Mangatan/blob/main/docs/chimahon_sync_compatibility.mdknown•upstream•issues).\n• **Tracking does not work on season entries yet.** Tracker linking and\n  progress updates do not currently apply to anime season entries in Mangatan.\n\nFull changelog: [v1.2.25...v1.2.26](https://github.com/1Selxo/Mangatan/compare/v1.2.25...v1.2.26).",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.26/Mangatan-v1.2.26-build.214-f32c5de-ios.ipa",
-          "size": 180264855
-        },
-        {
-          "version": "1.2.25",
-          "date": "2026-10-06T22:58:46-04:00",
-          "localizedDescription": "Mangatan v1.2.25 (build 213)\n\nFix an APKBridge compatibility regression introduced in v1.2.24. Opening Mihon\nsources could fail with HTTP 500 and \"Unrecognized field \"lang\"\".\n\n• Remove unsupported top•level \"lang\" and \"sourceId\" fields from extension\n  requests. Preserve source selection through the supported bridge preferences\n  context, using the real JVM source ID rather than the local database ID.\n• Add manga and anime regression tests against the pinned server's strict\n  \"DataBody\" schema, covering catalogue, details, chapters, pages, videos, and\n  seasons.\n• Preserve existing release notes when the build workflow uploads packages.\n• Bump the iOS build number to 213.\n\nThis is an app•side fix; the pinned embedded runtime and extension server are\nunchanged. Physical device verification remains necessary after installing the\nnew build.\n\nValidation: all 45 Mihon and embedded•bridge tests passed, including strict\nrequest•schema tests for both manga and anime. Static analysis of the changed\nservice and regression test reported zero errors; formatting and whitespace\nchecks passed.\n\nFull changelog: [v1.2.24...v1.2.25](https://github.com/1Selxo/Mangatan/compare/v1.2.24...v1.2.25).",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.25/Mangatan-v1.2.25-build.213-b399d66-ios.ipa",
-          "size": 180109929
-        },
-        {
-          "version": "1.2.24",
-          "date": "2026-10-06T18:40:08-04:00",
-          "localizedDescription": "Mangatan v1.2.24 — build 212\n\nThis release integrates [Mangayomi v0.9.8](https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.8) while preserving Mangatan's custom reader, player, OCR, dictionary lookup, subtitle mining, Anki export, EPUB support, Chimahon sync, and embedded iOS Mihon runtime.\n\nChangelog\n\nLocal manga and reading\n• Fix the Windows crash showing **“Null check operator used on a null value”** when opening local image•folder manga. Folder pages now retain their file paths instead of requiring image bytes.\n• Allow local folders and archives to open without remote source/language metadata.\n• Resolve completed downloads from disk before contacting an extension, so downloaded chapters can open offline or with the extension unavailable.\n• Move chapter page URL caching to disk, clear the cache when retrying a chapter, and refresh expired Mihon proxy URLs.\n• Calculate reader progress from the loaded chapter's page count.\n\nLinux playback\n• Include and pin the complete renderer backport of [Predidit's X11 hardware•rendering fix](https://github.com/Predidit/media•kit/commit/df5a969e617a1ce038d5cca46bedcfa1970a7dc6).\n• Use native X11/Wayland EGL display discovery and a dedicated rendering thread with an isolated EGL context.\n• Defer texture deletion until it can run in the correct rendering context.\n• Retain Mangatan's system libmpv integration.\n\nDownloads and OCR\n• Preserve download progress, queue ordering, and preferred video streams.\n• Improve interrupted video retries, including range requests and servers that respond with a full file instead.\n• Improve video OCR text sizing and character hit testing while retaining the translucent overlay appearance.\n\nUpstream improvements\n• Add scheduled library refresh support and Linux window•position/size persistence.\n• Improve AniList rate•limit retries and Trakt tracking, including season mapping and watchlist sections; prioritize series in the Trakt library.\n• Merge compatible LNReader extension, HTTP, source•handling, and shared utility improvements.\n• Update dependencies and translations, including Korean localization.\n• Adapt file selection to the updated file•picker API and defer Windows WebView initialization until after the app window starts.\n\nMihon and iOS\n• Improve multi•source extension request routing and Cloudflare proxy handling while retaining Mangatan's bridge retries and image/media proxy behavior.\n• Preserve lazy OpenJDK Zero startup, foreground listener suspension/restart, and explicit Android Proxy Server support.\n• Bump the iOS build number to **212**.\n\nDownloads and validation\n\nWindows installer and portable ZIP, Linux archive, macOS ARM64 DMG, and the sideloadable iOS IPA are attached below. Both release•build workflows completed successfully. Windows/Linux Chimahon sync contract checks and CI analysis also passed; the separate debug•build CI jobs failed.\n\nLocal static analysis reports zero errors, and the affected bridge, local chapter, archive, download, Mihon, backup, queue, novel, and Chimahon regression checks passed after fixes. Physical X11 playback and iPhone startup still need device validation. Ten LNReader tests remain unverified locally because the native QuickJS DLL was unavailable.\n\nSource commit: [\"28e8cf77\"](https://github.com/1Selxo/Mangatan/commit/28e8cf773461293a3920e940b1275c0ea369e77c).\n\n**Full changelog:** [v1.2.23…v1.2.24](https://github.com/1Selxo/Mangatan/compare/v1.2.23...v1.2.24)",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.24/Mangatan-v1.2.24-build.212-28e8cf7-ios.ipa",
-          "size": 180110491
-        },
-        {
-          "version": "1.2.23",
-          "date": "2026-09-20T02:21:12-04:00",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.23/Mangatan-v1.2.23-build.211-1f74d2e-ios.ipa",
-          "size": 179216763
-        },
-        {
-          "version": "1.2.22",
-          "date": "2026-09-13T08:58:18-04:00",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.22/Mangatan-v1.2.22-build.209-63d747f-ios.ipa",
-          "size": 179041178
-        },
-        {
-          "version": "1.2.21",
-          "date": "2026-09-12T21:31:27-04:00",
-          "localizedDescription": "Changelog\n\nDownloads\n• Preserve the existing queue when adding more chapters or episodes.\n• Queue “Next X episodes” in ascending playback order and skip watched episodes.\n• Use the same saved server and quality preference as playback for direct and HLS streams.\n• Resume validated partial video downloads safely, reject incomplete responses, and retry stalled transfers with backoff.\n• Preserve completed HLS segments across retries and reduce progress•update overhead.\n\nVideo and OCR\n• Make OCR text easier to discover and click, with displayed characters retaining a minimum 10% opacity when not selected.\n• Improve OCR text fitting and hit testing.\n• Use the dedicated Linux media render•thread fork to reduce playback stutter.\n\nSources and compatibility\n• Rebuild the iOS app with M•Extension•Server v1.0.6.5.\n• Restore Anichi/MegaPlay streams by supporting encrypted source responses and preserving the selected server parameter.\n• Normalize malformed or repeated Anichi URLs that could produce \"anichi.tohttps\" failures.\n• Preserve extension•provided subtitle tracks, including Anichi episode subtitles.\n\nOther fixes\n• Keep nested backup providers alive while restoring data.\n• Add a PowerShell helper for repeatable Windows builds.\n\niOS rebuild\n• The v1.2.21 IPA was refreshed as build 208 from commit \"140f9dd5\" with the updated embedded Mihon runtime. Existing Windows, macOS, and Linux assets are unchanged.",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.2.21/Mangatan-v1.2.21-build.208-140f9dd-ios.ipa",
-          "size": 179037263
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.associated-domains",
-          "keychain-access-groups",
-          "aps-environment"
-        ],
-        "privacy": {}
-      },
-      "version": "1.3.3",
-      "versionDate": "2026-12-20T09:07:28-05:00",
-      "versionDescription": "Mangatan 1.3.3 (build 225)\n\n**Before upgrading, back up your local dictionary folder** if you may return to an older version. The updated HoshiDicts engine builds \"phf.table\" on first use and removes the old \"hash.table\" and \"bloom.filter\" indexes. Older releases may need the backup to read those dictionaries.\n\nLight novels and EPUBs\n\n• Online chapters, downloaded chapters and imported EPUBs now share a [Hoshi Reader](https://github.com/Manhhao/Hoshi•Reader•Desktop)–inspired reader. Use horizontal or vertical writing with pages or continuous scrolling. Switch layouts without losing your place.\n• Tap or click a word to look it up with the surrounding sentence and mine it to Anki. Selection follows the main text through ruby readings and inline formatting. Swiping to turn a page avoids an accidental lookup.\n• Search, return to a saved passage and follow the active text during speech. **Highlights and notes** remembers the exact occurrence of a repeated word and keeps each imported volume’s notes separate.\n• Open **Illustrations** to browse thumbnails, zoom, save or share an image.\n• In **Paragraphs and audio**, use word lookup, highlighting, directional swipes and optional tap•to•advance or fade•in. Choose 1, 2, 3 or 5 sentences per page. Timed audio keeps whole paragraphs aligned.\n• On Android and iOS, enable volume•button page turns and optionally reverse the buttons. The foreground reader handles them and releases them when the app pauses.\n\nDictionary lookup and Anki\n\n• The popup now uses [Hoshi Reader Android’s selection and gesture code](https://github.com/HuangAntimony/Hoshi•Reader•Android/tree/65ed5cf214a817fa5e6d21b17e0b5975897d430b/app/src/main/assets/hoshi•web). It supports Japanese, Chinese, Korean and English selection, nested lookups, kanji, pitch graphs, on•demand glossary images, swipe dismissal, paged scrolling and E Ink mode. Standalone search has back and forward navigation.\n• In **More → Settings → Dictionaries & audio → Dictionary categories**, choose Monolingual, Bilingual, None or Exclude per profile. The new Anki fields \"{monolingual•definition}\" and \"{bilingual•definition}\" use the first matching enabled dictionary in each category. Reorder dictionaries to change priority. Category choices also work with Chimahon settings.\n• [HoshiDicts](https://github.com/Manhhao/hoshidicts/compare/e6af33e1ab3241e16b885ec81f048f05d81f766b...34074bdfabd46f18195fc085cd56659871a12cd9) now indexes metadata during import and improves Japanese matches for historical kana, emphatic っ, middle dots, katakana boundaries and forms such as 食べやしない and 食べやしません. Your choice of dictionary content stays the same.\n\nShare a Hachidori library\n\nThanks to @bee•san for [106](https://github.com/1Selxo/Mangatan/pull/106). Run [Hachidori](https://github.com/bee•san/hachidori) in your browser with [Hachidori Relay for Anki](https://github.com/bee•san/hachidori•anki). In **Dictionaries & audio**, enter the host address, choose **Test connection**, then **Link library**. On the same computer, use \"127.0.0.1\". The default port is \"8771\". Use network sharing only on a trusted network.\n\n• Reader popups and standalone search can use the shared library without a local import. Term and dictionary•specific lookups, kanji, styles, frequency, pitch and images come from the host.\n• The link is read•only. Manage imports, updates, ordering and enabled dictionaries in Hachidori. Mangatan reconnects when the host returns and keeps remote results separate from local ones. **Unlink** restores the local library and controls. [Setup guide](https://github.com/1Selxo/Mangatan/blob/v1.3.3/docs/hachidori_shared_library.md)\n\nLibrary, History and Browse\n\n• The [Komikku](https://github.com/komikku•app/komikku)–inspired refresh covers phone and tablet navigation, library covers and titles, series banners, genre chips, the More screen and theme styling. Updates and History get separate destinations when there is room.\n• History and Updates share a cover•and•date layout. History shows when you last read or watched a chapter or episode and how far you got. Filter by unread, read, bookmarked or in•library entries. Long•press to select, select all, invert or remove specific entries. Tap a cover to open the series.\n• Browse keeps Latest, Pin and dictionary profile actions in a compact source menu on narrow screens. Dictionary search remains available from More when hidden from the main navigation.\n\nDesktop extensions\n\nOn a new supported desktop installation, Mangatan downloads [M•Extension•Server](https://github.com/1Selxo/M•Extension•Server) and its Java runtime in the background. It checks for stable updates on subsequent launches. Downloads are verified before activation, and the previous working runtime is kept if an update fails. External servers, package•managed installations and custom Java paths stay under your control.\n\nLinux playback and reading\n\n• Fixed a crash path when mpv cannot report video dimensions during startup or a stream change. The [video plugin](https://github.com/1Selxo/media•kit/commit/3cb8516f1262d6ce6ca80fbe7ae1f8038a8c09f6) combines redundant redraws, handles rotation and cleans up pending software frames when the player closes.\n• Video sizing follows the visible physical viewport and source resolution. Window resizing causes fewer texture changes, and custom shader configurations can still use upscaling.\n• The Linux launcher prefers the system exception unwinder when available. On Void Linux with glibc, extract the entire archive and run \"Start•Mangatan\" to use the bundled startup workaround.\n• WebKitGTK 4.1 (2.40 or newer) powers the embedded novel reader, dictionary popups and standalone search. A Flutter fallback handles pages that fail to load. Video playback uses the system \"libmpv.so.2\".\n\nBuild and integration\n\nNative builds now fetch the dictionary submodule in CI. The iOS build prepares its embedded Mihon runtime, Windows builds use shorter paths for native dependencies, and Apple local•network prompts explain shared dictionary access. Regression coverage includes mobile layouts, the Linux render queue, dictionary categories, server updates and a live Hachidori relay check.\n\n[All changes since 1.3.2](https://github.com/1Selxo/Mangatan/compare/v1.3.2...v1.3.3)",
-      "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.3/Mangatan-v1.3.3-build.225-153ab0f-ios.ipa",
-      "size": 139744118
     },
     {
       "name": "AltLoad",
@@ -1297,82 +1796,6 @@
       "size": 55808647
     },
     {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.58",
-          "buildVersion": "97",
-          "date": "2026-12-20T00:00:00-05:00",
-          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
-          "size": 251686438,
-          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.57",
-          "buildVersion": "96",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
-          "size": 250325534,
-          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.56",
-          "buildVersion": "95",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "• 影片推荐语和全新推荐页\n• “现在观看”显示 TMDB 横幅\n• 更省内存，更少闪退\n• 点播源页面不再卡死\n• mpv 和 AetherEngine 也能播 HLS 和 MP4\n• 每个用户有自己的漫画\n• 网盘\n• 刷新 B 站推荐\n• 播放修复\n• 音乐：前往歌手和专辑\n• 其他修复\n\n• Notes on a Title and a New Recommend Page\n• Watch Now Shows TMDB Art\n• Less Memory, Fewer Quits\n• Sources Page No Longer Freezes\n• mpv and AetherEngine Play HLS and MP4\n• Comics for Each Profile\n• Cloud Drives\n• Refresh Bilibili Recommendations\n• Playback Fixes\n• Music: Go to Artist and Album\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
-          "size": 250201118,
-          "sha256": "f459d8e5569e732cd3229f69573d9c556f4ce6c0214cb86bea66d11f20e6ba7e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.55",
-          "buildVersion": "94",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "• 把设置一键搬到 Apple TV\n• 用拼音查找点播源\n• 收藏：搜索、排序、置顶和收藏夹\n• Emby 和 Jellyfin 媒体库\n• “网盘文件”支持阿里云盘和迅雷\n• 已看剧集标记和按画质排序\n• 预缓冲和网速显示\n• 直播：合并频道和检测线路\n• 翻译内嵌字幕和简介\n• 歌手页面和歌曲缓存\n• 书架和朗读\n• 离线缓存和快捷指令\n• 其他修复\n\n• Copy Your Setup to Apple TV\n• Find Sources by Pinyin\n• Favorites: Search, Sort, Pins and Folders\n• Emby and Jellyfin Libraries\n• Aliyun Drive and Xunlei in Cloud Files\n• Watched Episodes and Sort by Quality\n• Buffer Ahead and Network Speed\n• Live TV: Merge Channels and Check Lines\n• Translate Built-in Subtitles and Synopses\n• Artist Pages and Song Cache\n• Bookshelf and Read Aloud\n• Offline Cache and Shortcuts\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.55/Yingxia-1.8.55-ios.ipa",
-          "size": 249832869,
-          "sha256": "d546e34a69671771d9d2c9a7dfa07a4739c63f2eb956c6f8428898779f77b4ae",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.54",
-          "buildVersion": "93",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "• 「发现」打开即显示\n• 画中画与 AetherEngine 修复\n• 完整杜比视界（FEL）\n• 夸克和 UC 网盘原画播放\n• 自己命名的来源分组\n• 字幕与声音同步\n• 字幕语言与字幕样式\n• 全屏方向与自动播放\n• 音乐：音源与播放顺序\n• 播放器、直播与内存\n• 其他修复\n\n• Discover Opens Instantly\n• Picture in Picture and AetherEngine Fixes\n• Full Dolby Vision (FEL)\n• Original Quality from Quark and UC\n• Source Groups You Name\n• Subtitle & Sound Sync\n• Subtitle Languages and Style\n• Full Screen Orientation and Play Automatically\n• Music: Audio Source and Play Order\n• Player, Live TV and Memory\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.54/Yingxia-1.8.54-ios.ipa",
-          "size": 248719673,
-          "sha256": "00d95029abfc06137ffe5ce4ab86f1f425b6ae817eaeaedb556d50fba38dd9f8",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
-        }
-      },
-      "version": "1.8.58",
-      "versionDate": "2026-12-20T00:00:00-05:00",
-      "versionDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
-      "size": 251686438
-    },
-    {
       "name": "Provenance Alpha",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
       "developerName": "Provenance-EMU",
@@ -1708,140 +2131,6 @@
       "versionDate": "2026-12-19T13:29:48-05:00",
       "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
       "size": 3338639
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "Native Swift Pixiv client for iPhone and iPad.",
-      "localizedDescription": "Native Swift Pixiv client for iPhone and iPad, built for Liquid Glass.\n\nFeatures:\n- Pure Swift UI, true-black Dark Mode, and iPad layouts\n- Illustrations, manga, auto-playing Ugoira, rankings, and 10+ Pixivision article formats\n- Multi-dimensional tag, AI, and bookmark filtering across artworks and novels\n- CoreText light novel reader with page-turn animations and bilingual reading\n- Offline system translation and optional custom AI translation\n- Reverse image search via SauceNAO, Ascii2D, and Trace.moe\n- Blur/hide content filters, Face ID lock, and local browsing stats\n\nRequires iOS / iPadOS 26.0+. Free and open source under GNU GPL v3.\n\nSource: PixAP",
-      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
-      "tintColor": "#42A5F5",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-01-home.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-02-detail.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-03-search.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-04-ranking.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-05-profile.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-06-novel-bilingual.jpg",
-            "width": 945,
-            "height": 2052
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/iphone-07-stats.jpg",
-            "width": 945,
-            "height": 2052
-          }
-        ],
-        "ipad": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-01-home.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-02-detail.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-03-profile.jpg",
-            "width": 2048,
-            "height": 1536
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/screenshots/store/ipad-04-novel-bilingual.jpg",
-            "width": 2048,
-            "height": 1536
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.4.3",
-          "buildVersion": "575",
-          "date": "2026-12-19T12:08:53-05:00",
-          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
-          "size": 17129605,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.4.1",
-          "buildVersion": "573",
-          "date": "2026-12-14T08:43:36-05:00",
-          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
-          "size": 16942510,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.4.0",
-          "buildVersion": "572",
-          "date": "2026-12-13T12:14:43-05:00",
-          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\n**Major Update**: A major refresh for novels, unified history, and smoother everyday performance.\n\n- **Refreshed Novel Experience**: Redesigned novel details, series chapters, and novel search, with automatic last-read tracking per series and smoother page turns and bilingual translation.\n- **Unified History & Privacy Lock**: Illustration and novel history now live in one place with separate clear options, plus new History & Stats Lock and Filter History toggles.\n- **Easier Viewing & Search**: Tap to translate images right from the photo viewer bar, one-tap save all in artwork detail (or long-press a single image), and enjoy a pinned search bar with a quick scroll-to-top button.\n- **Faster & More Reliable**: Noticeably smoother long-manga scrolling, animated artwork playback, feed loading, and cache handling.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
-          "size": 16526416,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.9",
-          "buildVersion": "571",
-          "date": "2026-12-12T09:38:40-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Swipe-to-Switch & Edge Return**: Swipe smoothly through artworks from any list with automatic tail loading; right-edge swipe-back now works seamlessly alongside swipe-to-switch with instant interactive zoom-back from both edges.\n- **Smoother Photo Viewer Paging**: Improved horizontal paging responsiveness whether zoomed in or at 1x, preserving silky panning inertia while making boundary page turns effortless and resetting zoom on page changes.\n- **Reliability & Polish**: Hardened preference migration across upgrades, sped up the multi-page quick-jump guide, and streamlined settings and UI copy.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
-          "size": 15834359,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.7",
-          "buildVersion": "569",
-          "date": "2026-12-10T21:49:16-05:00",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Image Translation (Full Release)**: Graduating from experimental to full release with sharper text grounding and cleaner typesetting, rotated text and inline accent colors, and tap-to-peek original comparison. Added **Auto-Translate on Swipe** and configurable **1–5 Page Prefetch** in AI Translation settings for effortless multi-page manga reading, plus automatic on-device offline fallback for specific artworks.\n- **Localized Release Notes & History**: Release notes now automatically adapt to your in-app language (English, Simplified/Traditional Chinese, Japanese, Korean) with instant switching. Added a **Release Notes** entry in *About* and a recent 5-version history section inside the update details sheet.\n- **Single-Paragraph Menu in Novel Reader**: Long-press any paragraph to open a native context menu without accidentally triggering page turns or toggling reader controls.\n- **Widgets & UI Polish**: Fixed Home Screen widget scrim legibility in Clear/Tinted modes and capped archival image memory across sizes; stabilized artist profile header sizing on iPhone/iPad, smoothed comment translation animations, and tightened settings copy.\n\n### Also Included from v2.3.6\n\nIn case you missed v2.3.6, this release also includes:\n\n- **Faster Launch & Search**: Choose the exact Home feed or QuickView tab for *Open on Launch*, and tap the Search tab again while on Search to summon the keyboard.\n- **Reliable Downloads**: Fixed stuck downloads for novel fonts and offline translation packs with live progress and background continuation.\n- **More Controls**: Added widget content filtering, novel keyword muting, and configurable image disk cache limits.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
-          "size": 15831948,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Take a photo to run reverse image search via SauceNAO, Ascii2D, or Trace.moe.",
-          "NSFaceIDUsageDescription": "Protect your app, browsing history, and local statistics with Face ID.",
-          "NSPhotoLibraryAddUsageDescription": "Save illustrations and manga pages directly to your Photo Library.",
-          "NSPhotoLibraryUsageDescription": "Access your Photo Library to save artworks, organize albums, and pick images for reverse image search."
-        }
-      },
-      "version": "2.4.3",
-      "versionDate": "2026-12-19T12:08:53-05:00",
-      "versionDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
-      "size": 17129605
     },
     {
       "name": "Dartotsu-Downloader",
@@ -8776,101 +9065,6 @@
       "size": 30042859
     },
     {
-      "name": "LatentJam",
-      "bundleIdentifier": "io.github.nikitasud.latentjam.kmp",
-      "developerName": "LatentJam Project",
-      "subtitle": "Local music player with an on-device recommender. No account, no network.",
-      "localizedDescription": "LatentJam is a music player for the files on your phone that understands what your library sounds like. A small neural model runs on the device and listens to your tracks in the background, so SMART mode can queue the next song from your own collection. There is no account, no catalogue and no network permission: nothing about your listening leaves the phone.\n\n\nSMART queue: the next track picked from your library by sound, by its tags and by what a compact offline pack knows about 350,000 artists — their language, era and style. The queue avoids big jumps in energy.\nFor You: rows for this time of day, the phase you are in, one wildcard, and a sonic journey across the library.\nSearch that ranks like you expect: title, artist, album and genre first, then the lyrics in your files, then meaning, in any of twenty languages. A year or decade in the query (\"80s\", \"1985\") keeps results to those years.\nA map of your library: clusters are your genres as the model hears them.\nA player built for touch: the cover flips to the track's facts, holds for actions and swipes between tracks; a live seek bar with fine scrubbing and the lyric line under the handle; pause and resume fade instead of cutting.\nLyrics: timed lyrics follow the song, and a tap on a line seeks there.\nEvery tag the file carries: all genres, credited artists and the original release year, read from FLAC, Opus and mp3. Albums play in disc and track order, and a collaboration is listed under every artist it names.\nA real player underneath: playlists with M3U import and export and independent custom and recently added track orders, album, artist, genre and folder browsing behind an A–Z rail, with folders also as a tree, crossfade and volume normalization, a duplicate finder that says which copy to keep, statistics, tag editing, local backup and restore.\nOn the home screen and in the car: three widgets, a Quick Settings tile and an Android Auto browse tree.\nYour pages, your order: show, hide and reorder the browsing pages, and choose the one it opens on.\n18 languages, including Russian, Romanian, Arabic, Hebrew, Chinese, Japanese and Korean.\n\n\nSMART gets good once a chunk of your library has been analysed in the background; leaving the phone charging overnight speeds that up.\n\nSource: LatentJam",
-      "iconURL": "https://raw.githubusercontent.com/Nikita-sud/latentjam/main/fastlane/metadata/android/en-US/images/icon.png",
-      "tintColor": "#8E24AA",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.9.8",
-          "buildVersion": "49",
-          "date": "2026-12-10T15:15:25-05:00",
-          "localizedDescription": "Any audio file can be opened and played without adding it to the library, each output gets its own level for sensitive headphones, and the equaliser keeps the presets you save. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.8/LatentJam-v0.9.8-unsigned.ipa",
-          "size": 46345730,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "0.9.7",
-          "date": "2026-12-01T01:57:39-05:00",
-          "localizedDescription": "Folders can be albums again, the sound of a video can become a track, moved files keep their history on Android 11+, and SMART builds its queues with a new engine. Plus a long list of fixes on Android and iOS. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.7/LatentJam-v0.9.7-unsigned.ipa",
-          "size": 46134642
-        },
-        {
-          "version": "0.9.6",
-          "date": "2026-11-24T13:55:09-05:00",
-          "localizedDescription": "A release of fixes: more than a hundred of them, across playback, history, the library, tags, backups and analysis, on Android and on iOS. Two things are new: a smart crossfade, and albums that play without gaps on iPhone. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.6/LatentJam-v0.9.6-unsigned.ipa",
-          "size": 46300119
-        },
-        {
-          "version": "0.9.5",
-          "date": "2026-11-15T06:26:57-05:00",
-          "localizedDescription": "SMART can now be switched off, so LatentJam also works as a plain music player. Apple Lossless files play and are analysed on Android, playlists show how long they play and can be pinned to the home screen, and a deleted playlist can be brought back. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.5/LatentJam-v0.9.5-unsigned.ipa",
-          "size": 46155628
-        },
-        {
-          "version": "0.9.4",
-          "date": "2026-11-05T03:52:50-05:00",
-          "localizedDescription": "Your Last.fm history imported straight from a CSV file, sorting by date added and date modified, and SMART queues that fit better: cleaner, with artist names merged and every genre and language of a track counted. Crossfade no longer restarts the next song. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.4/LatentJam-v0.9.4-unsigned.ipa",
-          "size": 46060442
-        },
-        {
-          "version": "0.9.3",
-          "date": "2026-10-29T09:58:59-04:00",
-          "localizedDescription": "Crossfades that really overlap, a SMART engine retrained on licence-clean data that can now learn from your own habits, and your ListenBrainz history imported in one go. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.3/LatentJam-v0.9.3-unsigned.ipa",
-          "size": 41746122
-        },
-        {
-          "version": "0.9.2",
-          "date": "2026-10-21T12:28:31-04:00",
-          "localizedDescription": "Make LatentJam look the way you like: your own accent colour, pure black, rounder or sharper shapes, five page-header styles and a left-handed layout. Statistics now show how you listen, not only how much, several playlists import at once, and seeks and skips no longer click. Still fully on-device: no account, no catalogue, no network. Nothing about your listening leaves the phone.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.2/LatentJam-v0.9.2-unsigned.ipa",
-          "size": 45104282
-        },
-        {
-          "version": "0.9.1",
-          "date": "2026-10-16T00:48:43-04:00",
-          "localizedDescription": "A fixes release for 0.9.0: the equalizer and bass boost no longer depend on the phone's own audio effects, skipped songs stop counting as plays, playlists from Windows tools import in full, and the Map no longer crashes under a screen reader. Still fully on-device: no account, no catalogue, no network. Nothing about your listening leaves the phone.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.1/LatentJam-v0.9.1-unsigned.ipa",
-          "size": 44653991
-        },
-        {
-          "version": "0.9.0",
-          "date": "2026-10-12T10:29:10-04:00",
-          "localizedDescription": "Browse your folders as a tree, sort any playlist, heart a whole selection at once, and bring playlists over from other players with far fewer misses. SMART now plans without its two learned models, Refresh finds music Android had not indexed, and the app needs less memory. Still fully on-device: no account, no catalogue, no network — nothing about your listening leaves the phone.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.0/LatentJam-v0.9.0-unsigned.ipa",
-          "size": 40716138
-        },
-        {
-          "version": "0.8.0",
-          "date": "2026-10-09T01:38:40-04:00",
-          "localizedDescription": "SMART picks better, and the app gets smaller: smoother transitions and fewer jumps between genres, an Artist variety slider, marked playlists that stay together without abrupt changes — on audio models half the size that analyse your library up to twice as fast. Still fully on-device: no account, no catalogue, no network — nothing about your listening leaves the phone.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.8.0/LatentJam-v0.8.0-unsigned.ipa",
-          "size": 44212955
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "LatentJam uses your on-device music library to organize tracks and make private recommendations locally."
-        }
-      },
-      "version": "0.9.8",
-      "versionDate": "2026-12-10T15:15:25-05:00",
-      "versionDescription": "Any audio file can be opened and played without adding it to the library, each output gets its own level for sensitive headphones, and the equaliser keeps the presets you save. Still fully on-device: no account, no catalogue, no network.",
-      "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.8/LatentJam-v0.9.8-unsigned.ipa",
-      "size": 46345730
-    },
-    {
       "name": "Ounce",
       "bundleIdentifier": "dev.ounce-nx.app",
       "developerName": "Amar-D3V",
@@ -9309,105 +9503,6 @@
       "versionDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.",
       "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
       "size": 6845016
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "localizedDescription": "SideInstaller\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
-      "tintColor": "#FF2D55",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v2.5.0",
-          "buildVersion": "1",
-          "date": "2026-12-10T06:15:15-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
-          "size": 12088921,
-          "sha256": "0f684287ff18635673c1df88bc355944ca88edf0ed62703b099b386f402b24bf"
-        },
-        {
-          "version": "v2.4.2",
-          "buildVersion": "1",
-          "date": "2026-12-07T04:15:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
-          "size": 12014652,
-          "sha256": "fefb1eb935a8f0e11f1a821fd7cdf97bdc76f60783bcd5554aa25d84bb4f6385"
-        },
-        {
-          "version": "v2.4.1",
-          "buildVersion": "1",
-          "date": "2026-12-04T03:36:13-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
-          "size": 11996821,
-          "sha256": "620a204073f98705288ad9d29e4b61d312a3579d7daef83fc8d6dc0adcb0627b"
-        },
-        {
-          "version": "v2.4.0",
-          "buildVersion": "1",
-          "date": "2026-11-30T17:11:26-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
-          "size": 11989802,
-          "sha256": "197548951227d01af31a3b40015084fdd90da712247b50136d83cf2465ff4f32"
-        },
-        {
-          "version": "v2.1.0",
-          "buildVersion": "1",
-          "date": "2026-11-16T13:27:35-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
-          "size": 10860622,
-          "sha256": "5b69089fa88d00d18c4ae8ce8ed5d665d8a15220e06aad953b13446cb3d4a529"
-        },
-        {
-          "version": "v2.0.1",
-          "buildVersion": "1",
-          "date": "2026-11-12T15:00:38-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
-          "size": 10770716,
-          "sha256": "7637cdf901bfd7d8c553530065852c8d1cca5019a706709227ab7ec673cfadc0"
-        },
-        {
-          "version": "v2.0.0",
-          "buildVersion": "1",
-          "date": "2026-11-12T11:22:11-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
-          "size": 10634541,
-          "sha256": "f07738dc8bd16607bcf150a131c730e77b0f1c539bdcf857aaa565c2f8db182e"
-        },
-        {
-          "version": "v1.7.0",
-          "buildVersion": "1",
-          "date": "2026-11-09T12:55:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
-          "size": 10739837,
-          "sha256": "47b88cb666a400a51e8f3fc601c07a8299a384bb4685e7287d59d131152cbeb1"
-        },
-        {
-          "version": "v1.6.5",
-          "buildVersion": "1",
-          "date": "2026-11-02T17:21:12-05:00",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
-          "size": 10380171,
-          "sha256": "0ae47fc35e8024d14438feccfb5e990851a15795494fe6b6f7aa8afe2dc4a4e2"
-        },
-        {
-          "version": "v1.6.4",
-          "buildVersion": "1",
-          "date": "2026-10-31T10:30:24-04:00",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.4/SideInstaller.ipa",
-          "size": 10345806,
-          "sha256": "f65332d61306c545e323bfac2d1836a87cc1affe2b3b9dfa4d8086af601b3387"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v2.5.0",
-      "versionDate": "2026-12-10T06:15:15-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
-      "size": 12088921
     },
     {
       "name": "WQManager",
@@ -11371,101 +11466,6 @@
       "versionDate": "2026-11-30T23:05:56-05:00",
       "downloadURL": "https://github.com/chrissotraidis/meleepad/releases/download/v0.4.1/MeleePad-v0.4.1-ios-unsigned.ipa",
       "size": 16510681
-    },
-    {
-      "name": "AnymeX",
-      "bundleIdentifier": "com.ryan.anymex",
-      "developerName": "RyanYuuki",
-      "subtitle": "GitHub project request: RyanYuuki/AnymeX.",
-      "localizedDescription": "GitHub project request: RyanYuuki/AnymeX.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ryan.anymex-b844eba2cde7.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v3.2.2",
-          "buildVersion": "44",
-          "date": "2026-11-30T15:04:01-05:00",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
-          "size": 88779730,
-          "sha256": "66529b3023e4d2995974da5878b109f5566c67a2f2457240874e3edf81b8e4a3"
-        },
-        {
-          "version": "3.2.2",
-          "date": "2026-11-30T15:03:43-05:00",
-          "localizedDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/57a2892e) remaining time toggle + orientation lock when lock mode is on by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/758d7a3c) new player engine (airplay, ios pip)  avplayer for ios, exo player for android by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/94f87aca) optional blur control for sheets and dialog by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/22d47e35) before and after full screen preview for shaders and colors by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/e3df4d46) full dns support for bridge as well by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/821c1c84) more translations by @maxcodl\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/413933c6) keyboard closing issue fix by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b5219169) fixed black lines between images by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7e1f13ef) fixed dc rpc issues by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9665368b) fixed scanlator index mismatching issue on chapter section by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/883f1eae) fixed heart icon not updating immediately by @RyanYuuki\n\n\n🎨 Style Changes\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/cc355083) improved ui of episode tiles of all styles by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/afe65236) bump version to v3.2.2 (patch release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/45348044) update bridge plugin ref by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9274a661) ran dart fix by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/51f3ac45) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.2/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
-          "size": 88779730
-        },
-        {
-          "version": "v3.2.1",
-          "buildVersion": "43",
-          "date": "2026-11-25T12:43:31-05:00",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.1/AnymeX-iOS-v3.2.1.ipa",
-          "size": 84925840,
-          "sha256": "19ba689dc4ef51662d879566e4082237a3bcce519290fcebb43b4aae876528ee"
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-11-25T12:09:16-05:00",
-          "localizedDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5acc212c) better visuals presets by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/1a9a3a5f) crash detector, safe mode, better logging by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5c0f2bae) more translations and added remaining translation keys across app by @maxcodl\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/423ef65a) anilist story support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9cd45cb7) seek preview, chapters for anime opening and endings by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/04e23044) episode metadata provider by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/20ec00b2) tile icon shape changer by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8701dad0) logger improved and proper screen for logger by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6b05f1d3) multi language support by @maxcodl\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/560ad9d9) ui and functionality improvement of player sheets by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b6caa16c) manga image upscaler support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/29b7d9b9) ui enhancements throughout the entire app by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5e588653) player comp preview, reader comp previews, reorganized settings by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6c000890) notification settings for anilist by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/72581993) card customization by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/2d15377a) partial anilist notification support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/2ff00737) ui improvements on details page, performance improved, animation jank fixes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6d57989f) tons of ui settings for details page and animations added by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/819c19d3) mesh blur, blur customization of details page by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/57e1b1c7) liquid nav bar theme (experimental) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/4f1751f5) option for clearing cache cookies etc for individual sources by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7831546b) details page customization by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7b6643a9) dynamic settings search by @RyanYuuki\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/04205cee) filler detection for some episodes where title says [filler] by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/af9ed0f2) fixed dialog scroll not working by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/127055d4) story viewer page fixes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9327fe3f) player seek preview getting stuck fixed by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/42e83243) fixed lnreader, anizen stream method pulls by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9ed60154) fixed crash on player due to ram alloc by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/c50705e7) fixed monitor brightness fuckery by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/18960f99) fixed login issues by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/800ecd67) fixed dotfile being dropped due to agp tantrum by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/621850e3) fixed an issue with .env being excluded on android by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/dc8142e8) fixed non transparent window on details page and lags during navigation by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8a747a48) fixed crashing on details page by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/bc597aa8) path sanitization causing errors on windows by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/033b3883) attempt at fixing crashes due to lib conflicts and undefined methods by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8337d4ed) fixed anilist ratelimit issues with cold caches, interceptor for waiting by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/c58a2af3) fixed inaccurate liquid background preview & useless commentum calls by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7a43bb77) fixed broken media color by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/ac376905) copy exact pattern from build.yml by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/0b5a99cd) use python to write envnew file by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8498aa81) use echo instead of heredoc for env export by @Shebyyy\n\n\n🔧 Refactors\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/84f463e0) organized refresh rate option by @RyanYuuki\n\n\n🎨 Style Changes\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/1c11e21a) some ui enhancement on manga settings sheet by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/e94d425a) fixed a minor overflow by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b0adcac1) ui ux improvement of player settings and cast by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/308922fd) bad radius on tiles and details page chips improvement, seasons card improvement by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/36b5f04f) fixed list editor having trash paddings by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/d4ff4f85) anilist profile page enhancement by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8b13904a) ui enhancements on details page by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/60b6a952) ux improvement for source manager page by @RyanYuuki\n\n\n🚀 Performance Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/bb01e0f4) fixed lag on keyboard popup by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/4d01d233) performance gain on details page, carousel, proper caching on anilist by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/37c47097) performance improvement by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/3fca1f5a) minor performance improvements by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8b220d4a) bump version to v3.2.1 (patch release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/e6aa531c) misc ui, reader, details, and extension settings updates by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/458af2c5) migrated to kotlin dsl by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/18faff6d) flutter update to latest stable (build error fixed) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/89ee9072) remove env export workflow by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/ae581510) one-time env export by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b4550268) update sideloading source by @ghost\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b96519f5) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.1/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.1/AnymeX-iOS-v3.2.1.ipa",
-          "size": 84925840
-        },
-        {
-          "version": "v3.2.0",
-          "buildVersion": "42",
-          "date": "2026-10-27T15:37:12-04:00",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.0/AnymeX-iOS-v3.2.0.ipa",
-          "size": 80589346,
-          "sha256": "2f354bd40d7abba9ac078696401951a390d840ff2749a27780c8919757c5b396"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-10-27T14:49:08-04:00",
-          "localizedDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6beae5c1) url nav, deeplink support for fcm by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/3bb0908d) torrent file selector in player by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b61e9b75) cf bypass and webview support for linux by @RyanYuuki\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9975e4c0) fixed a grey screen when accessing released media on different services by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6db545c5) fixed visibility issues on light mode by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/ac97c83d) fixed rhttp disposing causing network reqs to fail by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/20fb3809) fixed torrent broken on mobile by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/fc84a627) fixed login and webview on desktops by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8f979177) bump version to v3.2.0 (minor release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/afbcc1b3) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.0/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.0/AnymeX-iOS-v3.2.0.ipa",
-          "size": 80589346
-        },
-        {
-          "version": "8f97917728bb372e87dc658bfca872bc2b7d2883",
-          "buildVersion": "42",
-          "date": "2026-10-27T14:27:48-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-8db2c3605eae44bc87ee9ea3d15d9c43-8f97917728bb372e87dc658bfca872bc2b7d2883-f39b172a0739.ipa",
-          "size": 80589367,
-          "sha256": "f39b172a0739f87ff9fc94a964015b17318a516f8afb39c9dcfc79002675a3b9"
-        },
-        {
-          "version": "v3.1.9",
-          "buildVersion": "41",
-          "date": "2026-10-25T15:44:00-04:00",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.1.9/AnymeX-iOS-v3.1.9.ipa",
-          "size": 81113053,
-          "sha256": "057dbcd47f9e6c56ce57d88934450c7557b4d4c848e731961466cb79a1615b1d"
-        },
-        {
-          "version": "3.1.9",
-          "date": "2026-10-25T15:43:42-04:00",
-          "localizedDescription": "🆕 Changelog\n🌟 Features\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/80f279c6) enhanced downloads ui and ux by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9c04ca66) runtime bridge support for IOS (thanks to dartotsu) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9a109267) mpv config, some fixes and ui changes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/538c3538) torrent download support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/55b6b13f) online subtitles back again by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/07b88757) audio delay support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/429a43ee) cold cache for instant load by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/1a21ab40) network settings (dns, proxy, tls ts) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5d44cc54) donation page for my broke ass by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b6131248) markdown, reply support, moderation tools, and settings UI notifications & unread badges (comments) (416) by @Shebyyy\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5c6465d5) kotatsu, aniyomi backup support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/8346d033) backup and restore full support by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/3bc096c2) addons support (torrent) = practically nothing changes just 1 extra step for torrent by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/6a91e1ef) dock drag-to-reorder and history card poster navigation to details (595) by @Shebyyy\n\n\n🔧 Bug Fixes & Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/e4d0b981) fixed duplicate media entry, nearest download bug, overall enhancement by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/fb6b505a) fixed ios flashing during navigation by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/eba12ae1) fixed abrupt crashes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/2d28d284) fixed cancelling downloads still running in background by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/f158ab90) fixed cf backing out on its own by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/511910e9) fixed random crashes by sources by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b61a3b8b) guarding class members and backup backward compatibility patch by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/45b1b544) fixed ios discord login issue and auto save al settings by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5d82148d) fixed romaji title on details and offline media when english is selected by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7d092307) fixed comments showing input for non logged in user, bad lifecycle causing grey screens by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/296a2787) proper error handler on anime and manga pages by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/4e7fb2e7) fixed syntax issue by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b000bd37) fixed deleting media not working sometime by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/f207ce8e) improved dc rich presence fixed some issues by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9672d46b) progress not syncing when reading offline manga fixed by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/cda59ce9) repeating status change fix when reading by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/4f64fe02) series type mismatch on simkl by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7e1f4617) fixed offline reader crash by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/bf46b551) fixed login crash, torrserver issues by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b2665f9c) ui changes and fixes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/abd9fbaa) comments fixes and perf changes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b7d43799) TV ts by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/34121972) fixed comment minimze on action presses by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/19fb988d) incognito fixes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/7791e409) watchium comeback (582) by @Rieversed\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/5a455b59) fixed progress tracking of novels by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/a88d21dd) fixed novels tweaking by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/435ee7ef) potential crash fixes by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/cc44321c) fixed some new cs sources not working by @RyanYuuki\n\n\n🎨 Style Changes\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/9b373664) minor ui tweaks for desktop by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/92cf09df) minor ui tweak on add ons page by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/b7b3d137) fixed some styling issue in account page by @RyanYuuki\n\n\n🚀 Performance Improvements\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/0acd3d03) some performance fixes by @RyanYuuki\n\n\n🧹 Chores & Documentation\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/bc6e8a61) bump version to v3.1.9 (patch release) by @RyanYuuki\n• [֍](https://github.com/RyanYuuki/AnymeX/commit/f638e950) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.1.9/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.1.9/AnymeX-iOS-v3.1.9.ipa",
-          "size": 81113053
-        },
-        {
-          "version": "bc6e8a6178a5893d738a53fe96b905633fbbaedc",
-          "buildVersion": "41",
-          "date": "2026-10-25T15:18:06-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-8db2c3605eae44bc87ee9ea3d15d9c43-bc6e8a6178a5893d738a53fe96b905633fbbaedc-057dbcd47f9e.ipa",
-          "size": 81113053,
-          "sha256": "057dbcd47f9e6c56ce57d88934450c7557b4d4c848e731961466cb79a1615b1d"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v3.2.2",
-      "versionDate": "2026-11-30T15:04:01-05:00",
-      "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
-      "size": 88779730
     },
     {
       "name": "MCXONE-iOS",
@@ -119971,31 +119971,6 @@
       "versionDate": "2024-02-22T21:59:24-05:00",
       "downloadURL": "https://sts.st/d/UgSMaMkEr4vL",
       "size": 30995616
-    },
-    {
-      "name": "Incredibox",
-      "bundleIdentifier": "com.sofarsogood.incredibox",
-      "developerName": "Starfiles.co",
-      "subtitle": "Incredibox on Starfiles - https://starfiles.co/file/all5MjbBlKpK",
-      "localizedDescription": "Incredibox\n\nSource: Starfiles Repo - 2024 - starfiles.co",
-      "iconURL": "https://sts.st/bi/com.sofarsogood.incredibox",
-      "tintColor": "#5BBAD5",
-      "versions": [
-        {
-          "version": "0.5.1",
-          "date": "2024-02-22T21:58:12-05:00",
-          "downloadURL": "https://sts.st/d/all5MjbBlKpK",
-          "size": 144414216
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.5.1",
-      "versionDate": "2024-02-22T21:58:12-05:00",
-      "downloadURL": "https://sts.st/d/all5MjbBlKpK",
-      "size": 144414216
     },
     {
       "name": "Pokémon GO",

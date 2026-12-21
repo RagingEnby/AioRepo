@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/20/26 23:15] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[12/21/26 09:25] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 150 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -17,6 +17,538 @@
   ],
   "apps": [
     {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "Your iPhone is the computer now.",
+      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
+      "tintColor": "#4C8DFF",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-12-21T09:14:29-05:00",
+          "localizedDescription": "## AltLoad 2.9.0\n\nChange IPAs before you install them, and use AltLoad in 7 more languages.\n\n### New\n- **Customize an IPA.** Before installing an IPA you added, change its name, icon, bundle ID, version, minimum iOS and appearance, edit its Info.plist and entitlements, take out parts you don't need, and turn Liquid Glass on or off.\n- **Tweaks.** Add `.dylib`, `.deb` and `.zip` tweaks to an IPA. AltLoad points them at the right place inside the app and adds ElleKit when a tweak needs Substrate.\n- **Save the result.** Export the changed app as an IPA, or save the settings to use on another app. Refreshes and updates keep your changes, and a new bundle ID installs a second copy.\n- **Arabic, Thai, Polish, Dutch, Ukrainian, Swedish and Romanian.** AltLoad is now in 25 languages, with Arabic shown right to left. Pick yours in Settings › Language.\n- **JIT for apps made for StikDebug.** Apps such as LiveContainer can ask AltLoad for JIT with a `stikjit://` link.\n- **More anisette servers.** iloader's server and two others are in the list.\n\n### Changed\n- The built-in stores are never customized, so they always install as they are.\n\n<!-- built:1797862323 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
+          "size": 15738256,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.9.0",
+          "buildVersion": "28",
+          "date": "2026-12-21T09:14:29-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
+          "size": 15738256,
+          "sha256": "d49793f7e313b761d8413656d033f68462a955d14a9d331d8b8085b767c65f74"
+        },
+        {
+          "version": "v2.8.0",
+          "buildVersion": "27",
+          "date": "2026-12-20T08:45:16-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
+          "size": 14289219,
+          "sha256": "e1d681e44f92cba64e1a76e8e0af9acbc2034a7e03f6c3c014931aa4062c16ec"
+        },
+        {
+          "version": "2.8.0",
+          "date": "2026-12-20T05:53:07-05:00",
+          "localizedDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n- **Choose when to check for updates.** Settings › Updates turns the automatic check on or off, and has a Check Now button. AltLoad also says when the release you have was updated since you installed it.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.\n- **SideStore asked you to sign in anyway.** SideStore and SideStore Nightly clear their sign-in when they first open, and that also removed the one AltLoad gave them. They now open signed in, with the same certificate. If yours is signed out, install it again over the one you have.\n\n<!-- built:1797774118 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
+          "size": 14289219,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-12-19T13:54:08-05:00",
+          "localizedDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.7.0",
+          "buildVersion": "26",
+          "date": "2026-12-19T13:54:08-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775,
+          "sha256": "af14e3f7965794a24dac2b4c6097aa311f244ca5b5a7a1ac0c4c0d001dfe2d22"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-12-19T00:55:12-05:00",
+          "localizedDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.6.0",
+          "buildVersion": "25",
+          "date": "2026-12-19T00:55:12-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "sha256": "f876fd25ae6ab58c9a68197991fafd7530ffae77b4b918f2e8851cba0efdc68e"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-18T00:28:34-05:00",
+          "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect, the button is right there on the error screen.\n- **altpair 3.0 beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **Installs on mobile data were refused** when a Personal Hotspot or cable connection was taken for Wi-Fi. AltLoad now checks for real Wi-Fi, and goes through the Airplane Mode steps when it's needed. (#37)\n- **Connecting fails less often.** When the first try doesn't connect, AltLoad restarts its end of the tunnel, looks for the iPhone's port again and tries once more, without asking for a new code.\n- **The log says why a sign-in server was left**, when AltLoad moves on to the next one and Apple asks for a second code.\n\n### Updating\nIf you're on the 2.5.0 beta, install this one from [altload.org](https://altload.org) to get back on the regular releases.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.5.0",
+          "buildVersion": "24",
+          "date": "2026-12-18T00:28:34-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "sha256": "dcf320b61ce32daa8d37658e4f5e4e9adeb4dc61d209cffb9fff15b4d94c5bb3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
+          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
+        }
+      },
+      "version": "2.9.0",
+      "versionDate": "2026-12-21T09:14:29-05:00",
+      "versionDescription": "## AltLoad 2.9.0\n\nChange IPAs before you install them, and use AltLoad in 7 more languages.\n\n### New\n- **Customize an IPA.** Before installing an IPA you added, change its name, icon, bundle ID, version, minimum iOS and appearance, edit its Info.plist and entitlements, take out parts you don't need, and turn Liquid Glass on or off.\n- **Tweaks.** Add `.dylib`, `.deb` and `.zip` tweaks to an IPA. AltLoad points them at the right place inside the app and adds ElleKit when a tweak needs Substrate.\n- **Save the result.** Export the changed app as an IPA, or save the settings to use on another app. Refreshes and updates keep your changes, and a new bundle ID installs a second copy.\n- **Arabic, Thai, Polish, Dutch, Ukrainian, Swedish and Romanian.** AltLoad is now in 25 languages, with Arabic shown right to left. Pick yours in Settings › Language.\n- **JIT for apps made for StikDebug.** Apps such as LiveContainer can ask AltLoad for JIT with a `stikjit://` link.\n- **More anisette servers.** iloader's server and two others are in the list.\n\n### Changed\n- The built-in stores are never customized, so they always install as they are.\n\n<!-- built:1797862323 -->",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
+      "size": 15738256
+    },
+    {
+      "name": "Nuvio",
+      "bundleIdentifier": "com.nuvio.media",
+      "developerName": "NuvioMedia",
+      "localizedDescription": "Nuvio\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nuvio.media-ae4da6ce2738.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.1.0-beta.10",
+          "buildVersion": "168",
+          "date": "2026-12-21T08:17:56-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
+          "size": 93103064,
+          "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c"
+        },
+        {
+          "version": "94be015af2a91823c277a7ead3ff294dbad1d4f3",
+          "buildVersion": "168",
+          "date": "2026-12-21T02:02:01-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-94be015af2a91823c277a7ead3ff294dbad1d4f3-7e8a9fdfba4d.ipa",
+          "size": 93103064,
+          "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c"
+        },
+        {
+          "version": "1.1.0-beta.9",
+          "buildVersion": "167",
+          "date": "2026-12-15T23:45:04-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
+          "size": 92996675,
+          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
+        },
+        {
+          "version": "8f68717f403473ad4fd776fcf713b491f4370df8",
+          "buildVersion": "167",
+          "date": "2026-12-15T19:20:49-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-8f68717f403473ad4fd776fcf713b491f4370df8-2048bf139375.ipa",
+          "size": 92996675,
+          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
+        },
+        {
+          "version": "1.1.0-beta.8",
+          "buildVersion": "166",
+          "date": "2026-12-13T06:53:38-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/nuvio-1.1.0-beta.8-full-release.ipa",
+          "size": 92384695,
+          "sha256": "5f80d55895c9d0c4e1b5acaded894f56e1019f903cb8bb87cd475d657ec472b9"
+        },
+        {
+          "version": "1.1.0-beta.7",
+          "buildVersion": "165",
+          "date": "2026-12-10T11:18:20-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
+          "size": 90968450,
+          "sha256": "1bd4fd91363c8f890de5e6ad9c651b76f46065ea752372acf79f0507db0ccff4"
+        },
+        {
+          "version": "1.1.0-beta.6",
+          "buildVersion": "164",
+          "date": "2026-12-07T16:37:59-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
+          "size": 86012361,
+          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530"
+        },
+        {
+          "version": "30f3990fe1dd0edccc4d067780153c6fcf323bbb",
+          "buildVersion": "164",
+          "date": "2026-12-07T13:48:33-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-30f3990fe1dd0edccc4d067780153c6fcf323bbb-54ac878d59c1.ipa",
+          "size": 86012361,
+          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530"
+        },
+        {
+          "version": "1.1.0-beta.5",
+          "buildVersion": "163",
+          "date": "2026-12-04T13:03:13-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/nuvio-1.1.0-beta.5-full-release.ipa",
+          "size": 85799562,
+          "sha256": "8a51bc83478aa87a29f459cc38c56f99093967902b10e014357bcef5e4ece18c"
+        },
+        {
+          "version": "1.1.0-beta.4",
+          "buildVersion": "162",
+          "date": "2026-11-28T16:58:29-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.4/nuvio-1.1.0-beta.4-full-release.ipa",
+          "size": 84760048,
+          "sha256": "9e71fe795137cb150e871ef58d629c9d07a0fa09321d8a9b97cd7a3102d81d7c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.0-beta.10",
+      "versionDate": "2026-12-21T08:17:56-05:00",
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
+      "size": 93103064
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "Unknown",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源",
+      "iconURL": "https://dl.oneduo.app/douduo/app-icon.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "date": "2026-12-21T08:07:22-05:00",
+          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://dl.oneduo.app/douduo/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+          "size": 24542189
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.1.1",
+      "versionDate": "2026-12-21T08:07:22-05:00",
+      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "downloadURL": "https://dl.oneduo.app/douduo/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+      "size": 24542189
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "GitHub project request: Predidit/Kazumi.",
+      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "buildVersion": "20501",
+          "date": "2026-12-21T07:39:03-05:00",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479"
+        },
+        {
+          "version": "853831cbaf549a2589ead3ac5c41b281cbee0ac3",
+          "buildVersion": "20500",
+          "date": "2026-12-19T07:24:58-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-853831cbaf549a2589ead3ac5c41b281cbee0ac3-61593342bfd7.ipa",
+          "size": 31581623,
+          "sha256": "61593342bfd77bd3a32df8b74239e7ad5cffd496676c108c9cc682b0c980065a"
+        },
+        {
+          "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
+          "buildVersion": "20500",
+          "date": "2026-12-19T00:17:46-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
+          "size": 31564396,
+          "sha256": "f5a4ba8eb5549a779d75bfbc7338bdbab8c3646070da1e7057543edda43c9302"
+        },
+        {
+          "version": "7a85ff32103d0ab0912addd3f5fabc9223354c57",
+          "buildVersion": "20500",
+          "date": "2026-12-18T23:43:30-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
+          "size": 31564297,
+          "sha256": "ca380ad990a08d5e76e8fca1c1722f5fe304142d8728e4a41e3392361d944ad3"
+        },
+        {
+          "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
+          "buildVersion": "20500",
+          "date": "2026-12-17T23:15:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
+          "size": 30667113,
+          "sha256": "c81fad38cac1df3bdcd03aa15b422c5abdb8fa3dbeaa3f5945db81d27b29feb9"
+        },
+        {
+          "version": "d6bd84698b29ce9a4b49909b504427ef5369c68f",
+          "buildVersion": "20500",
+          "date": "2026-12-14T00:08:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
+          "size": 30683296,
+          "sha256": "83969ce446904f81abc39abe51e8ca330c2329486184bad2c81379a961004b02"
+        },
+        {
+          "version": "eaabbe8ee4c8474b77bda76080ce5414ccb23497",
+          "buildVersion": "20500",
+          "date": "2026-12-13T12:13:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-eaabbe8ee4c8474b77bda76080ce5414ccb23497-b3c7f38de8c6.ipa",
+          "size": 30683077,
+          "sha256": "b3c7f38de8c61fc0c1635f9f7b7f71b5dfec82fd2ddba0b3a910541798f09e49"
+        },
+        {
+          "version": "af4374704539f7a5702fed786660fa0b36969b5c",
+          "buildVersion": "20500",
+          "date": "2026-12-13T10:05:21-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-af4374704539f7a5702fed786660fa0b36969b5c-fd96e6390026.ipa",
+          "size": 30687616,
+          "sha256": "fd96e639002638136b9b9ba7b87acfb26b60b5ab0d2f71a55f6123904bc9c5ef"
+        },
+        {
+          "version": "2.5.0",
+          "buildVersion": "20500",
+          "date": "2026-12-13T06:51:25-05:00",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
+        },
+        {
+          "version": "83bf3eea9f7e5ab47c079ccd95b6e0085d50de94",
+          "buildVersion": "20409",
+          "date": "2026-12-12T19:55:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-83bf3eea9f7e5ab47c079ccd95b6e0085d50de94-702131dab862.ipa",
+          "size": 30560204,
+          "sha256": "702131dab86277e317fde24551d4e3ad9c6b55748e166c7a80e5a31a78536cbb"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.5.1",
+      "versionDate": "2026-12-21T07:39:03-05:00",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+      "size": 31561544
+    },
+    {
+      "name": "PT Mate",
+      "bundleIdentifier": "com.github.justlookatnow.ptmate",
+      "developerName": "JustLookAtNow",
+      "subtitle": "PT private tracker companion",
+      "localizedDescription": "PT Mate is a Flutter-based private tracker client for browsing, searching, and managing downloads across multiple PT sites.\n\nSource: PT Mate",
+      "iconURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/mt.png",
+      "tintColor": "#1D4ED8",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/1.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/2.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/3.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-21T01:19:41-05:00",
+          "localizedDescription": "Changes in this release\nrelease: 3.0.0\n\n🕊️ PT Mate 3.0.0 · 焕然一新\n\n从第一缕晨光到漫天星月，信鸽将陪伴你的每一次探索。\n\nPT Mate 3.0 带来了迄今为止最大规模的视觉升级。我们重新设计了整个应用，让界面更加轻盈、自然，也让每一次操作更加舒适。\n\n🎉 Highlights\n\n全新的信鸽设计语言\n\n以天空、云朵、阳光与信鸽为灵感，重新构建 PT Mate 的视觉体验。\n\n- 全新应用图标与品牌形象。\n- 更柔和的色彩、细腻的光影与圆润的视觉风格。\n- 重新设计的信息层级与排版，让资源浏览更加清晰。\n- 从按钮、输入框到弹窗与消息提示，统一每一处细节。\n\n三种天空，三种心情\n\n- 🌤️ **晴空** — 温暖明亮的金色阳光，带来舒适而富有活力的浏览体验。\n- ☁️ **蓝天** — 通透清爽的蔚蓝天空，让界面更加轻盈纯净。\n- 🌙 **月夜** — 静谧深邃的星空，陪伴每一次深夜探索。\n\n支持跟随系统深色模式自动切换，白天保留你喜欢的主题，夜晚自动进入月夜。\n\n为大小屏幕重新设计\n\n从掌中的手机到桌面显示器，每一种屏幕都有适合自己的布局。\n\n- 移动端拥有更加自然的操作与浏览体验。\n- 桌面端充分利用宽屏空间，展示更多信息。\n- 全新首页、资源详情、站点管理、下载管理、设置与关于页面。\n\n✨ 新增功能\n\n- **全新站点切换**，支持搜索、网格与列表视图，站点状态一目了然。\n- **全新搜索与筛选面板**，点击搜索框自动聚焦并唤起键盘，点击分类则直接进入筛选。\n- **全新下载弹框**，支持分类路径预览、标签搜索与更便捷的保存路径选择。\n- **全新站点管理**，上传量、下载量、魔力值、分享率及最后访问时间清晰呈现。\n- **全新消息提示**，通过统一的色彩与图标区分成功、警告、错误和普通消息。\n- **全新关于页面**，沉浸式天空插画，搭配更加简洁的版本与项目信息。\n\n🐛 修复问题\n\n- 修复下载管理页面刷新按钮挤压下载器信息的问题。\n- 改善部分小屏设备上的布局拥挤与信息展示问题。\n- 统一不同页面的输入框、下拉菜单及选中状态样式。\n\n🔧 性能优化\n\n- 移除体积较大的自定义启动页资源，减轻安装包负担。\n- 优化插画资源，在保留视觉细节的同时减少空间占用。\n\n---\n\n**全新的天空，熟悉的陪伴。**\n\n感谢每一位使用、反馈和支持 PT Mate 的朋友。愿这只小小的信鸽，继续为你带来发现的快乐。🕊️\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `199`\n- Source commit: `83e51e1540bcfeca9aa63a64226a81f22672891d`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.0.0/pt_mate-3.0.0-unsigned.ipa",
+          "size": 15700294
+        },
+        {
+          "version": "2.29.10",
+          "date": "2026-12-14T08:43:22-05:00",
+          "localizedDescription": "Changes in this release\n- 适配新版猪猪（PigGo Lab API），支持无关键词浏览及分类标签显示；旧版 Cookie 用户需重新配置 API Token。\n- 修复首页搜索栏不显示已提交的关键词。\n- 更新 Flutter / Android 构建工具链，修复 Android 发布检查的兼容问题。\n- 修正 SideStore 源和 README 截图资源。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `198`\n- Source commit: `8c363a5c2a45b704dca57b18fc90193993980b31`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.10/pt_mate-2.29.10-unsigned.ipa",
+          "size": 14505075
+        },
+        {
+          "version": "2.29.9",
+          "date": "2026-11-30T00:51:16-05:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.29.9\n\n🎉Highlights\n\n- 优化首页、站点选择和种子列表布局，统一多个页面的主题样式。\n\n✨新增功能\n\n- 设置中新增网络超时选项，可分别调整连接、发送和接收的等待时间。\n\n🐛修复问题\n\n- 批量刷新站点状态时，单个站点完成检查后立即保存结果，中途退出也能保留已完成的结果。\n\n🔧性能优化\n\n- 支持图片磁盘缓存，重启应用后仍可复用有效缓存，减少重复下载。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `197`\n- Source commit: `f9f7e783e3ce5a606293cdec48ad7d980a4c9c3b`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.9/pt_mate-2.29.9-unsigned.ipa",
+          "size": 14138482
+        },
+        {
+          "version": "2.29.8",
+          "date": "2026-11-16T03:23:46-05:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.29.8\n\n✨新增功能\n- 封面画廊新增收藏和下载按钮。\n\n🐛修复问题\n- 修复 Android 后台下载更新后无法继续安装的问题，并支持复用已下载的安装包。\n- 修复 WebDAV 错误提示不准确及配置弹窗自动滚动的问题。\n- 修正标签连字符边界判断，补全 VR 标签识别。\n- 改善 Android 安全存储兼容性，新建存储时若加密检测失败，可自动回退明文存储。\n- 记住明文存储警告的确认状态，避免重复提示。\n\n🔧性能优化\n- 缩短种子列表左右滑动的触发距离，让滑动操作更灵敏。\n\n📋其它\n- 完善安全存储失败时的诊断信息，便于排查问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `196`\n- Source commit: `e25012bf15a2ad2460c86f64cc35b799b44534c6`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.8/pt_mate-2.29.8-unsigned.ipa",
+          "size": 14091051
+        },
+        {
+          "version": "2.29.5",
+          "date": "2026-10-21T09:04:16-04:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.29.5\n\n✨新增功能\n- 种子列表新增“左滑收藏，右滑下载”模式，可在设置中切换。\n- 配置备份与恢复支持保存种子列表滑动方式。\n\n🐛修复问题\n- 修复下载、收藏操作遇到部分超时异常时未能自动重试的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `193`\n- Source commit: `5ae2f84b58ff186ad3250d546e6a2087d437be87`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.5/pt_mate-2.29.5-unsigned.ipa",
+          "size": 14084035
+        },
+        {
+          "version": "2.29.4",
+          "date": "2026-10-18T02:12:52-04:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.29.4\n\n✨新增功能\n- 优化首页搜索弹框布局及分类、搜索策略选项样式，适配不同屏幕尺寸。\n\n🐛修复问题\n- 修复封面全屏预览双指缩放与滑动翻页的手势冲突。\n- 修复首页排序按钮未使用主题色的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `192`\n- Source commit: `1da123e52e25ad5a6fe4f703d485128b21cc0d81`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.4/pt_mate-2.29.4-unsigned.ipa",
+          "size": 14070391
+        },
+        {
+          "version": "2.29.3",
+          "date": "2026-10-05T02:53:20-04:00",
+          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.3\n\n✨新增功能\n- 聚合搜索整合到首页，可在搜索面板切换当前站点或聚合搜索，搜索结果直接显示在首页。\n\n🐛修复问题\n- 支持在 iOS 种子详情页侧滑返回。\n- 修复标签展示设置未同步控制种子列表项标签的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `191`\n- Source commit: `68651029bd3b7d449b9d01f023f76d84f4768449`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.3/pt_mate-2.29.3-unsigned.ipa",
+          "size": 14072806
+        },
+        {
+          "version": "2.29.2",
+          "date": "2026-09-30T03:37:58-04:00",
+          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.2\n\n✨新增功能\n- 新增“自动添加站点标签”开关，开启后为下载任务自动附加“站点/站点名称”标签，方便分类管理。\n\n🐛修复问题\n- 支持 Android 旧版安全数据迁移，通过备份恢复已有的 Cookie、API Key 和密码。\n- 修复首页切换站点或筛选条件后，旧请求覆盖当前结果的问题。\n- 修复 qBittorrent 分类菜单在小屏幕上显示不全的问题，支持滚动选择分类。\n\n📋其它\n- 将“尝鲜（接收 Beta 版本更新）”开关移至“关于”页面的应用更新区域。\n\n祝大家国庆快乐 🎆🎇\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `190`\n- Source commit: `210497bdece02c72fa3887031abdf57da81f206c`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.2/pt_mate-2.29.2-unsigned.ipa",
+          "size": 14068353
+        },
+        {
+          "version": "2.29.0",
+          "date": "2026-09-11T05:45:54-04:00",
+          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.0\n\n🎉Highlights\n- Android 安全存储全面加固：设备不支持 OAEP+GCM 时自动降级为应用私有目录明文存储，并在设置页明确提示风险，同时提供旧数据恢复与重置入口，解决部分设备凭据完全无法读写的问题。\n\n✨新增功能\n- 封面查看器在原始尺寸下支持垂直滑动翻页：向上滑切换下一张、向下滑切换上一张（放大/平移状态下仍为拖动图片）。\n\n🐛修复问题\n- 修复封面画廊分页加载更多数据后，右翻按钮不显示的问题。\n- 修复从封面画廊查看大图返回后，列表封面小图未刷新的问题。\n- 修复 Android 安全存储事务读取异常、旧版数据恢复校验不通过，导致已保存的 Cookie/API Key/密码无法读取的问题。\n- 完善安全存储失败诊断，恢复页面可显示具体失败阶段与原因，便于定位问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `188`\n- Source commit: `e9cd7fac343b0505d4deebc87b1c1f04881623b8`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.0/pt_mate-2.29.0-unsigned.ipa",
+          "size": 14013799
+        },
+        {
+          "version": "2.28.1",
+          "date": "2026-08-18T07:57:12-04:00",
+          "localizedDescription": "Changes in this release\nrelease: 2.28.1\n\n🎉Highlights\n- 封面查看器全新升级：支持左右翻页浏览，并与列表滚动智能联动，浏览体验更流畅\n\n✨新增功能\n- 收藏和下载操作新增超时自动重试，弱网环境下更稳定\n- 封面查看器支持左右翻页并联动滚动列表\n\n🐛修复问题\n- 优惠标签支持分钟级倒计时，时间展示更精准\n- 修复分类名称过长时的显示问题，最多显示两行\n- 扩大封面加载失败后的重试点击区域，操作更易触发\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `187`\n- Source commit: `b2972c751a734764bb55a6ce7d38fc3149858c75`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.28.1/pt_mate-2.28.1-unsigned.ipa",
+          "size": 13772453
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.0",
+      "versionDate": "2026-12-21T01:19:41-05:00",
+      "versionDescription": "Changes in this release\nrelease: 3.0.0\n\n🕊️ PT Mate 3.0.0 · 焕然一新\n\n从第一缕晨光到漫天星月，信鸽将陪伴你的每一次探索。\n\nPT Mate 3.0 带来了迄今为止最大规模的视觉升级。我们重新设计了整个应用，让界面更加轻盈、自然，也让每一次操作更加舒适。\n\n🎉 Highlights\n\n全新的信鸽设计语言\n\n以天空、云朵、阳光与信鸽为灵感，重新构建 PT Mate 的视觉体验。\n\n- 全新应用图标与品牌形象。\n- 更柔和的色彩、细腻的光影与圆润的视觉风格。\n- 重新设计的信息层级与排版，让资源浏览更加清晰。\n- 从按钮、输入框到弹窗与消息提示，统一每一处细节。\n\n三种天空，三种心情\n\n- 🌤️ **晴空** — 温暖明亮的金色阳光，带来舒适而富有活力的浏览体验。\n- ☁️ **蓝天** — 通透清爽的蔚蓝天空，让界面更加轻盈纯净。\n- 🌙 **月夜** — 静谧深邃的星空，陪伴每一次深夜探索。\n\n支持跟随系统深色模式自动切换，白天保留你喜欢的主题，夜晚自动进入月夜。\n\n为大小屏幕重新设计\n\n从掌中的手机到桌面显示器，每一种屏幕都有适合自己的布局。\n\n- 移动端拥有更加自然的操作与浏览体验。\n- 桌面端充分利用宽屏空间，展示更多信息。\n- 全新首页、资源详情、站点管理、下载管理、设置与关于页面。\n\n✨ 新增功能\n\n- **全新站点切换**，支持搜索、网格与列表视图，站点状态一目了然。\n- **全新搜索与筛选面板**，点击搜索框自动聚焦并唤起键盘，点击分类则直接进入筛选。\n- **全新下载弹框**，支持分类路径预览、标签搜索与更便捷的保存路径选择。\n- **全新站点管理**，上传量、下载量、魔力值、分享率及最后访问时间清晰呈现。\n- **全新消息提示**，通过统一的色彩与图标区分成功、警告、错误和普通消息。\n- **全新关于页面**，沉浸式天空插画，搭配更加简洁的版本与项目信息。\n\n🐛 修复问题\n\n- 修复下载管理页面刷新按钮挤压下载器信息的问题。\n- 改善部分小屏设备上的布局拥挤与信息展示问题。\n- 统一不同页面的输入框、下拉菜单及选中状态样式。\n\n🔧 性能优化\n\n- 移除体积较大的自定义启动页资源，减轻安装包负担。\n- 优化插画资源，在保留视觉细节的同时减少空间占用。\n\n---\n\n**全新的天空，熟悉的陪伴。**\n\n感谢每一位使用、反馈和支持 PT Mate 的朋友。愿这只小小的信鸽，继续为你带来发现的快乐。🕊️\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `199`\n- Source commit: `83e51e1540bcfeca9aa63a64226a81f22672891d`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
+      "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.0.0/pt_mate-3.0.0-unsigned.ipa",
+      "size": 15700294
+    },
+    {
+      "name": "TetherlessiOS",
+      "bundleIdentifier": "com.ipaside.tetherless",
+      "developerName": "pwnapplehat",
+      "subtitle": "GitHub project request: pwnapplehat/TetherlessiOS.",
+      "localizedDescription": "GitHub project request: pwnapplehat/TetherlessiOS.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ipaside.tetherless-460838b00ee7.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.2.8",
+          "buildVersion": "98",
+          "date": "2026-12-21T00:01:49-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.8/Tetherless-1.2.8-Legacy.ipa",
+          "size": 7240365,
+          "sha256": "fc9a0a0b84de0a7447b1c6f95b16d57efd4520e16816e7b6e027a9822c71af3c"
+        },
+        {
+          "version": "v1.2.7",
+          "buildVersion": "97",
+          "date": "2026-12-09T07:23:12-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.7/Tetherless-1.2.7-Legacy.ipa",
+          "size": 7227462,
+          "sha256": "fe40ce1aeadbb89d1eecf34f3ad764c1706cd3fc32ce992f277aa7b61c2e9744"
+        },
+        {
+          "version": "v1.2.6",
+          "buildVersion": "96",
+          "date": "2026-11-27T04:11:49-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.6/Tetherless-1.2.6-Legacy.ipa",
+          "size": 7183713,
+          "sha256": "d0cd6a566f101e8208d7b1934b6b1ecc732ce50d476e7abf115f4066a4087e85"
+        },
+        {
+          "version": "v1.2.5",
+          "buildVersion": "95",
+          "date": "2026-11-19T14:53:07-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.5/Tetherless-1.2.5-Legacy.ipa",
+          "size": 7179009,
+          "sha256": "337487b05da0c92317e95c29f843aac5a07abc42a4325e68c7d234ba4840cd48"
+        },
+        {
+          "version": "v1.2.3",
+          "buildVersion": "93",
+          "date": "2026-11-18T06:39:53-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.3/Tetherless-1.2.3-Legacy.ipa",
+          "size": 7135021,
+          "sha256": "2da7483a1d6a30838dac3c29ca30831c990a7689e3eade61cff7dc553cd3b0c5"
+        },
+        {
+          "version": "v1.2.2",
+          "buildVersion": "92",
+          "date": "2026-11-15T09:47:52-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.2/Tetherless-1.2.2-Legacy.ipa",
+          "size": 7091439,
+          "sha256": "269075170f66318acb696fb3a0cd4ea965205dfdd73169010253c4c5f49df671"
+        },
+        {
+          "version": "v1.2.1",
+          "buildVersion": "91",
+          "date": "2026-11-12T04:30:16-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.1/Tetherless-1.2.1-Modern.ipa",
+          "size": 7078891,
+          "sha256": "7b272a2a32759a3b6bf96b1f5cf9b3f0d15a783e898883eebc27824ca7aa215a"
+        },
+        {
+          "version": "1.2.1",
+          "buildVersion": "91",
+          "date": "2026-11-12T04:30:16-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.1/Tetherless-1.2.1-Legacy.ipa",
+          "size": 7085766,
+          "sha256": "460838b00ee7d548d9c7fda49780052b269062abd13dd6813b211e8ef98159be"
+        },
+        {
+          "version": "v1.2.0",
+          "buildVersion": "90",
+          "date": "2026-11-11T11:22:19-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.0/Tetherless-1.2.0-Modern.ipa",
+          "size": 6904328,
+          "sha256": "9d51ffa67c04ec785241ee393cb74a3780ca18bccf73c81d87f8e0e5167637aa"
+        },
+        {
+          "version": "v1.1.1",
+          "buildVersion": "89",
+          "date": "2026-11-11T10:24:07-05:00",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.1.1/Tetherless-1.1.1-Modern.ipa",
+          "size": 6752243,
+          "sha256": "a3beb0570d08c8de0af0ad59f5e9b5831168310f8d9d5be985f085addb633b45"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.2.8",
+      "versionDate": "2026-12-21T00:01:49-05:00",
+      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.8/Tetherless-1.2.8-Legacy.ipa",
+      "size": 7240365
+    },
+    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -28,7 +560,7 @@
         {
           "version": "1.8.59",
           "buildVersion": "98",
-          "date": "2026-12-20T23:15:58-05:00",
+          "date": "2026-12-21T00:00:00-05:00",
           "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
           "size": 255200387,
@@ -87,7 +619,7 @@
         }
       },
       "version": "1.8.59",
-      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDate": "2026-12-21T00:00:00-05:00",
       "versionDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
       "size": 255200387
@@ -104,12 +636,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11732",
-          "marketingVersion": "3.4.0-alpha.20261221.34231fb",
-          "date": "2026-12-20T23:15:58-05:00",
-          "localizedDescription": "Alpha build 34231fb · 2026-12-21\n\nChanges in this build:\n• fix: include Catalyst-only cores in generated license manifests (#4084)\n• fix: restore iCube nightlies in the combined sideload source (#4091)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11745",
+          "marketingVersion": "3.4.0-alpha.20261221.d02ea3d",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "Alpha build d02ea3d · 2026-12-21\n\nChanges in this build:\n• chore(changelog): absorb 1 fragment(s)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 826874361,
+          "size": 826952675,
           "minOSVersion": "17.0"
         }
       ],
@@ -125,10 +657,10 @@
         }
       },
       "version": "3.4.0",
-      "versionDate": "2026-12-20T23:15:58-05:00",
-      "versionDescription": "Alpha build 34231fb · 2026-12-21\n\nChanges in this build:\n• fix: include Catalyst-only cores in generated license manifests (#4084)\n• fix: restore iCube nightlies in the combined sideload source (#4091)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "versionDate": "2026-12-21T00:00:00-05:00",
+      "versionDescription": "Alpha build d02ea3d · 2026-12-21\n\nChanges in this build:\n• chore(changelog): absorb 1 fragment(s)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 826874361
+      "size": 826952675
     },
     {
       "name": "iCube",
@@ -170,11 +702,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1550",
-          "date": "2026-12-20T22:45:49-05:00",
-          "localizedDescription": "iCube nightly #1550 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1550.ipa",
-          "size": 146450952,
+          "buildVersion": "1551",
+          "date": "2026-12-20T23:13:22-05:00",
+          "localizedDescription": "iCube nightly #1551 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1551.ipa",
+          "size": 146460189,
           "minOSVersion": "17.0"
         }
       ],
@@ -183,10 +715,10 @@
         "privacy": {}
       },
       "version": "1.0.0",
-      "versionDate": "2026-12-20T22:45:49-05:00",
-      "versionDescription": "iCube nightly #1550 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1550.ipa",
-      "size": 146450952
+      "versionDate": "2026-12-20T23:13:22-05:00",
+      "versionDescription": "iCube nightly #1551 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1551.ipa",
+      "size": 146460189
     },
     {
       "name": "APP",
@@ -1596,104 +2128,6 @@
       "size": 4250537
     },
     {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "localizedDescription": "AltLoad\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v2.8.0",
-          "buildVersion": "27",
-          "date": "2026-12-20T08:45:16-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
-          "size": 14289219,
-          "sha256": "e1d681e44f92cba64e1a76e8e0af9acbc2034a7e03f6c3c014931aa4062c16ec"
-        },
-        {
-          "version": "2.8.0",
-          "date": "2026-12-20T05:53:07-05:00",
-          "localizedDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n- **Choose when to check for updates.** Settings › Updates turns the automatic check on or off, and has a Check Now button. AltLoad also says when the release you have was updated since you installed it.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.\n- **SideStore asked you to sign in anyway.** SideStore and SideStore Nightly clear their sign-in when they first open, and that also removed the one AltLoad gave them. They now open signed in, with the same certificate. If yours is signed out, install it again over the one you have.\n\n<!-- built:1797774118 -->",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
-          "size": 14289219,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.7.0",
-          "buildVersion": "26",
-          "date": "2026-12-19T13:54:08-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
-          "size": 13782775,
-          "sha256": "af14e3f7965794a24dac2b4c6097aa311f244ca5b5a7a1ac0c4c0d001dfe2d22"
-        },
-        {
-          "version": "2.7.0",
-          "date": "2026-12-19T13:54:08-05:00",
-          "localizedDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
-          "size": 13782775,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.6.0",
-          "buildVersion": "25",
-          "date": "2026-12-19T00:55:12-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-          "size": 13624072,
-          "sha256": "f876fd25ae6ab58c9a68197991fafd7530ffae77b4b918f2e8851cba0efdc68e"
-        },
-        {
-          "version": "2.6.0",
-          "date": "2026-12-19T00:55:12-05:00",
-          "localizedDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-          "size": 13624072,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.5.0",
-          "buildVersion": "24",
-          "date": "2026-12-18T00:28:34-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-          "size": 13204286,
-          "sha256": "dcf320b61ce32daa8d37658e4f5e4e9adeb4dc61d209cffb9fff15b4d94c5bb3"
-        },
-        {
-          "version": "2.5.0",
-          "date": "2026-12-18T00:28:34-05:00",
-          "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect, the button is right there on the error screen.\n- **altpair 3.0 beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **Installs on mobile data were refused** when a Personal Hotspot or cable connection was taken for Wi-Fi. AltLoad now checks for real Wi-Fi, and goes through the Airplane Mode steps when it's needed. (#37)\n- **Connecting fails less often.** When the first try doesn't connect, AltLoad restarts its end of the tunnel, looks for the iPhone's port again and tries once more, without asking for a new code.\n- **The log says why a sign-in server was left**, when AltLoad moves on to the next one and Apple asks for a second code.\n\n### Updating\nIf you're on the 2.5.0 beta, install this one from [altload.org](https://altload.org) to get back on the regular releases.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-          "size": 13204286,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.5.0-beta.1",
-          "buildVersion": "24",
-          "date": "2026-12-15T10:49:36-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0-beta.1/AltLoad.ipa",
-          "size": 13199004,
-          "sha256": "3f483572aae43d093cadb8b80c95c44720fbf378620f90595ae9157da11b60aa"
-        },
-        {
-          "version": "v2.4.0",
-          "buildVersion": "23",
-          "date": "2026-12-14T12:18:48-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
-          "size": 12985681,
-          "sha256": "f3c4a630c346dd24b5ef84768a3cdc341ad467e3003e402bfc627a40d4151a44"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v2.8.0",
-      "versionDate": "2026-12-20T08:45:16-05:00",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
-      "size": 14289219
-    },
-    {
       "name": "Air",
       "bundleIdentifier": "com.air-devs.air",
       "developerName": "herbrine8403",
@@ -2181,33 +2615,6 @@
       "versionDate": "2026-12-20T03:15:20-05:00",
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
       "size": 10948741
-    },
-    {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "Unknown",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nSource: 抖多官方源",
-      "iconURL": "https://dl.oneduo.app/douduo/app-icon.png",
-      "tintColor": "#FE2C55",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-20T02:19:57-05:00",
-          "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://dl.oneduo.app/douduo/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-          "size": 24535315
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.1.0",
-      "versionDate": "2026-12-20T02:19:57-05:00",
-      "versionDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "downloadURL": "https://dl.oneduo.app/douduo/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-      "size": 24535315
     },
     {
       "name": "CarCanvas",
@@ -3068,105 +3475,6 @@
       "versionDate": "2026-12-19T07:40:38-05:00",
       "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
       "size": 266956739
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "GitHub project request: Predidit/Kazumi.",
-      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "853831cbaf549a2589ead3ac5c41b281cbee0ac3",
-          "buildVersion": "20500",
-          "date": "2026-12-19T07:24:58-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-853831cbaf549a2589ead3ac5c41b281cbee0ac3-61593342bfd7.ipa",
-          "size": 31581623,
-          "sha256": "61593342bfd77bd3a32df8b74239e7ad5cffd496676c108c9cc682b0c980065a"
-        },
-        {
-          "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
-          "buildVersion": "20500",
-          "date": "2026-12-19T00:17:46-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
-          "size": 31564396,
-          "sha256": "f5a4ba8eb5549a779d75bfbc7338bdbab8c3646070da1e7057543edda43c9302"
-        },
-        {
-          "version": "7a85ff32103d0ab0912addd3f5fabc9223354c57",
-          "buildVersion": "20500",
-          "date": "2026-12-18T23:43:30-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
-          "size": 31564297,
-          "sha256": "ca380ad990a08d5e76e8fca1c1722f5fe304142d8728e4a41e3392361d944ad3"
-        },
-        {
-          "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
-          "buildVersion": "20500",
-          "date": "2026-12-17T23:15:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
-          "size": 30667113,
-          "sha256": "c81fad38cac1df3bdcd03aa15b422c5abdb8fa3dbeaa3f5945db81d27b29feb9"
-        },
-        {
-          "version": "d6bd84698b29ce9a4b49909b504427ef5369c68f",
-          "buildVersion": "20500",
-          "date": "2026-12-14T00:08:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
-          "size": 30683296,
-          "sha256": "83969ce446904f81abc39abe51e8ca330c2329486184bad2c81379a961004b02"
-        },
-        {
-          "version": "eaabbe8ee4c8474b77bda76080ce5414ccb23497",
-          "buildVersion": "20500",
-          "date": "2026-12-13T12:13:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-eaabbe8ee4c8474b77bda76080ce5414ccb23497-b3c7f38de8c6.ipa",
-          "size": 30683077,
-          "sha256": "b3c7f38de8c61fc0c1635f9f7b7f71b5dfec82fd2ddba0b3a910541798f09e49"
-        },
-        {
-          "version": "af4374704539f7a5702fed786660fa0b36969b5c",
-          "buildVersion": "20500",
-          "date": "2026-12-13T10:05:21-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-af4374704539f7a5702fed786660fa0b36969b5c-fd96e6390026.ipa",
-          "size": 30687616,
-          "sha256": "fd96e639002638136b9b9ba7b87acfb26b60b5ab0d2f71a55f6123904bc9c5ef"
-        },
-        {
-          "version": "2.5.0",
-          "buildVersion": "20500",
-          "date": "2026-12-13T06:51:25-05:00",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
-        },
-        {
-          "version": "83bf3eea9f7e5ab47c079ccd95b6e0085d50de94",
-          "buildVersion": "20409",
-          "date": "2026-12-12T19:55:38-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-83bf3eea9f7e5ab47c079ccd95b6e0085d50de94-702131dab862.ipa",
-          "size": 30560204,
-          "sha256": "702131dab86277e317fde24551d4e3ad9c6b55748e166c7a80e5a31a78536cbb"
-        },
-        {
-          "version": "9464c740e698ae18f812b5146a57536f1ec8410d",
-          "buildVersion": "20409",
-          "date": "2026-12-12T19:39:16-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-9464c740e698ae18f812b5146a57536f1ec8410d-fde63749a262.ipa",
-          "size": 30555610,
-          "sha256": "fde63749a2625c71ba71eceb242c4bd2f2be6870fa49ef6aceb74ab1ddc85202"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "853831cbaf549a2589ead3ac5c41b281cbee0ac3",
-      "versionDate": "2026-12-19T07:24:58-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-853831cbaf549a2589ead3ac5c41b281cbee0ac3-61593342bfd7.ipa",
-      "size": 31581623
     },
     {
       "name": "Laya",
@@ -6356,104 +6664,6 @@
       "size": 199795441
     },
     {
-      "name": "Nuvio",
-      "bundleIdentifier": "com.nuvio.media",
-      "developerName": "NuvioMedia",
-      "localizedDescription": "Nuvio\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nuvio.media-ae4da6ce2738.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "1.1.0-beta.9",
-          "buildVersion": "167",
-          "date": "2026-12-15T23:45:04-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
-          "size": 92996675,
-          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
-        },
-        {
-          "version": "8f68717f403473ad4fd776fcf713b491f4370df8",
-          "buildVersion": "167",
-          "date": "2026-12-15T19:20:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-8f68717f403473ad4fd776fcf713b491f4370df8-2048bf139375.ipa",
-          "size": 92996675,
-          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
-        },
-        {
-          "version": "1.1.0-beta.8",
-          "buildVersion": "166",
-          "date": "2026-12-13T06:53:38-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/nuvio-1.1.0-beta.8-full-release.ipa",
-          "size": 92384695,
-          "sha256": "5f80d55895c9d0c4e1b5acaded894f56e1019f903cb8bb87cd475d657ec472b9"
-        },
-        {
-          "version": "1.1.0-beta.7",
-          "buildVersion": "165",
-          "date": "2026-12-10T11:18:20-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
-          "size": 90968450,
-          "sha256": "1bd4fd91363c8f890de5e6ad9c651b76f46065ea752372acf79f0507db0ccff4"
-        },
-        {
-          "version": "1.1.0-beta.6",
-          "buildVersion": "164",
-          "date": "2026-12-07T16:37:59-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
-          "size": 86012361,
-          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530"
-        },
-        {
-          "version": "30f3990fe1dd0edccc4d067780153c6fcf323bbb",
-          "buildVersion": "164",
-          "date": "2026-12-07T13:48:33-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-30f3990fe1dd0edccc4d067780153c6fcf323bbb-54ac878d59c1.ipa",
-          "size": 86012361,
-          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530"
-        },
-        {
-          "version": "1.1.0-beta.5",
-          "buildVersion": "163",
-          "date": "2026-12-04T13:03:13-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/nuvio-1.1.0-beta.5-full-release.ipa",
-          "size": 85799562,
-          "sha256": "8a51bc83478aa87a29f459cc38c56f99093967902b10e014357bcef5e4ece18c"
-        },
-        {
-          "version": "1.1.0-beta.4",
-          "buildVersion": "162",
-          "date": "2026-11-28T16:58:29-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.4/nuvio-1.1.0-beta.4-full-release.ipa",
-          "size": 84760048,
-          "sha256": "9e71fe795137cb150e871ef58d629c9d07a0fa09321d8a9b97cd7a3102d81d7c"
-        },
-        {
-          "version": "1.1.0-beta.3",
-          "buildVersion": "161",
-          "date": "2026-11-23T23:39:03-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.3/nuvio-1.1.0-beta.3-full-release.ipa",
-          "size": 71740515,
-          "sha256": "686e0f6e3496cb893be79799bfbd1b327e2aed296210bdf17d4ed2ac1b813309"
-        },
-        {
-          "version": "1.0.1",
-          "buildVersion": "160",
-          "date": "2026-11-21T09:50:47-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
-          "size": 69936384,
-          "sha256": "3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.1.0-beta.9",
-      "versionDate": "2026-12-15T23:45:04-05:00",
-      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
-      "size": 92996675
-    },
-    {
       "name": "iRAM-Plus",
       "bundleIdentifier": "novadev.iram-plus",
       "developerName": "NexSideloading",
@@ -7480,110 +7690,6 @@
       "versionDate": "2026-12-14T20:38:34-05:00",
       "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
       "size": 255858
-    },
-    {
-      "name": "PT Mate",
-      "bundleIdentifier": "com.github.justlookatnow.ptmate",
-      "developerName": "JustLookAtNow",
-      "subtitle": "PT private tracker companion",
-      "localizedDescription": "PT Mate is a Flutter-based private tracker client for browsing, searching, and managing downloads across multiple PT sites.\n\nSource: PT Mate",
-      "iconURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/mt.png",
-      "tintColor": "#1D4ED8",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/1.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/2.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/refs/heads/master/screenshots/3.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.29.10",
-          "date": "2026-12-14T08:43:22-05:00",
-          "localizedDescription": "Changes in this release\n- 适配新版猪猪（PigGo Lab API），支持无关键词浏览及分类标签显示；旧版 Cookie 用户需重新配置 API Token。\n- 修复首页搜索栏不显示已提交的关键词。\n- 更新 Flutter / Android 构建工具链，修复 Android 发布检查的兼容问题。\n- 修正 SideStore 源和 README 截图资源。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `198`\n- Source commit: `8c363a5c2a45b704dca57b18fc90193993980b31`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.10/pt_mate-2.29.10-unsigned.ipa",
-          "size": 14505075
-        },
-        {
-          "version": "2.29.9",
-          "date": "2026-11-30T00:51:16-05:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.29.9\n\n🎉Highlights\n\n- 优化首页、站点选择和种子列表布局，统一多个页面的主题样式。\n\n✨新增功能\n\n- 设置中新增网络超时选项，可分别调整连接、发送和接收的等待时间。\n\n🐛修复问题\n\n- 批量刷新站点状态时，单个站点完成检查后立即保存结果，中途退出也能保留已完成的结果。\n\n🔧性能优化\n\n- 支持图片磁盘缓存，重启应用后仍可复用有效缓存，减少重复下载。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `197`\n- Source commit: `f9f7e783e3ce5a606293cdec48ad7d980a4c9c3b`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.9/pt_mate-2.29.9-unsigned.ipa",
-          "size": 14138482
-        },
-        {
-          "version": "2.29.8",
-          "date": "2026-11-16T03:23:46-05:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.29.8\n\n✨新增功能\n- 封面画廊新增收藏和下载按钮。\n\n🐛修复问题\n- 修复 Android 后台下载更新后无法继续安装的问题，并支持复用已下载的安装包。\n- 修复 WebDAV 错误提示不准确及配置弹窗自动滚动的问题。\n- 修正标签连字符边界判断，补全 VR 标签识别。\n- 改善 Android 安全存储兼容性，新建存储时若加密检测失败，可自动回退明文存储。\n- 记住明文存储警告的确认状态，避免重复提示。\n\n🔧性能优化\n- 缩短种子列表左右滑动的触发距离，让滑动操作更灵敏。\n\n📋其它\n- 完善安全存储失败时的诊断信息，便于排查问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `196`\n- Source commit: `e25012bf15a2ad2460c86f64cc35b799b44534c6`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.8/pt_mate-2.29.8-unsigned.ipa",
-          "size": 14091051
-        },
-        {
-          "version": "2.29.5",
-          "date": "2026-10-21T09:04:16-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.29.5\n\n✨新增功能\n- 种子列表新增“左滑收藏，右滑下载”模式，可在设置中切换。\n- 配置备份与恢复支持保存种子列表滑动方式。\n\n🐛修复问题\n- 修复下载、收藏操作遇到部分超时异常时未能自动重试的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `193`\n- Source commit: `5ae2f84b58ff186ad3250d546e6a2087d437be87`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.5/pt_mate-2.29.5-unsigned.ipa",
-          "size": 14084035
-        },
-        {
-          "version": "2.29.4",
-          "date": "2026-10-18T02:12:52-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.29.4\n\n✨新增功能\n- 优化首页搜索弹框布局及分类、搜索策略选项样式，适配不同屏幕尺寸。\n\n🐛修复问题\n- 修复封面全屏预览双指缩放与滑动翻页的手势冲突。\n- 修复首页排序按钮未使用主题色的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `192`\n- Source commit: `1da123e52e25ad5a6fe4f703d485128b21cc0d81`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.4/pt_mate-2.29.4-unsigned.ipa",
-          "size": 14070391
-        },
-        {
-          "version": "2.29.3",
-          "date": "2026-10-05T02:53:20-04:00",
-          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.3\n\n✨新增功能\n- 聚合搜索整合到首页，可在搜索面板切换当前站点或聚合搜索，搜索结果直接显示在首页。\n\n🐛修复问题\n- 支持在 iOS 种子详情页侧滑返回。\n- 修复标签展示设置未同步控制种子列表项标签的问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `191`\n- Source commit: `68651029bd3b7d449b9d01f023f76d84f4768449`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.3/pt_mate-2.29.3-unsigned.ipa",
-          "size": 14072806
-        },
-        {
-          "version": "2.29.2",
-          "date": "2026-09-30T03:37:58-04:00",
-          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.2\n\n✨新增功能\n- 新增“自动添加站点标签”开关，开启后为下载任务自动附加“站点/站点名称”标签，方便分类管理。\n\n🐛修复问题\n- 支持 Android 旧版安全数据迁移，通过备份恢复已有的 Cookie、API Key 和密码。\n- 修复首页切换站点或筛选条件后，旧请求覆盖当前结果的问题。\n- 修复 qBittorrent 分类菜单在小屏幕上显示不全的问题，支持滚动选择分类。\n\n📋其它\n- 将“尝鲜（接收 Beta 版本更新）”开关移至“关于”页面的应用更新区域。\n\n祝大家国庆快乐 🎆🎇\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `190`\n- Source commit: `210497bdece02c72fa3887031abdf57da81f206c`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.2/pt_mate-2.29.2-unsigned.ipa",
-          "size": 14068353
-        },
-        {
-          "version": "2.29.0",
-          "date": "2026-09-11T05:45:54-04:00",
-          "localizedDescription": "升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\nChanges in this release\nrelease: 2.29.0\n\n🎉Highlights\n- Android 安全存储全面加固：设备不支持 OAEP+GCM 时自动降级为应用私有目录明文存储，并在设置页明确提示风险，同时提供旧数据恢复与重置入口，解决部分设备凭据完全无法读写的问题。\n\n✨新增功能\n- 封面查看器在原始尺寸下支持垂直滑动翻页：向上滑切换下一张、向下滑切换上一张（放大/平移状态下仍为拖动图片）。\n\n🐛修复问题\n- 修复封面画廊分页加载更多数据后，右翻按钮不显示的问题。\n- 修复从封面画廊查看大图返回后，列表封面小图未刷新的问题。\n- 修复 Android 安全存储事务读取异常、旧版数据恢复校验不通过，导致已保存的 Cookie/API Key/密码无法读取的问题。\n- 完善安全存储失败诊断，恢复页面可显示具体失败阶段与原因，便于定位问题。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `188`\n- Source commit: `e9cd7fac343b0505d4deebc87b1c1f04881623b8`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.0/pt_mate-2.29.0-unsigned.ipa",
-          "size": 14013799
-        },
-        {
-          "version": "2.28.1",
-          "date": "2026-08-18T07:57:12-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.28.1\n\n🎉Highlights\n- 封面查看器全新升级：支持左右翻页浏览，并与列表滚动智能联动，浏览体验更流畅\n\n✨新增功能\n- 收藏和下载操作新增超时自动重试，弱网环境下更稳定\n- 封面查看器支持左右翻页并联动滚动列表\n\n🐛修复问题\n- 优惠标签支持分钟级倒计时，时间展示更精准\n- 修复分类名称过长时的显示问题，最多显示两行\n- 扩大封面加载失败后的重试点击区域，操作更易触发\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `187`\n- Source commit: `b2972c751a734764bb55a6ce7d38fc3149858c75`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.28.1/pt_mate-2.28.1-unsigned.ipa",
-          "size": 13772453
-        },
-        {
-          "version": "2.28.0",
-          "date": "2026-08-07T03:28:41-04:00",
-          "localizedDescription": "Changes in this release\nrelease: 2.28.0\n\n🎉Highlights\n\n- 聚合搜索体验升级：统一搜索交互，支持增量结果展示、错误查看及失败站点单独重试。\n- 加固 Android 安全存储保护，并新增异常提示与备份恢复引导。\n\n✨新增功能\n\n- 新增 Jpopsuki、杏坛站点支持及杏坛分类。\n- 新增 VR、8K 标签识别。\n\n🐛修复问题\n\n- 修复 ruTorrent 保存目录不存在导致任务添加失败、302 错误及列表顺序问题。\n- 修复站点设置操作按钮被悬浮按钮遮挡的问题。\n- 修复 Linux 无 Keyring 环境下的安全存储回退问题。\n- 优化首页站点切换按钮显示。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `186`\n- Source commit: `0fe5811acc1481a1590985141d55b6788995da46`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.28.0/pt_mate-2.28.0-unsigned.ipa",
-          "size": 13761318
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.29.10",
-      "versionDate": "2026-12-14T08:43:22-05:00",
-      "versionDescription": "Changes in this release\n- 适配新版猪猪（PigGo Lab API），支持无关键词浏览及分类标签显示；旧版 Cookie 用户需重新配置 API Token。\n- 修复首页搜索栏不显示已提交的关键词。\n- 更新 Flutter / Android 构建工具链，修复 Android 发布检查的兼容问题。\n- 修正 SideStore 源和 README 截图资源。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `198`\n- Source commit: `8c363a5c2a45b704dca57b18fc90193993980b31`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
-      "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.10/pt_mate-2.29.10-unsigned.ipa",
-      "size": 14505075
     },
     {
       "name": "paper-cut",
@@ -9851,105 +9957,6 @@
       "versionDate": "2026-12-09T19:24:34-05:00",
       "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa",
       "size": 77587720
-    },
-    {
-      "name": "TetherlessiOS",
-      "bundleIdentifier": "com.ipaside.tetherless",
-      "developerName": "pwnapplehat",
-      "subtitle": "GitHub project request: pwnapplehat/TetherlessiOS.",
-      "localizedDescription": "GitHub project request: pwnapplehat/TetherlessiOS.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ipaside.tetherless-460838b00ee7.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.2.7",
-          "buildVersion": "97",
-          "date": "2026-12-09T07:23:12-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.7/Tetherless-1.2.7-Legacy.ipa",
-          "size": 7227462,
-          "sha256": "fe40ce1aeadbb89d1eecf34f3ad764c1706cd3fc32ce992f277aa7b61c2e9744"
-        },
-        {
-          "version": "v1.2.6",
-          "buildVersion": "96",
-          "date": "2026-11-27T04:11:49-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.6/Tetherless-1.2.6-Legacy.ipa",
-          "size": 7183713,
-          "sha256": "d0cd6a566f101e8208d7b1934b6b1ecc732ce50d476e7abf115f4066a4087e85"
-        },
-        {
-          "version": "v1.2.5",
-          "buildVersion": "95",
-          "date": "2026-11-19T14:53:07-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.5/Tetherless-1.2.5-Legacy.ipa",
-          "size": 7179009,
-          "sha256": "337487b05da0c92317e95c29f843aac5a07abc42a4325e68c7d234ba4840cd48"
-        },
-        {
-          "version": "v1.2.3",
-          "buildVersion": "93",
-          "date": "2026-11-18T06:39:53-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.3/Tetherless-1.2.3-Legacy.ipa",
-          "size": 7135021,
-          "sha256": "2da7483a1d6a30838dac3c29ca30831c990a7689e3eade61cff7dc553cd3b0c5"
-        },
-        {
-          "version": "v1.2.2",
-          "buildVersion": "92",
-          "date": "2026-11-15T09:47:52-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.2/Tetherless-1.2.2-Legacy.ipa",
-          "size": 7091439,
-          "sha256": "269075170f66318acb696fb3a0cd4ea965205dfdd73169010253c4c5f49df671"
-        },
-        {
-          "version": "v1.2.1",
-          "buildVersion": "91",
-          "date": "2026-11-12T04:30:16-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.1/Tetherless-1.2.1-Modern.ipa",
-          "size": 7078891,
-          "sha256": "7b272a2a32759a3b6bf96b1f5cf9b3f0d15a783e898883eebc27824ca7aa215a"
-        },
-        {
-          "version": "1.2.1",
-          "buildVersion": "91",
-          "date": "2026-11-12T04:30:16-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.1/Tetherless-1.2.1-Legacy.ipa",
-          "size": 7085766,
-          "sha256": "460838b00ee7d548d9c7fda49780052b269062abd13dd6813b211e8ef98159be"
-        },
-        {
-          "version": "v1.2.0",
-          "buildVersion": "90",
-          "date": "2026-11-11T11:22:19-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.0/Tetherless-1.2.0-Modern.ipa",
-          "size": 6904328,
-          "sha256": "9d51ffa67c04ec785241ee393cb74a3780ca18bccf73c81d87f8e0e5167637aa"
-        },
-        {
-          "version": "v1.1.1",
-          "buildVersion": "89",
-          "date": "2026-11-11T10:24:07-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.1.1/Tetherless-1.1.1-Modern.ipa",
-          "size": 6752243,
-          "sha256": "a3beb0570d08c8de0af0ad59f5e9b5831168310f8d9d5be985f085addb633b45"
-        },
-        {
-          "version": "v1.1.0",
-          "buildVersion": "88",
-          "date": "2026-11-09T00:21:45-05:00",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.1.0/Tetherless-1.1.0-Modern.ipa",
-          "size": 6706180,
-          "sha256": "08a3c88e99591ed062597c7b7019321a6f88d8154d9b90bdc8682ffb4e7492d8"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.2.7",
-      "versionDate": "2026-12-09T07:23:12-05:00",
-      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.7/Tetherless-1.2.7-Legacy.ipa",
-      "size": 7227462
     },
     {
       "name": "Feather",

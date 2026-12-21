@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/20/26 16:09] Every single repo I could find, united.",
+  "subtitle": "[12/20/26 23:15] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -28,7 +28,7 @@
         {
           "version": "1.8.59",
           "buildVersion": "98",
-          "date": "2026-12-20T16:09:48-05:00",
+          "date": "2026-12-20T23:15:58-05:00",
           "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
           "size": 255200387,
@@ -87,10 +87,690 @@
         }
       },
       "version": "1.8.59",
-      "versionDate": "2026-12-20T16:09:48-05:00",
+      "versionDate": "2026-12-20T23:15:58-05:00",
       "versionDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
       "size": 255200387
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11732",
+          "marketingVersion": "3.4.0-alpha.20261221.34231fb",
+          "date": "2026-12-20T23:15:58-05:00",
+          "localizedDescription": "Alpha build 34231fb · 2026-12-21\n\nChanges in this build:\n• fix: include Catalyst-only cores in generated license manifests (#4084)\n• fix: restore iCube nightlies in the combined sideload source (#4091)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 826874361,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDescription": "Alpha build 34231fb · 2026-12-21\n\nChanges in this build:\n• fix: include Catalyst-only cores in generated license manifests (#4084)\n• fix: restore iCube nightlies in the combined sideload source (#4091)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 826874361
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1550",
+          "date": "2026-12-20T22:45:49-05:00",
+          "localizedDescription": "iCube nightly #1550 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1550.ipa",
+          "size": 146450952,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-20T22:45:49-05:00",
+      "versionDescription": "iCube nightly #1550 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1550.ipa",
+      "size": 146450952
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "GitHub project request: pxx917144686/APP.",
+      "localizedDescription": "GitHub project request: pxx917144686/APP.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pxx917144686.App-2f9f54d5a495.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "3.2.7",
+          "buildVersion": "1",
+          "date": "2026-12-20T22:26:03-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
+          "size": 70386762,
+          "sha256": "3b4294f8a661d1d75c82f73e91bf0fc20f296a72e919e7983e723436d652ddf5"
+        },
+        {
+          "version": "3.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20T09:50:23-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+          "size": 70396121,
+          "sha256": "39668abafa99fa753cfd49f7c56458b4819ef31877f4dc0421a51253159a5be5"
+        },
+        {
+          "version": "3.2.5",
+          "buildVersion": "1",
+          "date": "2026-12-19T18:44:18-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
+          "size": 70327636,
+          "sha256": "121fa3835d3e84f96b8fe5ee046f09fd0ef585e1eb736e53a2a16d16cbd76811"
+        },
+        {
+          "version": "3.2.4",
+          "buildVersion": "1",
+          "date": "2026-12-18T22:56:37-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
+          "size": 70320106,
+          "sha256": "156bb49974c024080a8c292ced2134de876a0a7f960d3d79db65d8cabb0209e0"
+        },
+        {
+          "version": "3.2.3",
+          "buildVersion": "1",
+          "date": "2026-12-18T09:55:37-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
+          "size": 75418082,
+          "sha256": "2e645bf8305f54e9c03bf2a4b12cc79e28a4e27a9acad29d66fa0dabbf7d53ad"
+        },
+        {
+          "version": "3.2.2",
+          "buildVersion": "1",
+          "date": "2026-12-17T19:47:00-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
+          "size": 75436904,
+          "sha256": "047d5afb9218813161bfb27f07edf1e696f3e7a4ec3fa2df4ff1941defdd05eb"
+        },
+        {
+          "version": "3.2.1",
+          "buildVersion": "1",
+          "date": "2026-12-17T07:59:40-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
+          "size": 75207197,
+          "sha256": "145b2739a81dede01af87117ad2a074f96983395b7a8431addae7792d445d2bc"
+        },
+        {
+          "version": "3.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-16T14:19:13-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+          "size": 75200140,
+          "sha256": "a34c1abb098a2eb7b5c412e0020329d47887799944f00943b21ee17748b4cbed"
+        },
+        {
+          "version": "3.1.9",
+          "buildVersion": "1",
+          "date": "2026-12-15T14:09:24-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
+          "size": 75021634,
+          "sha256": "213e65420661ae7699071253b11ac8ae3fcb6425f6c6393db545fa4e04238181"
+        },
+        {
+          "version": "3.1.8",
+          "buildVersion": "1",
+          "date": "2026-12-14T20:49:10-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
+          "size": 74982730,
+          "sha256": "ac5f65da13d5709e2fb5287b5fc0965b103114866eb822086776f17fac699f0c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.2.7",
+      "versionDate": "2026-12-20T22:26:03-05:00",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
+      "size": 70386762
+    },
+    {
+      "name": "YouTube Plus (iOS17+)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "dvntm",
+      "subtitle": "YouTube Plus with additional tweaks",
+      "localizedDescription": "This version contains YouTube Plus, Return YouTube Dislikes, DontEatMyContent and Open in Safari extension\n\nFeatures:\n- Download videos, audio (including audio track selection), thumbnails, posts, and profile pictures\n- Copy video, comment, and post information\n- Interface customization: Remove feed elements, reorder tabs, enable OLED mode, and as use Shorts-only mode\n- Player settings: Gestures, default quality, preferred audio track\n- Save, Load and Restore settings. Clear cache once or automatically on app startup\n- Built-in SponsorBlock\n- And much, much more\n\nYouTube Plus preferences can be found in the YouTube settings\n\nSource: Dan's Workshop",
+      "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
+      "tintColor": "#E36678",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr1.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr2.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr3.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr4.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr5.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr6.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr7.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr8.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr9.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "21.50.4",
+          "date": "2026-12-20T22:00:00-05:00",
+          "localizedDescription": "YouTube Plus v6.0.3\n\n- Added \"Hide Ask button\" option to Shorts settings\n- Fixed hiding of the Search, More, Mute and Subscribe buttons in Shorts on newer YouTube versions\n- Fixed the download button and button hiding under the player on iPad\n- The download button under the player is now called YouTube Plus\n- Fixed missing tab titles in the native tab bar\n- Fixed titles and alignment of custom tabs in the tab bar on iPhone and iPad\n- Fixed a crash when scrolling Shorts on older YouTube versions\n- Fixed empty comment replies on older YouTube versions\n- Background playback moved to free plan",
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.3+21.50.4.ipa",
+          "size": 163733794,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.33.6",
+          "date": "2026-12-20T22:00:00-05:00",
+          "localizedDescription": "YouTube Plus v6.0.3\n\n- Added \"Hide Ask button\" option to Shorts settings\n- Fixed hiding of the Search, More, Mute and Subscribe buttons in Shorts on newer YouTube versions\n- Fixed the download button and button hiding under the player on iPad\n- The download button under the player is now called YouTube Plus\n- Fixed missing tab titles in the native tab bar\n- Fixed titles and alignment of custom tabs in the tab bar on iPhone and iPad\n- Fixed a crash when scrolling Shorts on older YouTube versions\n- Fixed empty comment replies on older YouTube versions\n- Background playback moved to free plan",
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.3+21.33.6.ipa",
+          "size": 146083761,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "20.21.6",
+          "date": "2026-12-20T22:00:00-05:00",
+          "localizedDescription": "YouTube Plus v6.0.3\n\n- Added \"Hide Ask button\" option to Shorts settings\n- Fixed hiding of the Search, More, Mute and Subscribe buttons in Shorts on newer YouTube versions\n- Fixed the download button and button hiding under the player on iPad\n- The download button under the player is now called YouTube Plus\n- Fixed missing tab titles in the native tab bar\n- Fixed titles and alignment of custom tabs in the tab bar on iPhone and iPad\n- Fixed a crash when scrolling Shorts on older YouTube versions\n- Fixed empty comment replies on older YouTube versions\n- Background playback moved to free plan",
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.3+20.21.6.ipa",
+          "size": 130670805,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "19.20.2",
+          "date": "2026-12-20T22:00:00-05:00",
+          "localizedDescription": "YouTube Plus v6.0.3\n\n- Added \"Hide Ask button\" option to Shorts settings\n- Fixed hiding of the Search, More, Mute and Subscribe buttons in Shorts on newer YouTube versions\n- Fixed the download button and button hiding under the player on iPad\n- The download button under the player is now called YouTube Plus\n- Fixed missing tab titles in the native tab bar\n- Fixed titles and alignment of custom tabs in the tab bar on iPhone and iPad\n- Fixed a crash when scrolling Shorts on older YouTube versions\n- Fixed empty comment replies on older YouTube versions\n- Background playback moved to free plan",
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.3+19.20.2.ipa",
+          "size": 121534975,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.device-information.user-assigned-device-name",
+          "com.apple.developer.group-session",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.siri",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSFaceIDUsageDescription": "Face ID is required to authenticate.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
+        }
+      },
+      "version": "21.50.4",
+      "versionDate": "2026-12-20T22:00:00-05:00",
+      "versionDescription": "YouTube Plus v6.0.3\n\n- Added \"Hide Ask button\" option to Shorts settings\n- Fixed hiding of the Search, More, Mute and Subscribe buttons in Shorts on newer YouTube versions\n- Fixed the download button and button hiding under the player on iPad\n- The download button under the player is now called YouTube Plus\n- Fixed missing tab titles in the native tab bar\n- Fixed titles and alignment of custom tabs in the tab bar on iPhone and iPad\n- Fixed a crash when scrolling Shorts on older YouTube versions\n- Fixed empty comment replies on older YouTube versions\n- Background playback moved to free plan",
+      "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.3+21.50.4.ipa",
+      "size": 163733794
+    },
+    {
+      "name": "NuvioTVOS",
+      "bundleIdentifier": "com.pyksel.nuviotvos",
+      "developerName": "bobsupra",
+      "subtitle": "Nuvio TV for tvOS",
+      "localizedDescription": "A modern Apple TV media player for browsing catalogs and playing user-configured sources. SwiftUI tvOS shell - catalog browsing - AetherEngine / MPVKit playback\n\nSource: bobsupra's NuvioTVOS",
+      "iconURL": "https://raw.githubusercontent.com/bobsupra/NuvioTVOS/refs/heads/main/nuviotvos-icon.png",
+      "tintColor": "#007AFF",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "3.6.0",
+          "date": "2026-12-20T17:05:27-05:00",
+          "localizedDescription": "## tvOS Beta 3.6.0\n\n> **Install:** [NuvioTV-3.6.0-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.6.0/NuvioTV-3.6.0-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Audio Bitstream, Adaptive Buffering & Playback Engine\n\n- **TrueHD+Compressed & DTS-HD HBR HDMI Bitstream Options:** Added experimental **TrueHD+Compressed** and **DTS-HD HBR** HDMI bitstream passthrough controls, paired with updated AetherEngine bitstream failure handling, VOD prompt-start improvements, and `FFmpegBuild 4.2.0` docs.\n- **Audio Telemetry in HUD & InSight:** Added live audio output format and shaping telemetry readouts to the playback Debug HUD and InSight panel, and reported decoder strings cleanly for stream-copy delivery.\n- **Per-Device Audio Delay & Still Watching Prompt:** Audio delay is now saved per output device, plus a configurable **Still Watching** prompt during marathon viewing and improved pre-resolve behavior.\n- **Adaptive VOD Buffering & Hybrid Disk Cache:** Improved Hybrid Disk Cache stability with adaptive VOD buffering, relocated **Fast VOD Start & Seeking** into **Audio & Video Processing**, and fixed AetherEngine leaving live mode when a finished VOD playlist completes.\n\n### Frame-Accurate ASS Subtitles, AutoSubSync & Trailers\n\n- **Frame-Synced ASS Subtitles on AetherEngine (#969):** Moved periodic progress saves off the main thread, eliminated main-thread churn while `libass` renders, synchronized software-route ASS frames onto the video's own presentation timebase via `AVSampleBufferDisplayLayer`, and kept subtitles on screen through skips without blinking.\n- **Top Subtitle Control Lift Fix (#957):** Keeps top-aligned subtitles anchored in place when player controls lift bottom subtitles.\n- **AutoSubSync for MP4, Silero VAD v5 & Arabic/RTL Repairs:** Upgraded AutoSubSync to support MP4 files, Silero VAD v5 voice detection, and audio fallback, and repaired Arabic/RTL subtitle artifacts, guillemets, and brackets.\n- **YouTube Trailers Restored with Captions & HD Fallback (#962):** Switched trailer resolution to YouTube's visionOS client for reliable HLS playback, added selectable auto-generated YouTube captions in fullscreen trailers, and automatically falls back from sub-720p localized trailers to English HD / Trailerio / IMDb.\n\n### Essential Mode, Phone Setup QR & Deep-Linked What's New\n\n- **Essential Mode Across Settings:** Added **Essential Mode** filtering across Settings categories for a cleaner, streamlined configuration view.\n- **Phone Setup QR Server:** Added a local **Phone Setup** QR sheet with refined Liquid Glass styling for fast configuration from your phone or computer.\n- **Deep-Linked What's New & Updated Guides:** **What's New** entries now jump directly to their corresponding Settings rows, accompanied by updated search keywords and expanded documentation across 28 Settings guides (including Usenet Direct 1.6, bitstream audio, and Essential Mode).\n\n### Usenet, Library, Streams & Sync\n\n- **Usenet Automatic Fallback & Anime IMDb Conversion (#964):** Added `UsenetFallbackSession` with a dedicated **More Settings** sheet and newspaper icon, and resolved anime `kitsu:` / `mal:` / `anilist:` IDs to IMDb IDs for plugins even when those integrations are off.\n- **Library Watch Statuses & Continue Watching \"On Select\" (#963):** Added `LibraryListStatus` filtering, context menus, and sync support, plus a new **Continue Watching → On Select** setting (**Open Stream**, **Open Details**, or **Details for Upcoming Only**).\n- **Trakt & Simkl Credential Sync & Reliability:** Added optional Nuvio account sync for Trakt and Simkl client credentials, hardened Trakt watched-shows pagination/cancellation, fixed MDBList scrobble skip actions, and stabilized focused stream rows during background updates.\n- **Custom Debrid Stream Templates & Faster Auto-Pick:** Added `DebridStreamTemplateEngine` formatting support and early return from stream collection when a preferred binge group arrives.\n\n### Sports Hub, Startup, AIOStreams & Stability\n\n- **Sports Hub PDC Darts & TheSportsDB v2:** Added **PDC Darts** support and optional **TheSportsDB v2** API key configuration in Sports Hub.\n- **AIOStreams Safe Rollback (#960):** Automatically rolls back when a newly started AIOStreams version exits before becoming ready and exposes **Use the previous version** while stopped.\n- **Startup, Storage & Localization Polish:** Respected profile PIN locks and backgrounded playback on launch, probed `Caches` first for physical tvOS profile storage, localized Top Shelf **Featured** titles (#959), and improved Watch Party header handling and episode scrolling on Details.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.6.0/NuvioTV-3.6.0-unsigned-release.ipa",
+          "size": 126227667
+        },
+        {
+          "version": "3.5.9",
+          "date": "2026-12-18T16:23:37-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.9\n\n> **Install:** [NuvioTV-3.5.9-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.9/NuvioTV-3.5.9-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Settings Assistant, Live Guides & What's New\n\n- **Settings Assistant & Built-in Guides:** Ask AI directly inside **Settings search** using your own Gemini, OpenRouter, DeepSeek, or **AI/ML API** key. Answers pull from Nuvio's live settings index and 28 step-by-step guides (with downloadable screenshots and direct jump links to each setting).\n- **Guides in Search & Web Docs:** Search surfaces matching guide chapters and subsections right above individual settings, backed by the new GitHub Pages guides site and a cross-platform sideloading guide.\n- **What's New & Release Changelog in Update Notices:** Added a dedicated **What's New** Settings category and parsed release changelogs directly inside the in-app update banner and QR sheet (#931).\n- **Faster Settings Search Navigation:** Improved jumps into slow/lazy categories like **Integrations** (#911) and ranked **Add Server** above Jellyfin and Emby groups.\n\n### Direct libass ASS Subtitles & Persistent Sync\n\n- **Direct `libass` Rendering:** Replaced `SwiftAssRenderer` with direct `libass` rendering (`LibassSubtitleRenderer`) for blink-free cue transitions, pre-warmed MKV font loading, post-skip frame guards, and premultiplied BGRA output (#946).\n- **Smooth Motion-Tracked Signs:** Processes only newly appended ASS lines so motion-tracked signs keep moving smoothly instead of freezing (#953), holds visible signs cleanly during in-flight replacements, and rejects stale presentation-timebase frames.\n- **Persistent AutoSubSync & AudioSync Delays:** Manual **Sync Now** AutoSubSync results and AudioSync delay adjustments now persist per file and subtitle copy across video reopens.\n\n### Playback Engines, HDMI Bitstream & Audio\n\n- **HDMI Bitstream Passthrough, Deinterlacing & Fast VOD Start:** Added HDMI bitstream passthrough, progressive deinterlacing controls, and Fast VOD Start playback options, plus `rv34` parser and `spdif` muxer support in FFmpegBuild.\n- **AetherEngine 7.84.0 & MPVKit 1.1.1:** Updated AetherEngine to `7.84.0`, fixed slow-source seeks leaving the picture stopped (#949), kept audio processing active across shaping rebuilds, and updated MPVKit to `1.1.1`.\n- **Enhance Dialogue Quick Menu:** Keeps the **Enhance Dialogue** quick menu open while switching modes.\n\n### Seasonal Effects, App Icons & Launch Animation\n\n- **Animated Nuvio Launch Splash:** Plays Nuvio's animated launch logo via Lottie (matching your chosen icon's colors, respecting **Reduce Motion**) while holding cleanly until the first profile is ready (#932).\n- **Seasonal Effects & Holiday Icons:** Optional seasonal Christmas hat & gentle Home snowfall (on by default Dec 1 – Jan 6) and seasonal Home Screen app icons (#936).\n- **Standalone App Icon Picker & Liquid Glass Icon:** Choose your **App Icon** without enabling Nuvio Branding, including the new layered **Liquid Glass** icon (#941).\n\n### Streams, Home, Sports Hub, Trackers & Stability\n\n- **Add-on Result Counts & Home Library Controls:** Added stream filter result counts (e.g., `All (726)`, `Comet (0)`) toggled via **Show Result Counts** (#948/#954), plus **Show Add-on Catalogs** and **Show on Home** controls for Jellyfin and Emby (#950).\n- **Expanded Sports Hub & UI Polish:** Added new leagues, richer match details, and customization to **Sports Hub**, symmetrically centered poster grids across Library/Discover/Search, removed the Year Recap banner from the Library header, localized season tab titles, kept Search keyboard edges unclipped, and fixed Top Bar → Sidebar focus routing.\n- **Simkl TVDB Mapping, Trakt & AI/ML API:** Added TVDB episode mappings and sync improvements for Simkl, hardened Trakt completion acknowledgements/backoff, added **AI/ML API** as a Surprise Me and Settings Assistant provider (#942), and updated AIOStreams Usenet typing for `nntp` (#912).\n- **Deadlock, Top Shelf & Profile Fixes:** Fixed the `ProviderCredentialStore` launch deadlock by queueing `UserDefaults` writes outside its lock (#955), fixed **Remember Last Profile** override display (#943), kept Up focus on fast Home row transitions (#930), improved Top Shelf dismissal/checkpoint sync, added `refreshOnChange` support for plugin settings forms (#939), and handled unknown-runtime external player callbacks.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.9/NuvioTV-3.5.9-unsigned-release.ipa",
+          "size": 125163019
+        },
+        {
+          "version": "3.5.8",
+          "date": "2026-12-12T11:55:42-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.8\n\n> **Install:** [NuvioTV-3.5.8-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.8/NuvioTV-3.5.8-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Yearly Viewing Recap & Watch Session History\n\n- **Yearly Recap in Library:** Added a dedicated **Year Recap** experience (`YearRecapView` & `YearRecapBuilder`) inside **Library**, complete with soundtrack playback and full profile cleanup support.\n- **Watch Session Log Store:** Tracks playback sessions to power rich yearly stats and viewing history summaries per profile.\n\n### Searchable Settings\n\n- **Search in Settings:** Added a **Search settings** field at the top of Settings indexing 690+ entries across categories, groups, descriptions, and nested setup pages (including **AIOStreams** and **Plugins**).\n- **Smart Fuzzy Matching & Instant Toggles:** Searches both English and your active interface language with typo tolerance, lets you toggle standalone switches directly from results, and returns focus cleanly to the selected search result on Back.\n- **Layout Polish:** Adjusted the Settings header so category pills remain comfortably visible alongside the search bar and preserved search state across initial keyboard loads.\n\n### Live Speech Subtitles, Dual Subtitles & Tracker Ratings\n\n- **Speech Subtitles (Live Captions) & Dual Subtitles:** Added real-time on-device speech-to-text subtitles (`SpeechCaptions` & `SpeechWordRecognizer`), dual-subtitle display support, and seamless mid-playback engine switching.\n- **Rate Titles Across Connected Trackers:** Rate movies and shows directly from the **Details** screen across **Trakt**, **Simkl**, **WeTrakr**, **MDBList**, **AniList**, **MyAnimeList**, and **Kitsu**.\n\n### AetherEngine 7.82.0, FFmpegBuild & EWA Lanczos Upscaling\n\n- **EWA Lanczos Upscaling Modes:** Added **EWA Lanczos Upscaling** options (**Balanced**, **Sharp**, **Sharpest 4-Tap**) for smoother 720p/1080p-to-4K upscaling with automatic fallback to standard Lanczos-3 when GPU time runs high.\n- **AetherEngine 7.82.0 Upgrade:** Exposes remote HLS audio renditions, adds audio-only TrueHD Atmos & DTS:X object rendering, supports declared clean-aperture picture areas (`clap`) for letterboxed remuxes, detects 180°/360° `VideoProjection` metadata, adds behind-live-edge recording lookback, keeps live remote-HLS audio taps aligned with the playhead, and reports Blu-ray playlist inventory diagnostics.\n- **FFmpegBuild 4.1.2 / 4.1.3 Updates:** Relicensed arm64 CRC/AC3DSP slices to LGPL-2.1-or-later, accelerated VideoToolbox IVTC filters (`fieldmatch` / `decimate`), and tightened E-AC-3 Atmos frame detection.\n\n### AIOStreams Node.js r3, Home, Plex & Player Polish\n\n- **Node.js for tvOS r3 (`spawn()` Fix):** Fixed libuv `uv_spawn` handle teardown so `child_process.spawn()` throws a catchable `ENOSYS` instead of aborting the app (resolving AIOStreams 2.39.0 crashes on tvOS).\n- **Personal Plex Collections on Home:** Added support for displaying personal Plex collections directly on the Home screen.\n- **Dynamic Skip Card & Seek Status Fixes:** Sized the **Skip Intro / Outro / Credits** capsule cleanly to its label on one line (#910), prevented seeking during playback from falsely reading as paused or firing Trakt pause events (#898), and refined parental warnings and playback states.\n- **Home, Details & Sync Hardening:** Restored focus to the Grid View hero after closing Details or the player (#891), preserved Home row focus after placeholders load, applied your card corner radius setting to the Details hero poster, automatically refreshed rejected Trakt 401 tokens (#899), kept Search queries visible when the keyboard closes, preserved local add-on selections during profile sync, preserved Stalker sessions during profile lookup, and expanded localization across `AppLanguageCatalog.json`.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.8/NuvioTV-3.5.8-unsigned-release.ipa",
+          "size": 120667201
+        },
+        {
+          "version": "3.5.7",
+          "date": "2026-12-08T14:38:33-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.7\n\n> **Install:** [NuvioTV-3.5.7-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.7/NuvioTV-3.5.7-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Playback Engines, FFmpeg n9 & AirPlay Video\n\n- **AetherEngine 7.79.0 & FFmpeg n9:** Upgraded AetherEngine and vendored `FFmpegBuild` libraries to FFmpeg n9, adding live HLS fMP4 (`EXT-X-MAP` / CMAF) ingest, AirPlay receiver video transcoding for software-decoded codecs (AV1, VP9, MPEG-2, VC-1), Blu-ray `discPlaylist` selection/probing, and optional early container font attachment reads.\n- **MPVKit Dynamic Framework Isolation:** Upgraded `MPVKit` and packaged it as a dynamic `MPVKitDynamic.framework` so its internal FFmpeg n9.0.2 symbols remain cleanly isolated from AetherEngine's FFmpeg frameworks.\n- **AutoCrop Subtitles, Runway HUD & PiP Polish:** Added `AutoCrop` picture-fill geometry support for subtitle overlays, added a `Runway` readout to the Debug HUD, prevented yielded thumbnail extractions from counting as decode failures in `SeekPreviewLane`, and improved Picture-in-Picture surface rebinding.\n\n### IPTV Sports Hub, VOD, Multiview & Channel Controls\n\n- **Sports Hub, VOD & Multiview Player Flows:** Expanded in-player live channel, Sports Hub, IPTV VOD, and multiview playback flows with dedicated multiview and Sports Hub test coverage.\n- **Channel Sort Order & Quick Toggle:** Added per-profile IPTV channel sorting (**Default**, **A–Z**, **Z–A**) via a Sort pill in the channel list header and IPTV Settings.\n- **Sidebar Focus Lock & Stalker XUI Fixes:** Locked sidebar return focus to the active IPTV tab when leaving content, improved Stalker `create_link` resolution for XUI/Ministra `/play/live.php` and `play_token=` channels (`ffrt http://localhost/ch/<id>`), and rejected broken empty `stream=` responses.\n\n### Subtitles, Cloud Library & Server Integration\n\n- **Canonical Subtitle IDs for Cloud & Media Servers:** Added `SubtitleLookupResolver` and `CloudPlaybackSelection` filename/episode parsing so Cloud Library files, Plex legacy GUIDs, Jellyfin provider IDs, and local/SMB items resolve canonical IMDb + episode IDs for external subtitle add-ons and plugins.\n- **Extended Add-on & AIOStreams Timeouts:** Increased default add-on stream timeouts to 60 seconds (and 75 seconds for hosted AIOStreams) so slower cold scraper searches complete reliably.\n\n### Collections, Details & Plugin Stability\n\n- **Streamlined Collection Folder Browsing:** Added host-grouped concurrent catalog lanes, automatic transient retries, and immediate Home-style skeleton placeholder rows while collection folders load.\n- **Smart Source Focus & Rewatch Resume:** Initial stream focus under Default sort now waits while higher-ranked add-ons are still loading (#887), and in-progress movie rewatches resume cleanly from the Details page and source list (#884).\n- **Early Plugin Response Size Guard:** Aborts oversized plugin fetches cleanly as soon as `Content-Length` or incoming data exceeds the 20 MB limit instead of buffering gigabytes in memory (#881).\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.7/NuvioTV-3.5.7-unsigned-release.ipa",
+          "size": 115544912
+        },
+        {
+          "version": "3.5.6",
+          "date": "2026-12-06T13:41:08-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.6\n\n> **Install:** [NuvioTV-3.5.6-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.6/NuvioTV-3.5.6-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### CloudStream Extensions on Apple TV (CS3Bridge)\n\n- **On-Device CloudStream Repositories:** Add CloudStream extension repositories directly in **Settings → Plugins** alongside Nuvio plugins. Enabled extensions convert from Android DEX to Java classes on Apple TV and execute inside OpenJDK's Zero VM via `CS3Bridge`.\n- **Streams, Catalogs, Search & Settings:** Provides streams across titles (with AniList matching for anime), extension catalogs and search, per-extension settings (both on TV and via the web setup page), `WKWebView` bot-check/resolver support, and per-extension logs.\n- **Cancelable Background Conversion:** Shows conversion progress, supports cancellation, pauses ongoing searches when video playback starts, and downloads the ~40 MB runtime engine on first CloudStream use from a pinned checksummed release.\n\n### Synchronized External Audio Tracks (AetherEngine)\n\n- **Secondary Dub & External Audio Streaming:** Pair a separate VOD audio/dub stream with the primary video stream in AetherEngine so you keep Dolby Vision, HDR10+, and frame-rate matching intact while playing an external soundtrack.\n- **Automatic Acoustic Sync & Offset Tuning:** Aligns external audio against the primary soundtrack automatically via `ExternalAudioSynchronizer`, with manual offset fine-tuning and resync controls in the player.\n- **Preferred Secondary Audio Settings:** Added **Preferred Secondary Audio** and prioritization toggles in **Settings → Playback** to rank and match secondary audio sources automatically.\n\n### Native IPTV Multiview, Sports Hub, Catch-Up & VOD\n\n- **IPTV Multiview:** Watch multiple live channels simultaneously in customizable multiview layouts with seamless live handoff and quick audio focus switching.\n- **Sports Hub & League Preferences:** Browse live and upcoming sports events with per-profile league filtering and priority ranking.\n- **Stalker Portals, Catch-Up & IPTV VOD:** Added Stalker/MAC portal client support, TV archive / catch-up URL playback, grouped channel views, Movies & Series VOD library indexing, in-player live channel & zapper panels, and **Phone Setup** QR/web onboarding.\n\n### Usenet Disc Folders, Subtitles, Priorities & Fast Start\n\n- **Blu-ray Folder (`BDMV`) Disc Playback:** Opens Blu-ray folder releases as full discs with main-title playlists, chapters, and track languages.\n- **External Subtitles in NZBs:** Automatically discovers and serves `.srt`, `.ass`, `.ssa`, `.vtt`, and `.sub` subtitle files posted beside videos in NZBs (including PAR2-restored filenames).\n- **3-Volume Fast RAR Startup & Resume Read Cache:** Starts 6+ volume single-file stored RAR sets from just 3 volumes and remembers initial MP4/MKV header and resume read offsets beside the NZB for faster restarts.\n- **Server Priorities & Shared Fetching:** Configure Usenet server priorities (1–5) so servers of the same priority share article downloads while lower-priority backups only fill missing articles.\n- **Smart NZB Cache, 429 Cooldown & Availability Sorting:** Extends NZB cache lifetime by last use, respects indexer HTTP 429 cooldowns, moves known incomplete releases to the bottom without losing focus, and optionally lists played releases first.\n\n### Playback, Subtitles, Cache & Debug HUD\n\n- **Full-Screen Until End Post-Play:** Keeps movies full screen until playback completes, displaying a non-intrusive `PostPlayPreviewCard` in the top-right corner instead of shrinking the video early.\n- **Live Download Speed & Cache Indicator:** Added real-time download speed and Hybrid Disk Cache status indicators to the Debug HUD, improved torrent scheduling, and reused cached debrid/StremThru data on reopen.\n- **Sources Panel Stream Cards:** In-player **Sources** panel now renders full `TvStreamCard` items with badges and add-on logos, waits 30 seconds for hosted AIOStreams instances, and preserves exact add-on order for episode Priority Mode streams.\n- **RTL Subtitle Punctuation & Sync Alignment:** Automatically restores reading-order punctuation on pre-flipped Hebrew and Arabic subtitles and improves subtitle auto-sync alignment.\n- **Pause Wall Clock & Scene Recovery:** Added a profile-synced **Show current time** setting on the pause overlay, improved Scene frame capture recovery and Watch Party panels, and enhanced Actor Recognition diagnostics.\n\n### Home, Details, Search & Liquid Glass Accessibility\n\n- **Collections in Sidebar & Jellyfin/Emby Browsing:** Added Collections directly to the sidebar navigation, a **Retry** button on failed collection folder loads, a **Show Poster** toggle for the Details hero, and improved Jellyfin/Emby collection browsing.\n- **Progressive Search & Persistent History:** Streams search results incrementally as sources respond without blocking the UI, backed by persistent per-profile search history.\n- **Liquid Glass & Accessibility Polish:** Respects **Reduce Transparency** and **Increase Contrast**, prevents layered glass-on-glass artifacts and transport glass blending at rest, and checks device Liquid Glass support on focused cards.\n- **Catalog Caching & Navigation Performance:** Added conditional HTTP `ETag`/`If-Modified-Since` caching for add-on catalogs/metas, fast-scroll Home row building, instant trailer exit artwork restoration, standard-range Top Shelf rendering, and off-lock `UserDefaults` writes.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.6/NuvioTV-3.5.6-unsigned-release.ipa",
+          "size": 105849969
+        },
+        {
+          "version": "3.5.5",
+          "date": "2026-12-01T11:26:47-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.5\n\n> **Install:** [NuvioTV-3.5.5-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.5/NuvioTV-3.5.5-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Usenet Streaming, Archives & Diagnostics\n\n- **NEON yEnc Decoding & Hardware CRC32:** Added ARM64 NEON yEnc decoding via `node-yencode` alongside hardware-accelerated zlib CRC32 checks for multi-gigabit Usenet article throughput on Apple TV.\n- **Password-Protected RAR, Nested RAR & Stored 7z:** Plays password-protected RAR 4/5 sets (using the NZB password, including encrypted headers), RAR sets wrapped inside outer RAR sets, and stored/encrypted 7z archives.\n- **Blu-ray & DVD Disc Images:** Streams `.iso` and `.img` disc images directly from Usenet (plain, split, or inside RAR sets), including episode-matched disc playback.\n- **Server Connection & Port Tuning:** Added **Settings → Usenet → Tune** to measure connection limits, ports (563, 443, 119), and optimal thread counts for your provider.\n- **Optional NNTP Pipelining:** Added **Settings → Usenet → Requests per Connection** (`Off`, `2`, `4`) for read-ahead pipelining without queuing active player reads.\n- **Availability Checks & Incomplete Tracking:** Inspects archive headers before playback, downloads two interior samples during checks, remembers working/incomplete releases across indexers per server set, and pre-warms next-episode Usenet metadata and connections in the background.\n- **Smarter Failover & CRC Recovery:** Retries damaged articles that fail CRC on backup servers, skips duplicate broken uploads across indexers, keeps read-ahead within the first server's connection budget, and prioritizes alternate Usenet streams on mid-playback failover.\n\n### Playback Engine, HDR10 Tone Mapping, Audio & Trailers\n\n- **High-Bitrate Remux Smoothness:** Kept heavy optional stages off the active playback path, persisted AetherEngine slow-QoS verdicts across restarts, sized persistent SDR frame captures cleanly, reduced per-tick main-thread work, and improved Hybrid Disk Cache read-ahead backoff after upstream timeouts.\n- **AetherEngine & FFmpeg Updates:** Upgraded vendored AetherEngine (`7.76.0+`) and FFmpegBuild libraries, improving live stream processing, in-place recovery swap revives, and VOD consumer re-engagement.\n- **HDR10 Tone Mapping & DV-on-HDR10 Controls:** Added configurable HDR10 tone-mapping peak nits targets, DV-on-HDR10 fallback modes, and debug HUD readouts.\n- **Binaural & Spatial Audio Controls:** Added binaural headphone/speaker and spatial audio configuration options, plus expanded audio and subtitle language ISO tag matching.\n- **Skip Ending & Post-Play Polish:** **Skip Ending** now jumps cleanly to the next episode (with auto-play on) or stops 3 seconds before the end instead of restarting the current episode, and post-play trailers wait accurately for playback end.\n- **Hardware AV1 Stream Preference:** Added **Prefer AV1 Sources** in Playback settings, gated via VideoToolbox hardware AV1 decode detection so only capable Apple TV models prioritize AV1 streams.\n- **Trailer & Load Watchdog Hardening:** Unified `TrailerPlayerHolder` with off-main-thread `AVPlayer` teardown, capped Plex trailer source requests to avoid oversized master files, and kept the playback load watchdog armed until a rendered frame or forward progress.\n- **Diagnostics & Compact Debug HUD:** Isolated debug HUD updates and cached system telemetry off the main actor in a compact two-column layout, added snapshot report exports from logs, and redacted sensitive Xtream URLs.\n\n### Stream List, Badges & AIOStreams\n\n- **Manage Badges & Multi-Pack Mixing:** Replaced individual badge toggles with **Manage Badges** featuring live preview, up to 5 simultaneous badge packs, per-group ordering/toggling, deduplication across packs, and **Badge Spacing** (`Tight`, `Default`, `Loose`).\n- **Stream Card Text & Add-on Ordering:** Customize stream card title size/weight, optionally hide stream titles, and reorder the built-in AIOStreams add-on directly inside **Settings → Add-ons**.\n- **Persistent AIOStreams Setup URL & Faster Plugin Handling:** Optionally preserve your AIOStreams configuration URL/token between openings on the same device IP, match badge rules against AIOStreams `streamData`, cancel abandoned plugin searches cleanly, and keep the local plugin server accepting connections past 32 requests.\n- **Stream Picker Performance & Matching:** Offloaded external subtitle merging off the main actor, accelerated heavy regex badge packs, cached external player availability checks, skipped redundant unchanged card redraws, and resolved add-on-prefixed IMDb IDs.\n\n### Home, Details, Collections & Appearance\n\n- **Card Size Support & Focused-Hero Rows:** Added customizable **Card Size** presets across the app, focused-hero collection rows, and home collection browsing for Jellyfin BoxSets with refined metadata lookup.\n- **Home & Navigation Smoothness:** Preserved focus and scroll offsets during navigation and backdrop expansions, trimmed hero title logos to uniform visual baselines, reduced repeated main-thread work on focus moves/saves, and refreshed collection rows when folder sources change.\n- **Details Screen & Review Improvements:** Enabled **Focused Button Title** by default in the Details action row, allowed long anime/user reviews to scroll cleanly to the end, restored focus to the opened review card on close, kept cast row focus working after returning from a person page, and respected disabled rating sources on episode cards and hidden unwatched titles in full-width source lists.\n- **Live TV & IPTV Refinements:** Routed inline IPTV previews through AetherEngine, refined transport settings, and matched live surfaces to app appearance.\n\n### Sync, Profiles, Calendar & Housekeeping\n\n- **Continue Watching & Up Next Accuracy:** Improved aired unwatched episode tracking across Trakt, Simkl, and MDBList, sent missed Trakt pause heartbeats on next launch after abrupt exits, and marked the active playing source when resuming from Continue Watching.\n- **Zero-Touch Server Auto-Sync & Profile Flow:** Automatically picks and syncs libraries on newly added or restored Plex, Jellyfin, and SMB servers, skips **Choose Profile on Return** immediately after returning from an external player, and writes synced settings only when values actually change.\n- **Calendar & Storage Cleanup:** Restored saved calendar views immediately after launch, returned focus to the opened calendar event on Back, and cleaned up stale Core ML face-model caches left behind by previous app installs.\n- **Player Focus & Symbol Parity:** Restored player focus cleanly when closing side panels with controls hidden, moved startup focus from `…` to the timeline once playback begins, and applied **Symbols Instead of Emoji** inside the in-player Sources panel.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.5/NuvioTV-3.5.5-unsigned-release.ipa",
+          "size": 101096895
+        },
+        {
+          "version": "3.5.4",
+          "date": "2026-11-26T15:10:00-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.4\n\n> **Install:** [NuvioTV-3.5.4-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.4/NuvioTV-3.5.4-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### WeTrakr Zero-Config Sign-In\n\n- **Built-in Client ID:** You can now log into WeTrakr directly using the standard device code flow without needing to obtain or enter your own Client ID. Simply scan the QR code or visit the activation URL on your phone or computer. Entering a custom Client ID in Settings remains available for users who prefer their own API key.\n\n### Nuvio Android TV Styling & Look\n\n- **Android TV Interface Style:** Added an optional Nuvio Android TV Styling section in **Settings → Look → Appearance**, featuring the Android TV sidebar layout and visual styling.\n- **Continue Watching Perish Animation:** Added a toggle to smoothly dissolve Continue Watching cards when media finishes or is marked as watched.\n- **Enhanced Stream Badges:** Added crisp marks for Blu-ray, 4K, HEVC, and streaming services on stream cards.\n- **Alphabetical Players List:** The external player picker now organizes players alphabetically from A to Z with their official app icons.\n\n### Playback, Timeline & Audio Engine\n\n- **Press Back Twice to Exit:** Added an optional setting in Playback settings requiring pressing Back twice during video playback to prevent accidental player dismissals.\n- **Custom Player Icon:** The built-in player header now displays your chosen Nuvio app icon.\n- **Episode Numbers in Native Player:** Displays clean episode indicators in the Native Player's title bar.\n- **Plex Watch Position Reporting:** External players now track playback position accurately and report progress back to Plex Media Server.\n- **AetherEngine & FFmpeg Upgrades:** Updated FFmpeg codecs and core media pipeline for rock-solid HLS and segment playback.\n- **NNTP 451 Handling:** Gracefully handles NNTP code 451 (article taken down) as a missing article without causing stream crashes.\n- **MPV Live Stream Reconnect:** Automatically restores video when returning from background without triggering duplicate stream reloads.\n\n### Native IPTV & Guide Polish\n\n- **Lineup & Channel Filtering:** Advanced channel filtering and category filtering across live feeds.\n- **Failure Classification:** Detailed IPTV stream failure diagnostics and recovery.\n- **EPG Navigation:** Smoother guide scrolling and category switching.\n\n### Navigation, Details Screen & Multi-Profile Hardening\n\n- **Smart Profile Re-entry:** Accurately prompts \"Who's watching?\" when returning to Nuvio after tvOS closes the app in the background.\n- **Instant Details Content:** Restores Details screen information immediately when returning from playback or modal screens.\n- **Cast Row Retention:** Preserves focus and details on selected cast members in Details.\n- **Source Hold-to-Fill Menu:** Polished long-press source card fill animation and eliminated duplicate card artifacts.\n- **Profile Token Isolation:** Stores provider credentials (Trakt, Simkl, WeTrakr, MDBList, TMDB, Debrid) atomically per profile.\n- **Trakt History Sync Resiliency:** Skips unreadable or corrupted title IDs so whole-history scrobble sync completes uninterrupted.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.4/NuvioTV-3.5.4-unsigned-release.ipa",
+          "size": 100390637
+        },
+        {
+          "version": "3.5.3",
+          "date": "2026-11-23T15:00:00-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.3\n\n> **Install:** [NuvioTV-3.5.3-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.3/NuvioTV-3.5.3-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Native IPTV & Electronic Programme Guide (EPG)\n\n- **Browsable Programme Guide:** Added a full native Electronic Programme Guide (EPG) grid with multi-feed loading, channel categories, and programme timelines.\n- **Multi-Feed Guide Merging:** Intelligently aggregates and synchronizes schedule data from multiple XMLTV guide feeds.\n- **Per-Source Channel Preferences:** Configure, order, and toggle channel visibility individually per configured IPTV source.\n- **Settings Toggle:** Enabled in **Settings → Live TV** to display the dedicated **Live TV** tab in the main navigation.\n\n### Plex Media Server Multi-Library Scalability\n\n- **Server Sync Limit Partitioning:** Shared 150,000-item ceiling across all libraries of a server, preventing high memory peaks and unexpected terminations on massive libraries.\n- **Per-Library Storage Serialization:** Each library is saved to its own isolated file on a background serial queue, keeping the main actor fluid. Automatically migrates older monolithic files on first launch.\n- **Connection Retry Resilience:** Automatic request retries (up to 2x) for server page queries that experience network timeouts or socket disconnects.\n- **On-Demand Title Refresh:** Automatically queries for newly added media when opening a stream list.\n\n### Anime & Metadata Discovery (AniList, MyAnimeList & Kitsu)\n\n- **Community Reviews:** Read user reviews and critiques from AniList and MyAnimeList directly inside the anime Details screen.\n- **Contextual Search Menu:** Long-press on any catalog card to trigger instant **\"Find on AniList / MyAnimeList / Kitsu\"**.\n- **Native Kitsu & MAL Titles:** Open titles from Kitsu and MyAnimeList using their native metadata, localized titles, and cover artwork.\n- **Voice Actor Filmographies:** View voice actor profiles and related roles directly from AniList cast cards.\n- **Season Chains & Clean Tabs:** Formats merged season tabs cleanly as `\"Season N\"`, preserves subsequent seasons after movie entries in One Title, and stabilizes background backdrop blur.\n- **Asynchronous Ratings:** Preserves rating badges as they arrive in the background without layout shift.\n\n### Core Animation & Navigation Smoothness (PR #463)\n\n- **Core Animation Engine:** Details screen, catalog rows, Home rows, and the episode strip are now driven by Core Animation for fluid, stutter-free navigation.\n- **Row Title Alignment:** The active card remains positioned directly beneath the row title, scrolled natively by the tvOS Focus Engine.\n- **Memory Leak Fix:** Resolved an issue where tab switches leaked ~40 MB of memory per switch.\n- **Focus Outlines & Restoration:** Restored consistent tvOS focus borders and reliable focus restoration across Details and Home.\n\n### Playback Engine, Usenet & Subtitles\n\n- **Usenet Read-Ahead Caching:** Prefetches stream chunks to disk so scrubbing or jumping forward into Usenet media begins immediately with zero buffering stalls.\n- **Dynamic Subtitle Language Upgrades:** Automatically promotes playback to a higher-ranked subtitle language if one arrives late from an add-on.\n- **MPVKit Polish:**\n  - Buffered indicator accurately reflects the exact cache boundary.\n  - Track lists only rebuild when track inventory changes.\n  - Live streams remain open beyond 5 minutes without premature disconnects.\n  - Playback continues seamlessly during Control Center or Siri overlays.\n- **Aspect Ratio Adaptability:** Video properly fills wide-aspect Apple TV display configurations.\n- **Source Badges:** Custom stream badges rendered in-app with official brand marks or optional SF Symbols, decimal file size formatting, and full-card badge rows.\n\n### AIOStreams & On-Device Plugins (r2)\n\n- **Uncapped Addons:** Removed the previous 15-addon cap per AIOStreams configuration.\n- **Usenet Retention:** Preserves Usenet streams returned by plugins without dropping them.\n- **Configurable Node.js Memory Limits:** Added settings for Node memory allocation (Apple TV Automatic, 1024 MB, 768 MB, 512 MB).\n- **V8 ARMv8.0 Snapshot:** Enhanced compatibility for Apple TV HD and Apple TV 4K 1st gen, including `Intl.Segmenter` break iterators.\n\n### Authentication, Profiles & Collections\n\n- **Short Device Code Sign-In:** Authenticate quickly using a short alphanumeric code on your phone or computer (matching the Android TV workflow).\n- **Sign-Out Confirmation:** Confirmation modal before signing out to prevent accidental session loss.\n- **Sidebar Profile Switcher:** Re-enabled quick profile switching from the sidebar and isolated settings storage per profile.\n- **Rewatch Resume:** Resuming previously watched movies from Continue Watching opens cleanly from the recorded position.\n- **Collection Ordering:** Pinned collections on Home strictly respect the user's custom sort order.\n- **Privacy & Diagnostics:** Caches Trakt ISO8601 date formatters and redacts sensitive stream and subtitle URLs from diagnostic logs.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.3/NuvioTV-3.5.3-unsigned-release.ipa",
+          "size": 97240438
+        },
+        {
+          "version": "3.5.2",
+          "date": "2026-11-16T14:45:00-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.2\n\n> **Install:** [NuvioTV-3.5.2-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.2/NuvioTV-3.5.2-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Plex Media Server Integration\n\n- **Native Plex Integration:** Connect your Plex Media Server directly to Apple TV with multi-user Plex Home support and watch status synchronization.\n- **Intro & Credits Skip Markers:** Automatically skips intros and credits using Plex timeline markers.\n- **Plex Stream Labels & Audio Tracks:** Streams reflect native Plex version names, quality tiers, and track titles.\n- **Top Shelf & Continue Watching:** In-progress Plex media merges seamlessly into Continue Watching and the Apple TV Top Shelf carousel.\n\n### Unified Library \"Servers\" Tab\n\n- **All Media Servers in One Hub:** Added a dedicated **Servers** tab inside Library aggregating **Plex**, **Jellyfin**, and **SMB** shares into one unified browsing interface.\n\n### AI-Powered \"Surprise Me\" & \"For You\" Catalogs\n\n- **Smart \"Surprise Me\" Discovery:** Instant movie and series recommendations powered by your watch history across connected trackers (Trakt, Simkl, AniList, MAL).\n- **Custom AI Engine Choice:** Select from leading models (Gemini Flash, OpenRouter, DeepSeek, Qwen) in Settings.\n- **AI-Curated \"For You\" Rows:** Dynamically generated recommendation rows on the Home screen, including dedicated rows for Anime Movies and Anime Series.\n\n### Episode Shuffle Play\n\n- **Series Shuffle Play:** Effortlessly shuffle TV show episodes from the series Details screen or from within the in-player Episodes panel.\n- **Persistent State:** Shuffle state is preserved across app sessions and integrates cleanly with Continue Watching.\n\n### AIOStreams & JavaScript Add-on Plugins\n\n- **Embedded AIOStreams Scraper:** Direct integration for AIOStreams scraper configurations.\n- **On-Device JS Plugins:** Execute Nuvio JavaScript add-on plugins locally on Apple TV with synced stream filtering.\n\n### Ambient Mode Screen Saver\n\n- **Cinematic Idle Display:** Automatically transitions to full-bleed backdrop artwork and metadata highlights when idle, dismissing instantly on any remote interaction.\n\n### Playback Finish Time & Stream Recommendations\n\n- **Estimated Finish Time:** Displays the exact wall-clock completion time for the current movie or episode in the player HUD.\n- **Nuvio Recommended Streams:** Ranks streams with prominent badges highlighting the best overall pick and best pick per resolution, factoring in seeders and throughput.\n- **Stream Name Filtering:** Filter out unwanted keywords, tags, or release groups in the source selector.\n\n### Navigation, Stream Resolution & Stability Polish\n\n- **Canonical Stream ID Resolution:** Automatically resolves non-canonical TMDB identifiers (`tmdb:...`) to canonical IMDb stream IDs, ensuring seamless stream resolution and prefetching.\n- **Source Picker Focus Retention:** Preserves remote focus on the selected source while slower add-ons continue loading in the background.\n- **Playback Exit Hardening:** Exits the player cleanly when media finishes with no subsequent episode in queue.\n- **Single-Episode Duration Validation:** Scopes expired link detection strictly to the active episode.\n- **Jellyfin Rate-Limit Recovery:** Respects server `Retry-After` headers and prevents orphaned pagination states.\n- **Session & Keychain Isolation:** Explicitly purges session tokens on sign-out and secures Trakt credentials in Apple TV Keychain.\n- **Updated Translations:** Comprehensive localization updates across all supported languages.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.2/NuvioTV-3.5.2-unsigned-release.ipa",
+          "size": 92572984
+        },
+        {
+          "version": "3.5.1",
+          "date": "2026-11-10T15:30:00-05:00",
+          "localizedDescription": "## tvOS Beta 3.5.1\n\n> **Install:** [NuvioTV-3.5.1-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.1/NuvioTV-3.5.1-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n> 🎉 **Thank you for 300+ GitHub Stars!** A huge thank you to everyone in the community for supporting NuvioTVOS and helping reach 300+ stars on GitHub! Your feedback, issue reports, and testing make this possible.\n\n### AniList & MyAnimeList Integrations\n\n- **Anime Account Synchronization:** Direct integration for both AniList and MyAnimeList. Effortlessly sync anime watching progress, episode updates, personal scores, and library tracking.\n- **On-Device Credential Security:** Client IDs and authentication tokens remain securely isolated and stored directly on the Apple TV without remote proxying.\n\n### Native Top Tab Navigation\n\n- **Apple TV Native Top Tabs:** Added a new navigation layout option in **Settings → Appearance** to switch from the sidebar to native Apple TV top tab bar navigation.\n\n### Custom Subtitle Fonts & Style Presets\n\n- **Custom Subtitle Fonts:** Add and load your own custom subtitle fonts (`.ttf`, `.otf`) sent locally from another device or linked via URL (**Settings → Subtitles**).\n- **Style Preset Management:** Create, reorder, and customize subtitle style presets.\n- **ASS Subtitle Rendering Fix:** Resolved an issue where ASS subtitles could intermittently stay blank after playback starts.\n- **Improved AutoSubSync Candidates:** Enhanced candidate selection scoring for automatic subtitle alignment.\n\n### Stream List Customization & Live Preview\n\n- **Stream List Styling & Preview:** Customize how stream sources look and format with an interactive live preview.\n- **Locally Cached Stream Badges:** Stream provider badges and artwork are cached locally on Apple TV for faster rendering.\n\n### Continue Watching Labels & Long Title Scrolling\n\n- **Continue Watching Label Controls:** Added display options for Continue Watching cards (**Focused Only**, **Always**, or **Hidden**) in **Settings → Appearance**.\n- **Marquee Title Scrolling:** Long titles on focused cards now automatically scroll horizontally so full titles remain readable without truncation.\n\n### Player Speed Controls & Episode Spoiler Protection\n\n- **Granular Playback Speed:** Fine-tuned speed controls added directly to player settings menus.\n- **Episode Spoiler Masking:** Configurable settings to obscure episode thumbnails and descriptions until watched.\n\n### Multi-Source External Hero Ratings & Top Shelf Polish\n\n- **External Hero Ratings:** Added support for external rating sources (IMDb, Rotten Tomatoes, AniList, MyAnimeList, and TMDB) with configurable order and provider switches.\n- **Top Shelf Feed & Remote Protection:** Protected remote library refreshes, refined feed composition, and stabilized Top Shelf carousel playback.\n\n### Playback, Pre-buffering & Navigation Hardening\n\n- **Pre-buffering Background Isolation:** Preparing the next episode in the background no longer halts actively playing P2P torrent or Usenet streams.\n- **Details Back-Navigation Stabilization:** Eliminated intermittent crashes when exiting Details and prevented quick Back presses during transitions from ejecting to the Home screen.\n- **Video Loading Frame Fix:** Loading backdrop no longer misaligns or displaces video frames during playback startup.\n- **Keychain Persistence:** Secured Trakt credentials with persistent Keychain storage.\n- **Debrid Cache Resilience:** Preserves stream availability when cache status is unknown.\n- **Watch Party Stability:** Hardened room lobby handling and participant connection states.\n- **Updated Translations:** Expanded localized labels and native translations across all supported languages.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.1/NuvioTV-3.5.1-unsigned-release.ipa",
+          "size": 70897185
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.6.0",
+      "versionDate": "2026-12-20T17:05:27-05:00",
+      "versionDescription": "## tvOS Beta 3.6.0\n\n> **Install:** [NuvioTV-3.6.0-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.6.0/NuvioTV-3.6.0-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Audio Bitstream, Adaptive Buffering & Playback Engine\n\n- **TrueHD+Compressed & DTS-HD HBR HDMI Bitstream Options:** Added experimental **TrueHD+Compressed** and **DTS-HD HBR** HDMI bitstream passthrough controls, paired with updated AetherEngine bitstream failure handling, VOD prompt-start improvements, and `FFmpegBuild 4.2.0` docs.\n- **Audio Telemetry in HUD & InSight:** Added live audio output format and shaping telemetry readouts to the playback Debug HUD and InSight panel, and reported decoder strings cleanly for stream-copy delivery.\n- **Per-Device Audio Delay & Still Watching Prompt:** Audio delay is now saved per output device, plus a configurable **Still Watching** prompt during marathon viewing and improved pre-resolve behavior.\n- **Adaptive VOD Buffering & Hybrid Disk Cache:** Improved Hybrid Disk Cache stability with adaptive VOD buffering, relocated **Fast VOD Start & Seeking** into **Audio & Video Processing**, and fixed AetherEngine leaving live mode when a finished VOD playlist completes.\n\n### Frame-Accurate ASS Subtitles, AutoSubSync & Trailers\n\n- **Frame-Synced ASS Subtitles on AetherEngine (#969):** Moved periodic progress saves off the main thread, eliminated main-thread churn while `libass` renders, synchronized software-route ASS frames onto the video's own presentation timebase via `AVSampleBufferDisplayLayer`, and kept subtitles on screen through skips without blinking.\n- **Top Subtitle Control Lift Fix (#957):** Keeps top-aligned subtitles anchored in place when player controls lift bottom subtitles.\n- **AutoSubSync for MP4, Silero VAD v5 & Arabic/RTL Repairs:** Upgraded AutoSubSync to support MP4 files, Silero VAD v5 voice detection, and audio fallback, and repaired Arabic/RTL subtitle artifacts, guillemets, and brackets.\n- **YouTube Trailers Restored with Captions & HD Fallback (#962):** Switched trailer resolution to YouTube's visionOS client for reliable HLS playback, added selectable auto-generated YouTube captions in fullscreen trailers, and automatically falls back from sub-720p localized trailers to English HD / Trailerio / IMDb.\n\n### Essential Mode, Phone Setup QR & Deep-Linked What's New\n\n- **Essential Mode Across Settings:** Added **Essential Mode** filtering across Settings categories for a cleaner, streamlined configuration view.\n- **Phone Setup QR Server:** Added a local **Phone Setup** QR sheet with refined Liquid Glass styling for fast configuration from your phone or computer.\n- **Deep-Linked What's New & Updated Guides:** **What's New** entries now jump directly to their corresponding Settings rows, accompanied by updated search keywords and expanded documentation across 28 Settings guides (including Usenet Direct 1.6, bitstream audio, and Essential Mode).\n\n### Usenet, Library, Streams & Sync\n\n- **Usenet Automatic Fallback & Anime IMDb Conversion (#964):** Added `UsenetFallbackSession` with a dedicated **More Settings** sheet and newspaper icon, and resolved anime `kitsu:` / `mal:` / `anilist:` IDs to IMDb IDs for plugins even when those integrations are off.\n- **Library Watch Statuses & Continue Watching \"On Select\" (#963):** Added `LibraryListStatus` filtering, context menus, and sync support, plus a new **Continue Watching → On Select** setting (**Open Stream**, **Open Details**, or **Details for Upcoming Only**).\n- **Trakt & Simkl Credential Sync & Reliability:** Added optional Nuvio account sync for Trakt and Simkl client credentials, hardened Trakt watched-shows pagination/cancellation, fixed MDBList scrobble skip actions, and stabilized focused stream rows during background updates.\n- **Custom Debrid Stream Templates & Faster Auto-Pick:** Added `DebridStreamTemplateEngine` formatting support and early return from stream collection when a preferred binge group arrives.\n\n### Sports Hub, Startup, AIOStreams & Stability\n\n- **Sports Hub PDC Darts & TheSportsDB v2:** Added **PDC Darts** support and optional **TheSportsDB v2** API key configuration in Sports Hub.\n- **AIOStreams Safe Rollback (#960):** Automatically rolls back when a newly started AIOStreams version exits before becoming ready and exposes **Use the previous version** while stopped.\n- **Startup, Storage & Localization Polish:** Respected profile PIN locks and backgrounded playback on launch, probed `Caches` first for physical tvOS profile storage, localized Top Shelf **Featured** titles (#959), and improved Watch Party header handling and episode scrolling on Details.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
+      "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.6.0/NuvioTV-3.6.0-unsigned-release.ipa",
+      "size": 126227667
+    },
+    {
+      "name": "alink-apps-plus",
+      "bundleIdentifier": "com.pcgger.alink.apps.plus",
+      "developerName": "pcgger",
+      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
+      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.3.0-build288",
+          "buildVersion": "288",
+          "date": "2026-12-20T16:36:47-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.0-build288/ALink-Apps-Plus-1.3.0-build288.ipa",
+          "size": 579289756,
+          "sha256": "928334052119e88ef41fe6c1620f86de27f8544f2869ffc809f23a5773c65dd3"
+        },
+        {
+          "version": "v1.2.10-build287",
+          "buildVersion": "287",
+          "date": "2026-12-20T16:08:17-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build287/ALink-Apps-Plus-1.2.10-build287.ipa",
+          "size": 579290330,
+          "sha256": "afbf959d6e94db4954cf9ac525e7798c283c4e3946bd35ec2c35a534620f421f"
+        },
+        {
+          "version": "v1.2.10-build279",
+          "buildVersion": "279",
+          "date": "2026-12-18T20:00:17-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build279/ALink-Apps-Plus-1.2.10-build279.ipa",
+          "size": 579224459,
+          "sha256": "0f616abec8e4cea1ebb10404b4455fb49043eb8c8dcc8cc7eadd920c56e547c5"
+        },
+        {
+          "version": "v1.2.9-build274",
+          "buildVersion": "274",
+          "date": "2026-12-18T02:05:18-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build274/ALink-Apps-Plus-1.2.9-build274.ipa",
+          "size": 579193870,
+          "sha256": "7b6a0df2e3b31af3f37664d35d0470948a2e675c5b346cf0d0ab22103704f803"
+        },
+        {
+          "version": "v1.2.9-build273",
+          "buildVersion": "273",
+          "date": "2026-12-18T01:06:55-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build273/ALink-Apps-Plus-1.2.9-build273.ipa",
+          "size": 579184050,
+          "sha256": "1da7eebd0a7af42a821efd705a72bb26e98947b7e61191532c55edb196a390cc"
+        },
+        {
+          "version": "v1.2.8-build272",
+          "buildVersion": "272",
+          "date": "2026-12-17T19:51:45-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.8-build272/ALink-Apps-Plus-1.2.8-build272.ipa",
+          "size": 529366124,
+          "sha256": "fed1d0c33ececb3542a0f97033b4507ba3f4929fda662b746ab4e70e2861a16e"
+        },
+        {
+          "version": "v1.2.7-build271",
+          "buildVersion": "271",
+          "date": "2026-12-17T16:42:37-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.7-build271/ALink-Apps-Plus-1.2.7-build271.ipa",
+          "size": 529361178,
+          "sha256": "83957eccc26083c90db2aac306190c7b30c7fee4ac4f6f110ba908257c80ac3f"
+        },
+        {
+          "version": "v1.2.6-build255",
+          "buildVersion": "255",
+          "date": "2026-12-16T12:53:39-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.6-build255/ALink-Apps-Plus-1.2.6-build255.ipa",
+          "size": 582445094,
+          "sha256": "0aea74390eaf87bd851e94779df102d183307ac1a0fb86ac81c249a7c1ab3774"
+        },
+        {
+          "version": "v1.2.5-build253",
+          "buildVersion": "253",
+          "date": "2026-12-14T11:09:04-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.5-build253/ALink-Apps-Plus-1.2.5-build253.ipa",
+          "size": 578974874,
+          "sha256": "a55b8daf451f5510d3d9bde450ab3d6b74c2047ad5cb16472d7d9210bd74a0f6"
+        },
+        {
+          "version": "v1.2.4-build252",
+          "buildVersion": "252",
+          "date": "2026-12-13T10:51:51-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.4-build252/ALink-Apps-Plus-1.2.4-build252.ipa",
+          "size": 578911077,
+          "sha256": "23859468c19d485c7cd6a7d720ea83d57ef30106cb7d4db7fc7fe72102880c0c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.3.0-build288",
+      "versionDate": "2026-12-20T16:36:47-05:00",
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.0-build288/ALink-Apps-Plus-1.3.0-build288.ipa",
+      "size": 579289756
+    },
+    {
+      "name": "iLoaderX",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "localizedDescription": "iLoaderX\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "d9de822a30cde168d534fd50b9a02c7c5e57e37f",
+          "buildVersion": "69",
+          "date": "2026-12-20T16:34:40-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d9de822a30cde168d534fd50b9a02c7c5e57e37f-2c2bc127d0dd.tipa",
+          "size": 25276174,
+          "sha256": "2c2bc127d0dde5a551a6b2816f595854a5a194715f0feebd2dbf75456bbbcf24"
+        },
+        {
+          "version": "v1.7.4",
+          "buildVersion": "67",
+          "date": "2026-12-18T13:25:09-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
+          "size": 20670490,
+          "sha256": "bc283c5c4fe074616add2367fa63731050e395c2ecbb2644d441b87444bdc018"
+        },
+        {
+          "version": "736d81115d7b0c5e50ec3714375e535a90ce0bcd",
+          "buildVersion": "65",
+          "date": "2026-12-17T16:51:55-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-6518554b5b1b.ipa",
+          "size": 20670469,
+          "sha256": "6518554b5b1bb9484acaa0389ea98fc94da91a86b9c4f4c1ea73079063153f7e"
+        },
+        {
+          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
+          "buildVersion": "64",
+          "date": "2026-12-17T14:33:17-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-4e270fb4fb6a.tipa",
+          "size": 20763060,
+          "sha256": "4e270fb4fb6a89227b0ec6e6e43fa78aeee5b126532c5ee144eb4b6effac02b2"
+        },
+        {
+          "version": "f81f4417f14e087ab4441c63c6ab6b179d7494ee",
+          "buildVersion": "63",
+          "date": "2026-12-17T12:23:28-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f81f4417f14e087ab4441c63c6ab6b179d7494ee-1b3be4f3c2ed.tipa",
+          "size": 20755844,
+          "sha256": "1b3be4f3c2edf256bc73896a4f7fff48ae4c329c196659133d4b0b02f272582e"
+        },
+        {
+          "version": "2312949bf576b467aab25f9d9daed402d6aa4d51",
+          "buildVersion": "62",
+          "date": "2026-12-17T07:34:14-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2312949bf576b467aab25f9d9daed402d6aa4d51-ae43a1350f1a.tipa",
+          "size": 20701450,
+          "sha256": "ae43a1350f1a553fe473e95a1ac6dfa045a8ae7038ec5a810c5f834163828809"
+        },
+        {
+          "version": "v1.7.1",
+          "buildVersion": "61",
+          "date": "2026-12-15T07:33:24-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
+          "size": 20111806,
+          "sha256": "67f3d1d7c16be5534e6b273db89899b2b8f7d2da3161dcdfbadd4d17721152e7"
+        },
+        {
+          "version": "05aabab69cadaba7beadb08dfbe868481fc94bfe",
+          "buildVersion": "59",
+          "date": "2026-12-14T19:27:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-05aabab69cadaba7beadb08dfbe868481fc94bfe-54281a6d5aff.ipa",
+          "size": 20111819,
+          "sha256": "54281a6d5aff714feaa906ad27a24dffa8391bab65a2ca8fb9de936e62e67836"
+        },
+        {
+          "version": "v1.7.0",
+          "buildVersion": "58",
+          "date": "2026-12-10T14:05:10-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.tipa",
+          "size": 19598575,
+          "sha256": "37b517022b2909067094cd94ff374df8bb64f11d8e865cd712e39ea896f734e0"
+        },
+        {
+          "version": "1.7.0",
+          "buildVersion": "58",
+          "date": "2026-12-10T14:05:10-05:00",
+          "localizedDescription": "**Loopback in WireGuard, now that LocalDevVPN is gone** (SideInstaller 2.5.0)",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
+          "size": 19519335,
+          "sha256": "07675004c46a12789f31573f145c229d33b9b4b984fc440e2cb16c52704d03e3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "d9de822a30cde168d534fd50b9a02c7c5e57e37f",
+      "versionDate": "2026-12-20T16:34:40-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d9de822a30cde168d534fd50b9a02c7c5e57e37f-2c2bc127d0dd.tipa",
+      "size": 25276174
+    },
+    {
+      "name": "Slay the Spire 2 Launcher",
+      "bundleIdentifier": "io.github.mikemikerson.sts2mobile",
+      "developerName": "MikeMikerson",
+      "subtitle": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.",
+      "localizedDescription": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.mikemikerson.sts2mobile-6fc44d97c183.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.6.0",
+          "buildVersion": "9",
+          "date": "2026-12-20T16:09:20-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.6.0/STS2Mobile-1.6.0.ipa",
+          "size": 130717452,
+          "sha256": "a6c4f093e88d38f170f6f4849e534812f3545dda3efafac1d659e99534dd6ad8"
+        },
+        {
+          "version": "v1.5.0",
+          "buildVersion": "8",
+          "date": "2026-12-11T12:28:33-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.5.0/STS2Mobile-1.5.0.ipa",
+          "size": 130571364,
+          "sha256": "2825a9fd564d39c670d7f313ca98a37ead46df3144dfb3f9e464cee221ca0496"
+        },
+        {
+          "version": "v1.4.0",
+          "buildVersion": "7",
+          "date": "2026-11-29T18:31:22-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.4.0/STS2Mobile-1.4.0.ipa",
+          "size": 129737677,
+          "sha256": "2913cc366d72e11330e9c54fad6c04179118f0d2a82f2031cceed56f4190d315"
+        },
+        {
+          "version": "v1.3.0",
+          "buildVersion": "6",
+          "date": "2026-11-23T04:34:07-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.3.0/STS2Mobile-1.3.0.ipa",
+          "size": 127464459,
+          "sha256": "71ff98ae836c99f0a35eaf1480b28cc416de08b7e77e2206b0ac1719e0811b4a"
+        },
+        {
+          "version": "1.2.0",
+          "buildVersion": "5",
+          "date": "2026-11-15T23:02:41-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.2.0/STS2Mobile-1.2.0.ipa",
+          "size": 127243069,
+          "sha256": "6fc44d97c18336fdd04654f88b45713f7dfa63d72645c1a8d974ecf66f908447"
+        },
+        {
+          "version": "v1.1.1",
+          "buildVersion": "4",
+          "date": "2026-11-13T08:16:45-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.1.1/STS2Mobile-1.1.1.ipa",
+          "size": 127007620,
+          "sha256": "4aa3cd06cf3907058ed42653a5da67f818fd789da35e933b99271a048529e0d8"
+        },
+        {
+          "version": "v1.1.0",
+          "buildVersion": "3",
+          "date": "2026-11-12T16:58:04-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.1.0/STS2Mobile-1.1.0.ipa",
+          "size": 126990348,
+          "sha256": "9556946fa9d5f71b33a08c55482e273dc4a0978a23a25fcd3da7ae0ae3152985"
+        },
+        {
+          "version": "v1.0.0",
+          "buildVersion": "2",
+          "date": "2026-11-07T00:35:27-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.0.0/STS2Mobile-1.0.0.ipa",
+          "size": 126562848,
+          "sha256": "a39c7a1b388188894a6f7dea5c889e85dddd3a4e2e62a3c0651dd237ec834417"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.6.0",
+      "versionDate": "2026-12-20T16:09:20-05:00",
+      "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.6.0/STS2Mobile-1.6.0.ipa",
+      "size": 130717452
     },
     {
       "name": "Mangatan",
@@ -660,7 +1340,7 @@
           "version": "2.4.4",
           "buildVersion": "576",
           "date": "2026-12-20T12:30:08-05:00",
-          "localizedDescription": "- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly",
+          "localizedDescription": "- Official Mac beta release (experimental — download the DMG from GitHub Releases)\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
           "size": 17240268,
           "minOSVersion": "26.0"
@@ -715,7 +1395,7 @@
       },
       "version": "2.4.4",
       "versionDate": "2026-12-20T12:30:08-05:00",
-      "versionDescription": "- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly",
+      "versionDescription": "- Official Mac beta release (experimental — download the DMG from GitHub Releases)\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly",
       "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
       "size": 17240268
     },
@@ -914,105 +1594,6 @@
       "versionDate": "2026-12-20T10:32:46-05:00",
       "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
       "size": 4250537
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "GitHub project request: pxx917144686/APP.",
-      "localizedDescription": "GitHub project request: pxx917144686/APP.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pxx917144686.App-2f9f54d5a495.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "3.2.6",
-          "buildVersion": "1",
-          "date": "2026-12-20T09:50:23-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
-          "size": 70396121,
-          "sha256": "39668abafa99fa753cfd49f7c56458b4819ef31877f4dc0421a51253159a5be5"
-        },
-        {
-          "version": "3.2.5",
-          "buildVersion": "1",
-          "date": "2026-12-19T18:44:18-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
-          "size": 70327636,
-          "sha256": "121fa3835d3e84f96b8fe5ee046f09fd0ef585e1eb736e53a2a16d16cbd76811"
-        },
-        {
-          "version": "3.2.4",
-          "buildVersion": "1",
-          "date": "2026-12-18T22:56:37-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
-          "size": 70320106,
-          "sha256": "156bb49974c024080a8c292ced2134de876a0a7f960d3d79db65d8cabb0209e0"
-        },
-        {
-          "version": "3.2.3",
-          "buildVersion": "1",
-          "date": "2026-12-18T09:55:37-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
-          "size": 75418082,
-          "sha256": "2e645bf8305f54e9c03bf2a4b12cc79e28a4e27a9acad29d66fa0dabbf7d53ad"
-        },
-        {
-          "version": "3.2.2",
-          "buildVersion": "1",
-          "date": "2026-12-17T19:47:00-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
-          "size": 75436904,
-          "sha256": "047d5afb9218813161bfb27f07edf1e696f3e7a4ec3fa2df4ff1941defdd05eb"
-        },
-        {
-          "version": "3.2.1",
-          "buildVersion": "1",
-          "date": "2026-12-17T07:59:40-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
-          "size": 75207197,
-          "sha256": "145b2739a81dede01af87117ad2a074f96983395b7a8431addae7792d445d2bc"
-        },
-        {
-          "version": "3.2.0",
-          "buildVersion": "1",
-          "date": "2026-12-16T14:19:13-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
-          "size": 75200140,
-          "sha256": "a34c1abb098a2eb7b5c412e0020329d47887799944f00943b21ee17748b4cbed"
-        },
-        {
-          "version": "3.1.9",
-          "buildVersion": "1",
-          "date": "2026-12-15T14:09:24-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
-          "size": 75021634,
-          "sha256": "213e65420661ae7699071253b11ac8ae3fcb6425f6c6393db545fa4e04238181"
-        },
-        {
-          "version": "3.1.8",
-          "buildVersion": "1",
-          "date": "2026-12-14T20:49:10-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
-          "size": 74982730,
-          "sha256": "ac5f65da13d5709e2fb5287b5fc0965b103114866eb822086776f17fac699f0c"
-        },
-        {
-          "version": "3.1.7",
-          "buildVersion": "1",
-          "date": "2026-12-14T14:07:30-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
-          "size": 75016309,
-          "sha256": "1eff5c98ccd99c18500c40144b46c81cc143e4f6f947cf45e068c9fb27457985"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.2.6",
-      "versionDate": "2026-12-20T09:50:23-05:00",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
-      "size": 70396121
     },
     {
       "name": "AltLoad",
@@ -1794,44 +2375,6 @@
       "versionDate": "2026-12-20T00:16:53-05:00",
       "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
       "size": 55808647
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11699",
-          "marketingVersion": "3.4.0-alpha.20261220.441f6fd",
-          "date": "2026-12-20T00:00:00-05:00",
-          "localizedDescription": "Alpha build 441f6fd · 2026-12-20\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#4067)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798248172,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-20T00:00:00-05:00",
-      "versionDescription": "Alpha build 441f6fd · 2026-12-20\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#4067)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 798248172
     },
     {
       "name": "iPoGo",
@@ -2626,64 +3169,6 @@
       "size": 31581623
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: iCube",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1445",
-          "date": "2026-12-19T06:43:40-05:00",
-          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1445.ipa",
-          "size": 146193283,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-19T06:43:40-05:00",
-      "versionDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1445.ipa",
-      "size": 146193283
-    },
-    {
       "name": "Laya",
       "bundleIdentifier": "com.music.laya",
       "developerName": "impin2rex",
@@ -3104,287 +3589,6 @@
       "versionDate": "2026-12-18T20:09:22-05:00",
       "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test2/Cyanide-1.42.0.ipa",
       "size": 7391420
-    },
-    {
-      "name": "alink-apps-plus",
-      "bundleIdentifier": "com.pcgger.alink.apps.plus",
-      "developerName": "pcgger",
-      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
-      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.2.10-build279",
-          "buildVersion": "279",
-          "date": "2026-12-18T20:00:17-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build279/ALink-Apps-Plus-1.2.10-build279.ipa",
-          "size": 579224459,
-          "sha256": "0f616abec8e4cea1ebb10404b4455fb49043eb8c8dcc8cc7eadd920c56e547c5"
-        },
-        {
-          "version": "v1.2.9-build274",
-          "buildVersion": "274",
-          "date": "2026-12-18T02:05:18-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build274/ALink-Apps-Plus-1.2.9-build274.ipa",
-          "size": 579193870,
-          "sha256": "7b6a0df2e3b31af3f37664d35d0470948a2e675c5b346cf0d0ab22103704f803"
-        },
-        {
-          "version": "v1.2.9-build273",
-          "buildVersion": "273",
-          "date": "2026-12-18T01:06:55-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build273/ALink-Apps-Plus-1.2.9-build273.ipa",
-          "size": 579184050,
-          "sha256": "1da7eebd0a7af42a821efd705a72bb26e98947b7e61191532c55edb196a390cc"
-        },
-        {
-          "version": "v1.2.8-build272",
-          "buildVersion": "272",
-          "date": "2026-12-17T19:51:45-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.8-build272/ALink-Apps-Plus-1.2.8-build272.ipa",
-          "size": 529366124,
-          "sha256": "fed1d0c33ececb3542a0f97033b4507ba3f4929fda662b746ab4e70e2861a16e"
-        },
-        {
-          "version": "v1.2.7-build271",
-          "buildVersion": "271",
-          "date": "2026-12-17T16:42:37-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.7-build271/ALink-Apps-Plus-1.2.7-build271.ipa",
-          "size": 529361178,
-          "sha256": "83957eccc26083c90db2aac306190c7b30c7fee4ac4f6f110ba908257c80ac3f"
-        },
-        {
-          "version": "v1.2.6-build255",
-          "buildVersion": "255",
-          "date": "2026-12-16T12:53:39-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.6-build255/ALink-Apps-Plus-1.2.6-build255.ipa",
-          "size": 582445094,
-          "sha256": "0aea74390eaf87bd851e94779df102d183307ac1a0fb86ac81c249a7c1ab3774"
-        },
-        {
-          "version": "v1.2.5-build253",
-          "buildVersion": "253",
-          "date": "2026-12-14T11:09:04-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.5-build253/ALink-Apps-Plus-1.2.5-build253.ipa",
-          "size": 578974874,
-          "sha256": "a55b8daf451f5510d3d9bde450ab3d6b74c2047ad5cb16472d7d9210bd74a0f6"
-        },
-        {
-          "version": "v1.2.4-build252",
-          "buildVersion": "252",
-          "date": "2026-12-13T10:51:51-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.4-build252/ALink-Apps-Plus-1.2.4-build252.ipa",
-          "size": 578911077,
-          "sha256": "23859468c19d485c7cd6a7d720ea83d57ef30106cb7d4db7fc7fe72102880c0c"
-        },
-        {
-          "version": "v1.2.3-build251",
-          "buildVersion": "251",
-          "date": "2026-12-13T00:56:12-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.3-build251/ALink-Apps-Plus-1.2.3-build251.ipa",
-          "size": 578898974,
-          "sha256": "53a78a0a1d8ee98f4bc35ebf809286672748f8f0796f47a54b78aef0b2ca1aba"
-        },
-        {
-          "version": "v1.2.3-build250",
-          "buildVersion": "250",
-          "date": "2026-12-12T22:37:45-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.3-build250/ALink-Apps-Plus-1.2.3-build250.ipa",
-          "size": 578893342,
-          "sha256": "fd3e5e4732169db6a65922c2695b5c32fc4b95950111ec327a88ceb9bc38527c"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.2.10-build279",
-      "versionDate": "2026-12-18T20:00:17-05:00",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build279/ALink-Apps-Plus-1.2.10-build279.ipa",
-      "size": 579224459
-    },
-    {
-      "name": "NuvioTVOS",
-      "bundleIdentifier": "com.pyksel.nuviotvos",
-      "developerName": "bobsupra",
-      "subtitle": "Nuvio TV for tvOS",
-      "localizedDescription": "A modern Apple TV media player for browsing catalogs and playing user-configured sources. SwiftUI tvOS shell - catalog browsing - AetherEngine / MPVKit playback\n\nSource: bobsupra's NuvioTVOS",
-      "iconURL": "https://raw.githubusercontent.com/bobsupra/NuvioTVOS/refs/heads/main/nuviotvos-icon.png",
-      "tintColor": "#007AFF",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "3.5.9",
-          "date": "2026-12-18T16:23:37-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.9\n\n> **Install:** [NuvioTV-3.5.9-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.9/NuvioTV-3.5.9-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Settings Assistant, Live Guides & What's New\n\n- **Settings Assistant & Built-in Guides:** Ask AI directly inside **Settings search** using your own Gemini, OpenRouter, DeepSeek, or **AI/ML API** key. Answers pull from Nuvio's live settings index and 28 step-by-step guides (with downloadable screenshots and direct jump links to each setting).\n- **Guides in Search & Web Docs:** Search surfaces matching guide chapters and subsections right above individual settings, backed by the new GitHub Pages guides site and a cross-platform sideloading guide.\n- **What's New & Release Changelog in Update Notices:** Added a dedicated **What's New** Settings category and parsed release changelogs directly inside the in-app update banner and QR sheet (#931).\n- **Faster Settings Search Navigation:** Improved jumps into slow/lazy categories like **Integrations** (#911) and ranked **Add Server** above Jellyfin and Emby groups.\n\n### Direct libass ASS Subtitles & Persistent Sync\n\n- **Direct `libass` Rendering:** Replaced `SwiftAssRenderer` with direct `libass` rendering (`LibassSubtitleRenderer`) for blink-free cue transitions, pre-warmed MKV font loading, post-skip frame guards, and premultiplied BGRA output (#946).\n- **Smooth Motion-Tracked Signs:** Processes only newly appended ASS lines so motion-tracked signs keep moving smoothly instead of freezing (#953), holds visible signs cleanly during in-flight replacements, and rejects stale presentation-timebase frames.\n- **Persistent AutoSubSync & AudioSync Delays:** Manual **Sync Now** AutoSubSync results and AudioSync delay adjustments now persist per file and subtitle copy across video reopens.\n\n### Playback Engines, HDMI Bitstream & Audio\n\n- **HDMI Bitstream Passthrough, Deinterlacing & Fast VOD Start:** Added HDMI bitstream passthrough, progressive deinterlacing controls, and Fast VOD Start playback options, plus `rv34` parser and `spdif` muxer support in FFmpegBuild.\n- **AetherEngine 7.84.0 & MPVKit 1.1.1:** Updated AetherEngine to `7.84.0`, fixed slow-source seeks leaving the picture stopped (#949), kept audio processing active across shaping rebuilds, and updated MPVKit to `1.1.1`.\n- **Enhance Dialogue Quick Menu:** Keeps the **Enhance Dialogue** quick menu open while switching modes.\n\n### Seasonal Effects, App Icons & Launch Animation\n\n- **Animated Nuvio Launch Splash:** Plays Nuvio's animated launch logo via Lottie (matching your chosen icon's colors, respecting **Reduce Motion**) while holding cleanly until the first profile is ready (#932).\n- **Seasonal Effects & Holiday Icons:** Optional seasonal Christmas hat & gentle Home snowfall (on by default Dec 1 – Jan 6) and seasonal Home Screen app icons (#936).\n- **Standalone App Icon Picker & Liquid Glass Icon:** Choose your **App Icon** without enabling Nuvio Branding, including the new layered **Liquid Glass** icon (#941).\n\n### Streams, Home, Sports Hub, Trackers & Stability\n\n- **Add-on Result Counts & Home Library Controls:** Added stream filter result counts (e.g., `All (726)`, `Comet (0)`) toggled via **Show Result Counts** (#948/#954), plus **Show Add-on Catalogs** and **Show on Home** controls for Jellyfin and Emby (#950).\n- **Expanded Sports Hub & UI Polish:** Added new leagues, richer match details, and customization to **Sports Hub**, symmetrically centered poster grids across Library/Discover/Search, removed the Year Recap banner from the Library header, localized season tab titles, kept Search keyboard edges unclipped, and fixed Top Bar → Sidebar focus routing.\n- **Simkl TVDB Mapping, Trakt & AI/ML API:** Added TVDB episode mappings and sync improvements for Simkl, hardened Trakt completion acknowledgements/backoff, added **AI/ML API** as a Surprise Me and Settings Assistant provider (#942), and updated AIOStreams Usenet typing for `nntp` (#912).\n- **Deadlock, Top Shelf & Profile Fixes:** Fixed the `ProviderCredentialStore` launch deadlock by queueing `UserDefaults` writes outside its lock (#955), fixed **Remember Last Profile** override display (#943), kept Up focus on fast Home row transitions (#930), improved Top Shelf dismissal/checkpoint sync, added `refreshOnChange` support for plugin settings forms (#939), and handled unknown-runtime external player callbacks.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.9/NuvioTV-3.5.9-unsigned-release.ipa",
-          "size": 125163019
-        },
-        {
-          "version": "3.5.8",
-          "date": "2026-12-12T11:55:42-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.8\n\n> **Install:** [NuvioTV-3.5.8-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.8/NuvioTV-3.5.8-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Yearly Viewing Recap & Watch Session History\n\n- **Yearly Recap in Library:** Added a dedicated **Year Recap** experience (`YearRecapView` & `YearRecapBuilder`) inside **Library**, complete with soundtrack playback and full profile cleanup support.\n- **Watch Session Log Store:** Tracks playback sessions to power rich yearly stats and viewing history summaries per profile.\n\n### Searchable Settings\n\n- **Search in Settings:** Added a **Search settings** field at the top of Settings indexing 690+ entries across categories, groups, descriptions, and nested setup pages (including **AIOStreams** and **Plugins**).\n- **Smart Fuzzy Matching & Instant Toggles:** Searches both English and your active interface language with typo tolerance, lets you toggle standalone switches directly from results, and returns focus cleanly to the selected search result on Back.\n- **Layout Polish:** Adjusted the Settings header so category pills remain comfortably visible alongside the search bar and preserved search state across initial keyboard loads.\n\n### Live Speech Subtitles, Dual Subtitles & Tracker Ratings\n\n- **Speech Subtitles (Live Captions) & Dual Subtitles:** Added real-time on-device speech-to-text subtitles (`SpeechCaptions` & `SpeechWordRecognizer`), dual-subtitle display support, and seamless mid-playback engine switching.\n- **Rate Titles Across Connected Trackers:** Rate movies and shows directly from the **Details** screen across **Trakt**, **Simkl**, **WeTrakr**, **MDBList**, **AniList**, **MyAnimeList**, and **Kitsu**.\n\n### AetherEngine 7.82.0, FFmpegBuild & EWA Lanczos Upscaling\n\n- **EWA Lanczos Upscaling Modes:** Added **EWA Lanczos Upscaling** options (**Balanced**, **Sharp**, **Sharpest 4-Tap**) for smoother 720p/1080p-to-4K upscaling with automatic fallback to standard Lanczos-3 when GPU time runs high.\n- **AetherEngine 7.82.0 Upgrade:** Exposes remote HLS audio renditions, adds audio-only TrueHD Atmos & DTS:X object rendering, supports declared clean-aperture picture areas (`clap`) for letterboxed remuxes, detects 180°/360° `VideoProjection` metadata, adds behind-live-edge recording lookback, keeps live remote-HLS audio taps aligned with the playhead, and reports Blu-ray playlist inventory diagnostics.\n- **FFmpegBuild 4.1.2 / 4.1.3 Updates:** Relicensed arm64 CRC/AC3DSP slices to LGPL-2.1-or-later, accelerated VideoToolbox IVTC filters (`fieldmatch` / `decimate`), and tightened E-AC-3 Atmos frame detection.\n\n### AIOStreams Node.js r3, Home, Plex & Player Polish\n\n- **Node.js for tvOS r3 (`spawn()` Fix):** Fixed libuv `uv_spawn` handle teardown so `child_process.spawn()` throws a catchable `ENOSYS` instead of aborting the app (resolving AIOStreams 2.39.0 crashes on tvOS).\n- **Personal Plex Collections on Home:** Added support for displaying personal Plex collections directly on the Home screen.\n- **Dynamic Skip Card & Seek Status Fixes:** Sized the **Skip Intro / Outro / Credits** capsule cleanly to its label on one line (#910), prevented seeking during playback from falsely reading as paused or firing Trakt pause events (#898), and refined parental warnings and playback states.\n- **Home, Details & Sync Hardening:** Restored focus to the Grid View hero after closing Details or the player (#891), preserved Home row focus after placeholders load, applied your card corner radius setting to the Details hero poster, automatically refreshed rejected Trakt 401 tokens (#899), kept Search queries visible when the keyboard closes, preserved local add-on selections during profile sync, preserved Stalker sessions during profile lookup, and expanded localization across `AppLanguageCatalog.json`.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.8/NuvioTV-3.5.8-unsigned-release.ipa",
-          "size": 120667201
-        },
-        {
-          "version": "3.5.7",
-          "date": "2026-12-08T14:38:33-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.7\n\n> **Install:** [NuvioTV-3.5.7-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.7/NuvioTV-3.5.7-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Playback Engines, FFmpeg n9 & AirPlay Video\n\n- **AetherEngine 7.79.0 & FFmpeg n9:** Upgraded AetherEngine and vendored `FFmpegBuild` libraries to FFmpeg n9, adding live HLS fMP4 (`EXT-X-MAP` / CMAF) ingest, AirPlay receiver video transcoding for software-decoded codecs (AV1, VP9, MPEG-2, VC-1), Blu-ray `discPlaylist` selection/probing, and optional early container font attachment reads.\n- **MPVKit Dynamic Framework Isolation:** Upgraded `MPVKit` and packaged it as a dynamic `MPVKitDynamic.framework` so its internal FFmpeg n9.0.2 symbols remain cleanly isolated from AetherEngine's FFmpeg frameworks.\n- **AutoCrop Subtitles, Runway HUD & PiP Polish:** Added `AutoCrop` picture-fill geometry support for subtitle overlays, added a `Runway` readout to the Debug HUD, prevented yielded thumbnail extractions from counting as decode failures in `SeekPreviewLane`, and improved Picture-in-Picture surface rebinding.\n\n### IPTV Sports Hub, VOD, Multiview & Channel Controls\n\n- **Sports Hub, VOD & Multiview Player Flows:** Expanded in-player live channel, Sports Hub, IPTV VOD, and multiview playback flows with dedicated multiview and Sports Hub test coverage.\n- **Channel Sort Order & Quick Toggle:** Added per-profile IPTV channel sorting (**Default**, **A–Z**, **Z–A**) via a Sort pill in the channel list header and IPTV Settings.\n- **Sidebar Focus Lock & Stalker XUI Fixes:** Locked sidebar return focus to the active IPTV tab when leaving content, improved Stalker `create_link` resolution for XUI/Ministra `/play/live.php` and `play_token=` channels (`ffrt http://localhost/ch/<id>`), and rejected broken empty `stream=` responses.\n\n### Subtitles, Cloud Library & Server Integration\n\n- **Canonical Subtitle IDs for Cloud & Media Servers:** Added `SubtitleLookupResolver` and `CloudPlaybackSelection` filename/episode parsing so Cloud Library files, Plex legacy GUIDs, Jellyfin provider IDs, and local/SMB items resolve canonical IMDb + episode IDs for external subtitle add-ons and plugins.\n- **Extended Add-on & AIOStreams Timeouts:** Increased default add-on stream timeouts to 60 seconds (and 75 seconds for hosted AIOStreams) so slower cold scraper searches complete reliably.\n\n### Collections, Details & Plugin Stability\n\n- **Streamlined Collection Folder Browsing:** Added host-grouped concurrent catalog lanes, automatic transient retries, and immediate Home-style skeleton placeholder rows while collection folders load.\n- **Smart Source Focus & Rewatch Resume:** Initial stream focus under Default sort now waits while higher-ranked add-ons are still loading (#887), and in-progress movie rewatches resume cleanly from the Details page and source list (#884).\n- **Early Plugin Response Size Guard:** Aborts oversized plugin fetches cleanly as soon as `Content-Length` or incoming data exceeds the 20 MB limit instead of buffering gigabytes in memory (#881).\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.7/NuvioTV-3.5.7-unsigned-release.ipa",
-          "size": 115544912
-        },
-        {
-          "version": "3.5.6",
-          "date": "2026-12-06T13:41:08-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.6\n\n> **Install:** [NuvioTV-3.5.6-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.6/NuvioTV-3.5.6-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### CloudStream Extensions on Apple TV (CS3Bridge)\n\n- **On-Device CloudStream Repositories:** Add CloudStream extension repositories directly in **Settings → Plugins** alongside Nuvio plugins. Enabled extensions convert from Android DEX to Java classes on Apple TV and execute inside OpenJDK's Zero VM via `CS3Bridge`.\n- **Streams, Catalogs, Search & Settings:** Provides streams across titles (with AniList matching for anime), extension catalogs and search, per-extension settings (both on TV and via the web setup page), `WKWebView` bot-check/resolver support, and per-extension logs.\n- **Cancelable Background Conversion:** Shows conversion progress, supports cancellation, pauses ongoing searches when video playback starts, and downloads the ~40 MB runtime engine on first CloudStream use from a pinned checksummed release.\n\n### Synchronized External Audio Tracks (AetherEngine)\n\n- **Secondary Dub & External Audio Streaming:** Pair a separate VOD audio/dub stream with the primary video stream in AetherEngine so you keep Dolby Vision, HDR10+, and frame-rate matching intact while playing an external soundtrack.\n- **Automatic Acoustic Sync & Offset Tuning:** Aligns external audio against the primary soundtrack automatically via `ExternalAudioSynchronizer`, with manual offset fine-tuning and resync controls in the player.\n- **Preferred Secondary Audio Settings:** Added **Preferred Secondary Audio** and prioritization toggles in **Settings → Playback** to rank and match secondary audio sources automatically.\n\n### Native IPTV Multiview, Sports Hub, Catch-Up & VOD\n\n- **IPTV Multiview:** Watch multiple live channels simultaneously in customizable multiview layouts with seamless live handoff and quick audio focus switching.\n- **Sports Hub & League Preferences:** Browse live and upcoming sports events with per-profile league filtering and priority ranking.\n- **Stalker Portals, Catch-Up & IPTV VOD:** Added Stalker/MAC portal client support, TV archive / catch-up URL playback, grouped channel views, Movies & Series VOD library indexing, in-player live channel & zapper panels, and **Phone Setup** QR/web onboarding.\n\n### Usenet Disc Folders, Subtitles, Priorities & Fast Start\n\n- **Blu-ray Folder (`BDMV`) Disc Playback:** Opens Blu-ray folder releases as full discs with main-title playlists, chapters, and track languages.\n- **External Subtitles in NZBs:** Automatically discovers and serves `.srt`, `.ass`, `.ssa`, `.vtt`, and `.sub` subtitle files posted beside videos in NZBs (including PAR2-restored filenames).\n- **3-Volume Fast RAR Startup & Resume Read Cache:** Starts 6+ volume single-file stored RAR sets from just 3 volumes and remembers initial MP4/MKV header and resume read offsets beside the NZB for faster restarts.\n- **Server Priorities & Shared Fetching:** Configure Usenet server priorities (1–5) so servers of the same priority share article downloads while lower-priority backups only fill missing articles.\n- **Smart NZB Cache, 429 Cooldown & Availability Sorting:** Extends NZB cache lifetime by last use, respects indexer HTTP 429 cooldowns, moves known incomplete releases to the bottom without losing focus, and optionally lists played releases first.\n\n### Playback, Subtitles, Cache & Debug HUD\n\n- **Full-Screen Until End Post-Play:** Keeps movies full screen until playback completes, displaying a non-intrusive `PostPlayPreviewCard` in the top-right corner instead of shrinking the video early.\n- **Live Download Speed & Cache Indicator:** Added real-time download speed and Hybrid Disk Cache status indicators to the Debug HUD, improved torrent scheduling, and reused cached debrid/StremThru data on reopen.\n- **Sources Panel Stream Cards:** In-player **Sources** panel now renders full `TvStreamCard` items with badges and add-on logos, waits 30 seconds for hosted AIOStreams instances, and preserves exact add-on order for episode Priority Mode streams.\n- **RTL Subtitle Punctuation & Sync Alignment:** Automatically restores reading-order punctuation on pre-flipped Hebrew and Arabic subtitles and improves subtitle auto-sync alignment.\n- **Pause Wall Clock & Scene Recovery:** Added a profile-synced **Show current time** setting on the pause overlay, improved Scene frame capture recovery and Watch Party panels, and enhanced Actor Recognition diagnostics.\n\n### Home, Details, Search & Liquid Glass Accessibility\n\n- **Collections in Sidebar & Jellyfin/Emby Browsing:** Added Collections directly to the sidebar navigation, a **Retry** button on failed collection folder loads, a **Show Poster** toggle for the Details hero, and improved Jellyfin/Emby collection browsing.\n- **Progressive Search & Persistent History:** Streams search results incrementally as sources respond without blocking the UI, backed by persistent per-profile search history.\n- **Liquid Glass & Accessibility Polish:** Respects **Reduce Transparency** and **Increase Contrast**, prevents layered glass-on-glass artifacts and transport glass blending at rest, and checks device Liquid Glass support on focused cards.\n- **Catalog Caching & Navigation Performance:** Added conditional HTTP `ETag`/`If-Modified-Since` caching for add-on catalogs/metas, fast-scroll Home row building, instant trailer exit artwork restoration, standard-range Top Shelf rendering, and off-lock `UserDefaults` writes.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.6/NuvioTV-3.5.6-unsigned-release.ipa",
-          "size": 105849969
-        },
-        {
-          "version": "3.5.5",
-          "date": "2026-12-01T11:26:47-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.5\n\n> **Install:** [NuvioTV-3.5.5-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.5/NuvioTV-3.5.5-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Usenet Streaming, Archives & Diagnostics\n\n- **NEON yEnc Decoding & Hardware CRC32:** Added ARM64 NEON yEnc decoding via `node-yencode` alongside hardware-accelerated zlib CRC32 checks for multi-gigabit Usenet article throughput on Apple TV.\n- **Password-Protected RAR, Nested RAR & Stored 7z:** Plays password-protected RAR 4/5 sets (using the NZB password, including encrypted headers), RAR sets wrapped inside outer RAR sets, and stored/encrypted 7z archives.\n- **Blu-ray & DVD Disc Images:** Streams `.iso` and `.img` disc images directly from Usenet (plain, split, or inside RAR sets), including episode-matched disc playback.\n- **Server Connection & Port Tuning:** Added **Settings → Usenet → Tune** to measure connection limits, ports (563, 443, 119), and optimal thread counts for your provider.\n- **Optional NNTP Pipelining:** Added **Settings → Usenet → Requests per Connection** (`Off`, `2`, `4`) for read-ahead pipelining without queuing active player reads.\n- **Availability Checks & Incomplete Tracking:** Inspects archive headers before playback, downloads two interior samples during checks, remembers working/incomplete releases across indexers per server set, and pre-warms next-episode Usenet metadata and connections in the background.\n- **Smarter Failover & CRC Recovery:** Retries damaged articles that fail CRC on backup servers, skips duplicate broken uploads across indexers, keeps read-ahead within the first server's connection budget, and prioritizes alternate Usenet streams on mid-playback failover.\n\n### Playback Engine, HDR10 Tone Mapping, Audio & Trailers\n\n- **High-Bitrate Remux Smoothness:** Kept heavy optional stages off the active playback path, persisted AetherEngine slow-QoS verdicts across restarts, sized persistent SDR frame captures cleanly, reduced per-tick main-thread work, and improved Hybrid Disk Cache read-ahead backoff after upstream timeouts.\n- **AetherEngine & FFmpeg Updates:** Upgraded vendored AetherEngine (`7.76.0+`) and FFmpegBuild libraries, improving live stream processing, in-place recovery swap revives, and VOD consumer re-engagement.\n- **HDR10 Tone Mapping & DV-on-HDR10 Controls:** Added configurable HDR10 tone-mapping peak nits targets, DV-on-HDR10 fallback modes, and debug HUD readouts.\n- **Binaural & Spatial Audio Controls:** Added binaural headphone/speaker and spatial audio configuration options, plus expanded audio and subtitle language ISO tag matching.\n- **Skip Ending & Post-Play Polish:** **Skip Ending** now jumps cleanly to the next episode (with auto-play on) or stops 3 seconds before the end instead of restarting the current episode, and post-play trailers wait accurately for playback end.\n- **Hardware AV1 Stream Preference:** Added **Prefer AV1 Sources** in Playback settings, gated via VideoToolbox hardware AV1 decode detection so only capable Apple TV models prioritize AV1 streams.\n- **Trailer & Load Watchdog Hardening:** Unified `TrailerPlayerHolder` with off-main-thread `AVPlayer` teardown, capped Plex trailer source requests to avoid oversized master files, and kept the playback load watchdog armed until a rendered frame or forward progress.\n- **Diagnostics & Compact Debug HUD:** Isolated debug HUD updates and cached system telemetry off the main actor in a compact two-column layout, added snapshot report exports from logs, and redacted sensitive Xtream URLs.\n\n### Stream List, Badges & AIOStreams\n\n- **Manage Badges & Multi-Pack Mixing:** Replaced individual badge toggles with **Manage Badges** featuring live preview, up to 5 simultaneous badge packs, per-group ordering/toggling, deduplication across packs, and **Badge Spacing** (`Tight`, `Default`, `Loose`).\n- **Stream Card Text & Add-on Ordering:** Customize stream card title size/weight, optionally hide stream titles, and reorder the built-in AIOStreams add-on directly inside **Settings → Add-ons**.\n- **Persistent AIOStreams Setup URL & Faster Plugin Handling:** Optionally preserve your AIOStreams configuration URL/token between openings on the same device IP, match badge rules against AIOStreams `streamData`, cancel abandoned plugin searches cleanly, and keep the local plugin server accepting connections past 32 requests.\n- **Stream Picker Performance & Matching:** Offloaded external subtitle merging off the main actor, accelerated heavy regex badge packs, cached external player availability checks, skipped redundant unchanged card redraws, and resolved add-on-prefixed IMDb IDs.\n\n### Home, Details, Collections & Appearance\n\n- **Card Size Support & Focused-Hero Rows:** Added customizable **Card Size** presets across the app, focused-hero collection rows, and home collection browsing for Jellyfin BoxSets with refined metadata lookup.\n- **Home & Navigation Smoothness:** Preserved focus and scroll offsets during navigation and backdrop expansions, trimmed hero title logos to uniform visual baselines, reduced repeated main-thread work on focus moves/saves, and refreshed collection rows when folder sources change.\n- **Details Screen & Review Improvements:** Enabled **Focused Button Title** by default in the Details action row, allowed long anime/user reviews to scroll cleanly to the end, restored focus to the opened review card on close, kept cast row focus working after returning from a person page, and respected disabled rating sources on episode cards and hidden unwatched titles in full-width source lists.\n- **Live TV & IPTV Refinements:** Routed inline IPTV previews through AetherEngine, refined transport settings, and matched live surfaces to app appearance.\n\n### Sync, Profiles, Calendar & Housekeeping\n\n- **Continue Watching & Up Next Accuracy:** Improved aired unwatched episode tracking across Trakt, Simkl, and MDBList, sent missed Trakt pause heartbeats on next launch after abrupt exits, and marked the active playing source when resuming from Continue Watching.\n- **Zero-Touch Server Auto-Sync & Profile Flow:** Automatically picks and syncs libraries on newly added or restored Plex, Jellyfin, and SMB servers, skips **Choose Profile on Return** immediately after returning from an external player, and writes synced settings only when values actually change.\n- **Calendar & Storage Cleanup:** Restored saved calendar views immediately after launch, returned focus to the opened calendar event on Back, and cleaned up stale Core ML face-model caches left behind by previous app installs.\n- **Player Focus & Symbol Parity:** Restored player focus cleanly when closing side panels with controls hidden, moved startup focus from `…` to the timeline once playback begins, and applied **Symbols Instead of Emoji** inside the in-player Sources panel.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.5/NuvioTV-3.5.5-unsigned-release.ipa",
-          "size": 101096895
-        },
-        {
-          "version": "3.5.4",
-          "date": "2026-11-26T15:10:00-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.4\n\n> **Install:** [NuvioTV-3.5.4-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.4/NuvioTV-3.5.4-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### WeTrakr Zero-Config Sign-In\n\n- **Built-in Client ID:** You can now log into WeTrakr directly using the standard device code flow without needing to obtain or enter your own Client ID. Simply scan the QR code or visit the activation URL on your phone or computer. Entering a custom Client ID in Settings remains available for users who prefer their own API key.\n\n### Nuvio Android TV Styling & Look\n\n- **Android TV Interface Style:** Added an optional Nuvio Android TV Styling section in **Settings → Look → Appearance**, featuring the Android TV sidebar layout and visual styling.\n- **Continue Watching Perish Animation:** Added a toggle to smoothly dissolve Continue Watching cards when media finishes or is marked as watched.\n- **Enhanced Stream Badges:** Added crisp marks for Blu-ray, 4K, HEVC, and streaming services on stream cards.\n- **Alphabetical Players List:** The external player picker now organizes players alphabetically from A to Z with their official app icons.\n\n### Playback, Timeline & Audio Engine\n\n- **Press Back Twice to Exit:** Added an optional setting in Playback settings requiring pressing Back twice during video playback to prevent accidental player dismissals.\n- **Custom Player Icon:** The built-in player header now displays your chosen Nuvio app icon.\n- **Episode Numbers in Native Player:** Displays clean episode indicators in the Native Player's title bar.\n- **Plex Watch Position Reporting:** External players now track playback position accurately and report progress back to Plex Media Server.\n- **AetherEngine & FFmpeg Upgrades:** Updated FFmpeg codecs and core media pipeline for rock-solid HLS and segment playback.\n- **NNTP 451 Handling:** Gracefully handles NNTP code 451 (article taken down) as a missing article without causing stream crashes.\n- **MPV Live Stream Reconnect:** Automatically restores video when returning from background without triggering duplicate stream reloads.\n\n### Native IPTV & Guide Polish\n\n- **Lineup & Channel Filtering:** Advanced channel filtering and category filtering across live feeds.\n- **Failure Classification:** Detailed IPTV stream failure diagnostics and recovery.\n- **EPG Navigation:** Smoother guide scrolling and category switching.\n\n### Navigation, Details Screen & Multi-Profile Hardening\n\n- **Smart Profile Re-entry:** Accurately prompts \"Who's watching?\" when returning to Nuvio after tvOS closes the app in the background.\n- **Instant Details Content:** Restores Details screen information immediately when returning from playback or modal screens.\n- **Cast Row Retention:** Preserves focus and details on selected cast members in Details.\n- **Source Hold-to-Fill Menu:** Polished long-press source card fill animation and eliminated duplicate card artifacts.\n- **Profile Token Isolation:** Stores provider credentials (Trakt, Simkl, WeTrakr, MDBList, TMDB, Debrid) atomically per profile.\n- **Trakt History Sync Resiliency:** Skips unreadable or corrupted title IDs so whole-history scrobble sync completes uninterrupted.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.4/NuvioTV-3.5.4-unsigned-release.ipa",
-          "size": 100390637
-        },
-        {
-          "version": "3.5.3",
-          "date": "2026-11-23T15:00:00-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.3\n\n> **Install:** [NuvioTV-3.5.3-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.3/NuvioTV-3.5.3-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Native IPTV & Electronic Programme Guide (EPG)\n\n- **Browsable Programme Guide:** Added a full native Electronic Programme Guide (EPG) grid with multi-feed loading, channel categories, and programme timelines.\n- **Multi-Feed Guide Merging:** Intelligently aggregates and synchronizes schedule data from multiple XMLTV guide feeds.\n- **Per-Source Channel Preferences:** Configure, order, and toggle channel visibility individually per configured IPTV source.\n- **Settings Toggle:** Enabled in **Settings → Live TV** to display the dedicated **Live TV** tab in the main navigation.\n\n### Plex Media Server Multi-Library Scalability\n\n- **Server Sync Limit Partitioning:** Shared 150,000-item ceiling across all libraries of a server, preventing high memory peaks and unexpected terminations on massive libraries.\n- **Per-Library Storage Serialization:** Each library is saved to its own isolated file on a background serial queue, keeping the main actor fluid. Automatically migrates older monolithic files on first launch.\n- **Connection Retry Resilience:** Automatic request retries (up to 2x) for server page queries that experience network timeouts or socket disconnects.\n- **On-Demand Title Refresh:** Automatically queries for newly added media when opening a stream list.\n\n### Anime & Metadata Discovery (AniList, MyAnimeList & Kitsu)\n\n- **Community Reviews:** Read user reviews and critiques from AniList and MyAnimeList directly inside the anime Details screen.\n- **Contextual Search Menu:** Long-press on any catalog card to trigger instant **\"Find on AniList / MyAnimeList / Kitsu\"**.\n- **Native Kitsu & MAL Titles:** Open titles from Kitsu and MyAnimeList using their native metadata, localized titles, and cover artwork.\n- **Voice Actor Filmographies:** View voice actor profiles and related roles directly from AniList cast cards.\n- **Season Chains & Clean Tabs:** Formats merged season tabs cleanly as `\"Season N\"`, preserves subsequent seasons after movie entries in One Title, and stabilizes background backdrop blur.\n- **Asynchronous Ratings:** Preserves rating badges as they arrive in the background without layout shift.\n\n### Core Animation & Navigation Smoothness (PR #463)\n\n- **Core Animation Engine:** Details screen, catalog rows, Home rows, and the episode strip are now driven by Core Animation for fluid, stutter-free navigation.\n- **Row Title Alignment:** The active card remains positioned directly beneath the row title, scrolled natively by the tvOS Focus Engine.\n- **Memory Leak Fix:** Resolved an issue where tab switches leaked ~40 MB of memory per switch.\n- **Focus Outlines & Restoration:** Restored consistent tvOS focus borders and reliable focus restoration across Details and Home.\n\n### Playback Engine, Usenet & Subtitles\n\n- **Usenet Read-Ahead Caching:** Prefetches stream chunks to disk so scrubbing or jumping forward into Usenet media begins immediately with zero buffering stalls.\n- **Dynamic Subtitle Language Upgrades:** Automatically promotes playback to a higher-ranked subtitle language if one arrives late from an add-on.\n- **MPVKit Polish:**\n  - Buffered indicator accurately reflects the exact cache boundary.\n  - Track lists only rebuild when track inventory changes.\n  - Live streams remain open beyond 5 minutes without premature disconnects.\n  - Playback continues seamlessly during Control Center or Siri overlays.\n- **Aspect Ratio Adaptability:** Video properly fills wide-aspect Apple TV display configurations.\n- **Source Badges:** Custom stream badges rendered in-app with official brand marks or optional SF Symbols, decimal file size formatting, and full-card badge rows.\n\n### AIOStreams & On-Device Plugins (r2)\n\n- **Uncapped Addons:** Removed the previous 15-addon cap per AIOStreams configuration.\n- **Usenet Retention:** Preserves Usenet streams returned by plugins without dropping them.\n- **Configurable Node.js Memory Limits:** Added settings for Node memory allocation (Apple TV Automatic, 1024 MB, 768 MB, 512 MB).\n- **V8 ARMv8.0 Snapshot:** Enhanced compatibility for Apple TV HD and Apple TV 4K 1st gen, including `Intl.Segmenter` break iterators.\n\n### Authentication, Profiles & Collections\n\n- **Short Device Code Sign-In:** Authenticate quickly using a short alphanumeric code on your phone or computer (matching the Android TV workflow).\n- **Sign-Out Confirmation:** Confirmation modal before signing out to prevent accidental session loss.\n- **Sidebar Profile Switcher:** Re-enabled quick profile switching from the sidebar and isolated settings storage per profile.\n- **Rewatch Resume:** Resuming previously watched movies from Continue Watching opens cleanly from the recorded position.\n- **Collection Ordering:** Pinned collections on Home strictly respect the user's custom sort order.\n- **Privacy & Diagnostics:** Caches Trakt ISO8601 date formatters and redacts sensitive stream and subtitle URLs from diagnostic logs.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.3/NuvioTV-3.5.3-unsigned-release.ipa",
-          "size": 97240438
-        },
-        {
-          "version": "3.5.2",
-          "date": "2026-11-16T14:45:00-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.2\n\n> **Install:** [NuvioTV-3.5.2-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.2/NuvioTV-3.5.2-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Plex Media Server Integration\n\n- **Native Plex Integration:** Connect your Plex Media Server directly to Apple TV with multi-user Plex Home support and watch status synchronization.\n- **Intro & Credits Skip Markers:** Automatically skips intros and credits using Plex timeline markers.\n- **Plex Stream Labels & Audio Tracks:** Streams reflect native Plex version names, quality tiers, and track titles.\n- **Top Shelf & Continue Watching:** In-progress Plex media merges seamlessly into Continue Watching and the Apple TV Top Shelf carousel.\n\n### Unified Library \"Servers\" Tab\n\n- **All Media Servers in One Hub:** Added a dedicated **Servers** tab inside Library aggregating **Plex**, **Jellyfin**, and **SMB** shares into one unified browsing interface.\n\n### AI-Powered \"Surprise Me\" & \"For You\" Catalogs\n\n- **Smart \"Surprise Me\" Discovery:** Instant movie and series recommendations powered by your watch history across connected trackers (Trakt, Simkl, AniList, MAL).\n- **Custom AI Engine Choice:** Select from leading models (Gemini Flash, OpenRouter, DeepSeek, Qwen) in Settings.\n- **AI-Curated \"For You\" Rows:** Dynamically generated recommendation rows on the Home screen, including dedicated rows for Anime Movies and Anime Series.\n\n### Episode Shuffle Play\n\n- **Series Shuffle Play:** Effortlessly shuffle TV show episodes from the series Details screen or from within the in-player Episodes panel.\n- **Persistent State:** Shuffle state is preserved across app sessions and integrates cleanly with Continue Watching.\n\n### AIOStreams & JavaScript Add-on Plugins\n\n- **Embedded AIOStreams Scraper:** Direct integration for AIOStreams scraper configurations.\n- **On-Device JS Plugins:** Execute Nuvio JavaScript add-on plugins locally on Apple TV with synced stream filtering.\n\n### Ambient Mode Screen Saver\n\n- **Cinematic Idle Display:** Automatically transitions to full-bleed backdrop artwork and metadata highlights when idle, dismissing instantly on any remote interaction.\n\n### Playback Finish Time & Stream Recommendations\n\n- **Estimated Finish Time:** Displays the exact wall-clock completion time for the current movie or episode in the player HUD.\n- **Nuvio Recommended Streams:** Ranks streams with prominent badges highlighting the best overall pick and best pick per resolution, factoring in seeders and throughput.\n- **Stream Name Filtering:** Filter out unwanted keywords, tags, or release groups in the source selector.\n\n### Navigation, Stream Resolution & Stability Polish\n\n- **Canonical Stream ID Resolution:** Automatically resolves non-canonical TMDB identifiers (`tmdb:...`) to canonical IMDb stream IDs, ensuring seamless stream resolution and prefetching.\n- **Source Picker Focus Retention:** Preserves remote focus on the selected source while slower add-ons continue loading in the background.\n- **Playback Exit Hardening:** Exits the player cleanly when media finishes with no subsequent episode in queue.\n- **Single-Episode Duration Validation:** Scopes expired link detection strictly to the active episode.\n- **Jellyfin Rate-Limit Recovery:** Respects server `Retry-After` headers and prevents orphaned pagination states.\n- **Session & Keychain Isolation:** Explicitly purges session tokens on sign-out and secures Trakt credentials in Apple TV Keychain.\n- **Updated Translations:** Comprehensive localization updates across all supported languages.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.2/NuvioTV-3.5.2-unsigned-release.ipa",
-          "size": 92572984
-        },
-        {
-          "version": "3.5.1",
-          "date": "2026-11-10T15:30:00-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.1\n\n> **Install:** [NuvioTV-3.5.1-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.1/NuvioTV-3.5.1-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n> 🎉 **Thank you for 300+ GitHub Stars!** A huge thank you to everyone in the community for supporting NuvioTVOS and helping reach 300+ stars on GitHub! Your feedback, issue reports, and testing make this possible.\n\n### AniList & MyAnimeList Integrations\n\n- **Anime Account Synchronization:** Direct integration for both AniList and MyAnimeList. Effortlessly sync anime watching progress, episode updates, personal scores, and library tracking.\n- **On-Device Credential Security:** Client IDs and authentication tokens remain securely isolated and stored directly on the Apple TV without remote proxying.\n\n### Native Top Tab Navigation\n\n- **Apple TV Native Top Tabs:** Added a new navigation layout option in **Settings → Appearance** to switch from the sidebar to native Apple TV top tab bar navigation.\n\n### Custom Subtitle Fonts & Style Presets\n\n- **Custom Subtitle Fonts:** Add and load your own custom subtitle fonts (`.ttf`, `.otf`) sent locally from another device or linked via URL (**Settings → Subtitles**).\n- **Style Preset Management:** Create, reorder, and customize subtitle style presets.\n- **ASS Subtitle Rendering Fix:** Resolved an issue where ASS subtitles could intermittently stay blank after playback starts.\n- **Improved AutoSubSync Candidates:** Enhanced candidate selection scoring for automatic subtitle alignment.\n\n### Stream List Customization & Live Preview\n\n- **Stream List Styling & Preview:** Customize how stream sources look and format with an interactive live preview.\n- **Locally Cached Stream Badges:** Stream provider badges and artwork are cached locally on Apple TV for faster rendering.\n\n### Continue Watching Labels & Long Title Scrolling\n\n- **Continue Watching Label Controls:** Added display options for Continue Watching cards (**Focused Only**, **Always**, or **Hidden**) in **Settings → Appearance**.\n- **Marquee Title Scrolling:** Long titles on focused cards now automatically scroll horizontally so full titles remain readable without truncation.\n\n### Player Speed Controls & Episode Spoiler Protection\n\n- **Granular Playback Speed:** Fine-tuned speed controls added directly to player settings menus.\n- **Episode Spoiler Masking:** Configurable settings to obscure episode thumbnails and descriptions until watched.\n\n### Multi-Source External Hero Ratings & Top Shelf Polish\n\n- **External Hero Ratings:** Added support for external rating sources (IMDb, Rotten Tomatoes, AniList, MyAnimeList, and TMDB) with configurable order and provider switches.\n- **Top Shelf Feed & Remote Protection:** Protected remote library refreshes, refined feed composition, and stabilized Top Shelf carousel playback.\n\n### Playback, Pre-buffering & Navigation Hardening\n\n- **Pre-buffering Background Isolation:** Preparing the next episode in the background no longer halts actively playing P2P torrent or Usenet streams.\n- **Details Back-Navigation Stabilization:** Eliminated intermittent crashes when exiting Details and prevented quick Back presses during transitions from ejecting to the Home screen.\n- **Video Loading Frame Fix:** Loading backdrop no longer misaligns or displaces video frames during playback startup.\n- **Keychain Persistence:** Secured Trakt credentials with persistent Keychain storage.\n- **Debrid Cache Resilience:** Preserves stream availability when cache status is unknown.\n- **Watch Party Stability:** Hardened room lobby handling and participant connection states.\n- **Updated Translations:** Expanded localized labels and native translations across all supported languages.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.1/NuvioTV-3.5.1-unsigned-release.ipa",
-          "size": 70897185
-        },
-        {
-          "version": "3.5.0",
-          "date": "2026-11-06T12:00:00-05:00",
-          "localizedDescription": "## tvOS Beta 3.5.0\n\n> **Install:** [NuvioTV-3.5.0-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.0/NuvioTV-3.5.0-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> 🎉 **Thank you for 300+ GitHub Stars!** A huge thank you to everyone in the community for supporting NuvioTVOS and helping reach 300+ stars on GitHub! Your feedback, issue reports, and testing make this possible.\n\n### AutoSubSync & Sync by Audio\n\n- **Automatic Subtitle Alignment (AutoSubSync):** Aligns out-of-sync add-on subtitles with embedded video subtitles using lightweight MKV Cues index range requests without downloading the entire file. Supports individual offsets for scenes, recaps, and openings.\n- **Sync by Audio (AetherEngine):** When no embedded subtitle reference exists, AutoSubSync analyzes speech patterns in the soundtrack via the shared audio tap to dynamically align subtitle lines and continuously track delay adjustments.\n- **InSight AutoSubSync Tab:** On-screen sync status, manual \"Sync Now\" trigger, diagnostic timeline breakdown, and customizable auto-sync tolerance in Settings.\n\n### Siri Remote Custom Gestures & Expert Mode\n\n- **Ready-Made Remote Gestures:** Seamless gestures in the player (off by default, enabled in the player's **•••** settings panel under **Gestures**). Includes 8 non-interfering shortcuts: long swipe right/left for chapters, swipe right & back to skip intro/outro, swipe left & back for -30s, swipe up & back to toggle subtitles, swipe down & back for next audio track, tap-and-hold center for chapters, and circle clockwise for next episode.\n- **Expert Mode & Gesture Recording:** Record custom gestures for 11 distinct player actions, draw unique touchpad shapes, tune recognition sensitivity, and test with live visual finger feedback.\n- **Non-Swallowing Input Architecture:** Gestures without assigned actions preserve native tvOS remote navigation without conflict.\n\n### Watch Party Sidebar Toggle & UI Settings\n\n- **Configurable Sidebar Tab:** Added a dedicated toggle in **Settings → General** to show or hide the Watch Party tab in the main sidebar.\n- **Personalized Profile Cloud Sync:** Automatically backs up and syncs custom profile background artwork and custom add-on display names across devices.\n\n### MDBList Catalog Integration & Filters\n\n- **MDBList Source Support:** Deep integration for MDBList lists and curated catalogs directly in Collections.\n- **Dynamic Catalog Filters:** Filter collections by score, year, release type, and sort criteria with smooth focus navigation.\n\n### Enhanced Trailer Playback & IMDb Sources\n\n- **Native IMDb Trailer Streams:** Resolves and streams high-definition trailer sources directly from IMDb for rapid, reliable trailer previews on Details screens.\n\n### Calendar & Details Screen Hardening\n\n- **Focus-Safe Calendar Navigation:** Pressing Back from the event list now returns focus reliably to the active event date without triggering unintended sidebar transitions.\n- **Day Panel Scroll Stabilization:** Prevented Day Panel focus handoffs from competing with programmatic carousel scrolling.\n- **Enriched Titles:** Resolved TMDB and IMDb technical IDs into clean, localized media titles across calendar cards and follow feeds.\n- **Long-Series Episode Guide Index Clamping:** Clamped scroll index boundaries when switching seasons or updating provider IDs on series with large episode guides.\n\n### Top Shelf & Playback Core Refinements\n\n- **Remote Library Sources on Top Shelf:** Added remote library items to the Apple TV Top Shelf carousel and poster feed.\n- **Shared App Group Resolution:** Hardened App Group container resolution across both signed and sideloaded installations.\n- **AetherEngine Dolby Vision & HDR Polish:** Enhanced Dolby Vision Profile 7 FEL handling, HDR stream transitions, and segment packet pipeline stability.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.0/NuvioTV-3.5.0-unsigned-release.ipa",
-          "size": 68959520
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.5.9",
-      "versionDate": "2026-12-18T16:23:37-05:00",
-      "versionDescription": "## tvOS Beta 3.5.9\n\n> **Install:** [NuvioTV-3.5.9-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.9/NuvioTV-3.5.9-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Settings Assistant, Live Guides & What's New\n\n- **Settings Assistant & Built-in Guides:** Ask AI directly inside **Settings search** using your own Gemini, OpenRouter, DeepSeek, or **AI/ML API** key. Answers pull from Nuvio's live settings index and 28 step-by-step guides (with downloadable screenshots and direct jump links to each setting).\n- **Guides in Search & Web Docs:** Search surfaces matching guide chapters and subsections right above individual settings, backed by the new GitHub Pages guides site and a cross-platform sideloading guide.\n- **What's New & Release Changelog in Update Notices:** Added a dedicated **What's New** Settings category and parsed release changelogs directly inside the in-app update banner and QR sheet (#931).\n- **Faster Settings Search Navigation:** Improved jumps into slow/lazy categories like **Integrations** (#911) and ranked **Add Server** above Jellyfin and Emby groups.\n\n### Direct libass ASS Subtitles & Persistent Sync\n\n- **Direct `libass` Rendering:** Replaced `SwiftAssRenderer` with direct `libass` rendering (`LibassSubtitleRenderer`) for blink-free cue transitions, pre-warmed MKV font loading, post-skip frame guards, and premultiplied BGRA output (#946).\n- **Smooth Motion-Tracked Signs:** Processes only newly appended ASS lines so motion-tracked signs keep moving smoothly instead of freezing (#953), holds visible signs cleanly during in-flight replacements, and rejects stale presentation-timebase frames.\n- **Persistent AutoSubSync & AudioSync Delays:** Manual **Sync Now** AutoSubSync results and AudioSync delay adjustments now persist per file and subtitle copy across video reopens.\n\n### Playback Engines, HDMI Bitstream & Audio\n\n- **HDMI Bitstream Passthrough, Deinterlacing & Fast VOD Start:** Added HDMI bitstream passthrough, progressive deinterlacing controls, and Fast VOD Start playback options, plus `rv34` parser and `spdif` muxer support in FFmpegBuild.\n- **AetherEngine 7.84.0 & MPVKit 1.1.1:** Updated AetherEngine to `7.84.0`, fixed slow-source seeks leaving the picture stopped (#949), kept audio processing active across shaping rebuilds, and updated MPVKit to `1.1.1`.\n- **Enhance Dialogue Quick Menu:** Keeps the **Enhance Dialogue** quick menu open while switching modes.\n\n### Seasonal Effects, App Icons & Launch Animation\n\n- **Animated Nuvio Launch Splash:** Plays Nuvio's animated launch logo via Lottie (matching your chosen icon's colors, respecting **Reduce Motion**) while holding cleanly until the first profile is ready (#932).\n- **Seasonal Effects & Holiday Icons:** Optional seasonal Christmas hat & gentle Home snowfall (on by default Dec 1 – Jan 6) and seasonal Home Screen app icons (#936).\n- **Standalone App Icon Picker & Liquid Glass Icon:** Choose your **App Icon** without enabling Nuvio Branding, including the new layered **Liquid Glass** icon (#941).\n\n### Streams, Home, Sports Hub, Trackers & Stability\n\n- **Add-on Result Counts & Home Library Controls:** Added stream filter result counts (e.g., `All (726)`, `Comet (0)`) toggled via **Show Result Counts** (#948/#954), plus **Show Add-on Catalogs** and **Show on Home** controls for Jellyfin and Emby (#950).\n- **Expanded Sports Hub & UI Polish:** Added new leagues, richer match details, and customization to **Sports Hub**, symmetrically centered poster grids across Library/Discover/Search, removed the Year Recap banner from the Library header, localized season tab titles, kept Search keyboard edges unclipped, and fixed Top Bar → Sidebar focus routing.\n- **Simkl TVDB Mapping, Trakt & AI/ML API:** Added TVDB episode mappings and sync improvements for Simkl, hardened Trakt completion acknowledgements/backoff, added **AI/ML API** as a Surprise Me and Settings Assistant provider (#942), and updated AIOStreams Usenet typing for `nntp` (#912).\n- **Deadlock, Top Shelf & Profile Fixes:** Fixed the `ProviderCredentialStore` launch deadlock by queueing `UserDefaults` writes outside its lock (#955), fixed **Remember Last Profile** override display (#943), kept Up focus on fast Home row transitions (#930), improved Top Shelf dismissal/checkpoint sync, added `refreshOnChange` support for plugin settings forms (#939), and handled unknown-runtime external player callbacks.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.",
-      "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.9/NuvioTV-3.5.9-unsigned-release.ipa",
-      "size": 125163019
-    },
-    {
-      "name": "iLoaderX",
-      "bundleIdentifier": "com.iamgasgass.iloaderx",
-      "developerName": "iamgasgass",
-      "localizedDescription": "iLoaderX\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.7.4",
-          "buildVersion": "67",
-          "date": "2026-12-18T13:25:09-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
-          "size": 20670490,
-          "sha256": "bc283c5c4fe074616add2367fa63731050e395c2ecbb2644d441b87444bdc018"
-        },
-        {
-          "version": "736d81115d7b0c5e50ec3714375e535a90ce0bcd",
-          "buildVersion": "65",
-          "date": "2026-12-17T16:51:55-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-6518554b5b1b.ipa",
-          "size": 20670469,
-          "sha256": "6518554b5b1bb9484acaa0389ea98fc94da91a86b9c4f4c1ea73079063153f7e"
-        },
-        {
-          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
-          "buildVersion": "64",
-          "date": "2026-12-17T14:33:17-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-4e270fb4fb6a.tipa",
-          "size": 20763060,
-          "sha256": "4e270fb4fb6a89227b0ec6e6e43fa78aeee5b126532c5ee144eb4b6effac02b2"
-        },
-        {
-          "version": "f81f4417f14e087ab4441c63c6ab6b179d7494ee",
-          "buildVersion": "63",
-          "date": "2026-12-17T12:23:28-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f81f4417f14e087ab4441c63c6ab6b179d7494ee-1b3be4f3c2ed.tipa",
-          "size": 20755844,
-          "sha256": "1b3be4f3c2edf256bc73896a4f7fff48ae4c329c196659133d4b0b02f272582e"
-        },
-        {
-          "version": "2312949bf576b467aab25f9d9daed402d6aa4d51",
-          "buildVersion": "62",
-          "date": "2026-12-17T07:34:14-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2312949bf576b467aab25f9d9daed402d6aa4d51-ae43a1350f1a.tipa",
-          "size": 20701450,
-          "sha256": "ae43a1350f1a553fe473e95a1ac6dfa045a8ae7038ec5a810c5f834163828809"
-        },
-        {
-          "version": "v1.7.1",
-          "buildVersion": "61",
-          "date": "2026-12-15T07:33:24-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
-          "size": 20111806,
-          "sha256": "67f3d1d7c16be5534e6b273db89899b2b8f7d2da3161dcdfbadd4d17721152e7"
-        },
-        {
-          "version": "05aabab69cadaba7beadb08dfbe868481fc94bfe",
-          "buildVersion": "59",
-          "date": "2026-12-14T19:27:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-05aabab69cadaba7beadb08dfbe868481fc94bfe-54281a6d5aff.ipa",
-          "size": 20111819,
-          "sha256": "54281a6d5aff714feaa906ad27a24dffa8391bab65a2ca8fb9de936e62e67836"
-        },
-        {
-          "version": "v1.7.0",
-          "buildVersion": "58",
-          "date": "2026-12-10T14:05:10-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.tipa",
-          "size": 19598575,
-          "sha256": "37b517022b2909067094cd94ff374df8bb64f11d8e865cd712e39ea896f734e0"
-        },
-        {
-          "version": "1.7.0",
-          "buildVersion": "58",
-          "date": "2026-12-10T14:05:10-05:00",
-          "localizedDescription": "**Loopback in WireGuard, now that LocalDevVPN is gone** (SideInstaller 2.5.0)",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
-          "size": 19519335,
-          "sha256": "07675004c46a12789f31573f145c229d33b9b4b984fc440e2cb16c52704d03e3"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.7.4",
-      "versionDate": "2026-12-18T13:25:09-05:00",
-      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
-      "size": 20670490
     },
     {
       "name": "GameStream",
@@ -8792,81 +8996,6 @@
       "versionDescription": "Added\nQueue: swipe a song you already heard to the right to play it next again (#399).\nDiscord: the cover comes from the Cover Art Archive when the server's own link can't be reached and the album is tagged with MusicBrainz.\nDownloads & offline: \"Fetch missing covers\" downloads again the covers of downloaded music that are no longer on the phone (#386).\nAppearance › Font: \"Text size\" makes the app's text smaller or bigger (up to Extra large), on top of the phone's own text size.\nAppearance › Lists: a \"Spacious\" density, with taller rows and bigger covers.\nChanged\nSettings: shorter descriptions on fifteen rows (Discord, downloads, playback, scrobbling, lyrics, addresses), saying what the setting does without how it works inside.\nWrapped: the poster is drawn on the phone, in the Hologram design only, so nothing is sent to make a wrapped any more.\nFixed\nWrapped: play, artist, album and day counts take the right plural form in every language, as Romanian needs.\nDiscord: what shows beside your name, the card title and the wait before showing are kept after closing the app.\nDiscord: covers from Navidrome show up instead of an empty square, and a cover from iTunes is only used when it is the same album.\nSwitching to the local profile no longer opens the last server account offline, with its downloads; the local profile only shows music on the phone.\nHome: \"Recently played songs\" no longer blinks out and back when a song starts, which made everything under it jump (#398).\nTapping a suggested track plays it in the player, right after the current song, instead of a short preview the player knew nothing about (#381).\nSuggested tracks only offer songs by the list's artists or in its genres, and a radio short of songs fills up with its own genre, instead of songs from anywhere in the library.\nAlbum pages, player and lyrics: with the blurred cover background, a cover far from the theme's own side gets a stronger wash, so the text keeps its contrast: a light cover under the dark theme, a dark one under the light theme.\nLyrics: \"No lyrics available\" and the artist read clearly over the cover, and the message is no longer half faded under the top edge.\nWrapped: while it loads, the old and new lines no longer stack up and push the song count down.\nSettings: the Cached songs title is centred like on the other screens.\nPlayback speed: the seven presets fit on one line instead of leaving 2× alone on a second one.\nQueue: \"Delete queue\" in the menu is now \"Remove from saved queues\", with its own icon: it only takes the queue off Home, and next to the bin that clears the queue the two read as the same thing.\nEqualizer: with it off, the preset, the bands and \"Reset bands\" are greyed out, since moving them changed nothing you could hear.\nQueue: the navigation bar no longer shows over the bottom of the list when the queue is opened from the player with \"Always show the navigation bar\" on.\nQueue: with only a few songs after the current one, it opens on a whole row instead of one cut in half at the top.\nSong menu: \"Go to album\" and \"Go to artist\" are left out on that album's or artist's own page, where they only reopened the same page.\nLight theme: the artist photo no longer fades into a milky grey; its foot darkens under a white name, and the status bar icons turn white over it. Once the bar is up, the back arrow drops its dark circle, as on album and playlist pages.\nLight theme: covers get a thin edge, so a white cover no longer runs into the page.\nLight theme: \"Pure black\" is greyed out, since it only changes the dark theme.",
       "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.11/resonus-v0.8.11.ipa",
       "size": 22046488
-    },
-    {
-      "name": "Slay the Spire 2 Launcher",
-      "bundleIdentifier": "io.github.mikemikerson.sts2mobile",
-      "developerName": "MikeMikerson",
-      "subtitle": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.",
-      "localizedDescription": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.mikemikerson.sts2mobile-6fc44d97c183.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.5.0",
-          "buildVersion": "8",
-          "date": "2026-12-11T12:28:33-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.5.0/STS2Mobile-1.5.0.ipa",
-          "size": 130571364,
-          "sha256": "2825a9fd564d39c670d7f313ca98a37ead46df3144dfb3f9e464cee221ca0496"
-        },
-        {
-          "version": "v1.4.0",
-          "buildVersion": "7",
-          "date": "2026-11-29T18:31:22-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.4.0/STS2Mobile-1.4.0.ipa",
-          "size": 129737677,
-          "sha256": "2913cc366d72e11330e9c54fad6c04179118f0d2a82f2031cceed56f4190d315"
-        },
-        {
-          "version": "v1.3.0",
-          "buildVersion": "6",
-          "date": "2026-11-23T04:34:07-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.3.0/STS2Mobile-1.3.0.ipa",
-          "size": 127464459,
-          "sha256": "71ff98ae836c99f0a35eaf1480b28cc416de08b7e77e2206b0ac1719e0811b4a"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "5",
-          "date": "2026-11-15T23:02:41-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.2.0/STS2Mobile-1.2.0.ipa",
-          "size": 127243069,
-          "sha256": "6fc44d97c18336fdd04654f88b45713f7dfa63d72645c1a8d974ecf66f908447"
-        },
-        {
-          "version": "v1.1.1",
-          "buildVersion": "4",
-          "date": "2026-11-13T08:16:45-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.1.1/STS2Mobile-1.1.1.ipa",
-          "size": 127007620,
-          "sha256": "4aa3cd06cf3907058ed42653a5da67f818fd789da35e933b99271a048529e0d8"
-        },
-        {
-          "version": "v1.1.0",
-          "buildVersion": "3",
-          "date": "2026-11-12T16:58:04-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.1.0/STS2Mobile-1.1.0.ipa",
-          "size": 126990348,
-          "sha256": "9556946fa9d5f71b33a08c55482e273dc4a0978a23a25fcd3da7ae0ae3152985"
-        },
-        {
-          "version": "v1.0.0",
-          "buildVersion": "2",
-          "date": "2026-11-07T00:35:27-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.0.0/STS2Mobile-1.0.0.ipa",
-          "size": 126562848,
-          "sha256": "a39c7a1b388188894a6f7dea5c889e85dddd3a4e2e62a3c0651dd237ec834417"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.5.0",
-      "versionDate": "2026-12-11T12:28:33-05:00",
-      "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.5.0/STS2Mobile-1.5.0.ipa",
-      "size": 130571364
     },
     {
       "name": "ARMSX3",

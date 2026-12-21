@@ -1,12 +1,187 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/20/26 16:09] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/20/26 23:15] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "HappyScale",
+      "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+      "versions": [
+        {
+          "version": "2026.10.1",
+          "date": "2026-12-20T23:15:58-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/HappyScale_2026.10.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 44223185
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2026.10.1",
+      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/HappyScale_2026.10.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 44223185
+    },
+    {
+      "name": "ThePiano",
+      "bundleIdentifier": "com.impalastudios.pianofree",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
+      "versions": [
+        {
+          "version": "2.27.5",
+          "date": "2026-12-20T23:15:58-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ThePiano_2.27.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 114881782
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.27.5",
+      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ThePiano_2.27.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 114881782
+    },
+    {
+      "name": "SimplyDraw",
+      "bundleIdentifier": "com.joytunes.Draw",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "versions": [
+        {
+          "version": "1.32.0",
+          "date": "2026-12-20T23:15:58-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SimplyDraw_1.32.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 71500137
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.32.0",
+      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SimplyDraw_1.32.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 71500137
+    },
+    {
+      "name": "wpsoffice",
+      "bundleIdentifier": "com.kingsoft.office.g.wpsoffice",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kingsoft.office.g.wpsoffice.png",
+      "versions": [
+        {
+          "version": "26.12.1",
+          "date": "2026-12-20T23:15:58-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/wpsoffice_26.12.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 331330565
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "26.12.1",
+      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/wpsoffice_26.12.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 331330565
+    },
+    {
+      "name": "fGet",
+      "bundleIdentifier": "com.penguinbit.fastdownload",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+      "versions": [
+        {
+          "version": "1.8.2",
+          "date": "2026-12-20T23:15:58-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/fGet_1.8.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19984510
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.8.2",
+      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/fGet_1.8.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 19984510
+    },
+    {
+      "name": "RiseSleep",
+      "bundleIdentifier": "com.risesci.nyx",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+      "versions": [
+        {
+          "version": "0.1.663",
+          "date": "2026-12-20T23:15:58-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/RiseSleep_0.1.663_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 139761582
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.663",
+      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/RiseSleep_0.1.663_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 139761582
+    },
+    {
+      "name": "NutriCoach",
+      "bundleIdentifier": "nutrition.coach",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
+      "versions": [
+        {
+          "version": "2.10.2",
+          "date": "2026-12-20T23:15:58-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/NutriCoach_2.10.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 87652261
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.10.2",
+      "versionDate": "2026-12-20T23:15:58-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/NutriCoach_2.10.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 87652261
+    },
     {
       "name": "Ryukgram (Hacked)",
       "bundleIdentifier": "com.burbn.instagram",
@@ -949,31 +1124,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/Mockup_4.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 75679424
-    },
-    {
-      "name": "SimplyDraw",
-      "bundleIdentifier": "com.joytunes.Draw",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
-      "versions": [
-        {
-          "version": "1.31.0",
-          "date": "2026-12-20T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/SimplyDraw_1.31.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 71096436
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.31.0",
-      "versionDate": "2026-12-20T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/SimplyDraw_1.31.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 71096436
     },
     {
       "name": "SleepCycle",
@@ -4285,83 +4435,6 @@
       "size": 710897619
     },
     {
-      "name": "YouTube plus (Hacked)",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "PoomSmart",
-      "subtitle": "Features: • no ads • 120Hz screen recording trail • YTPiP 1.12.15 Picture-in-Picture • YTKACE 1.1.8 • YTHUD 2.",
-      "localizedDescription": "Features: • no ads • 120Hz screen recording trail • YTPiP 1.12.15 Picture-in-Picture • YTKACE 1.1.8 • YTHUD 2.7.0 Unlocks high-quality video; settings - video preferences - quality • YTLite 6.0 Cracked by Zarzel • Mute 1.4.1 | Quality 1.3.6 | Speed 1.7.3 The player interface displays quality/mute buttons; settings - video overlay - enable manually. The YTKACE and YTLite plugins have overlapping functionality and may conflict. Choose to disable one of them.\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.nabzclan.vip/images/1797574004_2806.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17975740048530688.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17975740043069867.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17975740042659051.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17975740044465816.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17975740047929587.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "21.50.4",
-          "buildVersion": "21.50.4",
-          "date": "2026-12-18T01:06:44-05:00",
-          "localizedDescription": "YouTube plus (Hacked) v21.50.4 (165.47 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/273/app_7_nabzclan_sidelix.ipa",
-          "size": 173508132,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.49.5",
-          "buildVersion": "2",
-          "date": "2026-12-08T20:50:11-05:00",
-          "localizedDescription": "YouTube plus (Hacked) v21.49.5 (164.07 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/269/app_7_nabzclan_sidelix.ipa",
-          "size": 173508132,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "21.46.3",
-          "buildVersion": "1",
-          "date": "2026-11-27T00:40:03-05:00",
-          "localizedDescription": "YouTube plus (Hacked) v21.46.3 (160.20 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/7/app_7_nabzclan_sidelix.ipa",
-          "size": 173508132,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
-        }
-      },
-      "version": "21.50.4",
-      "versionDate": "2026-12-18T01:06:44-05:00",
-      "versionDescription": "YouTube plus (Hacked) v21.50.4 (165.47 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/273/app_7_nabzclan_sidelix.ipa",
-      "size": 173508132
-    },
-    {
       "name": "Shapeyard",
       "bundleIdentifier": "app.chudo",
       "developerName": "Unknown",
@@ -4560,31 +4633,6 @@
       "versionDescription": "Injected with Plus",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SkyGuide_13.2_Plus_%40thisismanpreets_apptesters.org.ipa",
       "size": 329905004
-    },
-    {
-      "name": "HappyScale",
-      "bundleIdentifier": "com.frontpocketsoftware.happyscale",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
-      "versions": [
-        {
-          "version": "2026.10",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/HappyScale_2026.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 44195989
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2026.10",
-      "versionDate": "2026-12-18T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/HappyScale_2026.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 44195989
     },
     {
       "name": "StressWatch",
@@ -5387,31 +5435,6 @@
       "size": 129188603
     },
     {
-      "name": "RiseSleep",
-      "bundleIdentifier": "com.risesci.nyx",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
-      "versions": [
-        {
-          "version": "0.1.662",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/RiseSleep_0.1.662_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 139398681
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.662",
-      "versionDate": "2026-12-17T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/RiseSleep_0.1.662_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 139398681
-    },
-    {
       "name": "SHRED",
       "bundleIdentifier": "com.shred.shredlabs",
       "developerName": "Unknown",
@@ -5560,31 +5583,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/TORVPN_13.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 177860433
-    },
-    {
-      "name": "NutriCoach",
-      "bundleIdentifier": "nutrition.coach",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
-      "versions": [
-        {
-          "version": "2.10.1",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/NutriCoach_2.10.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 87650010
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.10.1",
-      "versionDate": "2026-12-17T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/NutriCoach_2.10.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 87650010
     },
     {
       "name": "Fing",
@@ -5862,31 +5860,6 @@
       "size": 518664321
     },
     {
-      "name": "ThePiano",
-      "bundleIdentifier": "com.impalastudios.pianofree",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
-      "versions": [
-        {
-          "version": "2.27.4",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/ThePiano_2.27.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 114821552
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.27.4",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/ThePiano_2.27.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 114821552
-    },
-    {
       "name": "QrCode",
       "bundleIdentifier": "com.internet-rocks.codescanner",
       "developerName": "Unknown",
@@ -5960,31 +5933,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/SimplyGuitar_10.33.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 157769700
-    },
-    {
-      "name": "wpsoffice",
-      "bundleIdentifier": "com.kingsoft.office.g.wpsoffice",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kingsoft.office.g.wpsoffice.png",
-      "versions": [
-        {
-          "version": "26.12.0",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/wpsoffice_26.12.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 331211413
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "26.12.0",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/wpsoffice_26.12.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 331211413
     },
     {
       "name": "CleanMyPhone",
@@ -6910,31 +6858,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Osmosis_6.0.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 39319422
-    },
-    {
-      "name": "fGet",
-      "bundleIdentifier": "com.penguinbit.fastdownload",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
-      "versions": [
-        {
-          "version": "1.8.1",
-          "date": "2026-12-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/fGet_1.8.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19906231
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.8.1",
-      "versionDate": "2026-12-14T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/fGet_1.8.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 19906231
     },
     {
       "name": "PDFExpert",

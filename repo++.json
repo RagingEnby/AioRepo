@@ -1,12 +1,137 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/21/26 09:25] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/21/26 19:07] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Elevate",
+      "bundleIdentifier": "com.elevateapp.elevate",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png",
+      "versions": [
+        {
+          "version": "5.271.0",
+          "date": "2026-12-21T19:07:17-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Elevate_5.271.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 482628517
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.271.0",
+      "versionDate": "2026-12-21T19:07:17-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Elevate_5.271.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 482628517
+    },
+    {
+      "name": "Notability",
+      "bundleIdentifier": "com.gingerlabs.Notability",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png",
+      "versions": [
+        {
+          "version": "16.16.2",
+          "date": "2026-12-21T19:07:17-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Notability_16.16.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 321383275
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "16.16.2",
+      "versionDate": "2026-12-21T19:07:17-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Notability_16.16.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 321383275
+    },
+    {
+      "name": "Mercury",
+      "bundleIdentifier": "com.tripleglazedstudios.Weather",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tripleglazedstudios.Weather.png",
+      "versions": [
+        {
+          "version": "3.8.4",
+          "date": "2026-12-21T19:07:17-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Mercury_3.8.4_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 80211689
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.8.4",
+      "versionDate": "2026-12-21T19:07:17-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Mercury_3.8.4_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 80211689
+    },
+    {
+      "name": "VDIT",
+      "bundleIdentifier": "me.imgbase.videoday",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
+      "versions": [
+        {
+          "version": "5.1.2",
+          "date": "2026-12-21T19:07:17-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/VDIT_5.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 233994362
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.1.2",
+      "versionDate": "2026-12-21T19:07:17-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/VDIT_5.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 233994362
+    },
+    {
+      "name": "Athlytic",
+      "bundleIdentifier": "myndarc.newFitnessApp",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png",
+      "versions": [
+        {
+          "version": "27.1.3",
+          "date": "2026-12-21T19:07:17-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Athlytic_27.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 49993395
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "27.1.3",
+      "versionDate": "2026-12-21T19:07:17-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Athlytic_27.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 49993395
+    },
     {
       "name": "BitChord (1.7.0) Not Patched - Karthik",
       "bundleIdentifier": "com.music.bitchord",
@@ -19,7 +144,7 @@
       "versions": [
         {
           "version": "1.7.0",
-          "date": "2026-12-21T09:25:22-05:00",
+          "date": "2026-12-21T19:00:00-05:00",
           "localizedDescription": "This uses version 1.7.0 of BitChord.",
           "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.0.ipa",
           "size": 54487180
@@ -37,10 +162,409 @@
         "privacy": {}
       },
       "version": "1.7.0",
-      "versionDate": "2026-12-21T09:25:22-05:00",
+      "versionDate": "2026-12-21T19:00:00-05:00",
       "versionDescription": "This uses version 1.7.0 of BitChord.",
       "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.0.ipa",
       "size": 54487180
+    },
+    {
+      "name": "Beholder 2",
+      "bundleIdentifier": "com.alawar.beholder2",
+      "developerName": "Alawar Entertainment, Inc",
+      "subtitle": "Every citizen of our great State dreams of working at the Ministry!",
+      "localizedDescription": "Every citizen of our great State dreams of working at the Ministry!\n\nYou're lucky, intern. Your dream has come true! \n\r\n\n\r\nThough you're at the bottom of the career ladder, that's more than many of your fellow citizens will ever achieve! Have you already decided what you're going to become? Will you become a diligent and responsible officer decorated by the Wise Leader himself? Or will you become a hardline careerist capable of destroying anyone who stands between you and the Prime Minister's seat? Or maybe you're just a whistleblower? If so, who sent you? And why?\n\r\n\n\r\nWhatever the case, you are now part of the Ministry! From this moment on, no one beyond these walls has ascendance over you! You are free to shape your own future!\n\r\n\n\r\nSo, what are you going to become?\n\r\n\n\r\nEnjoying Beholder2? Learn more about us at:\n\r\nhttps://beholder2.com/\n\r\nhttps://facebook.com/beholdergame\n\r\nhttps://twitter.com/beholder_game\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1797867484_9366.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978674841247814.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978674846141187.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978674848309980.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978674847742510.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978674843599040.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978674849104516.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978674847696528.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.7.15902",
+          "buildVersion": "15902",
+          "date": "2026-12-21T10:38:04-05:00",
+          "localizedDescription": "Beholder 2 v1.7.15902 (1.26 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/346/app_334_nabzclan_sidelix.ipa",
+          "size": 1357421469,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "camera use",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryUsageDescription": "We need access to your photos to attach screenshots to your feedback."
+        }
+      },
+      "version": "1.7.15902",
+      "versionDate": "2026-12-21T10:38:04-05:00",
+      "versionDescription": "Beholder 2 v1.7.15902 (1.26 GB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/346/app_334_nabzclan_sidelix.ipa",
+      "size": 1357421469
+    },
+    {
+      "name": "Human Anatomy Atlas",
+      "bundleIdentifier": "com.argosy.vb.superatlas",
+      "developerName": "Visible Body Apps",
+      "subtitle": "Explore human anatomy in interactive 3D with Visible Body! Human Anatomy Atlas is a one-time purchase that giv",
+      "localizedDescription": "Explore human anatomy in interactive 3D with Visible Body! Human Anatomy Atlas is a one-time purchase that gives you access to essential gross anatomy 3D models and select microanatomy models and animations on your iOS devices. Additional in-app purchases are available for physiology animations and dental content.\n\nWith Human Anatomy Atlas, you get:\n\r\n\n\r\n* Full female and male 3D models to study gross anatomy. View these alongside cadaver and diagnostic images.\n\r\n* 3D views of key organs at multiple levels. Study the lungs, bronchi, and alveoli; Review the kidneys, renal pyramids, and nephrons.\n\r\n* Muscle and bone models that you can move. Learn muscle actions, bone landmarks, attachments, innervations, and blood supply.\n\r\n* Fascia models to see how it divides the muscles of the upper and lower limbs into compartments.\n\r\n\n\r\nYou also get a variety of study and presentation tools:\n\r\n\n\r\n* Dissect models on screen, in augmented reality (AR), and in cross-sections. Download free lab activities that walk you through key structures.\n\r\n* Take 3D dissection quizzes and check your progress.\n\r\n* Make interactive 3D presentations that link sets of models to explain and review a topic. Label structures with tags, notes, and 3D drawings.\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1797867221_6267.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978672213960250.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978672211846287.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978672215521942.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978672211273120.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978672213195909.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978672217998320.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2025.00.012",
+          "buildVersion": "2025.00.012",
+          "date": "2026-12-21T10:33:41-05:00",
+          "localizedDescription": "Human Anatomy Atlas v2025.00.012 (723.70 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/345/app_333_nabzclan_sidelix.ipa",
+          "size": 758855154,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Augmented Reality requires access to the camera on your device.",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryAddUsageDescription": "This app saves screenshots to your Photos.",
+          "NSPhotoLibraryUsageDescription": "This app saves screenshots to your Photos."
+        }
+      },
+      "version": "2025.00.012",
+      "versionDate": "2026-12-21T10:33:41-05:00",
+      "versionDescription": "Human Anatomy Atlas v2025.00.012 (723.70 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/345/app_333_nabzclan_sidelix.ipa",
+      "size": 758855154
+    },
+    {
+      "name": "Horizon Chase 2 (Apple Arcade)",
+      "bundleIdentifier": "com.aquiris.hc2",
+      "developerName": "AQUIRIS GAME STUDIO LLC",
+      "subtitle": "ARCADE RACING FOR EVERYONE",
+      "localizedDescription": "ARCADE RACING FOR EVERYONE\n\nHorizon Chase 2 is the evolution of the award-winning racing franchise. Born under the arcade sign, this game fulfills your senses through immersive and high-speed gameplay. This is the golden era of arcade racing brought to life over a modern and completely evolved experience.\n\r\n\n\r\nTRULY CLASSIC GAMEPLAY \n\r\n\n\r\nThe classic 90's signature gameplay keeps you in complete control of your cars at all times. Forget complex setups: you are one tick away from overtakes, forks, and nitrous. Surpass your rivals in the blink of an eye. Easy to play, but hard to master, this game demands \n\r\nsharp racing skills and quick reflexes to beat your opponents and cross the finish line. \n\r\n\n\r\nALL-IN MULTIPLAYER \n\r\n\n\r\nPlay every game mode with your friends! Join them on the couch with the split-screen multiplayer or assemble an Online Crew to race for bragging rights. You can decide to compete head-to-head for glory or progress together in the World Tour. No matter where you are, it's Arcade racing for everyone. \n\r\n\n\r\nTHRILLING ONLINE RACES & CHALLENGES \n\r\n\n\r\nUnleash the thrill of competition with Playground, our adrenaline-fueled game mode designed for ultimate online racing and exhilarating challenges. Take on opponents from multiple locations in heart-pounding Online Races. Test your mettle with electrifying Challenges where every turn brings new surprises. Step into the driver's seat, embrace the competition, and let your racing prowess shine in the Playground. \n\r\n\n\r\nTHE ART OF TOURING \n\r\n\n\r\nRace through an entirely 3D world, each turn revealing a distinct artistic style. Soak in the pulsating hues of each terrain, from sunlit plains to thunderous storm clouds, all enhanced by a soundtrack from the legendary Barry Leitch. This game takes arcade play and morphs it into an artistic marvel. New horizons will steer you to the beauty of a stunning and inviting visual trip and there's no turning back. \n\r\n\n\r\nYOUR RIDE, YOUR STYLE \n\r\n\n\r\nRed or blue? Solid paint jobs or complex decals? When visiting the Garage Shop, you can customize your car to match your own personal style. Unlock new cosmetic items, and upgrade your stats throughout the World Tour. Race all game modes to achieve your full collection of car customizations. Winning never felt so good.\n\r\n\n\r\nWHY PLAY HORIZON CHASE 2\n\r\n\n\r\n• A True Arcade Spirit Game\n\r\n• Classic Arcade Racing Signature Gameplay\n\r\n• Online Multiplayer: play every game mode with your friends\n\r\n• Local Multiplayer: bring back the classic couch multiplayer experience\n\r\n• Playground: race online against other players in challenging tracks\n\r\n• Unique Art Style and Immersive 3D Environments\n\r\n• Original Soundtrack by Barry Leitch\n\r\n• Race through dynamic weather conditions that alter how you approach each track\n\r\n• Friends and Global Leaderboards competition\n\r\n• Car Customization: cosmetic items for every vehicle\n\r\n• Upgrade your Car's performance in the Garage\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1797867044_6521.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978670447081436.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978670446206043.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978670441313658.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978670447665571.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978670442254593.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978670449632647.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978670442244807.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.6.8",
+          "buildVersion": "12187",
+          "date": "2026-12-21T10:30:44-05:00",
+          "localizedDescription": "Horizon Chase 2 (Apple Arcade) v1.6.8 (1.89 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/343/app_331_nabzclan_sidelix.ipa",
+          "size": 2028783729,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "",
+          "NSLocationWhenInUseUsageDescription": "&gt;",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.6.8",
+      "versionDate": "2026-12-21T10:30:44-05:00",
+      "versionDescription": "Horizon Chase 2 (Apple Arcade) v1.6.8 (1.89 GB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/343/app_331_nabzclan_sidelix.ipa",
+      "size": 2028783729
+    },
+    {
+      "name": "LIMBO+ (Apple Arcade)",
+      "bundleIdentifier": "com.playdeadgames.limbo.arcade",
+      "developerName": "Playdead",
+      "subtitle": "Limbo, the Apple Design Award winner, is now on Arcade.",
+      "localizedDescription": "Limbo, the Apple Design Award winner, is now on Arcade.\n\nPlaydead’s award-winning indie adventure is critically acclaimed for its captivating puzzle design and immersive sound and visuals. Its dark, misty spaces and haunting narrative will stay with you forever.\n\r\n\n\r\nWhat the press said:\n\r\n\n\r\n“Limbo is as close to perfect at what it does as a game can get.”\n\r\nDestructoid – 10/10\n\r\n\n\r\n“The game is a masterpiece.”\n\r\nGiant Bomb – 5/5\n\r\n\n\r\n“Limbo is genius. Freaky, weird genius. Disturbing, uncomfortable genius.”\n\r\nThe Escapist – 5/5\n\r\n\n\r\n“Dark, disturbing, yet eerily beautiful, Limbo is a world that deserves to be explored.”\n\r\nJoystiq – 5/5\n\r\n\n\r\nLimbo is the winner of more than 100 awards, including: \n\r\n\n\r\n- Best Downloadable (Gameinformer)\n\r\n- Best Puzzle Game (Gamespot)\n\r\n- The Best Indie Game (Kotaku)\n\r\n- Digital Game of the Year (GameReactor)\n\r\n- Best Horror Game (IGN)\n\r\n- Best Visual Arts (Game Developers Choice Awards)\n\r\n- Technical Excellence (Independent Games Festival)\n\r\n- Adventure Game of the Year (D.I.C.E. Awards)\n\r\n- Outstanding Achievement in Sound Design (D.I.C.E. Awards)\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1797866900_2509.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978669001494811.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978669002596884.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978669005956063.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978669002791000.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978669005343324.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978669002152664.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978669007347243.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "3",
+          "date": "2026-12-21T10:28:20-05:00",
+          "localizedDescription": "LIMBO+ (Apple Arcade) v1.0.1 (126.02 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/344/app_332_nabzclan_sidelix.ipa",
+          "size": 132136812,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0.1",
+      "versionDate": "2026-12-21T10:28:20-05:00",
+      "versionDescription": "LIMBO+ (Apple Arcade) v1.0.1 (126.02 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/344/app_332_nabzclan_sidelix.ipa",
+      "size": 132136812
+    },
+    {
+      "name": "WhatsApp WGold (Hacked)",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "NabzClan",
+      "subtitle": "Bring your group together on WhatsApp. WhatsApp from Meta is a free messaging and calling app for the people a",
+      "localizedDescription": "Bring your group together on WhatsApp. WhatsApp from Meta is a free messaging and calling app for the people and groups in your life. Bring your best friends, parent group, study group, or neighborhood together to chat, make plans, and share moments.\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1797866281_6504.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978662814152411.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978662818166534.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978662819281244.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978662816537487.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978662816827536.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "26.49.74",
+          "buildVersion": "1137757452",
+          "date": "2026-12-21T10:17:56-05:00",
+          "localizedDescription": "WhatsApp WGold (Hacked) v26.49.74 (197.07 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/342/app_330_nabzclan_sidelix.ipa",
+          "size": 206638546,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "This lets you connect to supported Bluetooth devices",
+          "NSBluetoothPeripheralUsageDescription": "This lets you connect to supported Bluetooth devices",
+          "NSCalendarsFullAccessUsageDescription": "‎Muse would like to access your calendar events to help answer questions about your schedule.",
+          "NSCalendarsUsageDescription": "‎This lets you create events on your calendar.",
+          "NSCameraUsageDescription": "‎This lets you make video calls, take photos, and record videos.",
+          "NSContactsUsageDescription": "‎Upload your contacts to WhatsApp's servers to help you quickly get in touch with your friends and help us provide a better experience.",
+          "NSFaceIDUsageDescription": "‎Use Face ID to authenticate on WhatsApp.",
+          "NSLocalNetworkUsageDescription": "‎This will let you use WhatsApp to place and receive calls through devices that are on the same Wi-Fi or local access networks.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "‎\"Always\" keeps your live location updated while WhatsApp is closed, and helps save battery as you share. \"While Using the App\" still updates it when WhatsApp is open.",
+          "NSLocationAlwaysUsageDescription": "‎If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. This also lets you send your current location or a nearby place.",
+          "NSLocationUsageDescription": "‎This lets you send your current location or nearby places in chats.",
+          "NSLocationWhenInUseUsageDescription": "‎This lets you send your current location or nearby places in chats.",
+          "NSMicrophoneUsageDescription": "‎This lets you make calls, send voice messages, and record videos with sound.",
+          "NSPhotoLibraryAddUsageDescription": "‎This lets you save photos and videos to your library.",
+          "NSPhotoLibraryUsageDescription": "‎This lets you send photos and videos from your library and save the ones you capture.",
+          "NSRemindersFullAccessUsageDescription": "‎Muse would like to access your reminders to help manage your tasks and to-do lists.",
+          "NSRemindersUsageDescription": "‎This lets you set reminders to call your friends back.",
+          "NSSiriUsageDescription": "‎This lets you use Siri to quickly send and read messages and make calls.",
+          "NSSpeechRecognitionUsageDescription": "WhatsApp does on-device recognition for Voice Messages. In this mode, no voice data is sent to Apple despite this alert, which is unexpected. Select \"Don't Allow\" and report to WhatsApp."
+        }
+      },
+      "version": "26.49.74",
+      "versionDate": "2026-12-21T10:17:56-05:00",
+      "versionDescription": "WhatsApp WGold (Hacked) v26.49.74 (197.07 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/342/app_330_nabzclan_sidelix.ipa",
+      "size": 206638546
+    },
+    {
+      "name": "Instagram Beegram (Hacked)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Beegram team",
+      "subtitle": "Features: ▎Beegram modification ▎Anonymous viewing of messages ▎Anonymous viewing of stories ▎Anonymous viewin",
+      "localizedDescription": "Features: ▎Beegram modification ▎Anonymous viewing of messages ▎Anonymous viewing of stories ▎Anonymous viewing of live broadcasts ▎In direct messages: screenshots without notifying the recipient ▎In direct messages: saving deleted messages ▎In direct messages: screenshots of \"disappearing\" messages without notification ▎In direct messages: downloading \"disappearing\" messages ▎In direct messages: downloading voice messages ▎Download anything in high quality ▎Copying descriptions/comments ▎Call recording ▎Voice changer in audio messages ▎Profile analyzer ▎And much more...\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1797865958_6743.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978659582469115.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978659588413135.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978659585491968.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978659587489687.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978659582616338.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978659584295846.webp"
+          },
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/17978659584679123.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "458.0.0",
+          "buildVersion": "1131889781",
+          "date": "2026-12-21T10:12:38-05:00",
+          "localizedDescription": "Instagram Beegram (Hacked) v458.0.0 (390.94 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/341/app_329_nabzclan_sidelix.ipa",
+          "size": 409930474,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Instagram uses this to connect your Apple Music account so you can add music to your content.",
+          "NSBluetoothAlwaysUsageDescription": "This allows your phone to find and connect to the glasses using a Bluetooth connection.",
+          "NSCalendarsUsageDescription": "This will let Instagram sync events to your calendar.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "This will let Instagram sync events to your calendar.",
+          "NSCameraUsageDescription": "Instagram uses your device's camera to do things like help you take photos, record videos and use effects.",
+          "NSContactsUsageDescription": "Instagram will use your contacts to suggest people and things you care about, and offer a better service. Your contacts will be periodically synced and securely stored on Instagram’s servers.",
+          "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Instagram.",
+          "NSFocusStatusUsageDescription": "This allows Instagram to check to see if you’ve been missing notifications from friends. You can always change this later in settings.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to compatible streaming devices on your Wi-Fi network.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSLocationUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSLocationWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSMicrophoneUsageDescription": "Instagram uses your device's microphone to do things like help you record videos and preview audio effects.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
+          "NSPhotoLibraryUsageDescription": "Instagram uses access to your camera roll to do things like help you share photos and videos to Instagram, apply effects and suggest photos and videos to share.",
+          "NSSpeechRecognitionUsageDescription": "Instagram uses speech recognition to turn what you say into text, so you can speak a message instead of typing it.",
+          "NSUserTrackingUsageDescription": "This helps Instagram personalize ads we show you."
+        }
+      },
+      "version": "458.0.0",
+      "versionDate": "2026-12-21T10:12:38-05:00",
+      "versionDescription": "Instagram Beegram (Hacked) v458.0.0 (390.94 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/341/app_329_nabzclan_sidelix.ipa",
+      "size": 409930474
+    },
+    {
+      "name": "Premiere",
+      "bundleIdentifier": "com.adobe.premiere.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.premiere.ios.png",
+      "versions": [
+        {
+          "version": "26.27.0",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Premiere_26.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 129568069
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "26.27.0",
+      "versionDate": "2026-12-21T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Premiere_26.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 129568069
     },
     {
       "name": "Phocus",
@@ -169,6 +693,31 @@
       "size": 219751748
     },
     {
+      "name": "Balance",
+      "bundleIdentifier": "com.elevateapp.kamino.kamino",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png",
+      "versions": [
+        {
+          "version": "1.218.0",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Balance_1.218.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 137284422
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.218.0",
+      "versionDate": "2026-12-21T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Balance_1.218.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 137284422
+    },
+    {
       "name": "Endel",
       "bundleIdentifier": "com.endel.endel",
       "developerName": "Unknown",
@@ -192,6 +741,32 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Endel_4.49.380_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 187324427
+    },
+    {
+      "name": "Infuse",
+      "bundleIdentifier": "com.firecore.infuse",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Plus\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.firecore.infuse.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "8.5.13",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "Injected with Plus",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Infuse_8.5.13_Plus_%40thisismanpreets_apptesters.org.ipa",
+          "size": 102708703
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "8.5.13",
+      "versionDate": "2026-12-21T00:00:00-05:00",
+      "versionDescription": "Injected with Plus",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Infuse_8.5.13_Plus_%40thisismanpreets_apptesters.org.ipa",
+      "size": 102708703
     },
     {
       "name": "HappyScale",
@@ -519,6 +1094,31 @@
       "size": 139761582
     },
     {
+      "name": "Wikiloc",
+      "bundleIdentifier": "com.wikiloc.wikiloc",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wikiloc.wikiloc.png",
+      "versions": [
+        {
+          "version": "3.31.6",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Wikiloc_3.31.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 137115994
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.31.6",
+      "versionDate": "2026-12-21T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Wikiloc_3.31.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 137115994
+    },
+    {
       "name": "GOWOD",
       "bundleIdentifier": "eu.gowod",
       "developerName": "Unknown",
@@ -644,6 +1244,31 @@
       "size": 100302879
     },
     {
+      "name": "Minutes",
+      "bundleIdentifier": "ventures.slam.minutes",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ventures.slam.minutes.png",
+      "versions": [
+        {
+          "version": "1.12.11",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Minutes_1.12.11_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 37806241
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.12.11",
+      "versionDate": "2026-12-21T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Minutes_1.12.11_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 37806241
+    },
+    {
       "name": "VideoEditor",
       "bundleIdentifier": "videoeditor.app",
       "developerName": "Unknown",
@@ -670,7 +1295,7 @@
     },
     {
       "name": "Ryukgram (Hacked)",
-      "bundleIdentifier": "com.burbn.instagram",
+      "bundleIdentifier": "com.burbn.instagram.23",
       "developerName": "ryukgram team",
       "subtitle": "Features: General Hide ads and Meta AI Hide the TestFlight popup and turn off app haptics Always mute keeps ev",
       "localizedDescription": "Features: General Hide ads and Meta AI Hide the TestFlight popup and turn off app haptics Always mute keeps everything silent until you tap a speaker or press volume Copy captions, comments, and profile info, or select just part of the text Download, copy, or expand image and GIF comments Send any Giphy link as a comment GIF and pin your favorites Download audio from the reels audio page or any music picker Audio categories in every music picker: hold a song to file it, then play and pick from a row under the tabs Clean shared links for embeds and strip tracking, with your own param list and many more\n\nFeatures:\n\nGeneral\n\nHide ads and Meta AI\n\nHide the TestFlight popup and turn off app haptics\n\nAlways mute keeps everything silent until you tap a speaker or press volume\n\nCopy captions, comments, and profile info, or select just part of the text\n\nDownload, copy, or expand image and GIF comments\n\nSend any Giphy link as a comment GIF and pin your favorites\n\nDownload audio from the reels audio page or any music picker\n\nAudio categories in every music picker: hold a song to file it, then play and pick from a row under the tabs\n\nClean shared links for embeds and strip tracking, with your own param list\n\nOpen links in an external browser or straight from the clipboard\n\nTappable links, emails and phone numbers in captions, comments and bios\n\nNative color picker, teen app icons, and the bundled app icons\n\nLiquid glass controls with a force off switch\n\nInstagram Plus features, or just hide its upsells\n\nNotes tweaks: hide the tray or friends map, custom themes\n\nHide suggested accounts and searches, trending, the explore grid, sensitive covers, and surveys\n\nCompact save sheet that skips the empty collections prompt\n\nHide reels in explore\n\nStat pills on search and explore, picked and reordered by you\n\nAnonymous live viewing and toggleable live comments\n\nRedact RyukGram's buttons in screenshots and recordings\n\nUpdate checker with release notes\n\nSafari extension that opens any Instagram page in RyukGram and blocks app prompts\n\nCrash logs you can search and share\n\nFeed\n\nGrid feed: your home feed as thumbnails with stats, columns, shapes, spacing, shading, rounded corners and date format of your choice\n\nHold a tile to preview, like, follow, expand, share, or copy the link\n\nSwitch back to Instagram's feed from the header or a floating button\n\nHide the stories tray, suggested stories, highlights, and live streams\n\nView a profile picture from a story tray long press\n\nHide the whole feed, or just suggested posts, accounts, reels, threads, and Facebook cards\n\nCap posts in a row and filter by minimum likes, comments, views, or reposts\n\nTurn off video autoplay\n\nHide the full screen button on feed videos\n\nPlay feed reels in place\n\nLong press any media to open it full screen\n\nCustom date format with relative times\n\nTurn off background and home button refresh\n\nStatus bar tap scrolls up only, or does nothing\n\nStop the feed swipe from opening the camera\n\nConfirm pull to refresh, or refresh only the stories tray\n\nReorder, hide, or drop the counts on post buttons\n\nReels\n\nCustom tap controls and auto scroll that skips sponsored and photo reels\n\nHold controls for pause, the options menu, or picture in picture\n\nPlayback menu for speed, seek, next and previous, sound, and picture in picture\n\nAction button, playback menu and menu button hold in the long video player\n\nAlways visible scrubber, no auto unmute, and refresh confirmation\n\nExpanded view without cropped sides\n\nUnlock password locked reels\n\nReorder, hide, or drop the counts on sidebar buttons\n\nHide the header, friend avatars, promo pills, the comment bar, and live streams\n\nSwipe left to open the author's profile\n\nShow the repost date\n\nDisable reel scrolling\n\nReels limit per session or per day, with time or reel caps, chosen weekdays, reels-free days, a week chart, break nudges, and strict mode\n\nLimited extra time with a daily cap and optional wait\n\nHide feed videos once a limit hits\n\nFilter reels by minimum likes, comments, views, or reposts\n\nEnhanced pause and play mode\n\nAction buttons\n\nContext aware menus on feed, reels, stories, DMs, and profiles\n\nConfigurable default tap and icon browser\n\nBulk download carousels and multiple stories\n\nSave a photo post with its music as a video\n\nSave a photo story as just the image\n\nRepost through Instagram's own flow\n\nFull screen viewer with zoom and swipe\n\nDrag overlay buttons into place on a live preview, with size and spacing controls\n\nProfile\n\nZoom or save the profile picture, and view every picture on the account\n\nView highlight covers from a long press\n\nAction button for info, the picture, and follower stats\n\nFollows you back indicator in lists and on profiles\n\nCopy notes and reveal full counts\n\nSpoof your picture, username, name, bio, Threads handle, stats, badge, post metrics and story views on your device\n\nClone any profile into your spoof and keep it synced\n\nSpoof multipliers that grow with the real count, with an optional base and random daily growth\n\nHide the Threads button\n\nSort and search follower and following lists\n\nFollow request tracker, even for requests canceled before you answer\n\nConfirm or decline follow requests in bulk, with a warning before asking someone who declined you\n\nProfile analyzer\n\nFollower and following scans with mutuals and non followbacks\n\nNew and lost trackers across scans\n\nChange history for name, username, bio, and picture\n\nInline and batch follow, unfollow, and remove\n\nPrivate log of profiles you open, with notes, filters and export\n\nWatchlist that checks accounts on a schedule\n\nTracked changes for username, name, bio, links, picture, privacy, follow back and counts, with alerts per type\n\nWatchlist saves new stories, posts, reels and profile pictures to the gallery\n\nPer check toggles and a badge for gains and losses\n\nSaving\n\nHD downloads up to 1080p with a quality picker and preview\n\nFull resolution photos, or pick the size\n\nAudio only and raw photo options\n\nSave, share, or copy any sticker, animated ones included\n\nSave all media from any profile by count or date range, queued with a daily limit\n\nDownload manager with live speed, filters, and bulk select\n\nDownload history with redownload\n\nDuplicate check before saving the same media twice\n\nAuto retry for dropped downloads\n\nSave into a dedicated RyukGram album\n\nAdvanced encoding for codec, bitrate, and resolution\n\nConsistent filenames stamped with the post date, with an optional ryuk_ prefix\n\nOptional download confirmation\n\nGallery\n\nPrivate in-app library for every download\n\nImages, video, audio, and animated GIFs\n\nFilter by type, source, uploader, date, favorites, and folders\n\nSort by date, name, or size\n\nGroup by user into sections or folders, from 2 to 5 columns\n\nPosts and stories stay one swipeable album, which you can group or split\n\nImport your own photos, videos and files\n\nPick from it inside Instagram to send or post several at once\n\nRepost any photo, video or GIF as a story, post or reel\n\nEdit photos, videos, audio and GIFs, saved as new or over the original\n\nInfo page with source details, camera and codec info, and location removal\n\nUpgrade saved media to HD\n\nSave a folder or the whole view to Photos\n\nDeleted filter for saved posts and stories removed from Instagram\n\nStories and messages\n\nKeep deleted messages, including your own unsends, marked how you like\n\nSearchable log of every unsent message, with a jump to where it sat\n\nCatch view-once media that arrives while Instagram is closed\n\nLog view-once media when you open it\n\nActivity notifications for reads, online, offline, and typing, per person\n\nActivity log as a filterable timeline\n\nAccurate active status\n\nStory playback menu for speed, seek, next and previous, sound, and picture in picture\n\nYour own fonts in the story text tool\n\nManual and automatic mark as seen\n\nHold the eye button to mark a whole story reel seen, or up to where you are\n\nMark chats seen on your device only\n\nSeen stories hide or tint the eye button for 48 hours\n\nSend audio as a file or voice note, with a trim editor\n\nSend an image as your doodle in Draw\n\nDownload voice messages\n\nForce the missing sound toggle in the DM camera\n\nTurn off typing status, the vanish swipe, and view once limits\n\nPick the score you send in the DM emoji game\n\nHide shared reels in chats\n\nToggle your activity status from the DMs inbox\n\nCustom chat backgrounds from an image, video, or GIF\n\nFilter, sort, search, and pin story viewers, with their reactions\n\nArchive your own stories with their viewers, plus story stats\n\nView story mentions and reveal poll and quiz results\n\nBypass Reveal stickers and pick custom sticker colors\n\nCutout stickers from the gallery\n\nStory backgrounds in any color or gradient\n\nLong videos post to stories as back to back parts, not trimmed\n\nDownload disappearing DM media in full quality\n\nHide the views toggle and keep views blocked\n\nSend Instants from your album, with crop and trim\n\nAuto close the Instants viewer\n\nToggle the Instants switch confirmation from the viewer\n\nKeep Instants unseen until you mark them seen\n\nRecord voice and video calls, browsed per person\n\nSave, share, or delete recordings in bulk, or share them as audio only\n\nInterface\n\nCustom notification sounds for DMs and other alerts\n\nHide Instagram's in-app banners\n\nNotification pill you can place anywhere\n\nMirror notifications to the iOS notification center\n\nReorder and hide tab bar icons on a live preview\n\nNative iOS liquid glass tab bar on iOS 26 with 5 tabs or fewer\n\nAdd RyukGram screens, Saved and Activity as tabs, and pick the launch tab\n\nHold any tab to open a RyukGram screen\n\nMessages-only mode on a schedule, for a set time, or from Shortcuts links\n\nShortcuts links to switch Messages-only and Reels limit from iOS automations, or from a file without opening Instagram\n\nForce Instagram into any supported language\n\nHome shortcut button with new item badges, also shown on added tabs\n\nNotification history with filters and search\n\nBring back the old Instagram logo\n\nInstagram feature flags browser to read, change, export and import Instagram's internal MobileConfig settings\n\nEvery MobileConfig config named, with notes, search, and new ones marked per update\n\nRecord which configs Instagram reads during any action\n\nConfirm actions\n\nOptional confirmations for likes, follows, reposts, calls, comments, and more\n\nConfirm DM reactions\n\nFake location\n\nOverride your location with a map picker and saved presets\n\nTheme\n\nOff, light, dark, or OLED, applied to Instagram only\n\nOLED chat theme and matching keyboard\n\nCustom fonts for Instagram, RyukGram, or both\n\nImport your own fonts, or download from thousands online\n\nCustom emoji fonts\n\nManage installed fonts in bulk\n\nSecurity and privacy\n\nMask the device identifiers Instagram reads\n\nPasscode and biometric lock for settings, chats, logs, recordings, and the app\n\nHidden chats with per account lists, optionally kept out of the share sheet\n\nApp switcher shroud and hidden previews for locked chats\n\nBackup and profiles\n\nExport settings and feature data as JSON or an encrypted bundle\n\nRestore with replace or merge, scoped to the accounts you pick or into a new profile\n\nSave your setup as a named profile and switch in a tap\n\nName, color, duplicate, or share profiles as files\n\nTie a profile to Instagram accounts so it switches with them\n\nReset a profile or turn everything off in it\n\nSee and clear what RyukGram keeps on your device\n\nLocalization\n\nEnglish, Spanish, French, Russian, Korean, Japanese, Arabic, Vietnamese, Chinese, Portuguese, Turkish, Indonesian, and Slovak\n\nIn app language picker\n\nOptimization\n\nClear the Instagram cache on demand or on a timer\n\nInstagram API controls to reuse replies, pace requests, and cap daily actions and scans\n\nSource: Sidelix App Store",
@@ -5346,31 +5971,6 @@
       "size": 306437191
     },
     {
-      "name": "VDIT",
-      "bundleIdentifier": "me.imgbase.videoday",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
-      "versions": [
-        {
-          "version": "5.1.1",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/VDIT_5.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 233949508
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.1.1",
-      "versionDate": "2026-12-18T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/VDIT_5.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 233949508
-    },
-    {
       "name": "Koloro",
       "bundleIdentifier": "org.skydomain.foodcamera",
       "developerName": "Unknown",
@@ -6056,31 +6656,6 @@
       "size": 52012195
     },
     {
-      "name": "Wikiloc",
-      "bundleIdentifier": "com.wikiloc.wikiloc",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wikiloc.wikiloc.png",
-      "versions": [
-        {
-          "version": "3.31.5",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Wikiloc_3.31.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 137115118
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.31.5",
-      "versionDate": "2026-12-17T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Wikiloc_3.31.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 137115118
-    },
-    {
       "name": "TORVPN",
       "bundleIdentifier": "com.youssef.developer.Full-Browser",
       "developerName": "Unknown",
@@ -6229,31 +6804,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/CalculatorAir_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 69493476
-    },
-    {
-      "name": "Premiere",
-      "bundleIdentifier": "com.adobe.premiere.ios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.premiere.ios.png",
-      "versions": [
-        {
-          "version": "26.26.0",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Premiere_26.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 126521833
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "26.26.0",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Premiere_26.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 126521833
     },
     {
       "name": "AIChatbot",
@@ -6756,31 +7306,6 @@
       "size": 141138359
     },
     {
-      "name": "Notability",
-      "bundleIdentifier": "com.gingerlabs.Notability",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png",
-      "versions": [
-        {
-          "version": "16.16.1",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/Notability_16.16.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 317272377
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "16.16.1",
-      "versionDate": "2026-12-15T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/Notability_16.16.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 317272377
-    },
-    {
       "name": "Most",
       "bundleIdentifier": "com.most.stories",
       "developerName": "Unknown",
@@ -7054,56 +7579,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Stay_2.9.28_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 40665230
-    },
-    {
-      "name": "Elevate",
-      "bundleIdentifier": "com.elevateapp.elevate",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png",
-      "versions": [
-        {
-          "version": "5.270.0",
-          "date": "2026-12-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Elevate_5.270.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 491714102
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.270.0",
-      "versionDate": "2026-12-14T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Elevate_5.270.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 491714102
-    },
-    {
-      "name": "Balance",
-      "bundleIdentifier": "com.elevateapp.kamino.kamino",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png",
-      "versions": [
-        {
-          "version": "1.217.0",
-          "date": "2026-12-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Balance_1.217.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 137277078
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.217.0",
-      "versionDate": "2026-12-14T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Balance_1.217.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 137277078
     },
     {
       "name": "VideoMusic",
@@ -8081,31 +8556,6 @@
       "size": 72380652
     },
     {
-      "name": "Athlytic",
-      "bundleIdentifier": "myndarc.newFitnessApp",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png",
-      "versions": [
-        {
-          "version": "27.1.2",
-          "date": "2026-12-09T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Athlytic_27.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 48431322
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "27.1.2",
-      "versionDate": "2026-12-09T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Athlytic_27.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 48431322
-    },
-    {
       "name": "Cash App - AlpineV5Trial (Hacked)",
       "bundleIdentifier": "com.squareup.cash",
       "developerName": "Alpine",
@@ -8362,32 +8812,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Widgetsmith_9.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 164441364
-    },
-    {
-      "name": "Infuse",
-      "bundleIdentifier": "com.firecore.infuse",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Plus\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.firecore.infuse.png",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "8.5.12",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "Injected with Plus",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Infuse_8.5.12_Plus_%40thisismanpreets_apptesters.org.ipa",
-          "size": 102640137
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "8.5.12",
-      "versionDate": "2026-12-07T00:00:00-05:00",
-      "versionDescription": "Injected with Plus",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Infuse_8.5.12_Plus_%40thisismanpreets_apptesters.org.ipa",
-      "size": 102640137
     },
     {
       "name": "BoxBox",
@@ -13511,61 +13935,6 @@
       "versionDescription": "Subscription unlocked.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/189/app_194_nabzclan_sidelix.ipa",
       "size": 85775572
-    },
-    {
-      "name": "Minutes (Hacked)",
-      "bundleIdentifier": "ventures.slam.minutes",
-      "developerName": "NabzClan",
-      "subtitle": "Hack feature: Subscription Unlocked",
-      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout Minutes\n\nMinutes records your meetings, lectures and interviews, then gives you a word-for-word transcript with speaker labels, organized notes, a summary and key points.\n\nStay in the conversation and let Minutes take the notes. When the meeting ends, your notes are ready to search, edit and share.\n\nRECORD AND TRANSCRIBE\n\n- Start recording with one tap and follow the live transcript\n\n- Speaker labels show who said what\n\n- Add custom words, such as names, acronyms and product terms, so Minutes listens for them\n\n- Import your own audio files, such as MP3, M4A and WAV, to transcribe them\n\n- Works in more than 50 languages. Transcribe in one language and get notes in another (for example, transcribe in Spanish and take notes in English)\n\nNOTES THAT ARE READY TO USE\n\n- Formatted notes with a summary and key points\n\n- Automatic punctuation, capitalization and paragraphs\n\n- Search every recording for the words and topics you need\n\n- Edit the text to fix names or terms\n\n- Share notes as PDF, email or text\n\nASK YOUR RECORDINGS\n\n- Ask questions in plain language, like \"What stats did Laura reference on her slide?\"\n\n- Chat with any recording to list action items and find decisions and numbers\n\nGREAT FOR\n\n- Team meetings, one-on-ones and client calls\n\n- Lectures, classes and study sessions\n\n- Interviews, podcasts, webinars and keynotes\n\nPRIVACY\n\n- Minutes AI is SOC 2 compliant, and we do not sell your personal information.\n\n- Audio is processed by service providers that may only use it to run Minutes, never for their own purposes.\n\n- Data is encrypted in transit. Delete any recording, or your whole account, at any time.\n\nPlease follow local laws and get consent before you record other people.\n\nTerms of Use: https://legal.myminutes.ai/terms-of-use\n\nPrivacy Policy: https://legal.myminutes.ai/privacy-policy\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.nabzclan.vip/images/1795846943_7092.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17958469438656025.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17958469436872383.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17958469436546364.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17958469438651242.webp"
-          },
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/17958469436997538.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.12.10",
-          "buildVersion": "473",
-          "date": "2026-11-28T01:22:23-05:00",
-          "localizedDescription": "Subscription unlocked.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/188/app_193_nabzclan_sidelix.ipa",
-          "size": 35809320,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSAudioCaptureUsageDescription": "System audio access lets Minutes record the other people in your meetings, so your notes include the whole conversation.",
-          "NSCalendarsFullAccessUsageDescription": "Minutes shows your upcoming meetings so you can start recording them in one tap.",
-          "NSLocationWhenInUseUsageDescription": "Used by our attribution SDK to improve ad measurement. Minutes does not track your location.",
-          "NSMicrophoneUsageDescription": "Microphone access is required to record, transcribe, and summarize audio. You can delete the Minute to delete the data permanently.",
-          "NSUserTrackingUsageDescription": "This will help us personalize your app experience"
-        }
-      },
-      "version": "1.12.10",
-      "versionDate": "2026-11-28T01:22:23-05:00",
-      "versionDescription": "Subscription unlocked.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/188/app_193_nabzclan_sidelix.ipa",
-      "size": 35809320
     },
     {
       "name": "Riverside (Hacked)",
@@ -22776,31 +23145,6 @@
       "size": 105957836
     },
     {
-      "name": "Mercury",
-      "bundleIdentifier": "com.tripleglazedstudios.Weather",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tripleglazedstudios.Weather.png",
-      "versions": [
-        {
-          "version": "3.8.3",
-          "date": "2026-11-19T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/Mercury_3.8.3_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 80101153
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.8.3",
-      "versionDate": "2026-11-19T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/Mercury_3.8.3_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 80101153
-    },
-    {
       "name": "Cooking Diary (Hacked)",
       "bundleIdentifier": "com.mytonallc.cookingdiary",
       "developerName": "NabzClan",
@@ -28728,32 +29072,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/CodeRunner_1.5.12_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 27208556
-    },
-    {
-      "name": "WhatsApp",
-      "bundleIdentifier": "net.whatsapp.WhatsApp",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsApp.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "26.10.73",
-          "date": "2026-03-19T00:00:00-04:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/WhatsApp_26.10.73_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 137057162
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "26.10.73",
-      "versionDate": "2026-03-19T00:00:00-04:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/WhatsApp_26.10.73_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 137057162
     },
     {
       "name": "WABusiness",

@@ -1,12 +1,173 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/22/26 08:35] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/22/26 17:47] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Enki",
+      "bundleIdentifier": "PHCXZHD53T.com.enki.insights",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/PHCXZHD53T.com.enki.insights.png",
+      "versions": [
+        {
+          "version": "2.40.20",
+          "date": "2026-12-22T17:47:29-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Enki_2.40.20_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 23307820
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.40.20",
+      "versionDate": "2026-12-22T17:47:29-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Enki_2.40.20_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 23307820
+    },
+    {
+      "name": "Camera",
+      "bundleIdentifier": "com.andyworks.camera",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.66",
+          "date": "2026-12-22T17:47:29-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Camera_1.66_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 184558202
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.66",
+      "versionDate": "2026-12-22T17:47:29-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Camera_1.66_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 184558202
+    },
+    {
+      "name": "Caliber",
+      "bundleIdentifier": "com.caliberfitness.app",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.caliberfitness.app.png",
+      "versions": [
+        {
+          "version": "5.19.1",
+          "date": "2026-12-22T17:47:29-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Caliber_5.19.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 50166719
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.19.1",
+      "versionDate": "2026-12-22T17:47:29-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Caliber_5.19.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 50166719
+    },
+    {
+      "name": "Slopes",
+      "bundleIdentifier": "com.consumedbycode.slopes",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "versions": [
+        {
+          "version": "2026.25",
+          "date": "2026-12-22T17:47:29-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Slopes_2026.25_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 102829481
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2026.25",
+      "versionDate": "2026-12-22T17:47:29-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Slopes_2026.25_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 102829481
+    },
+    {
+      "name": "BitChord (1.7.1) Not Patched - Karthik",
+      "bundleIdentifier": "com.music.bitchord",
+      "developerName": "TubeVault",
+      "subtitle": "Mod by Karthik",
+      "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music\n\nSource: TubeVault",
+      "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+      "tintColor": "#848EF9",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-22T17:47:29-05:00",
+          "localizedDescription": "This uses version 1.7.1 of BitChord.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.1.ipa",
+          "size": 54538331
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-18T19:00:00-05:00",
+          "localizedDescription": "This uses version 1.3.0 Build 10 of BitChord.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-1.3-10.ipa",
+          "size": 58283576
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.1",
+      "versionDate": "2026-12-22T17:47:29-05:00",
+      "versionDescription": "This uses version 1.7.1 of BitChord.",
+      "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.1.ipa",
+      "size": 54538331
+    },
+    {
+      "name": "fGet",
+      "bundleIdentifier": "com.penguinbit.fastdownload",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+      "versions": [
+        {
+          "version": "1.8.3",
+          "date": "2026-12-22T17:47:29-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/fGet_1.8.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 20006544
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.8.3",
+      "versionDate": "2026-12-22T17:47:29-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/fGet_1.8.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 20006544
+    },
     {
       "name": "Detail",
       "bundleIdentifier": "co.detail.duo",
@@ -31,6 +192,31 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Detail_6.1.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 233587350
+    },
+    {
+      "name": "VSCO",
+      "bundleIdentifier": "co.visualsupply.cam",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.visualsupply.cam.png",
+      "versions": [
+        {
+          "version": "464.0.2",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/VSCO_464.0.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 159185415
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "464.0.2",
+      "versionDate": "2026-12-22T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/VSCO_464.0.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 159185415
     },
     {
       "name": "superagent",
@@ -106,6 +292,31 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Elevate_5.271.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 482628517
+    },
+    {
+      "name": "Focos",
+      "bundleIdentifier": "com.focos",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.focos.png",
+      "versions": [
+        {
+          "version": "2.11.40",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Focos_2.11.40_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 331995305
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.11.40",
+      "versionDate": "2026-12-22T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Focos_2.11.40_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 331995305
     },
     {
       "name": "Mimo",
@@ -208,6 +419,31 @@
       "size": 107920183
     },
     {
+      "name": "JavDB",
+      "bundleIdentifier": "com.javdb.com",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
+      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.javdb.com.png",
+      "versions": [
+        {
+          "version": "1.9.46",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "Injected with Nothing",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.46/JavDB_1.9.46_Nothing_%40repo.owo.network.ipa",
+          "size": 14724142
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.9.46",
+      "versionDate": "2026-12-22T00:00:00-05:00",
+      "versionDescription": "Injected with Nothing",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.46/JavDB_1.9.46_Nothing_%40repo.owo.network.ipa",
+      "size": 14724142
+    },
+    {
       "name": "SimplyDraw",
       "bundleIdentifier": "com.joytunes.Draw",
       "developerName": "Unknown",
@@ -281,6 +517,31 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/ProFit_8.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 56689994
+    },
+    {
+      "name": "RiseSleep",
+      "bundleIdentifier": "com.risesci.nyx",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+      "versions": [
+        {
+          "version": "0.1.664",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/RiseSleep_0.1.664_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 139700561
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.664",
+      "versionDate": "2026-12-22T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/RiseSleep_0.1.664_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 139700561
     },
     {
       "name": "Mercury",
@@ -431,41 +692,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/PeakVisor_5.134_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 171747719
-    },
-    {
-      "name": "BitChord (1.7.0) Not Patched - Karthik",
-      "bundleIdentifier": "com.music.bitchord",
-      "developerName": "TubeVault",
-      "subtitle": "Mod by Karthik",
-      "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music\n\nSource: TubeVault",
-      "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
-      "tintColor": "#848EF9",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.0",
-          "date": "2026-12-21T19:00:00-05:00",
-          "localizedDescription": "This uses version 1.7.0 of BitChord.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.0.ipa",
-          "size": 54487180
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-18T19:00:00-05:00",
-          "localizedDescription": "This uses version 1.3.0 Build 10 of BitChord.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-1.3-10.ipa",
-          "size": 58283576
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.0",
-      "versionDate": "2026-12-21T19:00:00-05:00",
-      "versionDescription": "This uses version 1.7.0 of BitChord.",
-      "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.0.ipa",
-      "size": 54487180
     },
     {
       "name": "Beholder 2",
@@ -631,8 +857,6 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "",
-          "NSLocationWhenInUseUsageDescription": "&gt;",
           "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
         }
       },
@@ -1294,31 +1518,6 @@
       "size": 82749494
     },
     {
-      "name": "fGet",
-      "bundleIdentifier": "com.penguinbit.fastdownload",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
-      "versions": [
-        {
-          "version": "1.8.2",
-          "date": "2026-12-21T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/fGet_1.8.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19984510
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.8.2",
-      "versionDate": "2026-12-21T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/fGet_1.8.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 19984510
-    },
-    {
       "name": "ScannerPro",
       "bundleIdentifier": "com.readdle.Scanner",
       "developerName": "Unknown",
@@ -1342,31 +1541,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ScannerPro_9.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 163193973
-    },
-    {
-      "name": "RiseSleep",
-      "bundleIdentifier": "com.risesci.nyx",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
-      "versions": [
-        {
-          "version": "0.1.663",
-          "date": "2026-12-21T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/RiseSleep_0.1.663_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 139761582
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.663",
-      "versionDate": "2026-12-21T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/RiseSleep_0.1.663_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 139761582
     },
     {
       "name": "Wikiloc",
@@ -2334,7 +2508,7 @@
           "NSBluetoothAlwaysUsageDescription": "FL Studio Mobile uses Bluetooth to discover Bluetooth MIDI devices.",
           "NSBluetoothPeripheralUsageDescription": "FL Studio Mobile uses Bluetooth to discover Bluetooth MIDI devices.",
           "NSLocalNetworkUsageDescription": "FL Studio Mobile uses networking to communicate with Audiobus and other music apps.",
-          "NSMicrophoneUsageDescription": "FL Studio Mobile uses the microphone for recording vocal &amp; instrument tracks."
+          "NSMicrophoneUsageDescription": "FL Studio Mobile uses the microphone for recording vocal & instrument tracks."
         }
       },
       "version": "4.10.1",
@@ -3932,31 +4106,6 @@
       "size": 137889494
     },
     {
-      "name": "Slopes",
-      "bundleIdentifier": "com.consumedbycode.slopes",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-      "versions": [
-        {
-          "version": "2026.24",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Slopes_2026.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 107713735
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2026.24",
-      "versionDate": "2026-12-19T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Slopes_2026.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 107713735
-    },
-    {
       "name": "Crsel",
       "bundleIdentifier": "com.frameoneapps.Crsel",
       "developerName": "Unknown",
@@ -4664,10 +4813,6 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "This activity requires secure access to your camera.",
-          "NSLocationWhenInUseUsageDescription": "",
-          "NSMicrophoneUsageDescription": "",
-          "NSMotionUsageDescription": "",
-          "NSPhotoLibraryAddUsageDescription": "",
           "NSPhotoLibraryUsageDescription": "This app would like to save photos to your camera roll."
         }
       },
@@ -4726,7 +4871,6 @@
         "entitlements": [],
         "privacy": {
           "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
-          "NSPhotoLibraryAddUsageDescription": "",
           "NSPhotoLibraryUsageDescription": "This app would like to save photos to your camera roll."
         }
       },
@@ -6281,31 +6425,6 @@
       "size": 70451964
     },
     {
-      "name": "VSCO",
-      "bundleIdentifier": "co.visualsupply.cam",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.visualsupply.cam.png",
-      "versions": [
-        {
-          "version": "464.0.1",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/VSCO_464.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 159185115
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "464.0.1",
-      "versionDate": "2026-12-17T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/VSCO_464.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 159185115
-    },
-    {
       "name": "Lightroom",
       "bundleIdentifier": "com.adobe.lrmobilephone",
       "developerName": "Unknown",
@@ -6454,31 +6573,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/CMProCalc_346_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 61008364
-    },
-    {
-      "name": "Caliber",
-      "bundleIdentifier": "com.caliberfitness.app",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.caliberfitness.app.png",
-      "versions": [
-        {
-          "version": "5.19.0",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Caliber_5.19.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 50165779
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.19.0",
-      "versionDate": "2026-12-17T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Caliber_5.19.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 50165779
     },
     {
       "name": "Calm",
@@ -6979,31 +7073,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/andyworkscalculator_3.26_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 131945386
-    },
-    {
-      "name": "Focos",
-      "bundleIdentifier": "com.focos",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.focos.png",
-      "versions": [
-        {
-          "version": "2.11.39",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Focos_2.11.39_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 331995791
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.11.39",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Focos_2.11.39_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 331995791
     },
     {
       "name": "VlogNow",
@@ -8481,31 +8550,6 @@
       "size": 134747700
     },
     {
-      "name": "JavDB",
-      "bundleIdentifier": "com.javdb.com",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Nothing\n\nSource: OwO Source",
-      "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.javdb.com.png",
-      "versions": [
-        {
-          "version": "1.9.44",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Nothing",
-          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.44/JavDB_1.9.44_Nothing_%40repo.owo.network.ipa",
-          "size": 14682731
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.9.44",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "Injected with Nothing",
-      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.44/JavDB_1.9.44_Nothing_%40repo.owo.network.ipa",
-      "size": 14682731
-    },
-    {
       "name": "OrangePhone",
       "bundleIdentifier": "com.orange.telephone",
       "developerName": "Unknown",
@@ -8686,32 +8730,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Aloha_8.14.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 170213163
-    },
-    {
-      "name": "Camera",
-      "bundleIdentifier": "com.andyworks.camera",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "1.65",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Camera_1.65_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 185517679
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.65",
-      "versionDate": "2026-12-08T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Camera_1.65_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 185517679
     },
     {
       "name": "simpleweather",
@@ -9142,31 +9160,6 @@
       "versionDescription": "This uses version 0.38.5 of OpenTubeX.",
       "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.38.5-ios.ipa",
       "size": 57408582
-    },
-    {
-      "name": "Enki",
-      "bundleIdentifier": "PHCXZHD53T.com.enki.insights",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/PHCXZHD53T.com.enki.insights.png",
-      "versions": [
-        {
-          "version": "2.40.18",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Enki_2.40.18_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 23319026
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.40.18",
-      "versionDate": "2026-12-04T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Enki_2.40.18_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 23319026
     },
     {
       "name": "SpeakTranslate",
@@ -10227,7 +10220,7 @@
           "NSBluetoothAlwaysUsageDescription": "FL Studio Mobile uses Bluetooth to discover Bluetooth MIDI devices.",
           "NSBluetoothPeripheralUsageDescription": "FL Studio Mobile uses Bluetooth to discover Bluetooth MIDI devices.",
           "NSLocalNetworkUsageDescription": "FL Studio Mobile uses networking to communicate with Audiobus and other music apps.",
-          "NSMicrophoneUsageDescription": "FL Studio Mobile uses the microphone for recording vocal &amp; instrument tracks."
+          "NSMicrophoneUsageDescription": "FL Studio Mobile uses the microphone for recording vocal & instrument tracks."
         }
       },
       "version": "4.10.1",
@@ -11168,10 +11161,7 @@
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "",
-          "NSLocationWhenInUseUsageDescription": "&gt;"
-        }
+        "privacy": {}
       },
       "version": "1.1.3",
       "versionDate": "2026-11-28T22:12:25-05:00",
@@ -11833,7 +11823,7 @@
           "NSPhotoLibraryAddUsageDescription": "This app requires save access to the photo library to save the snapshots of the quotes.",
           "NSPhotoLibraryUsageDescription": "This app requires save access to the photo library to save the snapshots of the quotes.",
           "NSSpeechRecognitionUsageDescription": "This app may use your device for speech recognition.",
-          "NSUserTrackingUsageDescription": "This app tracks your progress to serve you personalized content &amp; plans"
+          "NSUserTrackingUsageDescription": "This app tracks your progress to serve you personalized content & plans"
         }
       },
       "version": "6.12.0",
@@ -15138,7 +15128,7 @@
           "NSPhotoLibraryAddUsageDescription": "This app requires save access to the photo library to save the snapshots of the quotes.",
           "NSPhotoLibraryUsageDescription": "This app requires save access to the photo library to save the snapshots of the quotes.",
           "NSSpeechRecognitionUsageDescription": "This app may use your device for speech recognition.",
-          "NSUserTrackingUsageDescription": "This app tracks your progress to serve you personalized content &amp; plans"
+          "NSUserTrackingUsageDescription": "This app tracks your progress to serve you personalized content & plans"
         }
       },
       "version": "6.12.0",
@@ -16237,7 +16227,7 @@
           "NSAppleMusicUsageDescription": "This allows intoLive access to your music and allows you take a video for making a video.",
           "NSCameraUsageDescription": "This allows intoLive access to your camera and allows you take a video for making a video.",
           "NSMicrophoneUsageDescription": "This allows intoLive to access your microphone to let you record sound for making a video.",
-          "NSPhotoLibraryUsageDescription": "This allows intoLive to access your phone's photos &amp; videos and lets you make a  video.",
+          "NSPhotoLibraryUsageDescription": "This allows intoLive to access your phone's photos & videos and lets you make a  video.",
           "NSUserTrackingUsageDescription": "This allows intoLive access to your data to deliver personalized ads to you."
         }
       },
@@ -17315,7 +17305,6 @@
         "entitlements": [],
         "privacy": {
           "NSCalendarsUsageDescription": "We are using a calendar for analytics and advertising purposes.",
-          "NSCameraUsageDescription": "&lt;App Name&gt;",
           "NSLocationWhenInUseUsageDescription": "We are using a location for analytics and advertising purposes.",
           "NSUserTrackingUsageDescription": "Your data will be used to provide you a better and personalized ad experience."
         }
@@ -18733,9 +18722,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "",
           "NSMicrophoneUsageDescription": "Libere o acesso ao microfone para gravar áudio.",
-          "NSPhotoLibraryAddUsageDescription": "",
           "NSPhotoLibraryUsageDescription": "Permita o acesso a biblioteca para compartilhar Falou no Instagram",
           "NSSpeechRecognitionUsageDescription": "Permita o acesso ao reconhecimento de voz para ter a melhor experiência no Falou",
           "NSUserTrackingUsageDescription": "This will be used to identify where you discovered Falou to provide a customized experience."
@@ -19957,7 +19944,6 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "MindistNoise would like to access camera to take profile picture.",
-          "NSLocationWhenInUseUsageDescription": "",
           "NSMicrophoneUsageDescription": "ADHD White Noise lets you record a voice message in the support chat. Playing sounds never uses the microphone.",
           "NSPhotoLibraryAddUsageDescription": "MindistNoise would like to access photo library so user can set profile picture.",
           "NSPhotoLibraryUsageDescription": "MindistNoise would like to access photo library so user can set profile picture."
@@ -20791,7 +20777,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "Capture &amp; edit your photos ✅",
+          "NSCameraUsageDescription": "Capture & edit your photos ✅",
           "NSMicrophoneUsageDescription": "Use your voice to send support messages",
           "NSPhotoLibraryAddUsageDescription": "Save your edit in your Photos ✅",
           "NSPhotoLibraryUsageDescription": "Use photos from your Photos Gallery ✅",

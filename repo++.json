@@ -1,12 +1,65 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/23/26 08:12] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/23/26 17:38] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Ally AI",
+      "bundleIdentifier": "vip.nabzclan.ally",
+      "developerName": "NabzClan",
+      "subtitle": "Ally AI is your personal multimodal AI companion by NabzClan — featuring Live Voice & Vision Calls with animat",
+      "localizedDescription": "Ally AI is your personal multimodal AI companion by NabzClan — featuring Live Voice & Vision Calls with animated avatars, Deep Research, autonomous Solo Missions, persistent Living Memory, and seamless remote access to your paired Mac & Windows Ally Desktop.\n\nMeet Ally AI Beta 1.1 — your personal multimodal AI companion on iPhone, iPad, Mac, Windows, Android, and Web.\n\nLive Voice & Vision Calls: Natural two-way voice calls with animated avatars (Ally, Atlas, Pip, Bee & Kai), simultaneous camera + HD screen sharing, and smart Friends Co-Call web/app join.\n\nRemote Computer Control (Ally Desktop): Ask Ally from your iPhone to search or read files, capture your Mac or Windows screen in HD, check active windows, or run approved actions on your paired computers behind a hardened security firewall.\n\nAutonomous Solo Missions & Deep Research: Multi-source web research, file deliverables, and persistent Living Memory synced across every device.\n\nHardened Native Sign-In: Seamless Sign in with NabzClan via your system browser with Face ID, Passkeys, and 1Password support.\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.nabzclan.vip/images/1797734522_6871.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.nabzclan.vip/screenshots/ally_ai_shot_1797272871.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "beta 1.1.1",
+          "buildVersion": "1.1.1",
+          "date": "2026-12-23T12:41:30-05:00",
+          "localizedDescription": "Beta 1.1.1\n• Sign-in links open Ally again.\n• Ally asks for the microphone and camera when you first open it.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/326/app_271_nabzclan_sidelix.ipa",
+          "size": 6023897,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0 Beta",
+          "buildVersion": "1",
+          "date": "2026-12-14T14:39:04-05:00",
+          "localizedDescription": "Beta 1.0 Release:\n• Native iOS & iPadOS shell for Ally AI with Live Voice & Vision Calls, animated avatars, and Living Memory.\n• Simultaneous Camera + HD Screen Share and Smart Friends Co-Call (Web & Native App join).\n• Hardened system-browser Sign in with NabzClan deep-link flow (allyai://auth).\n• Cross-device relay to control and inspect your paired Mac & Windows Ally Desktop right from your iPhone.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/271/app_271_ally_ai_sidelix.ipa",
+          "size": 5902772,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleEventsUsageDescription": "Ally Desktop uses Apple Events to control media playback and volume when you ask it to.",
+          "NSCameraUsageDescription": "Ally AI needs camera access for live vision calls and sharing your view with Ally.",
+          "NSLocalNetworkUsageDescription": "Ally AI uses the local network to establish direct peer-to-peer live voice and video calls.",
+          "NSMicrophoneUsageDescription": "Ally AI needs microphone access for real-time voice conversations and live calls.",
+          "NSPhotoLibraryUsageDescription": "Ally AI needs photo library access so you can attach images and memories to your conversations.",
+          "NSScreenCaptureUsageDescription": "Ally AI needs Screen Recording access so you can share your displays and windows during live vision and friend calls."
+        }
+      },
+      "version": "beta 1.1.1",
+      "versionDate": "2026-12-23T12:41:30-05:00",
+      "versionDescription": "Beta 1.1.1\n• Sign-in links open Ally again.\n• Ally asks for the microphone and camera when you first open it.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/326/app_271_nabzclan_sidelix.ipa",
+      "size": 6023897
+    },
     {
       "name": "Enki",
       "bundleIdentifier": "PHCXZHD53T.com.enki.insights",
@@ -106,6 +159,31 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/WaterAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 70526052
+    },
+    {
+      "name": "PUSH",
+      "bundleIdentifier": "com.ADPTVLTD.push",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PUSH_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 88749378
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.5.0",
+      "versionDate": "2026-12-23T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PUSH_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 88749378
     },
     {
       "name": "Homeworkouts",
@@ -384,6 +462,31 @@
       "size": 208219078
     },
     {
+      "name": "RiseSleep",
+      "bundleIdentifier": "com.risesci.nyx",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+      "versions": [
+        {
+          "version": "0.1.665",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/RiseSleep_0.1.665_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 141570037
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.665",
+      "versionDate": "2026-12-23T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/RiseSleep_0.1.665_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 141570037
+    },
+    {
       "name": "EPIK",
       "bundleIdentifier": "com.snowcorp.epik",
       "developerName": "Unknown",
@@ -506,7 +609,7 @@
           "date": "2026-12-22T18:30:08-05:00",
           "localizedDescription": "Re-sourced build (v4.2.1). The previous 4.3.0 download file was missing from the server.",
           "downloadURL": "https://appstore.sidelix.vip/repos/download/19/app_19_nabzclan_sidelix.ipa",
-          "size": 101664172,
+          "size": 104791864,
           "minOSVersion": "10.0"
         }
       ],
@@ -515,6 +618,7 @@
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "Bluetooth is used to communicate with BLE devices for local multiplayer.",
           "NSBluetoothPeripheralUsageDescription": "Bluetooth is used to communicate with BLE devices for local multiplayer.",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
           "NSUserTrackingUsageDescription": "The game uses your personal identifier to protect you from ineligible ads"
         }
       },
@@ -522,7 +626,7 @@
       "versionDate": "2026-12-22T18:30:08-05:00",
       "versionDescription": "Re-sourced build (v4.2.1). The previous 4.3.0 download file was missing from the server.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/19/app_19_nabzclan_sidelix.ipa",
-      "size": 101664172
+      "size": 104791864
     },
     {
       "name": "Detail",
@@ -823,31 +927,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/ProFit_8.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 56689994
-    },
-    {
-      "name": "RiseSleep",
-      "bundleIdentifier": "com.risesci.nyx",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
-      "versions": [
-        {
-          "version": "0.1.664",
-          "date": "2026-12-22T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/RiseSleep_0.1.664_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 139700561
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.664",
-      "versionDate": "2026-12-22T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/RiseSleep_0.1.664_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 139700561
     },
     {
       "name": "Mercury",
@@ -2990,59 +3069,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/iScreen_5.1.49_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 371508136
-    },
-    {
-      "name": "Ally AI",
-      "bundleIdentifier": "vip.nabzclan.ally",
-      "developerName": "NabzClan",
-      "subtitle": "Ally AI is your personal multimodal AI companion by NabzClan — featuring Live Voice & Vision Calls with animat",
-      "localizedDescription": "Ally AI is your personal multimodal AI companion by NabzClan — featuring Live Voice & Vision Calls with animated avatars, Deep Research, autonomous Solo Missions, persistent Living Memory, and seamless remote access to your paired Mac & Windows Ally Desktop.\n\nMeet Ally AI Beta 1.1 — your personal multimodal AI companion on iPhone, iPad, Mac, Windows, Android, and Web.\n\nLive Voice & Vision Calls: Natural two-way voice calls with animated avatars (Ally, Atlas, Pip, Bee & Kai), simultaneous camera + HD screen sharing, and smart Friends Co-Call web/app join.\n\nRemote Computer Control (Ally Desktop): Ask Ally from your iPhone to search or read files, capture your Mac or Windows screen in HD, check active windows, or run approved actions on your paired computers behind a hardened security firewall.\n\nAutonomous Solo Missions & Deep Research: Multi-source web research, file deliverables, and persistent Living Memory synced across every device.\n\nHardened Native Sign-In: Seamless Sign in with NabzClan via your system browser with Face ID, Passkeys, and 1Password support.\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.nabzclan.vip/images/1797734522_6871.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.nabzclan.vip/screenshots/ally_ai_shot_1797272871.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "beta 1.1",
-          "buildVersion": "1.1.0",
-          "date": "2026-12-19T21:41:23-05:00",
-          "localizedDescription": "Ally AI vbeta 1.1 (5.74 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/326/app_271_nabzclan_sidelix.ipa",
-          "size": 6022878,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0 Beta",
-          "buildVersion": "1",
-          "date": "2026-12-14T14:39:04-05:00",
-          "localizedDescription": "Beta 1.0 Release:\n• Native iOS & iPadOS shell for Ally AI with Live Voice & Vision Calls, animated avatars, and Living Memory.\n• Simultaneous Camera + HD Screen Share and Smart Friends Co-Call (Web & Native App join).\n• Hardened system-browser Sign in with NabzClan deep-link flow (allyai://auth).\n• Cross-device relay to control and inspect your paired Mac & Windows Ally Desktop right from your iPhone.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/271/app_271_ally_ai_sidelix.ipa",
-          "size": 5902772,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSAppleEventsUsageDescription": "Ally Desktop uses Apple Events to control media playback and volume when you ask it to.",
-          "NSCameraUsageDescription": "Ally AI needs camera access for live vision calls and sharing your view with Ally.",
-          "NSLocalNetworkUsageDescription": "Ally AI uses the local network to establish direct peer-to-peer live voice and video calls.",
-          "NSMicrophoneUsageDescription": "Ally AI needs microphone access for real-time voice conversations and live calls.",
-          "NSPhotoLibraryUsageDescription": "Ally AI needs photo library access so you can attach images and memories to your conversations.",
-          "NSScreenCaptureUsageDescription": "Ally AI needs Screen Recording access so you can share your displays and windows during live vision and friend calls."
-        }
-      },
-      "version": "beta 1.1",
-      "versionDate": "2026-12-19T21:41:23-05:00",
-      "versionDescription": "Ally AI vbeta 1.1 (5.74 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/326/app_271_nabzclan_sidelix.ipa",
-      "size": 6022878
     },
     {
       "name": "Jade Empire:Special Edition (paid app)",
@@ -5974,31 +6000,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Shapeyard_5.35.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 160822021
-    },
-    {
-      "name": "PUSH",
-      "bundleIdentifier": "com.ADPTVLTD.push",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
-      "versions": [
-        {
-          "version": "4.4.1",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/PUSH_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 92413866
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.4.1",
-      "versionDate": "2026-12-18T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/PUSH_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 92413866
     },
     {
       "name": "AdobeFresco",

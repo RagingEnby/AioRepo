@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/23/26 08:12] Every single repo I could find, united.",
+  "subtitle": "[12/23/26 17:38] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -16,6 +16,853 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.64",
+          "buildVersion": "103",
+          "date": "2026-12-23T17:38:20-05:00",
+          "localizedDescription": "• iPhone 和 iPad 换上新播放器控件\n• 为大屏重新设计：iPad 和 Mac\n• 直播：边看边换台\n• 收藏更好整理\n• 点播源和搜索\n• 下载、网盘视频和弹幕更快\n• 小说、漫画和音乐\n• 节日不再占位置\n• 修复\n\n• New Player Controls on iPhone and iPad\n• Made for Big Screens: iPad and Mac\n• Live TV: Change Channels Without Leaving\n• Favorites, Better Organized\n• Sources and Search\n• Faster Downloads, Drive Videos and Danmaku\n• Novels, Comics and Music\n• Holidays, Out of the Way\n• Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.64/Yingxia-1.8.64-ios.ipa",
+          "size": 261774001,
+          "sha256": "f4526bb2e9528e247bdbe5f418e562cb4a662ff7113e4083c5fea05f666c8bb4",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.63",
+          "buildVersion": "102",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "• 修复：触碰播放器时闪退\n• 滑动后封面正常显示\n• 漫画：Komga、本地漫画文件和仿真翻页\n• 小说显示插图，朗读不再停顿\n• 视频播放列表\n• RSS 支持脚本、分类和搜索\n• 从文件导入歌曲\n• 搜索和设置更随心\n• 弹幕和字幕更准确\n• 播放、来源和其他修复\n\n• Fixed: Crash When Touching the Player\n• Covers Load Again After Scrolling\n• Comics: Komga, Your Own Files and Page Curl\n• Novels with Pictures, and Read Aloud Without Pauses\n• Playlists for Videos\n• RSS from Scripts, with Categories and Search\n• Import Songs from a File\n• Search and Settings, Your Way\n• Danmaku and Subtitles That Match\n• Playback, Sources and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.63/Yingxia-1.8.63-ios.ipa",
+          "size": 260469973,
+          "sha256": "aadcad583b5c9e51299dc361d6e1cead3527896bcf3ad7253312eefc32c9725e",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.61",
+          "buildVersion": "100",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "• 助手可以管理漫画、小说和音乐源\n• 所有源按计划更新，并说明哪些失败\n• 全新换源面板，作品可自定搜索\n• “现在观看”可加分类栏目，历史记录随你掌控\n• 字幕优先级、隐藏极速线路，播放中直接选季\n• 检测直播源，记住能播的线路\n• 网盘漫画库与新章节角标\n• 按网络设置音质、歌词模糊与播客新集提醒\n• 小说：更易唤出菜单，阅读进度不再倒退\n• 播放及其他修复\n\n• The Assistant Manages Comic, Book and Music Sources\n• Every Source Updates on Schedule, and Says What Failed\n• A New Change Source and Your Own Title Search\n• Category Rows on Watch Now, and History Your Way\n• Subtitle Priority, Hide Fast Lines and Seasons in the Player\n• Check Live Sources and Remembered Lines\n• Cloud Comic Libraries and New-Chapter Badges\n• Audio Quality per Network, Lyrics Blur and Podcast Alerts\n• Novels: An Easier Menu and a Reading Place That Stays\n• Playback and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
+          "size": 259463961,
+          "sha256": "7d4b34cda87f5719f4d2feaf425fc52d5553e747ad4a30729ee6afac5bebed0d",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.59",
+          "buildVersion": "98",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+          "size": 255200387,
+          "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.58",
+          "buildVersion": "97",
+          "date": "2026-12-20T00:00:00-05:00",
+          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
+          "size": 251686438,
+          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      },
+      "version": "1.8.64",
+      "versionDate": "2026-12-23T17:38:20-05:00",
+      "versionDescription": "• iPhone 和 iPad 换上新播放器控件\n• 为大屏重新设计：iPad 和 Mac\n• 直播：边看边换台\n• 收藏更好整理\n• 点播源和搜索\n• 下载、网盘视频和弹幕更快\n• 小说、漫画和音乐\n• 节日不再占位置\n• 修复\n\n• New Player Controls on iPhone and iPad\n• Made for Big Screens: iPad and Mac\n• Live TV: Change Channels Without Leaving\n• Favorites, Better Organized\n• Sources and Search\n• Faster Downloads, Drive Videos and Danmaku\n• Novels, Comics and Music\n• Holidays, Out of the Way\n• Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.64/Yingxia-1.8.64-ios.ipa",
+      "size": 261774001
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.2.235-og",
+          "buildVersion": "235",
+          "date": "2026-12-23T17:05:27-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.235-og/Madeira.Nightly.235.og.ipa",
+          "size": 405524873,
+          "sha256": "c54cba24888e92503ae370a262625e800d4db8a3e2db315e1d5a74d845429610"
+        },
+        {
+          "version": "0.2.234-og",
+          "buildVersion": "234",
+          "date": "2026-12-23T10:26:07-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.234-og/Madeira.Nightly.234.og.ipa",
+          "size": 402645229,
+          "sha256": "cb26c7cb31fbec62781e2db951a8fcdfc05235f58d6421632b18d420a77b4f76"
+        },
+        {
+          "version": "0.2.233-xbox-2",
+          "buildVersion": "233",
+          "date": "2026-12-23T08:26:37-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-2/Madeira.Nightly.0.2.233.Xbox.2.ipa",
+          "size": 402463011,
+          "sha256": "438403d38dc1fab90c4706aacfa4910323306e657c06c2f5f6f589f7916a61d7"
+        },
+        {
+          "version": "0.2.233-xbox-1",
+          "buildVersion": "233",
+          "date": "2026-12-23T00:08:14-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-1/Madeira.Nightly.0.2.233.Xbox.1.ipa",
+          "size": 402454496,
+          "sha256": "2141262b91f6647cffcde1227ecdc90055d4a04b2133818a0b5e1d3bc8262f37"
+        },
+        {
+          "version": "0.2.233-og",
+          "buildVersion": "233",
+          "date": "2026-12-22T21:41:13-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-og/Madeira.Nightly.233.og.ipa",
+          "size": 397513957,
+          "sha256": "29508970425f1699cd232a2b7141ad5e4e4382757660f35748e9d33e3274263e"
+        },
+        {
+          "version": "0.2.232-og",
+          "buildVersion": "232",
+          "date": "2026-12-22T16:13:35-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
+          "size": 397394889,
+          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1"
+        },
+        {
+          "version": "0.2.231-og",
+          "buildVersion": "231",
+          "date": "2026-12-22T11:27:33-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
+          "size": 366628643,
+          "sha256": "9d126c2189cc46c188db1f72473a66c7f08e51b844843a52a3ed9b6ed557062c"
+        },
+        {
+          "version": "0.2.230-og",
+          "buildVersion": "230",
+          "date": "2026-12-22T05:31:06-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
+          "size": 366405722,
+          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb"
+        },
+        {
+          "version": "xbox-test-4",
+          "buildVersion": "227",
+          "date": "2026-12-22T04:00:42-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
+          "size": 370252987,
+          "sha256": "ae51d7cfa4c6597b87d3b29a950e8ad68e6e48624d4b4ebbde1c2679025fb6bc"
+        },
+        {
+          "version": "0.2.229-og",
+          "buildVersion": "229",
+          "date": "2026-12-22T00:53:36-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
+          "size": 366330653,
+          "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.235-og",
+      "versionDate": "2026-12-23T17:05:27-05:00",
+      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.235-og/Madeira.Nightly.235.og.ipa",
+      "size": 405524873
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1620",
+          "date": "2026-12-23T16:53:07-05:00",
+          "localizedDescription": "iCube nightly #1620 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1620.ipa",
+          "size": 146730642,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-23T16:53:07-05:00",
+      "versionDescription": "iCube nightly #1620 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1620.ipa",
+      "size": 146730642
+    },
+    {
+      "name": "reynard-browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "GitHub project request: minh-ton/reynard-browser.",
+      "localizedDescription": "GitHub project request: minh-ton/reynard-browser.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.minh-ton.Reynard-2d9e11a843b9.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.26.1",
+          "buildVersion": "53bdb20",
+          "date": "2026-12-23T15:09:29-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+          "size": 111471940,
+          "sha256": "7dd76e4dbf43e80953e1e966b32f90511a39031e3fe5a912736d17c58949bede"
+        },
+        {
+          "version": "0.26.0",
+          "buildVersion": "a61e151",
+          "date": "2026-12-22T19:21:01-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
+          "size": 111399222,
+          "sha256": "bcbf353344f60096579cb3bb21f41402910cecb25bcf9f09310b2bc1879c108b"
+        },
+        {
+          "version": "0.25.1",
+          "buildVersion": "b23e5be",
+          "date": "2026-12-15T10:21:21-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+          "size": 111193083,
+          "sha256": "22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510"
+        },
+        {
+          "version": "0.25.0",
+          "buildVersion": "1b0bde3",
+          "date": "2026-12-13T04:56:25-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
+          "size": 111195074,
+          "sha256": "8a675b68e54724994cce0882ce72bddc6d5d8b90f69d4adb88fbe8aa411e573a"
+        },
+        {
+          "version": "0.24.3",
+          "buildVersion": "7c091b9",
+          "date": "2026-12-06T18:57:57-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
+          "size": 115490665,
+          "sha256": "a395736047a77679f31dd80da678f720489c1fb7cd1f79d6dc2e200368cf61cb"
+        },
+        {
+          "version": "0.24.2",
+          "buildVersion": "d9ef102",
+          "date": "2026-12-06T05:07:14-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard-Jailbroken.ipa",
+          "size": 115489985,
+          "sha256": "1bab7b1647e27afcf177724668a7285e5ae1ce00a44896f01d917f15d3c4b391"
+        },
+        {
+          "version": "0.23.3",
+          "buildVersion": "337bc70",
+          "date": "2026-11-29T08:40:49-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
+          "size": 115523706,
+          "sha256": "159d74100b889a7b85682a7be20c37c31c2fbaac410edf96fe5ba7fde32e63a5"
+        },
+        {
+          "version": "0.23.1",
+          "buildVersion": "559d2f4",
+          "date": "2026-11-28T04:07:45-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard-Jailbroken.ipa",
+          "size": 115533132,
+          "sha256": "da2c4b98aa3cd35b3b1318f97e29d9eef91d144c970549e03b481b1acce1b91b"
+        },
+        {
+          "version": "0.22.1",
+          "buildVersion": "2222a37",
+          "date": "2026-11-17T21:02:47-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard-Jailbroken.ipa",
+          "size": 113691187,
+          "sha256": "6f5a454aa53922b7ebab3b110f25871fadaf39b36f75ab324734386d2cafefbd"
+        },
+        {
+          "version": "0.22.0",
+          "buildVersion": "fde6cbf",
+          "date": "2026-11-17T08:13:13-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard-Jailbroken.ipa",
+          "size": 113691895,
+          "sha256": "193375cf9d5743f4d5887c198c75d34631bf7381561a6eff60a79b2fc0c04709"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.26.1",
+      "versionDate": "2026-12-23T15:09:29-05:00",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+      "size": 111471940
+    },
+    {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "developerName": "Absenti",
+      "subtitle": "it lets u build ios native ports of switch games without the need of pc the entire process happens on the phone/ipad",
+      "localizedDescription": "it lets u build ios native ports of switch games without the need of pc the entire process happens on the phone/ipad\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.ibuilder.app-22ad929159fe.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "v0.2.7",
+          "buildVersion": "202612231818",
+          "date": "2026-12-23T13:20:36-05:00",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
+          "size": 113509728,
+          "sha256": "4dd725b27e9344a95a64fc6ca1393da8e86c95606bd31105849dce08769d7f90"
+        },
+        {
+          "version": "v0.2.6",
+          "buildVersion": "202612181150",
+          "date": "2026-12-18T07:34:56-05:00",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
+          "size": 112614912,
+          "sha256": "c2d4105a338a1bc3cdd1d042bd3346a7054ffce13980da4a5690c91e1c89a057"
+        },
+        {
+          "version": "v0.2.5",
+          "buildVersion": "202612171115",
+          "date": "2026-12-17T06:46:52-05:00",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.5/iBuilder-0.2.5.ipa",
+          "size": 112600837,
+          "sha256": "8ab133a155b3852aa31a59f663a15965028da1c5c7fcfc2b776f4dce12f8f367"
+        },
+        {
+          "version": "v0.2.4",
+          "buildVersion": "202612161833",
+          "date": "2026-12-16T13:35:44-05:00",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.4/iBuilder-0.2.4.ipa",
+          "size": 112524031,
+          "sha256": "83e11ebdb7f14495ddf553696aa4c1fddac034f0612ab0ff9cc7efc9318643a3"
+        },
+        {
+          "version": "v0.2.3",
+          "buildVersion": "202612161621",
+          "date": "2026-12-16T13:25:05-05:00",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
+          "size": 112524032,
+          "sha256": "7711b76de8463b01daf73922b7704731d9918ac5db55a85bc837e99398e6372c"
+        },
+        {
+          "version": "v0.2.2",
+          "buildVersion": "202612120149",
+          "date": "2026-12-11T20:52:41-05:00",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
+          "size": 82491718,
+          "sha256": "f24b742f73c0efae5d672a742c2a6ad62f8b290add13a19f6936bcfd1c8456c1"
+        },
+        {
+          "version": "0.2.1",
+          "buildVersion": "202612091817",
+          "date": "2026-12-09T13:20:18-05:00",
+          "localizedDescription": "> [!WARNING]",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
+          "size": 70949163,
+          "sha256": "22ad929159fe7ae06a4bfedd94a32b4de50e8edc1dcc68844b9dcfe31dff5e2a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.2.7",
+      "versionDate": "2026-12-23T13:20:36-05:00",
+      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
+      "size": 113509728
+    },
+    {
+      "name": "iLoaderX",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "localizedDescription": "iLoaderX\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.7.6",
+          "buildVersion": "76",
+          "date": "2026-12-23T12:33:53-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
+          "size": 25531745,
+          "sha256": "925f61c160ccdfecce29372988fe32281a4fbdb9c3e22fbbfed44b4711baf187"
+        },
+        {
+          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
+          "buildVersion": "74",
+          "date": "2026-12-23T09:32:00-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
+          "size": 25619947,
+          "sha256": "2137bb4d2c856bf0d523b2fd883fa661d20ae0a9257f1ff5b87615d1a9e3d02f"
+        },
+        {
+          "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
+          "buildVersion": "73",
+          "date": "2026-12-21T19:11:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
+          "size": 20670750,
+          "sha256": "8d770f4ad5a01220b709fbaaf6cee3a5375ce3e0f3ed6ffe52f4a864e68e2357"
+        },
+        {
+          "version": "v1.7.5",
+          "buildVersion": "72",
+          "date": "2026-12-21T17:31:42-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
+          "size": 25197182,
+          "sha256": "4c49b429f396fb34d7f2fadb036b728dc8f684e4f158ccd36c8b568d6adb6c1a"
+        },
+        {
+          "version": "d416bc4c5bf51a4c2e624dfe1818cd2256944c61",
+          "buildVersion": "70",
+          "date": "2026-12-21T14:38:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d416bc4c5bf51a4c2e624dfe1818cd2256944c61-faf92a5657d0.tipa",
+          "size": 25283319,
+          "sha256": "faf92a5657d0de68e14de8a083a7f564db1835564b8630c2d3f07af5d3c877b8"
+        },
+        {
+          "version": "d9de822a30cde168d534fd50b9a02c7c5e57e37f",
+          "buildVersion": "69",
+          "date": "2026-12-20T16:34:40-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d9de822a30cde168d534fd50b9a02c7c5e57e37f-2c2bc127d0dd.tipa",
+          "size": 25276174,
+          "sha256": "2c2bc127d0dde5a551a6b2816f595854a5a194715f0feebd2dbf75456bbbcf24"
+        },
+        {
+          "version": "v1.7.4",
+          "buildVersion": "67",
+          "date": "2026-12-18T13:25:09-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
+          "size": 20670490,
+          "sha256": "bc283c5c4fe074616add2367fa63731050e395c2ecbb2644d441b87444bdc018"
+        },
+        {
+          "version": "736d81115d7b0c5e50ec3714375e535a90ce0bcd",
+          "buildVersion": "65",
+          "date": "2026-12-17T16:51:55-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-6518554b5b1b.ipa",
+          "size": 20670469,
+          "sha256": "6518554b5b1bb9484acaa0389ea98fc94da91a86b9c4f4c1ea73079063153f7e"
+        },
+        {
+          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
+          "buildVersion": "64",
+          "date": "2026-12-17T14:33:17-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-4e270fb4fb6a.tipa",
+          "size": 20763060,
+          "sha256": "4e270fb4fb6a89227b0ec6e6e43fa78aeee5b126532c5ee144eb4b6effac02b2"
+        },
+        {
+          "version": "f81f4417f14e087ab4441c63c6ab6b179d7494ee",
+          "buildVersion": "63",
+          "date": "2026-12-17T12:23:28-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f81f4417f14e087ab4441c63c6ab6b179d7494ee-1b3be4f3c2ed.tipa",
+          "size": 20755844,
+          "sha256": "1b3be4f3c2edf256bc73896a4f7fff48ae4c329c196659133d4b0b02f272582e"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.7.6",
+      "versionDate": "2026-12-23T12:33:53-05:00",
+      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
+      "size": 25531745
+    },
+    {
+      "name": "WQFiles",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "WQFiles\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/cz.kolbi.wqfiles-31baa49aa716.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.9.91-preview-128",
+          "buildVersion": "160",
+          "date": "2026-12-23T11:16:26-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91-preview-128/WQFiles.ipa",
+          "size": 4372892,
+          "sha256": "98fce017787d09e5dc036242c697acf994363a8bd87d26964d45282a0064abcf"
+        },
+        {
+          "version": "v0.9.91",
+          "buildVersion": "160",
+          "date": "2026-12-23T09:59:39-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "size": 4370774,
+          "sha256": "10d678ca6abefae0c0b6591a73ea2c2e4e179846b62710c03edd136a5ae90759"
+        },
+        {
+          "version": "v0.9.90-preview-101",
+          "buildVersion": "144",
+          "date": "2026-12-22T11:19:02-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90-preview-101/WQFiles.ipa",
+          "size": 4327648,
+          "sha256": "bb140a97c8b9da50827fc5f852186b05551e46b9358ca4966ea0b1b29ed5aa8c"
+        },
+        {
+          "version": "v0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22T07:24:13-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
+          "sha256": "b7ea6801a788bc3c912b222abfe83194766fa65a2137135dfda799ed5993e386"
+        },
+        {
+          "version": "v0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20T10:32:46-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537,
+          "sha256": "426153a269666d9209240994b8edf4e5ac6aa1824dea0a3a1adbb053257d20ff"
+        },
+        {
+          "version": "v0.9.75",
+          "buildVersion": "141",
+          "date": "2026-12-18T12:00:09-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+          "size": 4056626,
+          "sha256": "8046962eaa844c6ebf930c0c147364bff81204a03ab9c153ca024e3c6a551f4b"
+        },
+        {
+          "version": "v0.9.74-preview-114",
+          "buildVersion": "140",
+          "date": "2026-12-17T12:25:58-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-114/WQFiles.ipa",
+          "size": 4040482,
+          "sha256": "09082c3cd2e8ee0197ef136878798359e4753395b047d049e629cf03ef3af43e"
+        },
+        {
+          "version": "v0.9.74-preview-113",
+          "buildVersion": "140",
+          "date": "2026-12-17T09:26:07-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-113/WQFiles.ipa",
+          "size": 4034215,
+          "sha256": "996b9bf74012733869935f3adb618596524ac96fb255499b7b6715480c1b8392"
+        },
+        {
+          "version": "v0.9.74",
+          "buildVersion": "140",
+          "date": "2026-12-17T07:20:40-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "size": 4032978,
+          "sha256": "91cbc99f016d9cf517da5e872663a5d5619553c913e24e63da6f463cd9bc6ccf"
+        },
+        {
+          "version": "v0.9.73-preview-sdk27.1",
+          "buildVersion": "139",
+          "date": "2026-12-17T05:50:35-05:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27.1/WQFiles.ipa",
+          "size": 4020538,
+          "sha256": "22efcf1645c306412ef08d527d18de6468983ee74af0fe7f5862447cb51cd871"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.9.91-preview-128",
+      "versionDate": "2026-12-23T11:16:26-05:00",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91-preview-128/WQFiles.ipa",
+      "size": 4372892
+    },
+    {
+      "name": "Vesper",
+      "bundleIdentifier": "app.vesper",
+      "developerName": "DjangoCustard225",
+      "subtitle": "GitHub project request: DjangoCustard225/Vesper.",
+      "localizedDescription": "GitHub project request: DjangoCustard225/Vesper.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.vesper-1c86b7471c25.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.7",
+          "buildVersion": "83",
+          "date": "2026-12-23T10:46:44-05:00",
+          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.7/Vesper.ipa",
+          "size": 18092871,
+          "sha256": "08b972e9ae738877b9052e527ba76b99aa1c5f9b5d12c8c8d8c17395cdaeeb79"
+        },
+        {
+          "version": "0.7",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "Vesper is a media player for iOS.\n\n• Browse movies and shows with cast, ratings and related titles.\n• Stream from Stremio add-ons or your own Usenet provider.\n• Use the built-in player, or hand off to VLC, Infuse or Outplayer.\n• Download titles to watch offline.\n• Home Screen widgets for Continue Watching, Up Next and your Library.\n• Back up your library, add-ons and API keys, and sync your history with Trakt or SIMKL.\n\nVesper has no ads or analytics and doesn't include any content. Requires iOS 27 or later.",
+          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/latest/download/Vesper.ipa",
+          "size": 18092871,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v0.6",
+          "buildVersion": "60",
+          "date": "2026-12-18T05:36:14-05:00",
+          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.6/Vesper.ipa",
+          "size": 17891615,
+          "sha256": "7d625754f8bd165cb0ddf3850ac59e5c20ed69dacce62bd79179ff2d109d9a03"
+        },
+        {
+          "version": "v0.5.4",
+          "buildVersion": "54",
+          "date": "2026-11-22T09:38:06-05:00",
+          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.5.4/Vesper.ipa",
+          "size": 15884030,
+          "sha256": "4f91dd7d4ae2fd3cabd5d086bdf4c76423da3514cbf163267fd0f8111aa26bae"
+        },
+        {
+          "version": "0.5.3",
+          "buildVersion": "53",
+          "date": "2026-11-13T08:32:40-05:00",
+          "localizedDescription": "- Faster Usenet streaming, with quicker starts and fewer stalls.",
+          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.5.3/Vesper.ipa",
+          "size": 15965950,
+          "sha256": "1c86b7471c251703146cc3a75aaf2c2d82b3afe0f09fdfb2e27d31ea1dfaa0c3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.7",
+      "versionDate": "2026-12-23T10:46:44-05:00",
+      "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.7/Vesper.ipa",
+      "size": 18092871
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "localizedDescription": "AltLoad\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v3.0.0",
+          "buildVersion": "29",
+          "date": "2026-12-23T09:36:41-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
+          "size": 17084938,
+          "sha256": "acc76ddaae64d60961b9dac21c618d301903544ed3d8fcf8cdfcc24ae84f144d"
+        },
+        {
+          "version": "3.0.0",
+          "date": "2026-12-22T12:13:29-05:00",
+          "localizedDescription": "## AltLoad 3.0.0\n\nPairing and sign-in fixes, a developer portal, widgets, news, and an AltLoad that refreshes itself.\n\n### New\n- **AltLoad refreshes itself.** Sign AltLoad with your own Apple ID, and it refreshes and updates like your other apps. A copy from altload.org can install one for you and hand over your settings.\n- **Developer Portal.** Certificates, App IDs, devices, app groups and profiles in one place, in Tools. Export your `.p12` and `.mobileprovision`, with a password you choose.\n- **Widgets.** See how many days your apps have left on the Home Screen and Lock Screen. They need an AltLoad signed with your own Apple ID.\n- **News.** Posts from your sources on one page. iContain and Odysseus are in AltLoad's source.\n- **App data backups.** Back up an app's data without removing the app, put it back, or export it as a `.zip`.\n- **A look before you install.** AltLoad compares an app from a source with what the source says, and shows what it may use. App pages have screenshots and permissions.\n- **Look inside an IPA.** Its files, Info.plist, entitlements and libraries.\n- **Refresh All, refresh history and reminders** before an app expires.\n- **Make room.** When a free Apple ID already has 3 apps, pick one to deactivate and go on.\n- **Error help.** Common errors come with what they mean and what to do.\n- **Connection Details**, profiles on this iPhone, AltLoad's own files, signed IPA export, and opening an app after it's installed.\n- **Shortcuts for mobile data.** Airplane Mode is still the default.\n- **Account file.** Move your Apple IDs and signing keys to another iPhone in a file locked with a password.\n\n### Fixed\n- Pairing stopped when iOS dropped the first connection. AltLoad now keeps waiting and offers a fresh pairing.\n- Files that were listed but couldn't be picked.\n- Sign-in with anisette servers that Apple treats as a very old Mac. You may be asked for a code once after updating.\n- Sign-in stopping at \"environment mismatch\" (-29004). AltLoad now makes new sign-in data when Apple refuses it, and tries the next server if that doesn't help ([#49](https://github.com/mirazbakis/AltLoad/issues/49), [#50](https://github.com/mirazbakis/AltLoad/issues/50)).\n- Restarting the tunnel could fail with \"Address already in use\". When another app holds the tunnel, AltLoad now says so.\n- JIT shows why iOS wouldn't open an app, and tries once more.\n- \"Permission denied\" when signing some IPAs.\n- Scrolling on the Install tab works differently on iOS 17, where it could get stuck.\n\n### Changed\n- The stores, AltLoad and iContain are always signed with your Apple ID.\n\n<!-- built:1798036463 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
+          "size": 17084938,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.9.0",
+          "buildVersion": "28",
+          "date": "2026-12-21T13:15:22-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
+          "size": 15765806,
+          "sha256": "f4710815b4185b1af0b5b3438f213373bcedf1fee86eb30df5b5fe3b9fdfd904"
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-12-21T09:14:29-05:00",
+          "localizedDescription": "## AltLoad 2.9.0\n\nChange IPAs before you install them, and use AltLoad in 7 more languages.\n\n### New\n- **Customize an IPA.** Before installing an IPA you added, change its name, icon, bundle ID, version, minimum iOS and appearance, edit its Info.plist and entitlements, take out parts you don't need, and turn Liquid Glass on or off.\n- **Tweaks.** Add `.dylib`, `.deb` and `.zip` tweaks to an IPA. AltLoad points them at the right place inside the app and adds ElleKit when a tweak needs Substrate.\n- **Save the result.** Export the changed app as an IPA, or save the settings to use on another app. Refreshes and updates keep your changes, and a new bundle ID installs a second copy.\n- **Arabic, Thai, Polish, Dutch, Ukrainian, Swedish and Romanian.** AltLoad is now in 25 languages, with Arabic shown right to left. Pick yours in Settings › Language.\n- **JIT for apps made for StikDebug.** Apps such as LiveContainer can ask AltLoad for JIT with a `stikjit://` link.\n- **More anisette servers.** iloader's server and two others are in the list.\n\n### Changed\n- The built-in stores are never customized, so they always install as they are.\n\n<!-- built:1797862323 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
+          "size": 15765806,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.8.0",
+          "buildVersion": "27",
+          "date": "2026-12-20T08:45:16-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
+          "size": 14289219,
+          "sha256": "e1d681e44f92cba64e1a76e8e0af9acbc2034a7e03f6c3c014931aa4062c16ec"
+        },
+        {
+          "version": "2.8.0",
+          "date": "2026-12-20T05:53:07-05:00",
+          "localizedDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n- **Choose when to check for updates.** Settings › Updates turns the automatic check on or off, and has a Check Now button. AltLoad also says when the release you have was updated since you installed it.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.\n- **SideStore asked you to sign in anyway.** SideStore and SideStore Nightly clear their sign-in when they first open, and that also removed the one AltLoad gave them. They now open signed in, with the same certificate. If yours is signed out, install it again over the one you have.\n\n<!-- built:1797774118 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
+          "size": 14289219,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.7.0",
+          "buildVersion": "26",
+          "date": "2026-12-19T13:54:08-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775,
+          "sha256": "af14e3f7965794a24dac2b4c6097aa311f244ca5b5a7a1ac0c4c0d001dfe2d22"
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-12-19T13:54:08-05:00",
+          "localizedDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v2.6.0",
+          "buildVersion": "25",
+          "date": "2026-12-19T00:55:12-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "sha256": "f876fd25ae6ab58c9a68197991fafd7530ffae77b4b918f2e8851cba0efdc68e"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-12-19T00:55:12-05:00",
+          "localizedDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v3.0.0",
+      "versionDate": "2026-12-23T09:36:41-05:00",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
+      "size": 17084938
+    },
+    {
+      "name": "NusaNX",
+      "bundleIdentifier": "com.nusanx.studio",
+      "developerName": "optimalabsistem",
+      "localizedDescription": "NusaNX\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nusanx.studio-feded6fb2265.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "NusaNX-0.5",
+          "buildVersion": "50",
+          "date": "2026-12-23T08:15:07-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
+          "size": 12739643,
+          "sha256": "ac3c869347907f7b6e09bab939de1a2c63f992cf68a54623f2bc5cc33fec48da"
+        },
+        {
+          "version": "NusaNX-0.4",
+          "buildVersion": "40",
+          "date": "2026-12-12T22:28:35-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
+          "size": 12293158,
+          "sha256": "ce431fefe99f7510782cba56c26f7f2ed176804e20cad7847e0c297e259ce8b8"
+        },
+        {
+          "version": "NusaNX-0.3.1",
+          "buildVersion": "4",
+          "date": "2026-11-29T06:54:38-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
+          "size": 11600073,
+          "sha256": "85accee38e065dab4e78ae969665ae774ee1475b4f623c003b1a10ea7c9082bb"
+        },
+        {
+          "version": "NusaNX-0.3",
+          "buildVersion": "3",
+          "date": "2026-11-28T09:35:58-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3/NusaNX.0.3.ipa",
+          "size": 11544337,
+          "sha256": "a90668fc841f0cf5918ee9a5c5872a9b880f1045926f43acb1c813f641158cc6"
+        },
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-11-18T10:08:38-05:00",
+          "localizedDescription": "## Fixed & Improved",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/v0.1.1-beta/NusaNX.0.1.1.Beta.ipa",
+          "size": 4820492,
+          "sha256": "feded6fb2265381c1ec011148f4322fadea141cab6ad495bdbb6fe11b14f0a5a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "NusaNX-0.5",
+      "versionDate": "2026-12-23T08:15:07-05:00",
+      "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
+      "size": 12739643
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "subtitle": "GitHub project request: team-spotube/spotube.",
+      "localizedDescription": "GitHub project request: team-spotube/spotube.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.spotube.spotube.Spotube-76b9437bb03e.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-23T07:00:03-05:00",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+          "size": 48108818,
+          "sha256": "76b9437bb03e7de785291d8c62820849af195609fb168d0d086c7b60af3adea0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0",
+      "versionDate": "2026-12-23T07:00:03-05:00",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+      "size": 48108818
+    },
     {
       "name": "TU Test",
       "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
@@ -253,64 +1100,6 @@
       "size": 29619872
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1611",
-          "date": "2026-12-23T03:51:58-05:00",
-          "localizedDescription": "iCube nightly #1611 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1611.ipa",
-          "size": 146677708,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-23T03:51:58-05:00",
-      "versionDescription": "iCube nightly #1611 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1611.ipa",
-      "size": 146677708
-    },
-    {
       "name": "WQManager",
       "bundleIdentifier": "mumu.pduola.WQManager",
       "developerName": "hseons",
@@ -408,104 +1197,6 @@
       "versionDate": "2026-12-23T03:08:16-05:00",
       "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
       "size": 1885247
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "0.2.233-xbox-1",
-          "buildVersion": "233",
-          "date": "2026-12-23T00:08:14-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-1/Madeira.Nightly.0.2.233.Xbox.1.ipa",
-          "size": 402454496,
-          "sha256": "2141262b91f6647cffcde1227ecdc90055d4a04b2133818a0b5e1d3bc8262f37"
-        },
-        {
-          "version": "0.2.233-og",
-          "buildVersion": "233",
-          "date": "2026-12-22T21:41:13-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-og/Madeira.Nightly.233.og.ipa",
-          "size": 397513957,
-          "sha256": "29508970425f1699cd232a2b7141ad5e4e4382757660f35748e9d33e3274263e"
-        },
-        {
-          "version": "0.2.232-og",
-          "buildVersion": "232",
-          "date": "2026-12-22T16:13:35-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
-          "size": 397394889,
-          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1"
-        },
-        {
-          "version": "0.2.231-og",
-          "buildVersion": "231",
-          "date": "2026-12-22T11:27:33-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
-          "size": 366628643,
-          "sha256": "9d126c2189cc46c188db1f72473a66c7f08e51b844843a52a3ed9b6ed557062c"
-        },
-        {
-          "version": "0.2.230-og",
-          "buildVersion": "230",
-          "date": "2026-12-22T05:31:06-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
-          "size": 366405722,
-          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb"
-        },
-        {
-          "version": "xbox-test-4",
-          "buildVersion": "227",
-          "date": "2026-12-22T04:00:42-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
-          "size": 370252987,
-          "sha256": "ae51d7cfa4c6597b87d3b29a950e8ad68e6e48624d4b4ebbde1c2679025fb6bc"
-        },
-        {
-          "version": "0.2.229-og",
-          "buildVersion": "229",
-          "date": "2026-12-22T00:53:36-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
-          "size": 366330653,
-          "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3"
-        },
-        {
-          "version": "0.2.225-og",
-          "buildVersion": "225",
-          "date": "2026-12-21T14:00:12-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
-          "size": 365300883,
-          "sha256": "d387d2f352ae518812546bea36a9ef864d3481102fbd3b23db2648fc40241ec6"
-        },
-        {
-          "version": "0.2.224-og",
-          "buildVersion": "224",
-          "date": "2026-12-21T12:49:23-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
-          "size": 365288724,
-          "sha256": "0a9e889ac99d2873ad54e709749990dc4bfd34d0dfa9a5e91f311e275af5b15e"
-        },
-        {
-          "version": "0.2.221-og",
-          "buildVersion": "221",
-          "date": "2026-12-20T10:34:23-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.221-og/Madeira.Nightly.221.og.ipa",
-          "size": 362005937,
-          "sha256": "02ccfefba4b3c07264c08a11683cfe00e6153c0cc5466ca9c9e9acc525ff29ce"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.2.233-xbox-1",
-      "versionDate": "2026-12-23T00:08:14-05:00",
-      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-1/Madeira.Nightly.0.2.233.Xbox.1.ipa",
-      "size": 402454496
     },
     {
       "name": "X++",
@@ -725,82 +1416,6 @@
       "size": 130097628
     },
     {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.63",
-          "buildVersion": "102",
-          "date": "2026-12-23T00:00:00-05:00",
-          "localizedDescription": "• 修复：触碰播放器时闪退\n• 滑动后封面正常显示\n• 漫画：Komga、本地漫画文件和仿真翻页\n• 小说显示插图，朗读不再停顿\n• 视频播放列表\n• RSS 支持脚本、分类和搜索\n• 从文件导入歌曲\n• 搜索和设置更随心\n• 弹幕和字幕更准确\n• 播放、来源和其他修复\n\n• Fixed: Crash When Touching the Player\n• Covers Load Again After Scrolling\n• Comics: Komga, Your Own Files and Page Curl\n• Novels with Pictures, and Read Aloud Without Pauses\n• Playlists for Videos\n• RSS from Scripts, with Categories and Search\n• Import Songs from a File\n• Search and Settings, Your Way\n• Danmaku and Subtitles That Match\n• Playback, Sources and Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.63/Yingxia-1.8.63-ios.ipa",
-          "size": 260469973,
-          "sha256": "aadcad583b5c9e51299dc361d6e1cead3527896bcf3ad7253312eefc32c9725e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.61",
-          "buildVersion": "100",
-          "date": "2026-12-22T00:00:00-05:00",
-          "localizedDescription": "• 助手可以管理漫画、小说和音乐源\n• 所有源按计划更新，并说明哪些失败\n• 全新换源面板，作品可自定搜索\n• “现在观看”可加分类栏目，历史记录随你掌控\n• 字幕优先级、隐藏极速线路，播放中直接选季\n• 检测直播源，记住能播的线路\n• 网盘漫画库与新章节角标\n• 按网络设置音质、歌词模糊与播客新集提醒\n• 小说：更易唤出菜单，阅读进度不再倒退\n• 播放及其他修复\n\n• The Assistant Manages Comic, Book and Music Sources\n• Every Source Updates on Schedule, and Says What Failed\n• A New Change Source and Your Own Title Search\n• Category Rows on Watch Now, and History Your Way\n• Subtitle Priority, Hide Fast Lines and Seasons in the Player\n• Check Live Sources and Remembered Lines\n• Cloud Comic Libraries and New-Chapter Badges\n• Audio Quality per Network, Lyrics Blur and Podcast Alerts\n• Novels: An Easier Menu and a Reading Place That Stays\n• Playback and Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
-          "size": 259463961,
-          "sha256": "7d4b34cda87f5719f4d2feaf425fc52d5553e747ad4a30729ee6afac5bebed0d",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.59",
-          "buildVersion": "98",
-          "date": "2026-12-21T00:00:00-05:00",
-          "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
-          "size": 255200387,
-          "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.58",
-          "buildVersion": "97",
-          "date": "2026-12-20T00:00:00-05:00",
-          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
-          "size": 251686438,
-          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.57",
-          "buildVersion": "96",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
-          "size": 250325534,
-          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
-        }
-      },
-      "version": "1.8.63",
-      "versionDate": "2026-12-23T00:00:00-05:00",
-      "versionDescription": "• 修复：触碰播放器时闪退\n• 滑动后封面正常显示\n• 漫画：Komga、本地漫画文件和仿真翻页\n• 小说显示插图，朗读不再停顿\n• 视频播放列表\n• RSS 支持脚本、分类和搜索\n• 从文件导入歌曲\n• 搜索和设置更随心\n• 弹幕和字幕更准确\n• 播放、来源和其他修复\n\n• Fixed: Crash When Touching the Player\n• Covers Load Again After Scrolling\n• Comics: Komga, Your Own Files and Page Curl\n• Novels with Pictures, and Read Aloud Without Pauses\n• Playlists for Videos\n• RSS from Scripts, with Categories and Search\n• Import Songs from a File\n• Search and Settings, Your Way\n• Danmaku and Subtitles That Match\n• Playback, Sources and Other Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.63/Yingxia-1.8.63-ios.ipa",
-      "size": 260469973
-    },
-    {
       "name": "iFly",
       "bundleIdentifier": "com.joemattiello.iFly",
       "developerName": "Provenance Emu",
@@ -840,12 +1455,12 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1798018269",
-          "marketingVersion": "1.0.0+1798018269",
+          "buildVersion": "1798063426",
+          "marketingVersion": "1.0.0+1798063426",
           "date": "2026-12-23T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1798018269) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798018269/iFly-1.0.0-1798018269.ipa",
-          "size": 111861017,
+          "localizedDescription": "iFly 1.0.0 (build 1798063426) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798063426/iFly-1.0.0-1798063426.ipa",
+          "size": 111916540,
           "minOSVersion": "17.4"
         }
       ],
@@ -855,9 +1470,9 @@
       },
       "version": "1.0.0",
       "versionDate": "2026-12-23T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1798018269) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798018269/iFly-1.0.0-1798018269.ipa",
-      "size": 111861017
+      "versionDescription": "iFly 1.0.0 (build 1798063426) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798063426/iFly-1.0.0-1798063426.ipa",
+      "size": 111916540
     },
     {
       "name": "RewindBox",
@@ -974,6 +1589,102 @@
       "size": 373145082
     },
     {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "subtitle": "Use your iPhone and computers together.",
+      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
+      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "154",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
+          "size": 5707204,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.5",
+          "buildVersion": "132",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+          "size": 4517062,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.4",
+          "buildVersion": "126",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "size": 4414945,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "buildVersion": "121",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "size": 4315769,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "46",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
+          "size": 2732258,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
+          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
+          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
+          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
+          "NSMicrophoneUsageDescription": "Send this microphone's sound to your computer, while you let it.",
+          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-23T00:00:00-05:00",
+      "versionDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
+      "size": 5707204
+    },
+    {
       "name": "Provenance Alpha",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
       "developerName": "Provenance-EMU",
@@ -985,12 +1696,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11774",
-          "marketingVersion": "3.4.0-alpha.20261223.5c8074e",
+          "buildVersion": "11784",
+          "marketingVersion": "3.4.0-alpha.20261223.66c37db",
           "date": "2026-12-23T00:00:00-05:00",
-          "localizedDescription": "Alpha build 5c8074e · 2026-12-23\n\nChanges in this build:\n• fix: keep iFly in the shared sideload feeds (#4125)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build 66c37db · 2026-12-23\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#4131)\n• Frame the paused game and adapt SkinKit controls to light and dark appearance (#4130)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827364817,
+          "size": 827328512,
           "minOSVersion": "17.0"
         }
       ],
@@ -1007,9 +1718,9 @@
       },
       "version": "3.4.0",
       "versionDate": "2026-12-23T00:00:00-05:00",
-      "versionDescription": "Alpha build 5c8074e · 2026-12-23\n\nChanges in this build:\n• fix: keep iFly in the shared sideload feeds (#4125)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "versionDescription": "Alpha build 66c37db · 2026-12-23\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#4131)\n• Frame the paused game and adapt SkinKit controls to light and dark appearance (#4130)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 827364817
+      "size": 827328512
     },
     {
       "name": "Ultimate Lemmix",
@@ -1189,103 +1900,33 @@
       "size": 11733491
     },
     {
-      "name": "reynard-browser",
-      "bundleIdentifier": "com.minh-ton.Reynard",
-      "developerName": "minh-ton",
-      "subtitle": "GitHub project request: minh-ton/reynard-browser.",
-      "localizedDescription": "GitHub project request: minh-ton/reynard-browser.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.minh-ton.Reynard-2d9e11a843b9.png",
-      "category": "utilities",
+      "name": "DRIV3R-for-iOS",
+      "bundleIdentifier": "com.bc.driv3rios",
+      "developerName": "b4ttycre4se",
+      "subtitle": "GitHub project request: b4ttycre4se/DRIV3R-for-iOS.",
+      "localizedDescription": "GitHub project request: b4ttycre4se/DRIV3R-for-iOS.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bc.driv3rios-32dac09cbf72.png",
+      "category": "other",
       "versions": [
         {
-          "version": "0.26.0",
-          "buildVersion": "a61e151",
-          "date": "2026-12-22T19:21:01-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
-          "size": 111399222,
-          "sha256": "bcbf353344f60096579cb3bb21f41402910cecb25bcf9f09310b2bc1879c108b"
-        },
-        {
-          "version": "0.25.1",
-          "buildVersion": "b23e5be",
-          "date": "2026-12-15T10:21:21-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
-          "size": 111193083,
-          "sha256": "22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510"
-        },
-        {
-          "version": "0.25.0",
-          "buildVersion": "1b0bde3",
-          "date": "2026-12-13T04:56:25-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
-          "size": 111195074,
-          "sha256": "8a675b68e54724994cce0882ce72bddc6d5d8b90f69d4adb88fbe8aa411e573a"
-        },
-        {
-          "version": "0.24.3",
-          "buildVersion": "7c091b9",
-          "date": "2026-12-06T18:57:57-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
-          "size": 115490665,
-          "sha256": "a395736047a77679f31dd80da678f720489c1fb7cd1f79d6dc2e200368cf61cb"
-        },
-        {
-          "version": "0.24.2",
-          "buildVersion": "d9ef102",
-          "date": "2026-12-06T05:07:14-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard-Jailbroken.ipa",
-          "size": 115489985,
-          "sha256": "1bab7b1647e27afcf177724668a7285e5ae1ce00a44896f01d917f15d3c4b391"
-        },
-        {
-          "version": "0.23.3",
-          "buildVersion": "337bc70",
-          "date": "2026-11-29T08:40:49-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
-          "size": 115523706,
-          "sha256": "159d74100b889a7b85682a7be20c37c31c2fbaac410edf96fe5ba7fde32e63a5"
-        },
-        {
-          "version": "0.23.1",
-          "buildVersion": "559d2f4",
-          "date": "2026-11-28T04:07:45-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard-Jailbroken.ipa",
-          "size": 115533132,
-          "sha256": "da2c4b98aa3cd35b3b1318f97e29d9eef91d144c970549e03b481b1acce1b91b"
-        },
-        {
-          "version": "0.22.1",
-          "buildVersion": "2222a37",
-          "date": "2026-11-17T21:02:47-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard-Jailbroken.ipa",
-          "size": 113691187,
-          "sha256": "6f5a454aa53922b7ebab3b110f25871fadaf39b36f75ab324734386d2cafefbd"
-        },
-        {
-          "version": "0.22.0",
-          "buildVersion": "fde6cbf",
-          "date": "2026-11-17T08:13:13-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard-Jailbroken.ipa",
-          "size": 113691895,
-          "sha256": "193375cf9d5743f4d5887c198c75d34631bf7381561a6eff60a79b2fc0c04709"
-        },
-        {
-          "version": "0.21.0",
-          "buildVersion": "85a507c",
-          "date": "2026-11-10T11:07:30-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard-Jailbroken.ipa",
-          "size": 111536266,
-          "sha256": "023d868ae9d3019031f6fe5552fc61d25aae0c7837d6c5936d6d76fd262e2ec7"
+          "version": "1.0.1",
+          "buildVersion": "1051",
+          "date": "2026-12-22T19:15:02-05:00",
+          "localizedDescription": "A small update to the unofficial iPhone and iPad port of **DRIV3R** (PC), improving the touch controls in story mode. No game files are included.",
+          "downloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+          "size": 227307424,
+          "sha256": "32dac09cbf72a80685c0a03c05fbf571d36327d5d107e139f9dce8ce2d986099"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.26.0",
-      "versionDate": "2026-12-22T19:21:01-05:00",
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
-      "size": 111399222
+      "version": "1.0.1",
+      "versionDate": "2026-12-22T19:15:02-05:00",
+      "versionDescription": "A small update to the unofficial iPhone and iPad port of **DRIV3R** (PC), improving the touch controls in story mode. No game files are included.",
+      "downloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+      "size": 227307424
     },
     {
       "name": "Zeus",
@@ -1694,111 +2335,6 @@
       "size": 7142403
     },
     {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "Your iPhone is the computer now.",
-      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
-      "tintColor": "#4C8DFF",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "3.0.0",
-          "date": "2026-12-22T12:13:29-05:00",
-          "localizedDescription": "## AltLoad 3.0.0\n\nPairing and sign-in fixes, a developer portal, widgets, news, and an AltLoad that refreshes itself.\n\n### New\n- **AltLoad refreshes itself.** Sign AltLoad with your own Apple ID, and it refreshes and updates like your other apps. A copy from altload.org can install one for you and hand over your settings.\n- **Developer Portal.** Certificates, App IDs, devices, app groups and profiles in one place, in Tools. Export your `.p12` and `.mobileprovision`, with a password you choose.\n- **Widgets.** See how many days your apps have left on the Home Screen and Lock Screen. They need an AltLoad signed with your own Apple ID.\n- **News.** Posts from your sources on one page. iContain and Odysseus are in AltLoad's source.\n- **App data backups.** Back up an app's data without removing the app, put it back, or export it as a `.zip`.\n- **A look before you install.** AltLoad compares an app from a source with what the source says, and shows what it may use. App pages have screenshots and permissions.\n- **Look inside an IPA.** Its files, Info.plist, entitlements and libraries.\n- **Refresh All, refresh history and reminders** before an app expires.\n- **Make room.** When a free Apple ID already has 3 apps, pick one to deactivate and go on.\n- **Error help.** Common errors come with what they mean and what to do.\n- **Connection Details**, profiles on this iPhone, AltLoad's own files, signed IPA export, and opening an app after it's installed.\n- **Shortcuts for mobile data.** Airplane Mode is still the default.\n- **Account file.** Move your Apple IDs and signing keys to another iPhone in a file locked with a password.\n\n### Fixed\n- Pairing stopped when iOS dropped the first connection. AltLoad now keeps waiting and offers a fresh pairing.\n- Files that were listed but couldn't be picked.\n- Sign-in with anisette servers that Apple treats as a very old Mac. You may be asked for a code once after updating.\n- \"Permission denied\" when signing some IPAs.\n- Scrolling on the Install tab works differently on iOS 17, where it could get stuck.\n\n### Changed\n- The stores, AltLoad and iContain are always signed with your Apple ID.\n\n<!-- built:1797959443 -->",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-          "size": 17076506,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v3.0.0",
-          "buildVersion": "29",
-          "date": "2026-12-22T12:13:29-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-          "size": 17076506,
-          "sha256": "003c5572712d113def1041a8170ea40231c04c38e3feab1c43a57fd3d157b007"
-        },
-        {
-          "version": "v2.9.0",
-          "buildVersion": "28",
-          "date": "2026-12-21T13:15:22-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
-          "size": 15765806,
-          "sha256": "f4710815b4185b1af0b5b3438f213373bcedf1fee86eb30df5b5fe3b9fdfd904"
-        },
-        {
-          "version": "2.9.0",
-          "date": "2026-12-21T09:14:29-05:00",
-          "localizedDescription": "## AltLoad 2.9.0\n\nChange IPAs before you install them, and use AltLoad in 7 more languages.\n\n### New\n- **Customize an IPA.** Before installing an IPA you added, change its name, icon, bundle ID, version, minimum iOS and appearance, edit its Info.plist and entitlements, take out parts you don't need, and turn Liquid Glass on or off.\n- **Tweaks.** Add `.dylib`, `.deb` and `.zip` tweaks to an IPA. AltLoad points them at the right place inside the app and adds ElleKit when a tweak needs Substrate.\n- **Save the result.** Export the changed app as an IPA, or save the settings to use on another app. Refreshes and updates keep your changes, and a new bundle ID installs a second copy.\n- **Arabic, Thai, Polish, Dutch, Ukrainian, Swedish and Romanian.** AltLoad is now in 25 languages, with Arabic shown right to left. Pick yours in Settings › Language.\n- **JIT for apps made for StikDebug.** Apps such as LiveContainer can ask AltLoad for JIT with a `stikjit://` link.\n- **More anisette servers.** iloader's server and two others are in the list.\n\n### Changed\n- The built-in stores are never customized, so they always install as they are.\n\n<!-- built:1797862323 -->",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
-          "size": 15765806,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.8.0",
-          "buildVersion": "27",
-          "date": "2026-12-20T08:45:16-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
-          "size": 14289219,
-          "sha256": "e1d681e44f92cba64e1a76e8e0af9acbc2034a7e03f6c3c014931aa4062c16ec"
-        },
-        {
-          "version": "2.8.0",
-          "date": "2026-12-20T05:53:07-05:00",
-          "localizedDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n- **Choose when to check for updates.** Settings › Updates turns the automatic check on or off, and has a Check Now button. AltLoad also says when the release you have was updated since you installed it.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.\n- **SideStore asked you to sign in anyway.** SideStore and SideStore Nightly clear their sign-in when they first open, and that also removed the one AltLoad gave them. They now open signed in, with the same certificate. If yours is signed out, install it again over the one you have.\n\n<!-- built:1797774118 -->",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
-          "size": 14289219,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "2.7.0",
-          "date": "2026-12-19T13:54:08-05:00",
-          "localizedDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
-          "size": 13782775,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.7.0",
-          "buildVersion": "26",
-          "date": "2026-12-19T13:54:08-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
-          "size": 13782775,
-          "sha256": "af14e3f7965794a24dac2b4c6097aa311f244ca5b5a7a1ac0c4c0d001dfe2d22"
-        },
-        {
-          "version": "2.6.0",
-          "date": "2026-12-19T00:55:12-05:00",
-          "localizedDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-          "size": 13624072,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v2.6.0",
-          "buildVersion": "25",
-          "date": "2026-12-19T00:55:12-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-          "size": 13624072,
-          "sha256": "f876fd25ae6ab58c9a68197991fafd7530ffae77b4b918f2e8851cba0efdc68e"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
-          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
-        }
-      },
-      "version": "3.0.0",
-      "versionDate": "2026-12-22T12:13:29-05:00",
-      "versionDescription": "## AltLoad 3.0.0\n\nPairing and sign-in fixes, a developer portal, widgets, news, and an AltLoad that refreshes itself.\n\n### New\n- **AltLoad refreshes itself.** Sign AltLoad with your own Apple ID, and it refreshes and updates like your other apps. A copy from altload.org can install one for you and hand over your settings.\n- **Developer Portal.** Certificates, App IDs, devices, app groups and profiles in one place, in Tools. Export your `.p12` and `.mobileprovision`, with a password you choose.\n- **Widgets.** See how many days your apps have left on the Home Screen and Lock Screen. They need an AltLoad signed with your own Apple ID.\n- **News.** Posts from your sources on one page. iContain and Odysseus are in AltLoad's source.\n- **App data backups.** Back up an app's data without removing the app, put it back, or export it as a `.zip`.\n- **A look before you install.** AltLoad compares an app from a source with what the source says, and shows what it may use. App pages have screenshots and permissions.\n- **Look inside an IPA.** Its files, Info.plist, entitlements and libraries.\n- **Refresh All, refresh history and reminders** before an app expires.\n- **Make room.** When a free Apple ID already has 3 apps, pick one to deactivate and go on.\n- **Error help.** Common errors come with what they mean and what to do.\n- **Connection Details**, profiles on this iPhone, AltLoad's own files, signed IPA export, and opening an app after it's installed.\n- **Shortcuts for mobile data.** Airplane Mode is still the default.\n- **Account file.** Move your Apple IDs and signing keys to another iPhone in a file locked with a password.\n\n### Fixed\n- Pairing stopped when iOS dropped the first connection. AltLoad now keeps waiting and offers a fresh pairing.\n- Files that were listed but couldn't be picked.\n- Sign-in with anisette servers that Apple treats as a very old Mac. You may be asked for a code once after updating.\n- \"Permission denied\" when signing some IPAs.\n- Scrolling on the Install tab works differently on iOS 17, where it could get stuck.\n\n### Changed\n- The stores, AltLoad and iContain are always signed with your Apple ID.\n\n<!-- built:1797959443 -->",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-      "size": 17076506
-    },
-    {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
@@ -1931,104 +2467,6 @@
       "versionDescription": "### The Next Step in Browsing\n\n- Redesigned navigation uniting Illustrations, Manga, Novels, and Artists across Home, Rankings, Feed, Me, and Search\n- Added smooth zoom transitions across the app with edge-swipe and pull-down dismissal\n- Added Recommended Artists in Home and Continue Reading shelves for Manga and Novels\n- Added per-category Ranking customization with drag-to-reorder\n- Unified Feed across followed works and Watchlist with quick filtering via the top artist bar\n- Reorganized Bookmarks into Illustrations·Manga, Novels, and Watchlist with local tag filtering, exclusion, and standalone import/export\n- Added inline media-type switching, trending tags, and floating history/suggestions in Search\n- Streamlined AI translation settings with 20 built-in providers and optional separate routing for restricted content\n- Added a direct \"Show Restricted Content\" switch in Stats; legacy comment blocking is temporarily retired for a future redesign",
       "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
       "size": 18336024
-    },
-    {
-      "name": "WQFiles",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "localizedDescription": "WQFiles\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/cz.kolbi.wqfiles-31baa49aa716.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.9.90-preview-101",
-          "buildVersion": "144",
-          "date": "2026-12-22T11:19:02-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90-preview-101/WQFiles.ipa",
-          "size": 4327648,
-          "sha256": "bb140a97c8b9da50827fc5f852186b05551e46b9358ca4966ea0b1b29ed5aa8c"
-        },
-        {
-          "version": "v0.9.90",
-          "buildVersion": "144",
-          "date": "2026-12-22T07:24:13-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-          "size": 4304521,
-          "sha256": "b7ea6801a788bc3c912b222abfe83194766fa65a2137135dfda799ed5993e386"
-        },
-        {
-          "version": "v0.9.80",
-          "buildVersion": "143",
-          "date": "2026-12-20T10:32:46-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "size": 4250537,
-          "sha256": "426153a269666d9209240994b8edf4e5ac6aa1824dea0a3a1adbb053257d20ff"
-        },
-        {
-          "version": "v0.9.75",
-          "buildVersion": "141",
-          "date": "2026-12-18T12:00:09-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
-          "size": 4056626,
-          "sha256": "8046962eaa844c6ebf930c0c147364bff81204a03ab9c153ca024e3c6a551f4b"
-        },
-        {
-          "version": "v0.9.74-preview-114",
-          "buildVersion": "140",
-          "date": "2026-12-17T12:25:58-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-114/WQFiles.ipa",
-          "size": 4040482,
-          "sha256": "09082c3cd2e8ee0197ef136878798359e4753395b047d049e629cf03ef3af43e"
-        },
-        {
-          "version": "v0.9.74-preview-113",
-          "buildVersion": "140",
-          "date": "2026-12-17T09:26:07-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-113/WQFiles.ipa",
-          "size": 4034215,
-          "sha256": "996b9bf74012733869935f3adb618596524ac96fb255499b7b6715480c1b8392"
-        },
-        {
-          "version": "v0.9.74",
-          "buildVersion": "140",
-          "date": "2026-12-17T07:20:40-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-          "size": 4032978,
-          "sha256": "91cbc99f016d9cf517da5e872663a5d5619553c913e24e63da6f463cd9bc6ccf"
-        },
-        {
-          "version": "v0.9.73-preview-sdk27.1",
-          "buildVersion": "139",
-          "date": "2026-12-17T05:50:35-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27.1/WQFiles.ipa",
-          "size": 4020538,
-          "sha256": "22efcf1645c306412ef08d527d18de6468983ee74af0fe7f5862447cb51cd871"
-        },
-        {
-          "version": "v0.9.73-preview-sdk27",
-          "buildVersion": "139",
-          "date": "2026-12-16T12:19:31-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles.ipa",
-          "size": 4012249,
-          "sha256": "a0ef181e3359fa4087e54ba666ed8b6f45187bf01f2001f37c80f9366a56f989"
-        },
-        {
-          "version": "v0.9.73",
-          "buildVersion": "139",
-          "date": "2026-12-16T06:50:24-05:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
-          "size": 4009125,
-          "sha256": "55198380b09c66ada987b054de7225d95ee52db52e5ddc5810ceeda6695bce06"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.9.90-preview-101",
-      "versionDate": "2026-12-22T11:19:02-05:00",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90-preview-101/WQFiles.ipa",
-      "size": 4327648
     },
     {
       "name": "GestaltEdit",
@@ -3005,104 +3443,6 @@
       "versionDate": "2026-12-21T20:27:04-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.7-build-12582-7204609608cb.ipa",
       "size": 46913203
-    },
-    {
-      "name": "iLoaderX",
-      "bundleIdentifier": "com.iamgasgass.iloaderx",
-      "developerName": "iamgasgass",
-      "localizedDescription": "iLoaderX\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
-          "buildVersion": "73",
-          "date": "2026-12-21T19:11:38-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
-          "size": 20670750,
-          "sha256": "8d770f4ad5a01220b709fbaaf6cee3a5375ce3e0f3ed6ffe52f4a864e68e2357"
-        },
-        {
-          "version": "v1.7.5",
-          "buildVersion": "72",
-          "date": "2026-12-21T17:31:42-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
-          "size": 25197182,
-          "sha256": "4c49b429f396fb34d7f2fadb036b728dc8f684e4f158ccd36c8b568d6adb6c1a"
-        },
-        {
-          "version": "d416bc4c5bf51a4c2e624dfe1818cd2256944c61",
-          "buildVersion": "70",
-          "date": "2026-12-21T14:38:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d416bc4c5bf51a4c2e624dfe1818cd2256944c61-faf92a5657d0.tipa",
-          "size": 25283319,
-          "sha256": "faf92a5657d0de68e14de8a083a7f564db1835564b8630c2d3f07af5d3c877b8"
-        },
-        {
-          "version": "d9de822a30cde168d534fd50b9a02c7c5e57e37f",
-          "buildVersion": "69",
-          "date": "2026-12-20T16:34:40-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d9de822a30cde168d534fd50b9a02c7c5e57e37f-2c2bc127d0dd.tipa",
-          "size": 25276174,
-          "sha256": "2c2bc127d0dde5a551a6b2816f595854a5a194715f0feebd2dbf75456bbbcf24"
-        },
-        {
-          "version": "v1.7.4",
-          "buildVersion": "67",
-          "date": "2026-12-18T13:25:09-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
-          "size": 20670490,
-          "sha256": "bc283c5c4fe074616add2367fa63731050e395c2ecbb2644d441b87444bdc018"
-        },
-        {
-          "version": "736d81115d7b0c5e50ec3714375e535a90ce0bcd",
-          "buildVersion": "65",
-          "date": "2026-12-17T16:51:55-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-6518554b5b1b.ipa",
-          "size": 20670469,
-          "sha256": "6518554b5b1bb9484acaa0389ea98fc94da91a86b9c4f4c1ea73079063153f7e"
-        },
-        {
-          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
-          "buildVersion": "64",
-          "date": "2026-12-17T14:33:17-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-4e270fb4fb6a.tipa",
-          "size": 20763060,
-          "sha256": "4e270fb4fb6a89227b0ec6e6e43fa78aeee5b126532c5ee144eb4b6effac02b2"
-        },
-        {
-          "version": "f81f4417f14e087ab4441c63c6ab6b179d7494ee",
-          "buildVersion": "63",
-          "date": "2026-12-17T12:23:28-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f81f4417f14e087ab4441c63c6ab6b179d7494ee-1b3be4f3c2ed.tipa",
-          "size": 20755844,
-          "sha256": "1b3be4f3c2edf256bc73896a4f7fff48ae4c329c196659133d4b0b02f272582e"
-        },
-        {
-          "version": "2312949bf576b467aab25f9d9daed402d6aa4d51",
-          "buildVersion": "62",
-          "date": "2026-12-17T07:34:14-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2312949bf576b467aab25f9d9daed402d6aa4d51-ae43a1350f1a.tipa",
-          "size": 20701450,
-          "sha256": "ae43a1350f1a553fe473e95a1ac6dfa045a8ae7038ec5a810c5f834163828809"
-        },
-        {
-          "version": "v1.7.1",
-          "buildVersion": "61",
-          "date": "2026-12-15T07:33:24-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
-          "size": 20111806,
-          "sha256": "67f3d1d7c16be5534e6b273db89899b2b8f7d2da3161dcdfbadd4d17721152e7"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
-      "versionDate": "2026-12-21T19:11:38-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
-      "size": 20670750
     },
     {
       "name": "iPoGo",
@@ -5932,126 +6272,6 @@
       "size": 23238614
     },
     {
-      "name": "iBuilder",
-      "bundleIdentifier": "dev.ibuilder.app",
-      "developerName": "Absenti",
-      "subtitle": "it lets u build ios native ports of switch games without the need of pc the entire process happens on the phone/ipad",
-      "localizedDescription": "it lets u build ios native ports of switch games without the need of pc the entire process happens on the phone/ipad\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.ibuilder.app-22ad929159fe.png",
-      "category": "games",
-      "versions": [
-        {
-          "version": "v0.2.6",
-          "buildVersion": "202612181150",
-          "date": "2026-12-18T07:34:56-05:00",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
-          "size": 112614912,
-          "sha256": "c2d4105a338a1bc3cdd1d042bd3346a7054ffce13980da4a5690c91e1c89a057"
-        },
-        {
-          "version": "v0.2.5",
-          "buildVersion": "202612171115",
-          "date": "2026-12-17T06:46:52-05:00",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.5/iBuilder-0.2.5.ipa",
-          "size": 112600837,
-          "sha256": "8ab133a155b3852aa31a59f663a15965028da1c5c7fcfc2b776f4dce12f8f367"
-        },
-        {
-          "version": "v0.2.4",
-          "buildVersion": "202612161833",
-          "date": "2026-12-16T13:35:44-05:00",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.4/iBuilder-0.2.4.ipa",
-          "size": 112524031,
-          "sha256": "83e11ebdb7f14495ddf553696aa4c1fddac034f0612ab0ff9cc7efc9318643a3"
-        },
-        {
-          "version": "v0.2.3",
-          "buildVersion": "202612161621",
-          "date": "2026-12-16T13:25:05-05:00",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
-          "size": 112524032,
-          "sha256": "7711b76de8463b01daf73922b7704731d9918ac5db55a85bc837e99398e6372c"
-        },
-        {
-          "version": "v0.2.2",
-          "buildVersion": "202612120149",
-          "date": "2026-12-11T20:52:41-05:00",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
-          "size": 82491718,
-          "sha256": "f24b742f73c0efae5d672a742c2a6ad62f8b290add13a19f6936bcfd1c8456c1"
-        },
-        {
-          "version": "0.2.1",
-          "buildVersion": "202612091817",
-          "date": "2026-12-09T13:20:18-05:00",
-          "localizedDescription": "> [!WARNING]",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
-          "size": 70949163,
-          "sha256": "22ad929159fe7ae06a4bfedd94a32b4de50e8edc1dcc68844b9dcfe31dff5e2a"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.2.6",
-      "versionDate": "2026-12-18T07:34:56-05:00",
-      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
-      "size": 112614912
-    },
-    {
-      "name": "Vesper",
-      "bundleIdentifier": "app.vesper",
-      "developerName": "DjangoCustard225",
-      "subtitle": "GitHub project request: DjangoCustard225/Vesper.",
-      "localizedDescription": "GitHub project request: DjangoCustard225/Vesper.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.vesper-1c86b7471c25.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.6",
-          "buildVersion": "60",
-          "date": "2026-12-18T05:36:14-05:00",
-          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.6/Vesper.ipa",
-          "size": 17891615,
-          "sha256": "7d625754f8bd165cb0ddf3850ac59e5c20ed69dacce62bd79179ff2d109d9a03"
-        },
-        {
-          "version": "0.6",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Vesper is a media player for iOS.\n\n• Browse movies and shows with cast, ratings and related titles.\n• Stream from Stremio add-ons or your own Usenet provider.\n• Use the built-in player, or hand off to VLC, Infuse or Outplayer.\n• Download titles to watch offline.\n• Home Screen widgets for Continue Watching, Up Next and your Library.\n• Back up your library, add-ons and API keys, and sync your history with Trakt or SIMKL.\n\nVesper has no ads or analytics and doesn't include any content. Requires iOS 27 or later.",
-          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/latest/download/Vesper.ipa",
-          "size": 17891615,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v0.5.4",
-          "buildVersion": "54",
-          "date": "2026-11-22T09:38:06-05:00",
-          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.5.4/Vesper.ipa",
-          "size": 15884030,
-          "sha256": "4f91dd7d4ae2fd3cabd5d086bdf4c76423da3514cbf163267fd0f8111aa26bae"
-        },
-        {
-          "version": "0.5.3",
-          "buildVersion": "53",
-          "date": "2026-11-13T08:32:40-05:00",
-          "localizedDescription": "- Faster Usenet streaming, with quicker starts and fewer stalls.",
-          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.5.3/Vesper.ipa",
-          "size": 15965950,
-          "sha256": "1c86b7471c251703146cc3a75aaf2c2d82b3afe0f09fdfb2e27d31ea1dfaa0c3"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.6",
-      "versionDate": "2026-12-18T05:36:14-05:00",
-      "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.6/Vesper.ipa",
-      "size": 17891615
-    },
-    {
       "name": "kartpad",
       "bundleIdentifier": "dev.kartpad.app",
       "developerName": "chrissotraidis",
@@ -8652,93 +8872,6 @@
       "size": 150392824
     },
     {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "Inuka Asith",
-      "subtitle": "Use your iPhone and computers together.",
-      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
-      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#5E5CE6",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "3.3.5",
-          "buildVersion": "132",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
-          "size": 4517062,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.4",
-          "buildVersion": "126",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-          "size": 4414945,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.3",
-          "buildVersion": "121",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-          "size": 4315769,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.0",
-          "buildVersion": "46",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
-          "size": 2732258,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
-          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
-          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
-          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
-          "NSMicrophoneUsageDescription": "Send this microphone's sound to your computer, while you let it.",
-          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
-        }
-      },
-      "version": "3.3.5",
-      "versionDate": "2026-12-15T00:00:00-05:00",
-      "versionDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
-      "size": 4517062
-    },
-    {
       "name": "Iridium",
       "bundleIdentifier": "software.iridium",
       "developerName": "intraducine",
@@ -8934,6 +9067,35 @@
       "versionDate": "2026-12-14T20:38:34-05:00",
       "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
       "size": 255858
+    },
+    {
+      "name": "OSS Weather",
+      "bundleIdentifier": "com.akylas.weather",
+      "developerName": "ossappscollective",
+      "subtitle": "This is in the App Store, but it is available in a IPA format on their GitHub and I’m under the opinion that the less control a giant company has over my device the better.",
+      "localizedDescription": "This is in the App Store, but it is available in a IPA format on their GitHub and I’m under the opinion that the less control a giant company has over my device the better.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.weather-643e3e54c4c8.png",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "3.03.1",
+          "buildVersion": "172",
+          "date": "2026-12-14T16:40:33-05:00",
+          "localizedDescription": "### Bug fixes",
+          "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+          "size": 27575878,
+          "sha256": "643e3e54c4c83b41e9afd5778822069ddd18b4bb81515254b9a32b18894c6935"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.03.1",
+      "versionDate": "2026-12-14T16:40:33-05:00",
+      "versionDescription": "### Bug fixes",
+      "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+      "size": 27575878
     },
     {
       "name": "paper-cut",
@@ -9822,57 +9984,6 @@
       "versionDescription": "Venera Prime 2.8.5\n\n本次更新\n\n- 批量检测漫画源 #77（@meaninglesslyy）：在漫画源管理页选择「检测全部漫画源」，勾选要检查的源。应用会逐个尝试读取样例章节和图片，可在当前源完成后停止。检测可能消耗阅读额度。\n- 自选聚合搜索源 #76（@suppermanzero）：聚合搜索可以单独保存常用源，支持全选和取消全选。普通搜索的选择不受影响。\n- 按漫画跳过首尾页 #75（@Placidh）：在阅读设置中打开「本漫画跳过首尾页」，分别填写开头和结尾的页数。瀑布流也会应用此设置。短章节若会被全部跳过，仍会完整显示。两项都设为 0 即可恢复。\n- 章节拖选 #71（@JieZhiF）：在漫画详情页的下载选章窗口，长按后拖动即可连续选择章节，拖到列表边缘会自动滚动。\n- 多选批量下载 #56（@Cid0110）：在历史记录中多选漫画后可批量下载。历史记录和本地收藏夹都会先去重，再将任务批量加入队列。\n- 收藏夹标题 #68（@suppermanzero）：总览页的文件夹名称最多显示两行，卡片高度会随文字缩放调整。\n- 刷新本地库 #73（@JieZhiF）：合并重复的目录扫描，异步读取文件，减少大型漫画库刷新时的界面卡顿。\n- Android 自定义目录丢失 #69（@JieZhiF）：原 SAF 目录被外部删除后，重新选择存储路径时可确认跳过迁移。清理已放弃的下载时也会处理旧目录缺失的情况。切换路径无法找回已删除的文件。\n- 单图刷新 #49（@sakana155）：修正单图查看时刷新未生效的问题。手机上偶发纯黑图片的原始场景尚未复现，请在再次遇到时尝试刷新并反馈结果。\n\n请更新后验证并反馈\n\n请相关问题的提出者安装 2.8.5，按原步骤复查。若已解决，请在原 issue 确认并关闭仍开放的条目。若问题仍在，请补充版本、系统与设备、漫画源、操作步骤和必要的日志或录屏。已关闭的条目也可留言或重新打开。\n\n请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 不会自动关闭问题，也不代表所有设备、漫画源和服务端均已验证。\n\n历史待确认问题\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #61 | @libai4hao | Windows 重启恢复下载后，打开「清理已放弃的下载」，检查仍在下载的目录是否已从清理候选中排除。 |\n\n验证范围\n\n使用 Flutter 3.41.4 在 Linux 上执行自动化测试，合计 415 项通过、2 项跳过（补齐发布说明后重跑发布检查通过）。静态分析无错误或警告，保留一处既有代码风格提示。本次未在真机上验证覆盖升级、Android 目录授权、Windows 下载恢复或第三方漫画源的实际表现。\n\nAI 模型：OpenAI GPT-6（Codex）｜参与范围：版本更新、测试与发布说明",
       "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.5/venera-prime-ios-2.8.5%2B285.ipa",
       "size": 16769594
-    },
-    {
-      "name": "NusaNX",
-      "bundleIdentifier": "com.nusanx.studio",
-      "developerName": "optimalabsistem",
-      "localizedDescription": "NusaNX\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nusanx.studio-feded6fb2265.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "NusaNX-0.4",
-          "buildVersion": "40",
-          "date": "2026-12-12T22:28:35-05:00",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
-          "size": 12293158,
-          "sha256": "ce431fefe99f7510782cba56c26f7f2ed176804e20cad7847e0c297e259ce8b8"
-        },
-        {
-          "version": "NusaNX-0.3.1",
-          "buildVersion": "4",
-          "date": "2026-11-29T06:54:38-05:00",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
-          "size": 11600073,
-          "sha256": "85accee38e065dab4e78ae969665ae774ee1475b4f623c003b1a10ea7c9082bb"
-        },
-        {
-          "version": "NusaNX-0.3",
-          "buildVersion": "3",
-          "date": "2026-11-28T09:35:58-05:00",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3/NusaNX.0.3.ipa",
-          "size": 11544337,
-          "sha256": "a90668fc841f0cf5918ee9a5c5872a9b880f1045926f43acb1c813f641158cc6"
-        },
-        {
-          "version": "0.1",
-          "buildVersion": "1",
-          "date": "2026-11-18T10:08:38-05:00",
-          "localizedDescription": "## Fixed & Improved",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/v0.1.1-beta/NusaNX.0.1.1.Beta.ipa",
-          "size": 4820492,
-          "sha256": "feded6fb2265381c1ec011148f4322fadea141cab6ad495bdbb6fe11b14f0a5a"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "NusaNX-0.4",
-      "versionDate": "2026-12-12T22:28:35-05:00",
-      "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
-      "size": 12293158
     },
     {
       "name": "BrogueCE-1.15.1-zh-ios",
@@ -10824,6 +10935,35 @@
       "versionDescription": "Hacki 中文翻译版 v4.0.0-zh1：内置中文翻译（帖子标题与评论），未签名 IPA，适用于 LiveContainer / SideStore / AltStore 等侧载安装。",
       "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
       "size": 19244300
+    },
+    {
+      "name": "OSS Document Scanner and OSS Wallet",
+      "bundleIdentifier": "com.akylas.cardwallet",
+      "developerName": "ossappscollective",
+      "subtitle": "Similar to the last request I made, this is made by the same group and includes both their document scanner and wallet apps in the same repo. While available in the App Store, they provide prebuilt IPAs that can be easily sideloaded.",
+      "localizedDescription": "Similar to the last request I made, this is made by the same group and includes both their document scanner and wallet apps in the same repo. While available in the App Store, they provide prebuilt IPAs that can be easily sideloaded.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.cardwallet-d4b6fda9a180.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.00.3",
+          "buildVersion": "73",
+          "date": "2026-12-09T08:04:22-05:00",
+          "localizedDescription": "### Features",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
+          "size": 30877464,
+          "sha256": "d4b6fda9a1800cd63223f96b9e137b8c1746ef90d803edc7ec3270fa42b2b6dc"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.00.3",
+      "versionDate": "2026-12-09T08:04:22-05:00",
+      "versionDescription": "### Features",
+      "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
+      "size": 30877464
     },
     {
       "name": "Feather",
@@ -130401,8 +130541,8 @@
   "news": [
     {
       "identifier": "new-apps-2026-12-23",
-      "title": "1 new app",
-      "caption": "iFly",
+      "title": "5 new apps",
+      "caption": "DRIV3R-for-iOS, OSS Document Scanner and OSS Wallet, OSS Weather, Spotube, iFly",
       "date": "2026-12-23T00:00:00-05:00",
       "tintColor": "#8A5CF5",
       "notify": false

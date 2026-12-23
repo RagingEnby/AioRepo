@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/22/26 17:47] Every single repo I could find, united.",
+  "subtitle": "[12/22/26 23:58] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -17,80 +17,530 @@
   ],
   "apps": [
     {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
+      "name": "RewindBox",
+      "bundleIdentifier": "com.neogamelab.neostation",
+      "developerName": "TarbleFR",
+      "subtitle": "Your games, together on iPhone.",
+      "localizedDescription": "A multi-system emulation frontend for iPhone, with an integrated library, controller skins, per-game enhancements and supported RetroAchievements features. Requires iOS 18 or later and compatible sideload signing. No games, firmware, BIOS or keys are included.\n\nSource: RewindBox",
+      "iconURL": "https://raw.githubusercontent.com/TarbleFR/RewindBox/main/assets/images/rewindbox-logo.png",
+      "tintColor": "#A7E2F9",
+      "category": "games",
       "versions": [
         {
-          "version": "1.8.62",
-          "buildVersion": "101",
-          "date": "2026-12-22T17:47:29-05:00",
-          "localizedDescription": "• iPhone 和 iPad 上更轻快的播放器\n• 漫画：Komga、本地漫画文件和仿真翻页\n• 小说显示插图，朗读不再停顿\n• 视频播放列表\n• RSS 支持脚本、分类和搜索\n• 从文件导入歌曲\n• 搜索和设置更随心\n• 弹幕和字幕更准确\n• 播放、来源和其他修复\n\n• A Lighter Player on iPhone and iPad\n• Comics: Komga, Your Own Files and Page Curl\n• Novels with Pictures, and Read Aloud Without Pauses\n• Playlists for Videos\n• RSS from Scripts, with Categories and Search\n• Import Songs from a File\n• Search and Settings, Your Way\n• Danmaku and Subtitles That Match\n• Playback, Sources and Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.62/Yingxia-1.8.62-ios.ipa",
-          "size": 260225786,
-          "sha256": "ba7e0ffdaba003acb380e2ce676ad4d8759eeeeb6fca781a83c3aaad6eb33162",
-          "minOSVersion": "17.0"
+          "version": "0.0.12",
+          "buildVersion": "968",
+          "marketingVersion": "0.0.12",
+          "date": "2026-12-22T23:58:38-05:00",
+          "localizedDescription": "⚠️ **IMPORTANT — BACK UP YOUR SAVES FIRST!**\nBefore updating, please copy your save files outside the RewindBox app (via the Apple **Files** app → `On My iPhone` → `RewindBox`). Recent sideloading/certificate refresh issues can reset the iOS app container and wipe in-app saves or save states.\n\nEverything since RewindBox 0.0.11 (Build 721), brought together in one major update.\n\n## ✨ New Consoles & Native Apple Metal Engines\n\n- **Switch 2 (S2Arm+) *(experimental)*:** Embedded Switch 2 engine (iPhone 16 Pro Max and newer) with `.nup` import, automatic GPU shader precompilation on import, and MetalFX Frame Interpolation.\n- **Xbox 360 (XeniOS):** Embedded Xbox 360 core (`2.4.1`) with its own playlist, JIT helper, touch controls, and in-game menu.\n- **3DS (Azahar+), PS1 (Beetle+) & DS (DeSmuME+):** Brand-new standalone native Apple Metal engines with MetalFX Spatial, Frame Interpolation (up to 120 Hz on ProMotion), cheats, HD textures, live skins, AirPlay/dual-screen layouts, and RetroAchievements.\n\n## 🎮 Major Engine Upgrades\n\n- **Switch (MeloNX+):** New native Metal renderer *(experimental)* alongside MoltenVK, major RAM/GC optimizations, and redesigned Mods / Cheats menus.\n- **GameCube & Wii (Dolphin+):** Updated core, new fast **CIR+** cached interpreter, Dual Core enabled by default, Metal 4 shader upgrades, visual controller mapper, and RetroAchievements.\n- **PS3 (RPCS3+):** Core 984 with native Metal 4 renderer *(experimental)*, crash & stability fixes, and Artemis cheats.\n- **PS2 (ARMSX2+):** Full Metal graphics settings, Vulkan (MoltenVK) backend switcher, and PS2 patch catalog.\n- **GBA & 2D (Libretro):** Built-in **HD 2D Mode** (directional xBRZ on Metal, no external packs needed), GBA MetalFX resolution selector, Libretro JIT helper, and PSP right-stick camera profiles.\n\n## 🛠️ App & Features\n\n- **RewindTranslation:** Offline real-time on-device translation across all engines.\n- **iPhone Duo Support:** Compiled with Xcode 27.1 / iOS 27.1 SDK (`UIRequiresFullScreen = false`) + hinge-aware dual-screen layouts.\n- **100% Gamepad Menus:** Full controller navigation across all 10 pause menus, customizable controller shortcut, and screen wake-lock while playing with a controller.\n- **Unified Perf HUD & RetroAchievements:** Shared HUD with live thermal load + in-game achievements, live progress, and active challenges across engines.\n- **New Auto-Synced Catalogues & QoL:** Expanded Cheats, Enhancements, HD Textures & Metal-verified Slang shaders, automatic `.m3u` multi-disc grouping, sharper 3D boxes, batch duplicate cleaner, lower-latency Chromecast receiver, and updated RewindBox Discord link in About.\n\n## Testing and known limits\n\nThe Build 968 IPA (`RewindBox-0.0.12.ipa`, CI run `51195054559`, trigger commit `2b4ce1f45`) passed offline verification (`passed-offline-checks`, `SHA256SUMS` and signer receipt matched, 4/4 offline validators exited `0`). Flutter and native CI test suites were marked `not-run` under the current delivery recipe. This complete Build 968 package has not been gameplay-validated on a physical iPhone or iPhone Duo yet. Switch 2 (`S2Arm+`), the MeloNX+ native Metal renderer, and the RPCS3+ native Metal 4 renderer remain **experimental**.",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+          "size": 373145082,
+          "minOSVersion": "18.0"
         },
         {
-          "version": "1.8.61",
-          "buildVersion": "100",
-          "date": "2026-12-22T00:00:00-05:00",
-          "localizedDescription": "• 助手可以管理漫画、小说和音乐源\n• 所有源按计划更新，并说明哪些失败\n• 全新换源面板，作品可自定搜索\n• “现在观看”可加分类栏目，历史记录随你掌控\n• 字幕优先级、隐藏极速线路，播放中直接选季\n• 检测直播源，记住能播的线路\n• 网盘漫画库与新章节角标\n• 按网络设置音质、歌词模糊与播客新集提醒\n• 小说：更易唤出菜单，阅读进度不再倒退\n• 播放及其他修复\n\n• The Assistant Manages Comic, Book and Music Sources\n• Every Source Updates on Schedule, and Says What Failed\n• A New Change Source and Your Own Title Search\n• Category Rows on Watch Now, and History Your Way\n• Subtitle Priority, Hide Fast Lines and Seasons in the Player\n• Check Live Sources and Remembered Lines\n• Cloud Comic Libraries and New-Chapter Badges\n• Audio Quality per Network, Lyrics Blur and Podcast Alerts\n• Novels: An Easier Menu and a Reading Place That Stays\n• Playback and Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
-          "size": 259463961,
-          "sha256": "7d4b34cda87f5719f4d2feaf425fc52d5553e747ad4a30729ee6afac5bebed0d",
-          "minOSVersion": "17.0"
+          "version": "0.0.11",
+          "buildVersion": "721",
+          "date": "2026-11-10T14:41:55-05:00",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
+          "size": 267033667,
+          "sha256": "bc640a83a01de8a623c16fb0b5977edf16ac6010b61c9c2489ae334d3db3c0d7"
         },
         {
-          "version": "1.8.59",
-          "buildVersion": "98",
-          "date": "2026-12-21T00:00:00-05:00",
-          "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
-          "size": 255200387,
-          "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
-          "minOSVersion": "17.0"
+          "version": "0.0.8",
+          "buildVersion": "721",
+          "marketingVersion": "0.0.11",
+          "date": "2026-11-10T00:00:00-05:00",
+          "localizedDescription": "## 🎮 PlayStation 3 — RPCS3\n\n- **Assassin’s Creed:** audio mixing corrections prevent audio periods from being discarded during waits.\n- Reduced redundant rendering interruptions and repeated graphics work, including changes to **Vulkan/MoltenVK**.\n- Improved texture caching to reuse more previously calculated results.\n- **Black Ops II:** corrections to SPU synchronization, memory reservations and waits involved in stalls.\n- **Black Ops II:** earlier submission of pending occlusion results, with a separate bounded budget, targets waits on the game’s main CPU threads.\n- Corrected short active-wait timing on iPhones with a 1 GHz system counter and adjusted the BO2 writer-lock wait path.\n- **Assassin’s Creed:** corrected an atomic SPU write that could overwrite a newer main-CPU value during game exit.\n- Improved SPU program preparation and cache reuse to reduce recompilation during gameplay.\n- **God of War III:** removed the unintended 30 FPS limit and reduced unnecessary texture validation.\n- **God of War III v1.00:** the optional MLAA bypass now applies on a fresh boot as well.\n- **Assassin’s Creed IV and Dynasty Warriors 6:** corrected game profiles to use the LLVM PPU recompiler.\n- Corrected texture coherence, partial graphics commands and CPU/GPU synchronization paths.\n- More reliable retention of mounted ISO images.\n- Corrected JIT memory reservation when the usual address range is unavailable, including on certain iOS beta versions.\n- Repositioned the **Menu** and **Performance** buttons to better respect touch controls and safe areas.\n- Expanded per-game settings and diagnostic tools to identify the causes of stalls more precisely.\n\n## 🎨 Skins and touch controls\n\n- Added **GameCube Pocket, Wii Pocket and PS2 Pocket** skins.\n- Added **Pocket — Original** variants for GameCube, Wii and PS2 while keeping the existing designs.\n- Portrait and landscape layouts, with orientation locking where supported by the selected skin and engine.\n- Corrected offsets between the drawn buttons and their touch areas.\n- Corrected **rectangular press highlights**, pressed states and analog-stick geometry.\n- GameCube/Wii analog sticks now move as a complete circle, including the C-stick.\n- Bundled skin updates now refresh older installed copies while preserving your selections.\n- Restored access to **Skins from the PS2 playlist**.\n- Corrected the return from in-game menus so skin buttons and sticks regain input immediately.\n- Improved game-screen framing inside Pocket skins, including rounded corners.\n- Refined pressed-button visuals so controls sink into their housings rather than simply turning gray.\n- Dolphin and PS2 floating session buttons no longer cover skin controls when the skin provides its own Menu button.\n\n## 🏆 RetroAchievements\n\n- Centralized sign-in and **Hardcore** settings.\n- Corrected repeated sign-outs, credential persistence and migration of older accounts.\n- Improved session ownership of notifications and progress, including external-display presentation.\n- Achievement text follows the app language when the required Apple translation features are available.\n- Improved game recognition, including **CHD and CSO**, with consistent identification in the library and during play.\n- Clearer messages distinguish an unrecognized game from an unreadable file.\n\n## 🧩 Cheats & Enhancements\n\n- A unified **Cheats & Enhancements** page for each game.\n- Access to compatible frame-rate, aspect-ratio, graphics and other available game patches.\n- Improved activation, deactivation and restoration of original settings.\n- **Corrected unintended cheat activation** when the enable list was missing.\n- Cheat state remains usable after the app container moves.\n- RewindBox-generated cheat files now contain only the selected programs.\n\n## 📚 Library, artwork and manuals\n\n- Reworked 3D cases with more faithful proportions, relief, spines and backs.\n- Editable back covers and nondestructive image correction.\n- Artwork matching using the ROM’s actual game identifier.\n- More reliable batch scraping with better preservation of existing media.\n- Improved **French cover and manual** lookup with additional sources.\n- Improved scan viewing and zoom.\n\n## ✨ Interface and navigation\n\n- New **RewindBox Glacier** style with a reversible preset.\n- Bundled offline system artwork.\n- Corrections to margins, obscured titles, icon sizes and carousels.\n- Corrections to system bubbles and the “⋯” menu.\n- An **icons-only main navigation bar**, while retaining accessible names for VoiceOver.\n\n## 🧪 Experimental renderer\n\n- Added an **optional native Metal 4 renderer for RPCS3**. Vulkan/MoltenVK remains available and the selected renderer is preserved.\n\n## Testing and known limits\n\nThe downloaded Build 721 IPA passed the recorded offline package, source/component identity and delivery checks. RPCS3 Core 919 is included. Fresh Flutter, native and delivery-contract checks were executed for this delivery. The downloaded file matches the original private delivery byte for byte.\n\nAutomated tests and desktop benchmarks do not establish iPhone FPS, audio or gameplay improvements. The complete package has not been gameplay-validated on a physical iPhone. First-use shader compilation and game-specific issues may remain. Cheats and achievement support depend on the game, version and engine.\n\nResidual BO2 performance problems remain under investigation. This build retains automatic BO2/God of War III comparison windows; their removal belongs to a later build and is not included here.\n\nSome faithful Pocket layouts have small touch targets or Dynamic Island overlap. RPCS3 comparison-only Cores are not included.",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
+          "size": 267033667,
+          "minOSVersion": "18.0"
         },
         {
-          "version": "1.8.58",
-          "buildVersion": "97",
-          "date": "2026-12-20T00:00:00-05:00",
-          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
-          "size": 251686438,
-          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
-          "minOSVersion": "17.0"
+          "version": "0.0.10",
+          "buildVersion": "559",
+          "date": "2026-10-26T19:39:28-04:00",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.10/RewindBox-.0.0.10.ipa",
+          "size": 188063063,
+          "sha256": "f16c2a3529537bfbaa933972ed63f6ce96bb2a9ca176f1e2d1726dcd7896480d"
         },
         {
-          "version": "1.8.57",
-          "buildVersion": "96",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
-          "size": 250325534,
-          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
+          "version": "0.0.9-fix.1",
+          "buildVersion": "530",
+          "date": "2026-10-24T23:12:50-04:00",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.9-fix.1/RewindBox-Build530.ipa",
+          "size": 186305438,
+          "sha256": "19c7eb51f4bd26a0becc460aee2dc61b95701ac8d7257713b8d9ec0ce8369ddb"
+        },
+        {
+          "version": "0.0.9",
+          "buildVersion": "527",
+          "date": "2026-10-24T18:07:14-04:00",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.9/RewindBox-Build527.ipa",
+          "size": 186673707,
+          "sha256": "884a44dea6e627fc9cd774d296dc2abf1ef683ca01572651d5c0e3425bd9756e"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "350",
+          "date": "2026-10-21T10:20:24-04:00",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.1/RewindBox.ipa",
+          "size": 143538718,
+          "sha256": "e1017b96842ec970be3ed0cd981083ee945d069cf76e689a4ca3c81339299b46"
+        },
+        {
+          "version": "0.0.2",
+          "buildVersion": "365",
+          "date": "2026-10-21T10:20:17-04:00",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.2/RewindBox.ipa",
+          "size": 143767912,
+          "sha256": "2499f914aa771179e45da60a439e6d0f07eaa3e2f3fb57ea086f5c9c988e39ad"
+        },
+        {
+          "version": "0.0.3",
+          "buildVersion": "427",
+          "date": "2026-10-21T10:20:09-04:00",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.3/RewindBox-0.0.3.ipa",
+          "size": 205767832,
+          "sha256": "f98ab20268c81e01a12e1a8bde8d937407ceba2ac07edc25ce74990e32055bf4"
+        },
+        {
+          "version": "0.0.4",
+          "buildVersion": "435",
+          "date": "2026-10-21T10:20:02-04:00",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.4/RewindBox-0.0.4.ipa",
+          "size": 205917388,
+          "sha256": "3290c87e0a48151bfe296b6ece548c1f0de83116e1d9d76e08962f7ccb6e569e"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.kernel.increased-debugging-memory-limit"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "NeoStation uses your local network to find NeoPlay and Chromecast screens and send game video and audio to the screen you select.",
+          "NSMotionUsageDescription": "RewindBox uses device motion to simulate Wii Remote shakes while you play.",
+          "NSPhotoLibraryAddUsageDescription": "Save the game recordings you choose to your photo library."
+        }
+      },
+      "version": "0.0.12",
+      "versionDate": "2026-12-22T23:58:38-05:00",
+      "versionDescription": "⚠️ **IMPORTANT — BACK UP YOUR SAVES FIRST!**\nBefore updating, please copy your save files outside the RewindBox app (via the Apple **Files** app → `On My iPhone` → `RewindBox`). Recent sideloading/certificate refresh issues can reset the iOS app container and wipe in-app saves or save states.\n\nEverything since RewindBox 0.0.11 (Build 721), brought together in one major update.\n\n## ✨ New Consoles & Native Apple Metal Engines\n\n- **Switch 2 (S2Arm+) *(experimental)*:** Embedded Switch 2 engine (iPhone 16 Pro Max and newer) with `.nup` import, automatic GPU shader precompilation on import, and MetalFX Frame Interpolation.\n- **Xbox 360 (XeniOS):** Embedded Xbox 360 core (`2.4.1`) with its own playlist, JIT helper, touch controls, and in-game menu.\n- **3DS (Azahar+), PS1 (Beetle+) & DS (DeSmuME+):** Brand-new standalone native Apple Metal engines with MetalFX Spatial, Frame Interpolation (up to 120 Hz on ProMotion), cheats, HD textures, live skins, AirPlay/dual-screen layouts, and RetroAchievements.\n\n## 🎮 Major Engine Upgrades\n\n- **Switch (MeloNX+):** New native Metal renderer *(experimental)* alongside MoltenVK, major RAM/GC optimizations, and redesigned Mods / Cheats menus.\n- **GameCube & Wii (Dolphin+):** Updated core, new fast **CIR+** cached interpreter, Dual Core enabled by default, Metal 4 shader upgrades, visual controller mapper, and RetroAchievements.\n- **PS3 (RPCS3+):** Core 984 with native Metal 4 renderer *(experimental)*, crash & stability fixes, and Artemis cheats.\n- **PS2 (ARMSX2+):** Full Metal graphics settings, Vulkan (MoltenVK) backend switcher, and PS2 patch catalog.\n- **GBA & 2D (Libretro):** Built-in **HD 2D Mode** (directional xBRZ on Metal, no external packs needed), GBA MetalFX resolution selector, Libretro JIT helper, and PSP right-stick camera profiles.\n\n## 🛠️ App & Features\n\n- **RewindTranslation:** Offline real-time on-device translation across all engines.\n- **iPhone Duo Support:** Compiled with Xcode 27.1 / iOS 27.1 SDK (`UIRequiresFullScreen = false`) + hinge-aware dual-screen layouts.\n- **100% Gamepad Menus:** Full controller navigation across all 10 pause menus, customizable controller shortcut, and screen wake-lock while playing with a controller.\n- **Unified Perf HUD & RetroAchievements:** Shared HUD with live thermal load + in-game achievements, live progress, and active challenges across engines.\n- **New Auto-Synced Catalogues & QoL:** Expanded Cheats, Enhancements, HD Textures & Metal-verified Slang shaders, automatic `.m3u` multi-disc grouping, sharper 3D boxes, batch duplicate cleaner, lower-latency Chromecast receiver, and updated RewindBox Discord link in About.\n\n## Testing and known limits\n\nThe Build 968 IPA (`RewindBox-0.0.12.ipa`, CI run `51195054559`, trigger commit `2b4ce1f45`) passed offline verification (`passed-offline-checks`, `SHA256SUMS` and signer receipt matched, 4/4 offline validators exited `0`). Flutter and native CI test suites were marked `not-run` under the current delivery recipe. This complete Build 968 package has not been gameplay-validated on a physical iPhone or iPhone Duo yet. Switch 2 (`S2Arm+`), the MeloNX+ native Metal renderer, and the RPCS3+ native Metal 4 renderer remain **experimental**.",
+      "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+      "size": 373145082
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11763",
+          "marketingVersion": "3.4.0-alpha.20261223.943e34e",
+          "date": "2026-12-22T23:58:38-05:00",
+          "localizedDescription": "Alpha build 943e34e · 2026-12-23\n\nChanges in this build:\n• build(dolphin): advance iCube to develop at 449d71cea2\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 827215558,
           "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
         "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
         }
       },
-      "version": "1.8.62",
-      "versionDate": "2026-12-22T17:47:29-05:00",
-      "versionDescription": "• iPhone 和 iPad 上更轻快的播放器\n• 漫画：Komga、本地漫画文件和仿真翻页\n• 小说显示插图，朗读不再停顿\n• 视频播放列表\n• RSS 支持脚本、分类和搜索\n• 从文件导入歌曲\n• 搜索和设置更随心\n• 弹幕和字幕更准确\n• 播放、来源和其他修复\n\n• A Lighter Player on iPhone and iPad\n• Comics: Komga, Your Own Files and Page Curl\n• Novels with Pictures, and Read Aloud Without Pauses\n• Playlists for Videos\n• RSS from Scripts, with Categories and Search\n• Import Songs from a File\n• Search and Settings, Your Way\n• Danmaku and Subtitles That Match\n• Playback, Sources and Other Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.62/Yingxia-1.8.62-ios.ipa",
-      "size": 260225786
+      "version": "3.4.0",
+      "versionDate": "2026-12-22T23:58:38-05:00",
+      "versionDescription": "Alpha build 943e34e · 2026-12-23\n\nChanges in this build:\n• build(dolphin): advance iCube to develop at 449d71cea2\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 827215558
+    },
+    {
+      "name": "Ultimate Lemmix",
+      "bundleIdentifier": "academy.glasscode.ultimatelemmix",
+      "developerName": "Erik Veland",
+      "subtitle": "Rescue the crowd in pixel puzzles.",
+      "localizedDescription": "Guide the crowd through pixel puzzles across the full compatible library, take turns in local Hot Seat, and discover fan levels in Creator Spotlight.\n\nSource: Ultimate Lemmings",
+      "iconURL": "https://raw.githubusercontent.com/ErikVeland/Lemmings/b55d48983d5690fdb54f2401ef027bc3fb5572db/Apps/UltimateLemmixIOS/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.5",
+          "buildVersion": "136",
+          "date": "2026-12-22T21:45:11-05:00",
+          "localizedDescription": "Watch the new tabletop showcase from About, enjoy updated graphics and animations, and benefit from cross-platform fixes.",
+          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.4.5-build136-ios/UltimateLemmixIOS.ipa",
+          "size": 90123905,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3",
+          "buildVersion": "134",
+          "date": "2026-12-17T05:08:19-05:00",
+          "localizedDescription": "See scores and progress more clearly, with new skill animations for The Tribes, The Chronicles and NeoLemmix. First Play opens without scanning the full NeoLemmix catalogue.",
+          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.3-build134-ios/UltimateLemmixIOS.ipa",
+          "size": 73938189,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.1",
+          "buildVersion": "133",
+          "date": "2026-12-14T19:33:35-05:00",
+          "localizedDescription": "The Amiga-style loading intro returns with 11 original MOD tracks. Golden Path keeps the music playing when you retry a solo lesson. Hot Seat waits for Ready. The Christmas logo appears throughout December.",
+          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2.1-build133-ios/UltimateLemmixIOS.ipa",
+          "size": 75610824,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2",
+          "buildVersion": "131",
+          "date": "2026-12-13T21:07:45-05:00",
+          "localizedDescription": "Play 80 Fiat Lem! levels with imported NeoLemmix styles. This update fixes replay timing, Golden Path results and Hot Seat save labels. Build 131 fixes a crash when audio effects stop during a transition.",
+          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2-build131-ios/UltimateLemmixIOS.ipa",
+          "size": 75450690,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.1",
+          "buildVersion": "119",
+          "date": "2026-11-30T03:14:04-05:00",
+          "localizedDescription": "Browse the monthly Creator Spotlight and play levels with their original pack credits. Tap a neighbouring cover to select it.",
+          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-2.8.1-ios/UltimateLemmixIOS.ipa",
+          "size": 72996830,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "beta-reports-active",
+          "com.apple.developer.game-center",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "The Desk Clock shows your next event on the signpost. Lemmix cannot change your calendar.",
+          "NSCalendarsUsageDescription": "The Desk Clock shows your next event on the signpost. Lemmix cannot change your calendar."
+        }
+      },
+      "version": "3.4.5",
+      "versionDate": "2026-12-22T21:45:11-05:00",
+      "versionDescription": "Watch the new tabletop showcase from About, enjoy updated graphics and animations, and benefit from cross-platform fixes.",
+      "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.4.5-build136-ios/UltimateLemmixIOS.ipa",
+      "size": 90123905
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.2.233-og",
+          "buildVersion": "233",
+          "date": "2026-12-22T21:41:13-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-og/Madeira.Nightly.233.og.ipa",
+          "size": 397513957,
+          "sha256": "29508970425f1699cd232a2b7141ad5e4e4382757660f35748e9d33e3274263e"
+        },
+        {
+          "version": "0.2.232-og",
+          "buildVersion": "232",
+          "date": "2026-12-22T16:13:35-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
+          "size": 397394889,
+          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1"
+        },
+        {
+          "version": "0.2.231-og",
+          "buildVersion": "231",
+          "date": "2026-12-22T11:27:33-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
+          "size": 366628643,
+          "sha256": "9d126c2189cc46c188db1f72473a66c7f08e51b844843a52a3ed9b6ed557062c"
+        },
+        {
+          "version": "0.2.230-og",
+          "buildVersion": "230",
+          "date": "2026-12-22T05:31:06-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
+          "size": 366405722,
+          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb"
+        },
+        {
+          "version": "xbox-test-4",
+          "buildVersion": "227",
+          "date": "2026-12-22T04:00:42-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
+          "size": 370252987,
+          "sha256": "ae51d7cfa4c6597b87d3b29a950e8ad68e6e48624d4b4ebbde1c2679025fb6bc"
+        },
+        {
+          "version": "0.2.229-og",
+          "buildVersion": "229",
+          "date": "2026-12-22T00:53:36-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
+          "size": 366330653,
+          "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3"
+        },
+        {
+          "version": "0.2.225-og",
+          "buildVersion": "225",
+          "date": "2026-12-21T14:00:12-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
+          "size": 365300883,
+          "sha256": "d387d2f352ae518812546bea36a9ef864d3481102fbd3b23db2648fc40241ec6"
+        },
+        {
+          "version": "0.2.224-og",
+          "buildVersion": "224",
+          "date": "2026-12-21T12:49:23-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
+          "size": 365288724,
+          "sha256": "0a9e889ac99d2873ad54e709749990dc4bfd34d0dfa9a5e91f311e275af5b15e"
+        },
+        {
+          "version": "0.2.221-og",
+          "buildVersion": "221",
+          "date": "2026-12-20T10:34:23-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.221-og/Madeira.Nightly.221.og.ipa",
+          "size": 362005937,
+          "sha256": "02ccfefba4b3c07264c08a11683cfe00e6153c0cc5466ca9c9e9acc525ff29ce"
+        },
+        {
+          "version": "0.2.216-og",
+          "buildVersion": "216",
+          "date": "2026-12-18T18:40:48-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.216-og/Madeira.Nightly.216.og.ipa",
+          "size": 361751285,
+          "sha256": "94fb42f3d963f11bfcbd7321116606f049396e9c925fdcb0eddd757db7d24d2f"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.233-og",
+      "versionDate": "2026-12-22T21:41:13-05:00",
+      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-og/Madeira.Nightly.233.og.ipa",
+      "size": 397513957
+    },
+    {
+      "name": "ico-pc",
+      "bundleIdentifier": "com.defnf.icopc",
+      "developerName": "nathanialf",
+      "localizedDescription": "ico-pc\n\nSource: ryP0",
+      "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.12.7",
+          "buildVersion": "0.12.7",
+          "date": "2026-12-22T19:36:13-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-ios-unsigned.ipa",
+          "size": 11733491,
+          "sha256": "fa77bdc4e5724bad02dc4ea73b8061254cfd269f95296e2c66c6e9fa65652378"
+        },
+        {
+          "version": "v0.12.6",
+          "buildVersion": "0.12.6",
+          "date": "2026-12-19T02:49:18-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
+          "size": 11654356,
+          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
+        },
+        {
+          "version": "2601abb634d3d086a8ab5c6e6f96968331812102",
+          "buildVersion": "0.12.6",
+          "date": "2026-12-19T02:39:44-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-2601abb634d3d086a8ab5c6e6f96968331812102-66594e0571c9.ipa",
+          "size": 11654356,
+          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
+        },
+        {
+          "version": "v0.12.5",
+          "buildVersion": "0.12.5",
+          "date": "2026-12-15T07:28:59-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
+          "size": 11639890,
+          "sha256": "711f762e40f1604a981695e1bf00119d6668076bc5fa9ba3636c70c960a7c949"
+        },
+        {
+          "version": "v0.12.4",
+          "buildVersion": "0.12.4",
+          "date": "2026-12-12T15:04:15-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.4/ico-pc-v0.12.4-ios-unsigned.ipa",
+          "size": 11561074,
+          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
+        },
+        {
+          "version": "9c8a8461a8aecf8b7a94e2320bf91205ba284864",
+          "buildVersion": "0.12.4",
+          "date": "2026-12-12T14:53:44-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-9c8a8461a8aecf8b7a94e2320bf91205ba284864-3391e204b6c3.ipa",
+          "size": 11561074,
+          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
+        },
+        {
+          "version": "v0.12.3",
+          "buildVersion": "0.12.3",
+          "date": "2026-12-10T18:27:13-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-ios-unsigned.ipa",
+          "size": 11537410,
+          "sha256": "ce5e6d8e3a0f5e223d95b2b712006cda009c9d4cbd95a621a8e3b9e45f3b0ac3"
+        },
+        {
+          "version": "v0.12.2",
+          "buildVersion": "0.12.2",
+          "date": "2026-12-08T10:24:22-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-ios-unsigned.ipa",
+          "size": 11483617,
+          "sha256": "dbadac5816eb8abf9ce00578b370fe5e98ae589d3b4fad4c293132f35517dc02"
+        },
+        {
+          "version": "v0.12.1",
+          "buildVersion": "0.12.1",
+          "date": "2026-12-07T02:39:22-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
+          "size": 11349965,
+          "sha256": "0cdb992be6d4a91f4daf144a76926387322659ce33701c17ce67ba98c79d67bf"
+        },
+        {
+          "version": "v0.12.0",
+          "buildVersion": "0.12.0",
+          "date": "2026-12-03T14:34:31-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
+          "size": 11131948,
+          "sha256": "9cceddc5fdfce3a2350423783b3482fd0f18ad786bd1a701e602e6a580f393eb"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.12.7",
+      "versionDate": "2026-12-22T19:36:13-05:00",
+      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-ios-unsigned.ipa",
+      "size": 11733491
+    },
+    {
+      "name": "reynard-browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "GitHub project request: minh-ton/reynard-browser.",
+      "localizedDescription": "GitHub project request: minh-ton/reynard-browser.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.minh-ton.Reynard-2d9e11a843b9.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.26.0",
+          "buildVersion": "a61e151",
+          "date": "2026-12-22T19:21:01-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
+          "size": 111399222,
+          "sha256": "bcbf353344f60096579cb3bb21f41402910cecb25bcf9f09310b2bc1879c108b"
+        },
+        {
+          "version": "0.25.1",
+          "buildVersion": "b23e5be",
+          "date": "2026-12-15T10:21:21-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+          "size": 111193083,
+          "sha256": "22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510"
+        },
+        {
+          "version": "0.25.0",
+          "buildVersion": "1b0bde3",
+          "date": "2026-12-13T04:56:25-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
+          "size": 111195074,
+          "sha256": "8a675b68e54724994cce0882ce72bddc6d5d8b90f69d4adb88fbe8aa411e573a"
+        },
+        {
+          "version": "0.24.3",
+          "buildVersion": "7c091b9",
+          "date": "2026-12-06T18:57:57-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
+          "size": 115490665,
+          "sha256": "a395736047a77679f31dd80da678f720489c1fb7cd1f79d6dc2e200368cf61cb"
+        },
+        {
+          "version": "0.24.2",
+          "buildVersion": "d9ef102",
+          "date": "2026-12-06T05:07:14-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard-Jailbroken.ipa",
+          "size": 115489985,
+          "sha256": "1bab7b1647e27afcf177724668a7285e5ae1ce00a44896f01d917f15d3c4b391"
+        },
+        {
+          "version": "0.23.3",
+          "buildVersion": "337bc70",
+          "date": "2026-11-29T08:40:49-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
+          "size": 115523706,
+          "sha256": "159d74100b889a7b85682a7be20c37c31c2fbaac410edf96fe5ba7fde32e63a5"
+        },
+        {
+          "version": "0.23.1",
+          "buildVersion": "559d2f4",
+          "date": "2026-11-28T04:07:45-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard-Jailbroken.ipa",
+          "size": 115533132,
+          "sha256": "da2c4b98aa3cd35b3b1318f97e29d9eef91d144c970549e03b481b1acce1b91b"
+        },
+        {
+          "version": "0.22.1",
+          "buildVersion": "2222a37",
+          "date": "2026-11-17T21:02:47-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard-Jailbroken.ipa",
+          "size": 113691187,
+          "sha256": "6f5a454aa53922b7ebab3b110f25871fadaf39b36f75ab324734386d2cafefbd"
+        },
+        {
+          "version": "0.22.0",
+          "buildVersion": "fde6cbf",
+          "date": "2026-11-17T08:13:13-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard-Jailbroken.ipa",
+          "size": 113691895,
+          "sha256": "193375cf9d5743f4d5887c198c75d34631bf7381561a6eff60a79b2fc0c04709"
+        },
+        {
+          "version": "0.21.0",
+          "buildVersion": "85a507c",
+          "date": "2026-11-10T11:07:30-05:00",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard-Jailbroken.ipa",
+          "size": 111536266,
+          "sha256": "023d868ae9d3019031f6fe5552fc61d25aae0c7837d6c5936d6d76fd262e2ec7"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.26.0",
+      "versionDate": "2026-12-22T19:21:01-05:00",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
+      "size": 111399222
     },
     {
       "name": "TU Test",
@@ -420,104 +870,6 @@
       "versionDescription": "Added\nOn Navidrome, Jam: people with an account on the same server hear the same song at the same time, each on their own phone, with a shared queue to add songs to and vote on. Join from Home, with a code, a link or a QR, and hand the lead to somebody else (#90).\nThe Jam goes on if the phone leading it disappears, and whoever leads can leave without ending it for the rest (#90).\nReactions in a Jam: an emoji that floats over everybody's cover (#90).\nSpeaker delay in a Jam, for Bluetooth speakers that sound late (#90).\nThe sheet shown after an update has a button to the Discord server.\nSettings: the numbers of songs and downloads on the profile card open those songs.\nAppearance: a photo of your own, blurred, or a colour behind the whole app, plain or as a gradient.\nAppearance: the background and the accent colour have tabs of their own.\nPressing the tab you are already on scrolls its list back to the top: Home, Explore, Your library and Settings.\nOn Navidrome, a shared link can be sent at a lower quality: pick a bitrate and a format in the share sheet, and the choice is remembered for the next link (#276).\nChanged\nThe twelve community languages are up to date with the new strings.\nFixed\nHistory: a song played in the first moments after opening the app no longer replaces the whole saved history, and opening \"Recently played\" songs right after starting one no longer drops it.\nPodcasts: a show whose feed failed once no longer keeps saying it could not be read when the feed has nothing new since.\nPodcasts: a feed that comes back empty for a moment no longer deletes the show's episodes and their downloads.\nOffline changes: a favorite, rating or playlist changed while the earlier ones were being sent is no longer lost if the connection drops halfway, and a playlist already created is not created twice.\nOffline changes to a playlist's name or visibility are dropped once the server no longer has it, instead of being tried again on every reconnection.\nRemoving a server profile also removes its play history, recent searches, last queue, play counts and unsent offline changes.\nEqualizer: when it is on, the app plays a moment of sound too quiet to hear as it opens, so the loud pop some phones make on the first sound does not land on the first song (#393).\nThe navigation bar no longer turns invisible after closing the player, the queue or the lyrics while the app is busy.\nDownloads the server no longer knows, after a library is added again on Navidrome, are matched to their new ids in the background: the file is kept, or removed when the same song was already downloaded again, so albums stop showing twice offline.\nAfter a server update to Navidrome 0.64 or later, downloads are moved to the new song ids again: the check never concluded the server had changed, so downloaded albums read as not downloaded. Copies downloaded twice, under the old and the new id, no longer stop the repair: the old copy is removed.\nPlayer: after turning the phone on its side and back, the cover no longer stays pinned to the top.\nCasting to a DLNA renderer, the album cover is sent with its DLNA profile, which some renderers need before they show it (#285).\nOffline, Previous goes back to the last downloaded song in the queue instead of restarting the current one when the song just before it is not downloaded.\nOffline, Home no longer shows what another device was playing when the server was last reached.\nOpening the app reads the profile's downloads, settings and libraries once instead of twice.\nOn a library with too few artists to fill every radio on Home, the radios are no longer rebuilt, and replaced, every time the app opens.\nSuggested songs under a playlist keep to the libraries turned on in the profile, instead of suggesting songs from every library on the server (#408).\nHome: a long section title no longer cuts off \"Show all\" beside it.",
       "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.13/resonus-v0.8.13.ipa",
       "size": 22469724
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "0.2.232-og",
-          "buildVersion": "232",
-          "date": "2026-12-22T16:13:35-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
-          "size": 397394889,
-          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1"
-        },
-        {
-          "version": "0.2.231-og",
-          "buildVersion": "231",
-          "date": "2026-12-22T11:27:33-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
-          "size": 366628643,
-          "sha256": "9d126c2189cc46c188db1f72473a66c7f08e51b844843a52a3ed9b6ed557062c"
-        },
-        {
-          "version": "0.2.230-og",
-          "buildVersion": "230",
-          "date": "2026-12-22T05:31:06-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
-          "size": 366405722,
-          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb"
-        },
-        {
-          "version": "xbox-test-4",
-          "buildVersion": "227",
-          "date": "2026-12-22T04:00:42-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
-          "size": 370252987,
-          "sha256": "ae51d7cfa4c6597b87d3b29a950e8ad68e6e48624d4b4ebbde1c2679025fb6bc"
-        },
-        {
-          "version": "0.2.229-og",
-          "buildVersion": "229",
-          "date": "2026-12-22T00:53:36-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
-          "size": 366330653,
-          "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3"
-        },
-        {
-          "version": "0.2.225-og",
-          "buildVersion": "225",
-          "date": "2026-12-21T14:00:12-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
-          "size": 365300883,
-          "sha256": "d387d2f352ae518812546bea36a9ef864d3481102fbd3b23db2648fc40241ec6"
-        },
-        {
-          "version": "0.2.224-og",
-          "buildVersion": "224",
-          "date": "2026-12-21T12:49:23-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
-          "size": 365288724,
-          "sha256": "0a9e889ac99d2873ad54e709749990dc4bfd34d0dfa9a5e91f311e275af5b15e"
-        },
-        {
-          "version": "0.2.221-og",
-          "buildVersion": "221",
-          "date": "2026-12-20T10:34:23-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.221-og/Madeira.Nightly.221.og.ipa",
-          "size": 362005937,
-          "sha256": "02ccfefba4b3c07264c08a11683cfe00e6153c0cc5466ca9c9e9acc525ff29ce"
-        },
-        {
-          "version": "0.2.216-og",
-          "buildVersion": "216",
-          "date": "2026-12-18T18:40:48-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.216-og/Madeira.Nightly.216.og.ipa",
-          "size": 361751285,
-          "sha256": "94fb42f3d963f11bfcbd7321116606f049396e9c925fdcb0eddd757db7d24d2f"
-        },
-        {
-          "version": "0.2.215-og",
-          "buildVersion": "215",
-          "date": "2026-12-17T21:41:57-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.215-og/Madeira.Nightly.215.og.ipa",
-          "size": 361615980,
-          "sha256": "0c28b68f889e8f3dc49d098f7707d34a21ada40534a26e73604d85efc638514c"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.2.232-og",
-      "versionDate": "2026-12-22T16:13:35-05:00",
-      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
-      "size": 397394889
     },
     {
       "name": "YTKACE",
@@ -1717,6 +2069,197 @@
       "size": 22276471
     },
     {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.61",
+          "buildVersion": "100",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "• 助手可以管理漫画、小说和音乐源\n• 所有源按计划更新，并说明哪些失败\n• 全新换源面板，作品可自定搜索\n• “现在观看”可加分类栏目，历史记录随你掌控\n• 字幕优先级、隐藏极速线路，播放中直接选季\n• 检测直播源，记住能播的线路\n• 网盘漫画库与新章节角标\n• 按网络设置音质、歌词模糊与播客新集提醒\n• 小说：更易唤出菜单，阅读进度不再倒退\n• 播放及其他修复\n\n• The Assistant Manages Comic, Book and Music Sources\n• Every Source Updates on Schedule, and Says What Failed\n• A New Change Source and Your Own Title Search\n• Category Rows on Watch Now, and History Your Way\n• Subtitle Priority, Hide Fast Lines and Seasons in the Player\n• Check Live Sources and Remembered Lines\n• Cloud Comic Libraries and New-Chapter Badges\n• Audio Quality per Network, Lyrics Blur and Podcast Alerts\n• Novels: An Easier Menu and a Reading Place That Stays\n• Playback and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
+          "size": 259463961,
+          "sha256": "7d4b34cda87f5719f4d2feaf425fc52d5553e747ad4a30729ee6afac5bebed0d",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.59",
+          "buildVersion": "98",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+          "size": 255200387,
+          "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.58",
+          "buildVersion": "97",
+          "date": "2026-12-20T00:00:00-05:00",
+          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
+          "size": 251686438,
+          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.57",
+          "buildVersion": "96",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
+          "size": 250325534,
+          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.56",
+          "buildVersion": "95",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "• 影片推荐语和全新推荐页\n• “现在观看”显示 TMDB 横幅\n• 更省内存，更少闪退\n• 点播源页面不再卡死\n• mpv 和 AetherEngine 也能播 HLS 和 MP4\n• 每个用户有自己的漫画\n• 网盘\n• 刷新 B 站推荐\n• 播放修复\n• 音乐：前往歌手和专辑\n• 其他修复\n\n• Notes on a Title and a New Recommend Page\n• Watch Now Shows TMDB Art\n• Less Memory, Fewer Quits\n• Sources Page No Longer Freezes\n• mpv and AetherEngine Play HLS and MP4\n• Comics for Each Profile\n• Cloud Drives\n• Refresh Bilibili Recommendations\n• Playback Fixes\n• Music: Go to Artist and Album\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
+          "size": 250201118,
+          "sha256": "f459d8e5569e732cd3229f69573d9c556f4ce6c0214cb86bea66d11f20e6ba7e",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      },
+      "version": "1.8.61",
+      "versionDate": "2026-12-22T00:00:00-05:00",
+      "versionDescription": "• 助手可以管理漫画、小说和音乐源\n• 所有源按计划更新，并说明哪些失败\n• 全新换源面板，作品可自定搜索\n• “现在观看”可加分类栏目，历史记录随你掌控\n• 字幕优先级、隐藏极速线路，播放中直接选季\n• 检测直播源，记住能播的线路\n• 网盘漫画库与新章节角标\n• 按网络设置音质、歌词模糊与播客新集提醒\n• 小说：更易唤出菜单，阅读进度不再倒退\n• 播放及其他修复\n\n• The Assistant Manages Comic, Book and Music Sources\n• Every Source Updates on Schedule, and Says What Failed\n• A New Change Source and Your Own Title Search\n• Category Rows on Watch Now, and History Your Way\n• Subtitle Priority, Hide Fast Lines and Seasons in the Player\n• Check Live Sources and Remembered Lines\n• Cloud Comic Libraries and New-Chapter Badges\n• Audio Quality per Network, Lyrics Blur and Podcast Alerts\n• Novels: An Easier Menu and a Reading Place That Stays\n• Playback and Other Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
+      "size": 259463961
+    },
+    {
+      "name": "PvZ2 Reflourished",
+      "bundleIdentifier": "io.github.oenderg.reflourished-darwin",
+      "developerName": "oenderg",
+      "subtitle": "Plants vs. Zombies 2, Reflourished",
+      "localizedDescription": "PvZ2: Reflourished, the Plants vs. Zombies 2 mod, on iPhone and iPad. No jailbreak and no emulator: the game's Android code is converted ahead of time into ordinary, signed Apple code, so it runs full screen at your display's refresh rate, with sound, saves and the mod's own content built in. The app downloads the game's data (about 1.3 GB) on its first launch, so keep it open on Wi-Fi until the game starts.\n\nSource: PvZ2 Reflourished",
+      "iconURL": "https://raw.githubusercontent.com/oenderg/Reflourished-Darwin/main/docs/banner/icon.png",
+      "tintColor": "#4CAF50",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.5.8",
+          "buildVersion": "10508",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "Reflourished 1.5.8. Sound that keeps up with the game, and the mod's newest update.\n\n• Sounds now play much closer to what you see: about 170 ms sooner on iPhone, iPad and Mac, and about as much on Windows.\n• The mod's newest 1.5.0-R03 update, with its changes from December.\n• Windows (Intel and AMD PCs): getting the game ready on the first start now takes seconds instead of minutes, and the download is much smaller. This happens once more after updating.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.8/PvZ2-Reflourished-1.5.0-Darwin-1.5.8-iOS.ipa",
+          "size": 55370916,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.5.5",
+          "buildVersion": "10505",
+          "date": "2026-11-20T00:00:00-05:00",
+          "localizedDescription": "Reflourished 1.5.5. The carnival hats, two crashes and a choppy seed picker.\n\n• The hats in the Caliginous Carnival take a tap or click again; before, they mostly ignored it.\n• Windows: fixed the game closing by itself during some levels, most often after Retry on the loss screen (Holiday Mashup Day 3 was one).\n• Mac and Windows: fixed a crash when you pressed a seed's key again to put it back and clicked the lawn at the same moment.\n• Mac and Windows: a gaming mouse that reports its position very often no longer floods the game with movements, which could make the Select your Seeds screen choppy on some PCs.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.5/PvZ2-Reflourished-1.5.0-Darwin-1.5.5-iOS.ipa",
+          "size": 55098155,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.5.4",
+          "buildVersion": "10504",
+          "date": "2026-11-19T00:00:00-05:00",
+          "localizedDescription": "Reflourished 1.5.4. A Windows hotfix.\n\n• Windows (Intel and AMD PCs): after an update, the game now shows its \"Getting the game ready for your PC\" window while it prepares itself again, instead of a black window that looked stuck.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.4/PvZ2-Reflourished-1.5.0-Darwin-1.5.4-iOS.ipa",
+          "size": 55017764,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.5.3",
+          "buildVersion": "10503",
+          "date": "2026-11-19T00:00:00-05:00",
+          "localizedDescription": "Reflourished 1.5.3. The mod's third hotfix (1.5.0-R02), a freeze in Piñata Parties on Windows, and the number keys on conveyor belt levels.\n\n• The mod's 1.5.0-R02 hotfix is included: Zomboid Pods no longer make a second zomboid when you give them plant food just as they finish, Dolphin Rider is no longer invincible when stunned mid-jump, I, Zombie no longer fails you for having no sun in the bank while sun is still on the lawn, and Bassist, Cranblaster, Caesar Salad and Raised Roman Shield Zombie got their fixes too.\n• Windows: fixed the game freezing partway through a Piñata Party.\n• Mac and Windows: the number keys now pick a conveyor belt's Bowling Bulbs and other tool packets, and the picture under the pointer shows them.\n• Mac and Windows: a new \"Plant on\" setting (Mac: Settings > Keyboard, Windows: Settings > Gameplay) plants on the mouse press instead of the release after you pick a seed with a key.\n• Windows: the title screen now shows the mod's news panels, as on Android.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.3/PvZ2-Reflourished-1.5.0-Darwin-1.5.3-iOS.ipa",
+          "size": 55017770,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.5.2",
+          "buildVersion": "10502",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "Reflourished 1.5.2. A Windows hotfix.\n\n• Windows: fixed a bug where, on some starts, the game kept using extra CPU in the background for as long as it ran. It could happen on any PC, more often on Intel and AMD ones.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.2/PvZ2-Reflourished-1.5.0-Darwin-1.5.2-iOS.ipa",
+          "size": 54997926,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.5.1",
+          "buildVersion": "10501",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "Reflourished 1.5.1. A hotfix: the mod's second hotfix (1.5.0-R01), a crash with the seed keys, and Settings > Import/Export on every platform.\n\n• Fixed a crash when you picked a card with a number key and then tapped the lawn in some levels, such as the I, Zombie levels and Holiday Mashup Day 6.\n• iPhone, iPad and Mac: Export Save and Import Save in Settings > Import/Export work again.\n• Windows: Settings > Import/Export now opens Windows' own Open and Save dialogs, so you can back up and restore your save.\n• The mod's 1.5.0-R01 hotfix is included: Pole Vaulter no longer freezes the game when he reaches the brains in I, Zombie, Flameweed's seed packet shows the right price, and War March no longer leaves some plants with a very long recharge.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.1/PvZ2-Reflourished-1.5.0-Darwin-1.5.1-iOS.ipa",
+          "size": 54997840,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.5.0",
+          "buildVersion": "10500",
+          "date": "2026-11-15T00:00:00-05:00",
+          "localizedDescription": "Reflourished 1.5.0. The game is now PvZ2: Reflourished 1.5.0 on iPhone, iPad, Mac and Windows, with the mod's first hotfix (1.5.0-R00) included. Your saves carry over.\n\n• The game's data is new: after updating, the first start downloads it once (1.4 GB). The full downloads already carry it.\n• Seed packets 9 and 10 have keys, for the levels that give you that many: 5 and T by default. Change them in Settings > Keyboard; keys you set yourself stay as they are.\n• The app has the mod's new icon.\n• iPhone and iPad: a tap made while another finger is down now reaches the game.\n• Windows: after a seed key, the plant at the pointer now shows up reliably.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.0/PvZ2-Reflourished-1.5.0-Darwin-1.5.0-iOS.ipa",
+          "size": 55021657,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.4.0",
+          "buildVersion": "10400",
+          "date": "2026-11-11T00:00:00-05:00",
+          "localizedDescription": "Now on Windows. PvZ2: Reflourished runs on Windows PCs, with the same settings, keys and saves menu as on the Mac. One setup installs it on both Intel/AMD and ARM PCs, and it updates itself from then on.\n\n• Windows: the first start downloads the game's data (1.3 GB) and, on Intel and AMD PCs, prepares the game for that PC once (about 2 minutes on a recent PC, longer on older ones). Later starts take seconds.\n• Windows: the game runs at your display's refresh rate with Target 60 FPS on, in a window you can resize or in full screen (F11 or Alt+Enter). The plant you picked follows the pointer, as on the Mac.\n• Windows: open Settings with Ctrl+,, by right-clicking the title bar (or Alt+Space), or by right-clicking the game's taskbar button. Both menus also have Check for Updates.\n• New default keys: seed packets 5 to 8 now sit on Q W E R, next to 1 to 4, with Tab for fast-forward and F for plant food. Keys you set yourself stay as they are.\n• Mac: the key labels in levels are now on by default (Settings > Keyboard > Show keys in levels).\n• Levels that hide the shovel, plant food or power-ups, such as Ancient Egypt Day 23, no longer show labels for them, and their keys no longer pick up the hidden control.\n• iPad: in a window on iPadOS 27, the game now resizes to any size you drag it to instead of jumping between a few shapes and sometimes showing the picture stretched.\n• iPhone and iPad: a single swipe at the bottom edge no longer leaves the game; it takes a second swipe, as at the top.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.4.0/PvZ2-Reflourished-1.4.2-Darwin-1.4.0-iOS.ipa",
+          "size": 62121505,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.3.0",
+          "buildVersion": "10300",
+          "date": "2026-11-05T00:00:00-05:00",
+          "localizedDescription": "See your keys, and where your plant will go. In a level, each control can show the key that works it, and on the Mac the plant you picked follows the pointer, with a cross on the tile it will land on.\n\n• Key labels: on the Mac, turn on Settings > Keyboard > Show keys in levels. On iPad, they appear once you press a key on a hardware keyboard.\n• Mac: the selected plant, the shovel or plant food follows the pointer. The cross hides where the plant can't go, such as water without a lily pad. Turn it off, or change the cross's brightness, in Settings > Keyboard.\n• Import Quests works: on iPhone and iPad it no longer closes the game, and on the Mac it asks for a file to open instead of where to save one. Pick the quests zip you exported.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.3.0/PvZ2-Reflourished-1.4.2-Darwin-1.3.0-iOS.ipa",
+          "size": 62111612,
+          "minOSVersion": "15.5"
+        },
+        {
+          "version": "1.2.1",
+          "buildVersion": "10201",
+          "date": "2026-11-02T00:00:00-05:00",
+          "localizedDescription": "The game now starts with TrollStore and on older Macs. Installed with TrollStore, the app closed as soon as it opened. On the Mac, version 1.2.0 would not open on older versions of macOS; it now runs on macOS 14 and later.\n\n• If 1.2.0 would not open on your Mac, download this version by hand: the app can't update itself if it can't start.\n• iPhone: up to 120 Hz on ProMotion models.\n• Space now also collects sprouts.\n• Import Level now refuses a file that isn't a level, and the game sets aside a bad one that was already imported, which used to crash Play.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.2.1/PvZ2-Reflourished-1.4.2-Darwin-1.2.1-iOS.ipa",
+          "size": 62057503,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.kernel.extended-virtual-addressing"
+        ],
+        "privacy": {}
+      },
+      "version": "1.5.8",
+      "versionDate": "2026-12-22T00:00:00-05:00",
+      "versionDescription": "Reflourished 1.5.8. Sound that keeps up with the game, and the mod's newest update.\n\n• Sounds now play much closer to what you see: about 170 ms sooner on iPhone, iPad and Mac, and about as much on Windows.\n• The mod's newest 1.5.0-R03 update, with its changes from December.\n• Windows (Intel and AMD PCs): getting the game ready on the first start now takes seconds instead of minutes, and the download is much smaller. This happens once more after updating.",
+      "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.8/PvZ2-Reflourished-1.5.0-Darwin-1.5.8-iOS.ipa",
+      "size": 55370916
+    },
+    {
       "name": "PPSSPP",
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "developerName": "Henrik Rydgård",
@@ -1818,44 +2361,6 @@
       "versionDescription": "• PPSSPP updated to v2.0.2",
       "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
       "size": 20556282
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11761",
-          "marketingVersion": "3.4.0-alpha.20261222.cbcdb13",
-          "date": "2026-12-22T00:00:00-05:00",
-          "localizedDescription": "Alpha build cbcdb13 · 2026-12-22\n\nChanges in this build:\n• [Agent] Fix controller-only skin alignment and DS stylus input (#4109)\n• feat: fix DSP resampling and add live AUv3 effects, mixer output and spatial audio (#4110)\n• [Agent] Fix Catalyst crash when displaying wheel pickers (#4107)\n• Share agent task rules and make the SwiftLint hook portable (#4108)\n• [Agent] Bundle patched Mupen64Plus-Next for iOS and tvOS (#4105)\n• fix: use the MacDesktopKit menu bar width cap (#4106)\n• fix: keep thin core serialization out of game startup (#4103)\n• fix: defer Realm sync when a background grant times out (#4102)\n• feat(input): Wii Remote tilt from the phone, automatic for tilt games\n• build(deps): align mtgto/unrar.swift to 0.6.0 (#4101)\n• test(PVUI): distinguish iCube CPU warnings from fatal crashes (#4100)\n• test: add regression test dropping paired-single Dolphin CPU reports (ICUBE-12K) (#4099)\n• test(pvui): add regression test for Dolphin CachedInterpreterIR CPU exception (ICUBE-16Z) (#4098)\n• test(PVUI): assert dropping Core Animation MetricKit CPU exception (ICUBE-171) (#4097)\n• test: cover artwork retry budget reservation and rollback (#4095)\n• feat: use original artwork and selectable icon styles in the Mac menu bar (#4092)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827131559,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-22T00:00:00-05:00",
-      "versionDescription": "Alpha build cbcdb13 · 2026-12-22\n\nChanges in this build:\n• [Agent] Fix controller-only skin alignment and DS stylus input (#4109)\n• feat: fix DSP resampling and add live AUv3 effects, mixer output and spatial audio (#4110)\n• [Agent] Fix Catalyst crash when displaying wheel pickers (#4107)\n• Share agent task rules and make the SwiftLint hook portable (#4108)\n• [Agent] Bundle patched Mupen64Plus-Next for iOS and tvOS (#4105)\n• fix: use the MacDesktopKit menu bar width cap (#4106)\n• fix: keep thin core serialization out of game startup (#4103)\n• fix: defer Realm sync when a background grant times out (#4102)\n• feat(input): Wii Remote tilt from the phone, automatic for tilt games\n• build(deps): align mtgto/unrar.swift to 0.6.0 (#4101)\n• test(PVUI): distinguish iCube CPU warnings from fatal crashes (#4100)\n• test: add regression test dropping paired-single Dolphin CPU reports (ICUBE-12K) (#4099)\n• test(pvui): add regression test for Dolphin CachedInterpreterIR CPU exception (ICUBE-16Z) (#4098)\n• test(PVUI): assert dropping Core Animation MetricKit CPU exception (ICUBE-171) (#4097)\n• test: cover artwork retry budget reservation and rollback (#4095)\n• feat: use original artwork and selectable icon styles in the Mac menu bar (#4092)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 827131559
     },
     {
       "name": "HermesEnabler",
@@ -4673,104 +5178,6 @@
       "size": 177583723
     },
     {
-      "name": "ico-pc",
-      "bundleIdentifier": "com.defnf.icopc",
-      "developerName": "nathanialf",
-      "localizedDescription": "ico-pc\n\nSource: ryP0",
-      "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.12.6",
-          "buildVersion": "0.12.6",
-          "date": "2026-12-19T02:49:18-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
-          "size": 11654356,
-          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
-        },
-        {
-          "version": "2601abb634d3d086a8ab5c6e6f96968331812102",
-          "buildVersion": "0.12.6",
-          "date": "2026-12-19T02:39:44-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-2601abb634d3d086a8ab5c6e6f96968331812102-66594e0571c9.ipa",
-          "size": 11654356,
-          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
-        },
-        {
-          "version": "v0.12.5",
-          "buildVersion": "0.12.5",
-          "date": "2026-12-15T07:28:59-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
-          "size": 11639890,
-          "sha256": "711f762e40f1604a981695e1bf00119d6668076bc5fa9ba3636c70c960a7c949"
-        },
-        {
-          "version": "v0.12.4",
-          "buildVersion": "0.12.4",
-          "date": "2026-12-12T15:04:15-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.4/ico-pc-v0.12.4-ios-unsigned.ipa",
-          "size": 11561074,
-          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
-        },
-        {
-          "version": "9c8a8461a8aecf8b7a94e2320bf91205ba284864",
-          "buildVersion": "0.12.4",
-          "date": "2026-12-12T14:53:44-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-9c8a8461a8aecf8b7a94e2320bf91205ba284864-3391e204b6c3.ipa",
-          "size": 11561074,
-          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
-        },
-        {
-          "version": "v0.12.3",
-          "buildVersion": "0.12.3",
-          "date": "2026-12-10T18:27:13-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-ios-unsigned.ipa",
-          "size": 11537410,
-          "sha256": "ce5e6d8e3a0f5e223d95b2b712006cda009c9d4cbd95a621a8e3b9e45f3b0ac3"
-        },
-        {
-          "version": "v0.12.2",
-          "buildVersion": "0.12.2",
-          "date": "2026-12-08T10:24:22-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-ios-unsigned.ipa",
-          "size": 11483617,
-          "sha256": "dbadac5816eb8abf9ce00578b370fe5e98ae589d3b4fad4c293132f35517dc02"
-        },
-        {
-          "version": "v0.12.1",
-          "buildVersion": "0.12.1",
-          "date": "2026-12-07T02:39:22-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
-          "size": 11349965,
-          "sha256": "0cdb992be6d4a91f4daf144a76926387322659ce33701c17ce67ba98c79d67bf"
-        },
-        {
-          "version": "v0.12.0",
-          "buildVersion": "0.12.0",
-          "date": "2026-12-03T14:34:31-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
-          "size": 11131948,
-          "sha256": "9cceddc5fdfce3a2350423783b3482fd0f18ad786bd1a701e602e6a580f393eb"
-        },
-        {
-          "version": "b25a043a053cc37fcb8290076843f4994391f465",
-          "buildVersion": "0.12.0",
-          "date": "2026-12-03T14:25:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-b25a043a053cc37fcb8290076843f4994391f465-9cceddc5fdfc.ipa",
-          "size": 11131948,
-          "sha256": "9cceddc5fdfce3a2350423783b3482fd0f18ad786bd1a701e602e6a580f393eb"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.12.6",
-      "versionDate": "2026-12-19T02:49:18-05:00",
-      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
-      "size": 11654356
-    },
-    {
       "name": "MusicSimp",
       "bundleIdentifier": "com.maxrave.simpmusic",
       "developerName": "maxrave-dev",
@@ -6644,76 +7051,6 @@
       "size": 1137548
     },
     {
-      "name": "Ultimate Lemmix",
-      "bundleIdentifier": "academy.glasscode.ultimatelemmix",
-      "developerName": "Erik Veland",
-      "subtitle": "Rescue the crowd in pixel puzzles.",
-      "localizedDescription": "Guide the crowd through pixel puzzles. Play three starter levels, take turns in local Hot Seat, and find new levels in Creator Spotlight.\n\nSource: Ultimate Lemmings",
-      "iconURL": "https://raw.githubusercontent.com/ErikVeland/Lemmings/b55d48983d5690fdb54f2401ef027bc3fb5572db/Apps/UltimateLemmixIOS/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.3",
-          "buildVersion": "134",
-          "date": "2026-12-17T05:08:19-05:00",
-          "localizedDescription": "See scores and progress more clearly, with new skill animations for The Tribes, The Chronicles and NeoLemmix. First Play opens without scanning the full NeoLemmix catalogue.",
-          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.3-build134-ios/UltimateLemmixIOS.ipa",
-          "size": 73938189,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.1",
-          "buildVersion": "133",
-          "date": "2026-12-14T19:33:35-05:00",
-          "localizedDescription": "The Amiga-style loading intro returns with 11 original MOD tracks. Golden Path keeps the music playing when you retry a solo lesson. Hot Seat waits for Ready. The Christmas logo appears throughout December.",
-          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2.1-build133-ios/UltimateLemmixIOS.ipa",
-          "size": 75610824,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2",
-          "buildVersion": "131",
-          "date": "2026-12-13T21:07:45-05:00",
-          "localizedDescription": "Play 80 Fiat Lem! levels with imported NeoLemmix styles. This update fixes replay timing, Golden Path results and Hot Seat save labels. Build 131 fixes a crash when audio effects stop during a transition.",
-          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.2-build131-ios/UltimateLemmixIOS.ipa",
-          "size": 75450690,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.8.1",
-          "buildVersion": "119",
-          "date": "2026-11-30T03:14:04-05:00",
-          "localizedDescription": "Browse the monthly Creator Spotlight and play levels with their original pack credits. Tap a neighbouring cover to select it.",
-          "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-2.8.1-ios/UltimateLemmixIOS.ipa",
-          "size": 72996830,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "beta-reports-active",
-          "com.apple.developer.game-center",
-          "com.apple.developer.icloud-container-environment",
-          "com.apple.developer.icloud-container-identifiers",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.team-identifier",
-          "com.apple.developer.ubiquity-container-identifiers",
-          "com.apple.security.application-groups",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSCalendarsFullAccessUsageDescription": "The Desk Clock shows your next event on the signpost. Lemmix cannot change your calendar.",
-          "NSCalendarsUsageDescription": "The Desk Clock shows your next event on the signpost. Lemmix cannot change your calendar."
-        }
-      },
-      "version": "3.3",
-      "versionDate": "2026-12-17T05:08:19-05:00",
-      "versionDescription": "See scores and progress more clearly, with new skill animations for The Tribes, The Chronicles and NeoLemmix. First Play opens without scanning the full NeoLemmix catalogue.",
-      "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.3-build134-ios/UltimateLemmixIOS.ipa",
-      "size": 73938189
-    },
-    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -7616,105 +7953,6 @@
       "versionDescription": "PAL Europe (English, \\pal_eu\\, \\default.xex\\ SHA-256 \\e2ea2ff1...\\) build of NFSMW Recompiled for iOS v0.6.2, with bundled \\NativeShaders\\ and \\HudUpscale.mlmodelc\\.",
       "downloadURL": "https://github.com/erdogan-k/nfsmw-ios/releases/download/v0.6.2-pal-eu/NFSMW-PAL-EU-0.6.2.ipa",
       "size": 30800476
-    },
-    {
-      "name": "reynard-browser",
-      "bundleIdentifier": "com.minh-ton.Reynard",
-      "developerName": "minh-ton",
-      "subtitle": "GitHub project request: minh-ton/reynard-browser.",
-      "localizedDescription": "GitHub project request: minh-ton/reynard-browser.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.minh-ton.Reynard-2d9e11a843b9.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.25.1",
-          "buildVersion": "b23e5be",
-          "date": "2026-12-15T10:21:21-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
-          "size": 111193083,
-          "sha256": "22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510"
-        },
-        {
-          "version": "0.25.0",
-          "buildVersion": "1b0bde3",
-          "date": "2026-12-13T04:56:25-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
-          "size": 111195074,
-          "sha256": "8a675b68e54724994cce0882ce72bddc6d5d8b90f69d4adb88fbe8aa411e573a"
-        },
-        {
-          "version": "0.24.3",
-          "buildVersion": "7c091b9",
-          "date": "2026-12-06T18:57:57-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
-          "size": 115490665,
-          "sha256": "a395736047a77679f31dd80da678f720489c1fb7cd1f79d6dc2e200368cf61cb"
-        },
-        {
-          "version": "0.24.2",
-          "buildVersion": "d9ef102",
-          "date": "2026-12-06T05:07:14-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard-Jailbroken.ipa",
-          "size": 115489985,
-          "sha256": "1bab7b1647e27afcf177724668a7285e5ae1ce00a44896f01d917f15d3c4b391"
-        },
-        {
-          "version": "0.23.3",
-          "buildVersion": "337bc70",
-          "date": "2026-11-29T08:40:49-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
-          "size": 115523706,
-          "sha256": "159d74100b889a7b85682a7be20c37c31c2fbaac410edf96fe5ba7fde32e63a5"
-        },
-        {
-          "version": "0.23.1",
-          "buildVersion": "559d2f4",
-          "date": "2026-11-28T04:07:45-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard-Jailbroken.ipa",
-          "size": 115533132,
-          "sha256": "da2c4b98aa3cd35b3b1318f97e29d9eef91d144c970549e03b481b1acce1b91b"
-        },
-        {
-          "version": "0.22.1",
-          "buildVersion": "2222a37",
-          "date": "2026-11-17T21:02:47-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard-Jailbroken.ipa",
-          "size": 113691187,
-          "sha256": "6f5a454aa53922b7ebab3b110f25871fadaf39b36f75ab324734386d2cafefbd"
-        },
-        {
-          "version": "0.22.0",
-          "buildVersion": "fde6cbf",
-          "date": "2026-11-17T08:13:13-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard-Jailbroken.ipa",
-          "size": 113691895,
-          "sha256": "193375cf9d5743f4d5887c198c75d34631bf7381561a6eff60a79b2fc0c04709"
-        },
-        {
-          "version": "0.21.0",
-          "buildVersion": "85a507c",
-          "date": "2026-11-10T11:07:30-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard-Jailbroken.ipa",
-          "size": 111536266,
-          "sha256": "023d868ae9d3019031f6fe5552fc61d25aae0c7837d6c5936d6d76fd262e2ec7"
-        },
-        {
-          "version": "0.20.1",
-          "buildVersion": "219bc31",
-          "date": "2026-11-05T18:17:58-05:00",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.20.1/Reynard.ipa",
-          "size": 111460493,
-          "sha256": "ed7ec1fff985fb00dc424d210417f8ee8a5f90b8db768f9ad7756e945e70afd4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.25.1",
-      "versionDate": "2026-12-15T10:21:21-05:00",
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
-      "size": 111193083
     },
     {
       "name": "Tools for Autodarts",
@@ -13708,121 +13946,6 @@
       "size": 117415847
     },
     {
-      "name": "PvZ2 Reflourished",
-      "bundleIdentifier": "io.github.oenderg.reflourished-darwin",
-      "developerName": "oenderg",
-      "subtitle": "Plants vs. Zombies 2, Reflourished",
-      "localizedDescription": "PvZ2: Reflourished, the Plants vs. Zombies 2 mod, on iPhone and iPad. No jailbreak and no emulator: the game's Android code is converted ahead of time into ordinary, signed Apple code, so it runs full screen at your display's refresh rate, with sound, saves and the mod's own content built in. The app downloads the game's data (about 1.3 GB) on its first launch, so keep it open on Wi-Fi until the game starts.\n\nSource: PvZ2 Reflourished",
-      "iconURL": "https://raw.githubusercontent.com/oenderg/Reflourished-Darwin/main/docs/banner/icon.png",
-      "tintColor": "#4CAF50",
-      "category": "games",
-      "versions": [
-        {
-          "version": "1.5.5",
-          "buildVersion": "10505",
-          "date": "2026-11-20T00:00:00-05:00",
-          "localizedDescription": "Reflourished 1.5.5. The carnival hats, two crashes and a choppy seed picker.\n\n• The hats in the Caliginous Carnival take a tap or click again; before, they mostly ignored it.\n• Windows: fixed the game closing by itself during some levels, most often after Retry on the loss screen (Holiday Mashup Day 3 was one).\n• Mac and Windows: fixed a crash when you pressed a seed's key again to put it back and clicked the lawn at the same moment.\n• Mac and Windows: a gaming mouse that reports its position very often no longer floods the game with movements, which could make the Select your Seeds screen choppy on some PCs.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.5/PvZ2-Reflourished-1.5.0-Darwin-1.5.5-iOS.ipa",
-          "size": 55098155,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.5.4",
-          "buildVersion": "10504",
-          "date": "2026-11-19T00:00:00-05:00",
-          "localizedDescription": "Reflourished 1.5.4. A Windows hotfix.\n\n• Windows (Intel and AMD PCs): after an update, the game now shows its \"Getting the game ready for your PC\" window while it prepares itself again, instead of a black window that looked stuck.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.4/PvZ2-Reflourished-1.5.0-Darwin-1.5.4-iOS.ipa",
-          "size": 55017764,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.5.3",
-          "buildVersion": "10503",
-          "date": "2026-11-19T00:00:00-05:00",
-          "localizedDescription": "Reflourished 1.5.3. The mod's third hotfix (1.5.0-R02), a freeze in Piñata Parties on Windows, and the number keys on conveyor belt levels.\n\n• The mod's 1.5.0-R02 hotfix is included: Zomboid Pods no longer make a second zomboid when you give them plant food just as they finish, Dolphin Rider is no longer invincible when stunned mid-jump, I, Zombie no longer fails you for having no sun in the bank while sun is still on the lawn, and Bassist, Cranblaster, Caesar Salad and Raised Roman Shield Zombie got their fixes too.\n• Windows: fixed the game freezing partway through a Piñata Party.\n• Mac and Windows: the number keys now pick a conveyor belt's Bowling Bulbs and other tool packets, and the picture under the pointer shows them.\n• Mac and Windows: a new \"Plant on\" setting (Mac: Settings > Keyboard, Windows: Settings > Gameplay) plants on the mouse press instead of the release after you pick a seed with a key.\n• Windows: the title screen now shows the mod's news panels, as on Android.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.3/PvZ2-Reflourished-1.5.0-Darwin-1.5.3-iOS.ipa",
-          "size": 55017770,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.5.2",
-          "buildVersion": "10502",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "Reflourished 1.5.2. A Windows hotfix.\n\n• Windows: fixed a bug where, on some starts, the game kept using extra CPU in the background for as long as it ran. It could happen on any PC, more often on Intel and AMD ones.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.2/PvZ2-Reflourished-1.5.0-Darwin-1.5.2-iOS.ipa",
-          "size": 54997926,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.5.1",
-          "buildVersion": "10501",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "Reflourished 1.5.1. A hotfix: the mod's second hotfix (1.5.0-R01), a crash with the seed keys, and Settings > Import/Export on every platform.\n\n• Fixed a crash when you picked a card with a number key and then tapped the lawn in some levels, such as the I, Zombie levels and Holiday Mashup Day 6.\n• iPhone, iPad and Mac: Export Save and Import Save in Settings > Import/Export work again.\n• Windows: Settings > Import/Export now opens Windows' own Open and Save dialogs, so you can back up and restore your save.\n• The mod's 1.5.0-R01 hotfix is included: Pole Vaulter no longer freezes the game when he reaches the brains in I, Zombie, Flameweed's seed packet shows the right price, and War March no longer leaves some plants with a very long recharge.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.1/PvZ2-Reflourished-1.5.0-Darwin-1.5.1-iOS.ipa",
-          "size": 54997840,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.5.0",
-          "buildVersion": "10500",
-          "date": "2026-11-15T00:00:00-05:00",
-          "localizedDescription": "Reflourished 1.5.0. The game is now PvZ2: Reflourished 1.5.0 on iPhone, iPad, Mac and Windows, with the mod's first hotfix (1.5.0-R00) included. Your saves carry over.\n\n• The game's data is new: after updating, the first start downloads it once (1.4 GB). The full downloads already carry it.\n• Seed packets 9 and 10 have keys, for the levels that give you that many: 5 and T by default. Change them in Settings > Keyboard; keys you set yourself stay as they are.\n• The app has the mod's new icon.\n• iPhone and iPad: a tap made while another finger is down now reaches the game.\n• Windows: after a seed key, the plant at the pointer now shows up reliably.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.0/PvZ2-Reflourished-1.5.0-Darwin-1.5.0-iOS.ipa",
-          "size": 55021657,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.4.0",
-          "buildVersion": "10400",
-          "date": "2026-11-11T00:00:00-05:00",
-          "localizedDescription": "Now on Windows. PvZ2: Reflourished runs on Windows PCs, with the same settings, keys and saves menu as on the Mac. One setup installs it on both Intel/AMD and ARM PCs, and it updates itself from then on.\n\n• Windows: the first start downloads the game's data (1.3 GB) and, on Intel and AMD PCs, prepares the game for that PC once (about 2 minutes on a recent PC, longer on older ones). Later starts take seconds.\n• Windows: the game runs at your display's refresh rate with Target 60 FPS on, in a window you can resize or in full screen (F11 or Alt+Enter). The plant you picked follows the pointer, as on the Mac.\n• Windows: open Settings with Ctrl+,, by right-clicking the title bar (or Alt+Space), or by right-clicking the game's taskbar button. Both menus also have Check for Updates.\n• New default keys: seed packets 5 to 8 now sit on Q W E R, next to 1 to 4, with Tab for fast-forward and F for plant food. Keys you set yourself stay as they are.\n• Mac: the key labels in levels are now on by default (Settings > Keyboard > Show keys in levels).\n• Levels that hide the shovel, plant food or power-ups, such as Ancient Egypt Day 23, no longer show labels for them, and their keys no longer pick up the hidden control.\n• iPad: in a window on iPadOS 27, the game now resizes to any size you drag it to instead of jumping between a few shapes and sometimes showing the picture stretched.\n• iPhone and iPad: a single swipe at the bottom edge no longer leaves the game; it takes a second swipe, as at the top.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.4.0/PvZ2-Reflourished-1.4.2-Darwin-1.4.0-iOS.ipa",
-          "size": 62121505,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.3.0",
-          "buildVersion": "10300",
-          "date": "2026-11-05T00:00:00-05:00",
-          "localizedDescription": "See your keys, and where your plant will go. In a level, each control can show the key that works it, and on the Mac the plant you picked follows the pointer, with a cross on the tile it will land on.\n\n• Key labels: on the Mac, turn on Settings > Keyboard > Show keys in levels. On iPad, they appear once you press a key on a hardware keyboard.\n• Mac: the selected plant, the shovel or plant food follows the pointer. The cross hides where the plant can't go, such as water without a lily pad. Turn it off, or change the cross's brightness, in Settings > Keyboard.\n• Import Quests works: on iPhone and iPad it no longer closes the game, and on the Mac it asks for a file to open instead of where to save one. Pick the quests zip you exported.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.3.0/PvZ2-Reflourished-1.4.2-Darwin-1.3.0-iOS.ipa",
-          "size": 62111612,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.2.1",
-          "buildVersion": "10201",
-          "date": "2026-11-02T00:00:00-05:00",
-          "localizedDescription": "The game now starts with TrollStore and on older Macs. Installed with TrollStore, the app closed as soon as it opened. On the Mac, version 1.2.0 would not open on older versions of macOS; it now runs on macOS 14 and later.\n\n• If 1.2.0 would not open on your Mac, download this version by hand: the app can't update itself if it can't start.\n• iPhone: up to 120 Hz on ProMotion models.\n• Space now also collects sprouts.\n• Import Level now refuses a file that isn't a level, and the game sets aside a bad one that was already imported, which used to crash Play.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.2.1/PvZ2-Reflourished-1.4.2-Darwin-1.2.1-iOS.ipa",
-          "size": 62057503,
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "10200",
-          "date": "2026-10-25T00:00:00-04:00",
-          "localizedDescription": "Import and export your saves, and more keyboard shortcuts. The game's own Import/Export menu (Settings, Import/Export) now works: bring your Android save over, or back it up, through the Files app on iPhone and iPad or a normal file dialog on the Mac.\n\n• More keys: Space now also collects gems and plant food, F toggles fast-forward, Q picks up plant food and Z, X, C pick a power-up. On the Mac you can change them in Settings.\n• iPhone and iPad show the game's own reminders as notifications; the game asks for permission when it first starts, as on Android. The Mac shows none.\n• iPad: in a window next to other apps, a swipe that ends outside the game no longer leaves every tap dead.\n• Links in the game open in your browser.\n• The Mac disk image opens to a new install window, styled like the game.\n• Small fixes so the game sees the same device details as on Android, and keeps its own data between launches.",
-          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.2.0/PvZ2-Reflourished-1.4.2-Darwin-1.2.0-iOS.ipa",
-          "size": 62045339,
-          "minOSVersion": "15.5"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "get-task-allow",
-          "com.apple.developer.kernel.increased-memory-limit",
-          "com.apple.developer.kernel.extended-virtual-addressing"
-        ],
-        "privacy": {}
-      },
-      "version": "1.5.5",
-      "versionDate": "2026-11-20T00:00:00-05:00",
-      "versionDescription": "Reflourished 1.5.5. The carnival hats, two crashes and a choppy seed picker.\n\n• The hats in the Caliginous Carnival take a tap or click again; before, they mostly ignored it.\n• Windows: fixed the game closing by itself during some levels, most often after Retry on the loss screen (Holiday Mashup Day 3 was one).\n• Mac and Windows: fixed a crash when you pressed a seed's key again to put it back and clicked the lawn at the same moment.\n• Mac and Windows: a gaming mouse that reports its position very often no longer floods the game with movements, which could make the Select your Seeds screen choppy on some PCs.",
-      "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.5/PvZ2-Reflourished-1.5.0-Darwin-1.5.5-iOS.ipa",
-      "size": 55098155
-    },
-    {
       "name": "Odysseus",
       "bundleIdentifier": "com.mirazbakis.Odysseus",
       "developerName": "mirazbakis",
@@ -15605,106 +15728,6 @@
       "versionDescription": "## What's new?\n- macOS Sonoma 14.6.1 and Ventura 13.6 in the Install tab: smaller downloads (14.1 and 12.3 GB) for devices short on storage\n- Sonoma's and Ventura's graphics drivers work with Henge, including Sonoma's moving wallpaper and video, without green bands\n- A light theme: Settings › Appearance picks System, Light or Dark (the session stays dark while a Mac runs)\n- The screen is a Magic Trackpad 2 to the Mac: macOS's own gestures, tap and hold clicks, and optional volume-button clicks (#54)\n- macOS downloads go on after Henge is closed or killed, and a trash button deletes a downloaded or partial one\n- macOS shuts down and restarts properly, and a Mac can start again without reopening Henge (#50)\n- Installs: a 10 GB Mac no longer runs the phone out of memory two thirds of the way through, the restore streams its ramdisk instead of holding two copies (#39), a second tap can't start a duplicate install (#61), and a Mac finished while the phone locked is still listed\n- JIT: tapping Turn On JIT while it's already turning on no longer leaves a second helper attached (that made the Mac 1.5-2x slower), JIT is prepared when StikDebug attaches a moment after opening Henge (#46), and the helper finds the pairing port itself when iOS reports none (#52)\n- Speed work on how the emulator handles macOS's TLB flushes and code changes, and a 1.5 GB code cache by default where the memory limit allows\n- Lighter macOS (session Details): types a Terminal command that turns off window and Dock animations, widgets, the screen saver and a moving wallpaper; plus a 30 Hz refresh option and Game Mode\n- macOS starts with its clock at zero, as on a real Mac, instead of thinking it has been running (and idle) for days\n- Web lookups go through the device's own DNS (#34)\n- Right-click works (a Control-click, #33), and a physical mouse's right and middle buttons can be swapped (#63)\n- The firmware disk reports its real size and takes large transfers (#31)\n- Henge has its own AltStore/SideStore source: https://raw.githubusercontent.com/Leviidev/Henge/main/repo.json\n\n## Confirmed Working\nmacOS Sonoma 14.6.1 - installs and runs on an iPhone 17 Pro\nmacOS Ventura 13.6 - installs, logs in and browses on an iPhone 17 Pro\nmacOS Tahoe 26.6.2 - installs and sets up on an iPhone 17 Pro\nmacOS 27.2 and Sequoia 15.6.1, as in 0.2\n\n## Known issues\n- Monterey isn't offered: it installs, but its desktop never appears.\n- Sonoma: choosing the dynamic \"Sonoma\" wallpaper can stop the screen updating; opening any app brings it back.\n- Ventura: the Calendar icon in the Dock is missing its date.\n- Emulation is still slow, mostly at login and on macOS 27.\n- iOS and iPadOS 17: the screen stays black after the Apple logo (#44). A fix is proposed in #94.\n- Safari's pages may stay blank on macOS 27 (not re-checked since 0.2).\n\n## Installation\nSideload Henge.ipa with SideStore or AltStore, or install Henge.tipa with TrollStore or TrollStore Lite. You can also add Henge's source (above) in SideStore or AltStore. Enable JIT, open the Install tab and install macOS. Needs iOS 17 or later, an A14 or M1 chip or newer, and about 43 GB free (less for Sonoma and Ventura).\n\n## Thanks\nThanks to everyone who sent fixes for this release: @not-nullptr, @liukaixiang817, @giladfr, @FlorencioJP, @hikaruright, @hazerbvisor, @kesku, @Jelly-RayTian, @akshaypainjane and @Symplicityy.\n\n## Issues\nIf any bugs / issues occur, report it to the GitHub or in my Discord Server.\n\nLinks:\nDiscord Server: https://itslevii.dev/discord\nEmail: hello@itslevii.dev",
       "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
       "size": 9036911
-    },
-    {
-      "name": "RewindBox",
-      "bundleIdentifier": "com.neogamelab.neostation",
-      "developerName": "TarbleFR",
-      "localizedDescription": "RewindBox\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.neogamelab.neostation-e1017b96842e.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "0.0.11",
-          "buildVersion": "721",
-          "date": "2026-11-10T14:41:55-05:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-          "size": 267033667,
-          "sha256": "bc640a83a01de8a623c16fb0b5977edf16ac6010b61c9c2489ae334d3db3c0d7"
-        },
-        {
-          "version": "0.0.8",
-          "buildVersion": "721",
-          "marketingVersion": "0.0.11",
-          "date": "2026-11-10T00:00:00-05:00",
-          "localizedDescription": "## 🎮 PlayStation 3 — RPCS3\n\n- **Assassin’s Creed:** audio mixing corrections prevent audio periods from being discarded during waits.\n- Reduced redundant rendering interruptions and repeated graphics work, including changes to **Vulkan/MoltenVK**.\n- Improved texture caching to reuse more previously calculated results.\n- **Black Ops II:** corrections to SPU synchronization, memory reservations and waits involved in stalls.\n- **Black Ops II:** earlier submission of pending occlusion results, with a separate bounded budget, targets waits on the game’s main CPU threads.\n- Corrected short active-wait timing on iPhones with a 1 GHz system counter and adjusted the BO2 writer-lock wait path.\n- **Assassin’s Creed:** corrected an atomic SPU write that could overwrite a newer main-CPU value during game exit.\n- Improved SPU program preparation and cache reuse to reduce recompilation during gameplay.\n- **God of War III:** removed the unintended 30 FPS limit and reduced unnecessary texture validation.\n- **God of War III v1.00:** the optional MLAA bypass now applies on a fresh boot as well.\n- **Assassin’s Creed IV and Dynasty Warriors 6:** corrected game profiles to use the LLVM PPU recompiler.\n- Corrected texture coherence, partial graphics commands and CPU/GPU synchronization paths.\n- More reliable retention of mounted ISO images.\n- Corrected JIT memory reservation when the usual address range is unavailable, including on certain iOS beta versions.\n- Repositioned the **Menu** and **Performance** buttons to better respect touch controls and safe areas.\n- Expanded per-game settings and diagnostic tools to identify the causes of stalls more precisely.\n\n## 🎨 Skins and touch controls\n\n- Added **GameCube Pocket, Wii Pocket and PS2 Pocket** skins.\n- Added **Pocket — Original** variants for GameCube, Wii and PS2 while keeping the existing designs.\n- Portrait and landscape layouts, with orientation locking where supported by the selected skin and engine.\n- Corrected offsets between the drawn buttons and their touch areas.\n- Corrected **rectangular press highlights**, pressed states and analog-stick geometry.\n- GameCube/Wii analog sticks now move as a complete circle, including the C-stick.\n- Bundled skin updates now refresh older installed copies while preserving your selections.\n- Restored access to **Skins from the PS2 playlist**.\n- Corrected the return from in-game menus so skin buttons and sticks regain input immediately.\n- Improved game-screen framing inside Pocket skins, including rounded corners.\n- Refined pressed-button visuals so controls sink into their housings rather than simply turning gray.\n- Dolphin and PS2 floating session buttons no longer cover skin controls when the skin provides its own Menu button.\n\n## 🏆 RetroAchievements\n\n- Centralized sign-in and **Hardcore** settings.\n- Corrected repeated sign-outs, credential persistence and migration of older accounts.\n- Improved session ownership of notifications and progress, including external-display presentation.\n- Achievement text follows the app language when the required Apple translation features are available.\n- Improved game recognition, including **CHD and CSO**, with consistent identification in the library and during play.\n- Clearer messages distinguish an unrecognized game from an unreadable file.\n\n## 🧩 Cheats & Enhancements\n\n- A unified **Cheats & Enhancements** page for each game.\n- Access to compatible frame-rate, aspect-ratio, graphics and other available game patches.\n- Improved activation, deactivation and restoration of original settings.\n- **Corrected unintended cheat activation** when the enable list was missing.\n- Cheat state remains usable after the app container moves.\n- RewindBox-generated cheat files now contain only the selected programs.\n\n## 📚 Library, artwork and manuals\n\n- Reworked 3D cases with more faithful proportions, relief, spines and backs.\n- Editable back covers and nondestructive image correction.\n- Artwork matching using the ROM’s actual game identifier.\n- More reliable batch scraping with better preservation of existing media.\n- Improved **French cover and manual** lookup with additional sources.\n- Improved scan viewing and zoom.\n\n## ✨ Interface and navigation\n\n- New **RewindBox Glacier** style with a reversible preset.\n- Bundled offline system artwork.\n- Corrections to margins, obscured titles, icon sizes and carousels.\n- Corrections to system bubbles and the “⋯” menu.\n- An **icons-only main navigation bar**, while retaining accessible names for VoiceOver.\n\n## 🧪 Experimental renderer\n\n- Added an **optional native Metal 4 renderer for RPCS3**. Vulkan/MoltenVK remains available and the selected renderer is preserved.\n\n## Testing and known limits\n\nThe downloaded Build 721 IPA passed the recorded offline package, source/component identity and delivery checks. RPCS3 Core 919 is included. Fresh Flutter, native and delivery-contract checks were executed for this delivery. The downloaded file matches the original private delivery byte for byte.\n\nAutomated tests and desktop benchmarks do not establish iPhone FPS, audio or gameplay improvements. The complete package has not been gameplay-validated on a physical iPhone. First-use shader compilation and game-specific issues may remain. Cheats and achievement support depend on the game, version and engine.\n\nResidual BO2 performance problems remain under investigation. This build retains automatic BO2/God of War III comparison windows; their removal belongs to a later build and is not included here.\n\nSome faithful Pocket layouts have small touch targets or Dynamic Island overlap. RPCS3 comparison-only Cores are not included.",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-          "size": 267033667,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.0.10",
-          "buildVersion": "559",
-          "date": "2026-10-26T19:39:28-04:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.10/RewindBox-.0.0.10.ipa",
-          "size": 188063063,
-          "sha256": "f16c2a3529537bfbaa933972ed63f6ce96bb2a9ca176f1e2d1726dcd7896480d"
-        },
-        {
-          "version": "0.0.9-fix.1",
-          "buildVersion": "530",
-          "date": "2026-10-24T23:12:50-04:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.9-fix.1/RewindBox-Build530.ipa",
-          "size": 186305438,
-          "sha256": "19c7eb51f4bd26a0becc460aee2dc61b95701ac8d7257713b8d9ec0ce8369ddb"
-        },
-        {
-          "version": "0.0.9",
-          "buildVersion": "527",
-          "date": "2026-10-24T18:07:14-04:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.9/RewindBox-Build527.ipa",
-          "size": 186673707,
-          "sha256": "884a44dea6e627fc9cd774d296dc2abf1ef683ca01572651d5c0e3425bd9756e"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "350",
-          "date": "2026-10-21T10:20:24-04:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.1/RewindBox.ipa",
-          "size": 143538718,
-          "sha256": "e1017b96842ec970be3ed0cd981083ee945d069cf76e689a4ca3c81339299b46"
-        },
-        {
-          "version": "0.0.2",
-          "buildVersion": "365",
-          "date": "2026-10-21T10:20:17-04:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.2/RewindBox.ipa",
-          "size": 143767912,
-          "sha256": "2499f914aa771179e45da60a439e6d0f07eaa3e2f3fb57ea086f5c9c988e39ad"
-        },
-        {
-          "version": "0.0.3",
-          "buildVersion": "427",
-          "date": "2026-10-21T10:20:09-04:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.3/RewindBox-0.0.3.ipa",
-          "size": 205767832,
-          "sha256": "f98ab20268c81e01a12e1a8bde8d937407ceba2ac07edc25ce74990e32055bf4"
-        },
-        {
-          "version": "0.0.4",
-          "buildVersion": "435",
-          "date": "2026-10-21T10:20:02-04:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.4/RewindBox-0.0.4.ipa",
-          "size": 205917388,
-          "sha256": "3290c87e0a48151bfe296b6ece548c1f0de83116e1d9d76e08962f7ccb6e569e"
-        },
-        {
-          "version": "0.0.5",
-          "buildVersion": "443",
-          "date": "2026-10-21T10:19:57-04:00",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.5/RewindBox-0.0.5.ipa",
-          "size": 207408158,
-          "sha256": "af860e8b7f00fac46a1a1ab6483b0ddc59a8abd59b99dd2e4eda965118ce14d7"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.0.11",
-      "versionDate": "2026-11-10T14:41:55-05:00",
-      "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-      "size": 267033667
     },
     {
       "name": "AirliftSilence-iOS",

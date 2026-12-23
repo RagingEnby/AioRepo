@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/22/26 23:58] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[12/23/26 08:12] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -17,6 +17,849 @@
   ],
   "apps": [
     {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.146",
+          "buildVersion": "515",
+          "date": "2026-12-23T05:52:11-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-515/TwitchUnblock-Test-1.7.146.ipa",
+          "size": 5652441
+        },
+        {
+          "version": "1.7.145",
+          "buildVersion": "514",
+          "date": "2026-12-23T05:04:01-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-514/TwitchUnblock-Test-1.7.145.ipa",
+          "size": 5633054
+        },
+        {
+          "version": "1.7.143",
+          "buildVersion": "512",
+          "date": "2026-12-22T17:16:31-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-512/TwitchUnblock-Test-1.7.143.ipa",
+          "size": 5630106
+        },
+        {
+          "version": "1.7.142",
+          "buildVersion": "511",
+          "date": "2026-12-22T16:53:17-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-511/TwitchUnblock-Test-1.7.142.ipa",
+          "size": 5630099
+        },
+        {
+          "version": "1.7.141",
+          "buildVersion": "510",
+          "date": "2026-12-22T16:17:29-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-510/TwitchUnblock-Test-1.7.141.ipa",
+          "size": 5625458
+        },
+        {
+          "version": "1.7.140",
+          "buildVersion": "509",
+          "date": "2026-12-22T15:29:01-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-509/TwitchUnblock-Test-1.7.140.ipa",
+          "size": 5625687
+        },
+        {
+          "version": "1.7.136",
+          "buildVersion": "505",
+          "date": "2026-12-22T11:20:54-05:00",
+          "localizedDescription": "- Predictions now say \"predict\" instead of \"bet\", like Twitch, and a few more Twitch names in every language\n- Other improvements and fixes",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-505/TwitchUnblock-Test-1.7.136.ipa",
+          "size": 5605244
+        },
+        {
+          "version": "1.7.134",
+          "buildVersion": "503",
+          "date": "2026-12-22T10:20:10-05:00",
+          "localizedDescription": "- Translations now use Twitch's own words for its features (emotes, Drops, Highlights, Collections, Schedule, chat modes, stream delay…)",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-503/TwitchUnblock-Test-1.7.134.ipa",
+          "size": 5605115
+        },
+        {
+          "version": "1.7.133",
+          "buildVersion": "502",
+          "date": "2026-12-22T09:18:39-05:00",
+          "localizedDescription": "- New \"Live channels for you\" under your live followed channels on Home: up to 10 lives Twitch recommends, your account's own with the web session, otherwise generic ones in the app's language.\n- \"…'s viewers also watch\": 5 lives close to a channel, on its page (under the live preview) and at the bottom of a live's card in the player (tap the title).\n- New setting \"Recommendations\" (Settings → General, on by default) to turn both lists off.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-502/TwitchUnblock-Test-1.7.133.ipa",
+          "size": 5604695
+        },
+        {
+          "version": "1.7.132",
+          "buildVersion": "501",
+          "date": "2026-12-22T05:01:30-05:00",
+          "localizedDescription": "- Dragging a live's progress bar all the way to the left now opens the recording at its very start instead of jumping back to the live edge.\n- Exported backups are named after the platform, the app version and the date (twitchunblock-ios-1.7.130-2026-12-22.json).\n- New setting \"Blurred background instead of black bars\" (Settings → Player, off by default): a blurred copy of the video fills the bars.\n- Flex mode on the iPhone Duo (iOS 27.1): half folded like a laptop, the video goes above the fold, with the chat or the playback controls below.\n- Other improvements and fixes",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-501/TwitchUnblock-Test-1.7.132.ipa",
+          "size": 5554197
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.146",
+      "versionDate": "2026-12-23T05:52:11-05:00",
+      "versionDescription": "- Other improvements and fixes",
+      "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-515/TwitchUnblock-Test-1.7.146.ipa",
+      "size": 5652441
+    },
+    {
+      "name": "iosdm",
+      "bundleIdentifier": "com.iosdm.downloader",
+      "developerName": "amiamii1983",
+      "subtitle": "GitHub project request: amiamii1983/iosdm.",
+      "localizedDescription": "GitHub project request: amiamii1983/iosdm.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iosdm.downloader-5bcdcf3b2ac3.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.0",
+          "buildVersion": "1",
+          "date": "2026-12-23T05:39:29-05:00",
+          "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
+          "size": 1671864,
+          "sha256": "833c5b672967351b7745e01a521fd56eaccbb2d1578e33e50e6d129e74ae663a"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-23T07:39:02-05:00",
+          "localizedDescription": "## 安装包（未签名 arm64，支持 iOS / iPadOS 15.0+）",
+          "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
+          "size": 1061219,
+          "sha256": "5bcdcf3b2ac35cc86f87ece6b55fadc7007da39de78e23a9672807f06287d737"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.0",
+      "versionDate": "2026-12-23T05:39:29-05:00",
+      "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
+      "size": 1671864
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "deretame",
+      "subtitle": "GitHub project request: deretame/Breeze.",
+      "localizedDescription": "GitHub project request: deretame/Breeze.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.zephyr.breeze-ca6d6508b60e.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v3.1.5",
+          "buildVersion": "2228",
+          "date": "2026-12-23T05:23:15-05:00",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "size": 29619872,
+          "sha256": "dd484cbef44a0af39f19c88235abdfff5f8d6567a3f1cbbc96a5f62922ca07da"
+        },
+        {
+          "version": "v3.1.4",
+          "buildVersion": "2227",
+          "date": "2026-12-13T22:13:46-05:00",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
+          "sha256": "c39629475018685e1100ba2c4ae430728ce85b554d644e116426412306551dba"
+        },
+        {
+          "version": "v3.1.3",
+          "buildVersion": "2226",
+          "date": "2026-12-06T00:42:29-05:00",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+          "size": 28853719,
+          "sha256": "0f08ae3657b0338ae1ab49c8d029068556b39c2e9500680bb463e42e788a8fca"
+        },
+        {
+          "version": "v3.1.2",
+          "buildVersion": "2226",
+          "date": "2026-12-01T10:26:28-05:00",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+          "size": 27840901,
+          "sha256": "d1d2189c8331a9e2d5173e9b94708a9080afc982ecbdf5a7ae93e76cd31348f3"
+        },
+        {
+          "version": "v3.1.1",
+          "buildVersion": "2226",
+          "date": "2026-11-30T04:52:33-05:00",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
+          "size": 27816907,
+          "sha256": "c3d58fe66d7829082e2a3485f42ec140f1cabbb9967098cf3b00c29ebab243c3"
+        },
+        {
+          "version": "v3.1.0",
+          "buildVersion": "2226",
+          "date": "2026-11-21T08:52:36-05:00",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
+          "size": 27861953,
+          "sha256": "aa490d7b20e224b2cb52c26cc5774c98c3518137b2d3bef501aa2febc21249b8"
+        },
+        {
+          "version": "v3.0.38",
+          "buildVersion": "2225",
+          "date": "2026-11-15T04:03:41-05:00",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-iOS-v3.0.38.ipa",
+          "size": 27173399,
+          "sha256": "f627f1dc552c662441c02e17722038d5898474a0a1da2ff2126e3212dc00440e"
+        },
+        {
+          "version": "v3.0.37",
+          "buildVersion": "2225",
+          "date": "2026-10-31T05:28:32-04:00",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com.zephyr.breeze/release-ca6d6508b60e004b99c47f07a7e0d6c5546eb9384a91f69ba87c8f470fe1e32f.ipa",
+          "size": 26431983,
+          "sha256": "ca6d6508b60e004b99c47f07a7e0d6c5546eb9384a91f69ba87c8f470fe1e32f"
+        },
+        {
+          "version": "3.0.37",
+          "buildVersion": "2225",
+          "date": "2026-10-31T05:28:32-04:00",
+          "downloadURL": "https://github.com/deretame/Breeze/releases/download/v3.0.37/Breeze-iOS-v3.0.37.ipa",
+          "size": 26431983,
+          "sha256": "ca6d6508b60e004b99c47f07a7e0d6c5546eb9384a91f69ba87c8f470fe1e32f"
+        },
+        {
+          "version": "v3.0.36",
+          "buildVersion": "2224",
+          "date": "2026-10-25T01:46:26-04:00",
+          "downloadURL": "https://github.com/deretame/Breeze/releases/download/v3.0.36/Breeze-iOS-v3.0.36.ipa",
+          "size": 26377539,
+          "sha256": "8886584b808c3ceb48d58a7e50aa9961998f7789996df86fac3c69b51f6df69a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v3.1.5",
+      "versionDate": "2026-12-23T05:23:15-05:00",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+      "size": 29619872
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1611",
+          "date": "2026-12-23T03:51:58-05:00",
+          "localizedDescription": "iCube nightly #1611 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1611.ipa",
+          "size": 146677708,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-23T03:51:58-05:00",
+      "versionDescription": "iCube nightly #1611 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1611.ipa",
+      "size": 146677708
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
+      "localizedDescription": "iOS 26 app data manager, backup & cache cleaner built with Objective-C\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/mumu.pduola.WQManager-a8b053d99b38.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "v0.7.3",
+          "buildVersion": "15",
+          "date": "2026-12-23T03:08:16-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+          "size": 1885247,
+          "sha256": "128e28e571e720069c0923f981f14e29a7a55b89c49b66806fb8858f394a867f"
+        },
+        {
+          "version": "v0.7.2",
+          "buildVersion": "14",
+          "date": "2026-12-22T05:24:21-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+          "size": 1878423,
+          "sha256": "48fbf1ef3426a0114d0883d4b492c12cf6441d27c0545258b13ea112b9fae6fb"
+        },
+        {
+          "version": "v0.7.1",
+          "buildVersion": "10",
+          "date": "2026-12-10T05:02:06-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248,
+          "sha256": "30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63"
+        },
+        {
+          "version": "v0.7.0",
+          "buildVersion": "9",
+          "date": "2026-12-08T04:50:08-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "size": 1343436,
+          "sha256": "909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1"
+        },
+        {
+          "version": "v0.6.2",
+          "buildVersion": "8",
+          "date": "2026-12-01T10:15:00-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "size": 1137838,
+          "sha256": "170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6"
+        },
+        {
+          "version": "v0.6.1",
+          "buildVersion": "7",
+          "date": "2026-11-29T00:25:27-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+          "size": 1057835,
+          "sha256": "4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b"
+        },
+        {
+          "version": "v0.6.0",
+          "buildVersion": "6",
+          "date": "2026-11-28T08:39:34-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
+          "size": 1022757,
+          "sha256": "d0ca137fd75572c5d1a97df1669b0d803e5ee3569a7aaa01878f5cba09e90093"
+        },
+        {
+          "version": "v0.5.1",
+          "buildVersion": "5",
+          "date": "2026-11-28T07:15:02-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.1/WQManager-0.5.1-build5-unsigned.ipa",
+          "size": 1013154,
+          "sha256": "63db60b9683a52b201efd64a3f4e5812b11effb86dc6036c449472f988a06dde"
+        },
+        {
+          "version": "v0.5.0",
+          "buildVersion": "1",
+          "date": "2026-11-18T06:48:53-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.0/WQManager-0.5-build1-unsigned.ipa",
+          "size": 952702,
+          "sha256": "88ad2bceb9c5150b3f3117afe8d27ccfb6530d45e0e500bb06a66ac0ca17a708"
+        },
+        {
+          "version": "v0.4.4",
+          "buildVersion": "16",
+          "date": "2026-11-16T08:47:46-05:00",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.4.4/WQManager-0.4-build16-unsigned.ipa",
+          "size": 891285,
+          "sha256": "eb1ffeab68b9c9df4801ede2e0d673049bc60a3a7349b430e4398b40d0470894"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.7.3",
+      "versionDate": "2026-12-23T03:08:16-05:00",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+      "size": 1885247
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.2.233-xbox-1",
+          "buildVersion": "233",
+          "date": "2026-12-23T00:08:14-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-1/Madeira.Nightly.0.2.233.Xbox.1.ipa",
+          "size": 402454496,
+          "sha256": "2141262b91f6647cffcde1227ecdc90055d4a04b2133818a0b5e1d3bc8262f37"
+        },
+        {
+          "version": "0.2.233-og",
+          "buildVersion": "233",
+          "date": "2026-12-22T21:41:13-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-og/Madeira.Nightly.233.og.ipa",
+          "size": 397513957,
+          "sha256": "29508970425f1699cd232a2b7141ad5e4e4382757660f35748e9d33e3274263e"
+        },
+        {
+          "version": "0.2.232-og",
+          "buildVersion": "232",
+          "date": "2026-12-22T16:13:35-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
+          "size": 397394889,
+          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1"
+        },
+        {
+          "version": "0.2.231-og",
+          "buildVersion": "231",
+          "date": "2026-12-22T11:27:33-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
+          "size": 366628643,
+          "sha256": "9d126c2189cc46c188db1f72473a66c7f08e51b844843a52a3ed9b6ed557062c"
+        },
+        {
+          "version": "0.2.230-og",
+          "buildVersion": "230",
+          "date": "2026-12-22T05:31:06-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
+          "size": 366405722,
+          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb"
+        },
+        {
+          "version": "xbox-test-4",
+          "buildVersion": "227",
+          "date": "2026-12-22T04:00:42-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
+          "size": 370252987,
+          "sha256": "ae51d7cfa4c6597b87d3b29a950e8ad68e6e48624d4b4ebbde1c2679025fb6bc"
+        },
+        {
+          "version": "0.2.229-og",
+          "buildVersion": "229",
+          "date": "2026-12-22T00:53:36-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
+          "size": 366330653,
+          "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3"
+        },
+        {
+          "version": "0.2.225-og",
+          "buildVersion": "225",
+          "date": "2026-12-21T14:00:12-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
+          "size": 365300883,
+          "sha256": "d387d2f352ae518812546bea36a9ef864d3481102fbd3b23db2648fc40241ec6"
+        },
+        {
+          "version": "0.2.224-og",
+          "buildVersion": "224",
+          "date": "2026-12-21T12:49:23-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
+          "size": 365288724,
+          "sha256": "0a9e889ac99d2873ad54e709749990dc4bfd34d0dfa9a5e91f311e275af5b15e"
+        },
+        {
+          "version": "0.2.221-og",
+          "buildVersion": "221",
+          "date": "2026-12-20T10:34:23-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.221-og/Madeira.Nightly.221.og.ipa",
+          "size": 362005937,
+          "sha256": "02ccfefba4b3c07264c08a11683cfe00e6153c0cc5466ca9c9e9acc525ff29ce"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.233-xbox-1",
+      "versionDate": "2026-12-23T00:08:14-05:00",
+      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-1/Madeira.Nightly.0.2.233.Xbox.1.ipa",
+      "size": 402454496
+    },
+    {
+      "name": "X++",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "Densor",
+      "subtitle": "An new tweak for X!",
+      "localizedDescription": "Features:\n\n• Download Videos (even if account private).\n• Replay later feature.\n• Video zoom feature.\n• No history feature.\n• Hide topics tweet feature.\n• Disable video layer caption.\n• Padlock.\n• Font changer.\n• Auto load photos in highest quality feature\n• Undo tweet feature.\n• Reader mode feature.\n• Disable new tweet style (A.K.A edge to edge tweet)\n• Enable voice tweet and voice message in DM.\n• Hide promoted tweet from the timeline.\n• Confirm alert when hit the tweet button.\n• Confirm alert when hit like button.\n• FLEX for debugging.\n\n• And more!\n\nSource: WuXu's Library",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/46/c4/bf46c48e-94bb-c30d-601f-d73ed5a70689/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#030303",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/82/3c/21823c75-d122-f771-fba1-2521b3f3237e/1242x2688-1.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/a8/8e/65a88e08-0c52-8675-0b0e-c7ef2dad4325/1242x2688-2.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/05/b5/f305b570-fe21-58cc-a892-10108e6f162d/1242x2688-3.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/79/0b/af790b7a-d04b-575b-b00f-1aa0b54c9f3e/1242x2688-4.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/a3/90/34a390d6-1cca-d3b1-c330-fc0a019606ba/1242x2688-5.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/da/b3/45dab368-3c35-b8c8-c82d-a706b53667ec/1242x2688-6.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/78/72/1b787247-45dc-8eae-a4be-4a3c4e0de9da/1242x2688-7.jpg/320x480bb.jpg"
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/df/00/79df00e8-bdab-aa97-914e-56b94a4c0a0b/1242x2688-8.jpg/320x480bb.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "12.54.1",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.54.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.54.1.+.NFB.v7.5.0.ipa",
+          "size": 327911126,
+          "sha256": "178a3fe1953e5fd0c626e00d6b3be39c3505319cc1400993ef5d0af45ed93560"
+        },
+        {
+          "version": "12.53",
+          "date": "2026-12-17T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.53\n• NFB updated to v7.5.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.53.+.NFB.v7.5.0.ipa",
+          "size": 307207635,
+          "sha256": "b42f7a585ea590832fa28b77b30c05646177eac1528db24f75938b282a8cd3b7"
+        },
+        {
+          "version": "12.52",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.52\n• NFB updated to v7.4.2",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.52.+.NFB.v7.4.2.ipa",
+          "size": 297162978,
+          "sha256": "02b63a7c02a287c8b6b0acb079299d9e904ee81d2811614a2f33847f92600dd2"
+        },
+        {
+          "version": "12.51",
+          "date": "2026-12-10T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.51",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.51.+.NFB.v7.4.0.ipa",
+          "size": 295368323,
+          "sha256": "8096c8dcec13a0d3ba50f56ffc7ad2fb9cc2e17ac6aa2c3b04de59d7c4474480"
+        },
+        {
+          "version": "12.49",
+          "date": "2026-12-02T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.49\n• NFB updated to v7.4.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.49.+.NFB.v7.4.0.ipa",
+          "size": 316546471,
+          "sha256": "e97ac1683abd62defb81752c2202c417a8f40ae4c08935b749e56f7031ea30b7"
+        },
+        {
+          "version": "12.46.1",
+          "date": "2026-11-26T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.46.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.1.+.NFB.v7.3.1.ipa",
+          "size": 322433591,
+          "sha256": "843855f72ba3b0bc79f1989764d6b0b696f3fb787bb069119a57af0f3c5e0210"
+        },
+        {
+          "version": "12.46",
+          "date": "2026-11-23T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.46",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.+.NFB.v7.3.1.ipa",
+          "size": 322425556,
+          "sha256": "87e08be939111857657099c5f7c6097dfefe104b1f59a83dcf17c2c9841d1af2"
+        },
+        {
+          "version": "12.45.1",
+          "date": "2026-11-19T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.45.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.45.1.+.NFB.v7.3.1.ipa",
+          "size": 317414110,
+          "sha256": "5ba21ce92815b593d4b2e401d1d91d90bdf95ae172b5ed9822242b94f375179a"
+        },
+        {
+          "version": "12.44",
+          "date": "2026-11-14T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.44",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.44.+.NFB.v7.3.1.ipa",
+          "size": 314822223,
+          "sha256": "81df6cb9c0f9c1603c95d7ffff50142c186d80d009fcc2978aaf4fd7f16bd28d"
+        },
+        {
+          "version": "12.43",
+          "date": "2026-11-11T00:00:00-05:00",
+          "localizedDescription": "• X updated to v12.43",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.43.+.NFB.v7.3.1.ipa",
+          "size": 309251326,
+          "sha256": "dfc2e32396418c2a48a4e4a1cae24f4146cff39dede3166665c24a27ed540ab8"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-appclip-app-identifiers",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.devicecheck.appattest-environment",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.networking.carrier-constrained.app-optimized",
+          "com.apple.developer.networking.carrier-constrained.appcategory",
+          "com.apple.developer.pass-type-identifiers",
+          "com.apple.developer.payment-pass-provisioning",
+          "com.apple.developer.siri",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
+          "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
+          "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+          "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+          "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+          "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+          "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+          "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+          "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+          "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll.",
+          "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
+          "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+          "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
+        }
+      },
+      "version": "12.54.1",
+      "versionDate": "2026-12-23T00:00:00-05:00",
+      "versionDescription": "• X updated to v12.54.1",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.54.1.+.NFB.v7.5.0.ipa",
+      "size": 327911126
+    },
+    {
+      "name": "YTKACE (driftywinds builds)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Ace",
+      "subtitle": "free, open-source YouTube enhancer and downloader for iOS with SponsorBlock, background playback, player controls, and interface customization. | If you want to donate: - https://ko-fi.com/driftywinds",
+      "localizedDescription": "https://t.me/+rvcObIvOpctiMDI9\n\nA modified version of Youtube\n\nSource: driftywinds' AltStore Repo",
+      "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
+      "tintColor": "#E22A41",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/settings.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/video-download-menu.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/audio-player.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/glass-menu.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/glass-quality-sheet.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/glass-download.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "21.51.1",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "https://t.me/+rvcObIvOpctiMDI9\n\nA modified version of Youtube",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/b69b2cfd-8c9e-4f14-83d9-27678463c84Y.ipa",
+          "size": 130097628
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.siri"
+        ],
+        "privacy": {
+          "NSUserTrackingUsageDescription": "This app requires tracking permission to deliver personalized content and advertisements."
+        }
+      },
+      "version": "21.51.1",
+      "versionDate": "2026-12-23T00:00:00-05:00",
+      "versionDescription": "https://t.me/+rvcObIvOpctiMDI9\n\nA modified version of Youtube",
+      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/b69b2cfd-8c9e-4f14-83d9-27678463c84Y.ipa",
+      "size": 130097628
+    },
+    {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.63",
+          "buildVersion": "102",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "• 修复：触碰播放器时闪退\n• 滑动后封面正常显示\n• 漫画：Komga、本地漫画文件和仿真翻页\n• 小说显示插图，朗读不再停顿\n• 视频播放列表\n• RSS 支持脚本、分类和搜索\n• 从文件导入歌曲\n• 搜索和设置更随心\n• 弹幕和字幕更准确\n• 播放、来源和其他修复\n\n• Fixed: Crash When Touching the Player\n• Covers Load Again After Scrolling\n• Comics: Komga, Your Own Files and Page Curl\n• Novels with Pictures, and Read Aloud Without Pauses\n• Playlists for Videos\n• RSS from Scripts, with Categories and Search\n• Import Songs from a File\n• Search and Settings, Your Way\n• Danmaku and Subtitles That Match\n• Playback, Sources and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.63/Yingxia-1.8.63-ios.ipa",
+          "size": 260469973,
+          "sha256": "aadcad583b5c9e51299dc361d6e1cead3527896bcf3ad7253312eefc32c9725e",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.61",
+          "buildVersion": "100",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "• 助手可以管理漫画、小说和音乐源\n• 所有源按计划更新，并说明哪些失败\n• 全新换源面板，作品可自定搜索\n• “现在观看”可加分类栏目，历史记录随你掌控\n• 字幕优先级、隐藏极速线路，播放中直接选季\n• 检测直播源，记住能播的线路\n• 网盘漫画库与新章节角标\n• 按网络设置音质、歌词模糊与播客新集提醒\n• 小说：更易唤出菜单，阅读进度不再倒退\n• 播放及其他修复\n\n• The Assistant Manages Comic, Book and Music Sources\n• Every Source Updates on Schedule, and Says What Failed\n• A New Change Source and Your Own Title Search\n• Category Rows on Watch Now, and History Your Way\n• Subtitle Priority, Hide Fast Lines and Seasons in the Player\n• Check Live Sources and Remembered Lines\n• Cloud Comic Libraries and New-Chapter Badges\n• Audio Quality per Network, Lyrics Blur and Podcast Alerts\n• Novels: An Easier Menu and a Reading Place That Stays\n• Playback and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
+          "size": 259463961,
+          "sha256": "7d4b34cda87f5719f4d2feaf425fc52d5553e747ad4a30729ee6afac5bebed0d",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.59",
+          "buildVersion": "98",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+          "size": 255200387,
+          "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.58",
+          "buildVersion": "97",
+          "date": "2026-12-20T00:00:00-05:00",
+          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
+          "size": 251686438,
+          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.57",
+          "buildVersion": "96",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
+          "size": 250325534,
+          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      },
+      "version": "1.8.63",
+      "versionDate": "2026-12-23T00:00:00-05:00",
+      "versionDescription": "• 修复：触碰播放器时闪退\n• 滑动后封面正常显示\n• 漫画：Komga、本地漫画文件和仿真翻页\n• 小说显示插图，朗读不再停顿\n• 视频播放列表\n• RSS 支持脚本、分类和搜索\n• 从文件导入歌曲\n• 搜索和设置更随心\n• 弹幕和字幕更准确\n• 播放、来源和其他修复\n\n• Fixed: Crash When Touching the Player\n• Covers Load Again After Scrolling\n• Comics: Komga, Your Own Files and Page Curl\n• Novels with Pictures, and Read Aloud Without Pauses\n• Playlists for Videos\n• RSS from Scripts, with Categories and Search\n• Import Songs from a File\n• Search and Settings, Your Way\n• Danmaku and Subtitles That Match\n• Playback, Sources and Other Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.63/Yingxia-1.8.63-ios.ipa",
+      "size": 260469973
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#FF6900",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1798018269",
+          "marketingVersion": "1.0.0+1798018269",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1798018269) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798018269/iFly-1.0.0-1798018269.ipa",
+          "size": 111861017,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-23T00:00:00-05:00",
+      "versionDescription": "iFly 1.0.0 (build 1798018269) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798018269/iFly-1.0.0-1798018269.ipa",
+      "size": 111861017
+    },
+    {
       "name": "RewindBox",
       "bundleIdentifier": "com.neogamelab.neostation",
       "developerName": "TarbleFR",
@@ -30,7 +873,7 @@
           "version": "0.0.12",
           "buildVersion": "968",
           "marketingVersion": "0.0.12",
-          "date": "2026-12-22T23:58:38-05:00",
+          "date": "2026-12-23T00:00:00-05:00",
           "localizedDescription": "⚠️ **IMPORTANT — BACK UP YOUR SAVES FIRST!**\nBefore updating, please copy your save files outside the RewindBox app (via the Apple **Files** app → `On My iPhone` → `RewindBox`). Recent sideloading/certificate refresh issues can reset the iOS app container and wipe in-app saves or save states.\n\nEverything since RewindBox 0.0.11 (Build 721), brought together in one major update.\n\n## ✨ New Consoles & Native Apple Metal Engines\n\n- **Switch 2 (S2Arm+) *(experimental)*:** Embedded Switch 2 engine (iPhone 16 Pro Max and newer) with `.nup` import, automatic GPU shader precompilation on import, and MetalFX Frame Interpolation.\n- **Xbox 360 (XeniOS):** Embedded Xbox 360 core (`2.4.1`) with its own playlist, JIT helper, touch controls, and in-game menu.\n- **3DS (Azahar+), PS1 (Beetle+) & DS (DeSmuME+):** Brand-new standalone native Apple Metal engines with MetalFX Spatial, Frame Interpolation (up to 120 Hz on ProMotion), cheats, HD textures, live skins, AirPlay/dual-screen layouts, and RetroAchievements.\n\n## 🎮 Major Engine Upgrades\n\n- **Switch (MeloNX+):** New native Metal renderer *(experimental)* alongside MoltenVK, major RAM/GC optimizations, and redesigned Mods / Cheats menus.\n- **GameCube & Wii (Dolphin+):** Updated core, new fast **CIR+** cached interpreter, Dual Core enabled by default, Metal 4 shader upgrades, visual controller mapper, and RetroAchievements.\n- **PS3 (RPCS3+):** Core 984 with native Metal 4 renderer *(experimental)*, crash & stability fixes, and Artemis cheats.\n- **PS2 (ARMSX2+):** Full Metal graphics settings, Vulkan (MoltenVK) backend switcher, and PS2 patch catalog.\n- **GBA & 2D (Libretro):** Built-in **HD 2D Mode** (directional xBRZ on Metal, no external packs needed), GBA MetalFX resolution selector, Libretro JIT helper, and PSP right-stick camera profiles.\n\n## 🛠️ App & Features\n\n- **RewindTranslation:** Offline real-time on-device translation across all engines.\n- **iPhone Duo Support:** Compiled with Xcode 27.1 / iOS 27.1 SDK (`UIRequiresFullScreen = false`) + hinge-aware dual-screen layouts.\n- **100% Gamepad Menus:** Full controller navigation across all 10 pause menus, customizable controller shortcut, and screen wake-lock while playing with a controller.\n- **Unified Perf HUD & RetroAchievements:** Shared HUD with live thermal load + in-game achievements, live progress, and active challenges across engines.\n- **New Auto-Synced Catalogues & QoL:** Expanded Cheats, Enhancements, HD Textures & Metal-verified Slang shaders, automatic `.m3u` multi-disc grouping, sharper 3D boxes, batch duplicate cleaner, lower-latency Chromecast receiver, and updated RewindBox Discord link in About.\n\n## Testing and known limits\n\nThe Build 968 IPA (`RewindBox-0.0.12.ipa`, CI run `51195054559`, trigger commit `2b4ce1f45`) passed offline verification (`passed-offline-checks`, `SHA256SUMS` and signer receipt matched, 4/4 offline validators exited `0`). Flutter and native CI test suites were marked `not-run` under the current delivery recipe. This complete Build 968 package has not been gameplay-validated on a physical iPhone or iPhone Duo yet. Switch 2 (`S2Arm+`), the MeloNX+ native Metal renderer, and the RPCS3+ native Metal 4 renderer remain **experimental**.",
           "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
           "size": 373145082,
@@ -125,7 +968,7 @@
         }
       },
       "version": "0.0.12",
-      "versionDate": "2026-12-22T23:58:38-05:00",
+      "versionDate": "2026-12-23T00:00:00-05:00",
       "versionDescription": "⚠️ **IMPORTANT — BACK UP YOUR SAVES FIRST!**\nBefore updating, please copy your save files outside the RewindBox app (via the Apple **Files** app → `On My iPhone` → `RewindBox`). Recent sideloading/certificate refresh issues can reset the iOS app container and wipe in-app saves or save states.\n\nEverything since RewindBox 0.0.11 (Build 721), brought together in one major update.\n\n## ✨ New Consoles & Native Apple Metal Engines\n\n- **Switch 2 (S2Arm+) *(experimental)*:** Embedded Switch 2 engine (iPhone 16 Pro Max and newer) with `.nup` import, automatic GPU shader precompilation on import, and MetalFX Frame Interpolation.\n- **Xbox 360 (XeniOS):** Embedded Xbox 360 core (`2.4.1`) with its own playlist, JIT helper, touch controls, and in-game menu.\n- **3DS (Azahar+), PS1 (Beetle+) & DS (DeSmuME+):** Brand-new standalone native Apple Metal engines with MetalFX Spatial, Frame Interpolation (up to 120 Hz on ProMotion), cheats, HD textures, live skins, AirPlay/dual-screen layouts, and RetroAchievements.\n\n## 🎮 Major Engine Upgrades\n\n- **Switch (MeloNX+):** New native Metal renderer *(experimental)* alongside MoltenVK, major RAM/GC optimizations, and redesigned Mods / Cheats menus.\n- **GameCube & Wii (Dolphin+):** Updated core, new fast **CIR+** cached interpreter, Dual Core enabled by default, Metal 4 shader upgrades, visual controller mapper, and RetroAchievements.\n- **PS3 (RPCS3+):** Core 984 with native Metal 4 renderer *(experimental)*, crash & stability fixes, and Artemis cheats.\n- **PS2 (ARMSX2+):** Full Metal graphics settings, Vulkan (MoltenVK) backend switcher, and PS2 patch catalog.\n- **GBA & 2D (Libretro):** Built-in **HD 2D Mode** (directional xBRZ on Metal, no external packs needed), GBA MetalFX resolution selector, Libretro JIT helper, and PSP right-stick camera profiles.\n\n## 🛠️ App & Features\n\n- **RewindTranslation:** Offline real-time on-device translation across all engines.\n- **iPhone Duo Support:** Compiled with Xcode 27.1 / iOS 27.1 SDK (`UIRequiresFullScreen = false`) + hinge-aware dual-screen layouts.\n- **100% Gamepad Menus:** Full controller navigation across all 10 pause menus, customizable controller shortcut, and screen wake-lock while playing with a controller.\n- **Unified Perf HUD & RetroAchievements:** Shared HUD with live thermal load + in-game achievements, live progress, and active challenges across engines.\n- **New Auto-Synced Catalogues & QoL:** Expanded Cheats, Enhancements, HD Textures & Metal-verified Slang shaders, automatic `.m3u` multi-disc grouping, sharper 3D boxes, batch duplicate cleaner, lower-latency Chromecast receiver, and updated RewindBox Discord link in About.\n\n## Testing and known limits\n\nThe Build 968 IPA (`RewindBox-0.0.12.ipa`, CI run `51195054559`, trigger commit `2b4ce1f45`) passed offline verification (`passed-offline-checks`, `SHA256SUMS` and signer receipt matched, 4/4 offline validators exited `0`). Flutter and native CI test suites were marked `not-run` under the current delivery recipe. This complete Build 968 package has not been gameplay-validated on a physical iPhone or iPhone Duo yet. Switch 2 (`S2Arm+`), the MeloNX+ native Metal renderer, and the RPCS3+ native Metal 4 renderer remain **experimental**.",
       "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
       "size": 373145082
@@ -142,12 +985,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11763",
-          "marketingVersion": "3.4.0-alpha.20261223.943e34e",
-          "date": "2026-12-22T23:58:38-05:00",
-          "localizedDescription": "Alpha build 943e34e · 2026-12-23\n\nChanges in this build:\n• build(dolphin): advance iCube to develop at 449d71cea2\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11774",
+          "marketingVersion": "3.4.0-alpha.20261223.5c8074e",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "Alpha build 5c8074e · 2026-12-23\n\nChanges in this build:\n• fix: keep iFly in the shared sideload feeds (#4125)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827215558,
+          "size": 827364817,
           "minOSVersion": "17.0"
         }
       ],
@@ -163,10 +1006,10 @@
         }
       },
       "version": "3.4.0",
-      "versionDate": "2026-12-22T23:58:38-05:00",
-      "versionDescription": "Alpha build 943e34e · 2026-12-23\n\nChanges in this build:\n• build(dolphin): advance iCube to develop at 449d71cea2\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "versionDate": "2026-12-23T00:00:00-05:00",
+      "versionDescription": "Alpha build 5c8074e · 2026-12-23\n\nChanges in this build:\n• fix: keep iFly in the shared sideload feeds (#4125)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 827215558
+      "size": 827364817
     },
     {
       "name": "Ultimate Lemmix",
@@ -246,104 +1089,6 @@
       "versionDescription": "Watch the new tabletop showcase from About, enjoy updated graphics and animations, and benefit from cross-platform fixes.",
       "downloadURL": "https://github.com/ErikVeland/Lemmings/releases/download/ultimate-lemmix-3.4.5-build136-ios/UltimateLemmixIOS.ipa",
       "size": 90123905
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "0.2.233-og",
-          "buildVersion": "233",
-          "date": "2026-12-22T21:41:13-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-og/Madeira.Nightly.233.og.ipa",
-          "size": 397513957,
-          "sha256": "29508970425f1699cd232a2b7141ad5e4e4382757660f35748e9d33e3274263e"
-        },
-        {
-          "version": "0.2.232-og",
-          "buildVersion": "232",
-          "date": "2026-12-22T16:13:35-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
-          "size": 397394889,
-          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1"
-        },
-        {
-          "version": "0.2.231-og",
-          "buildVersion": "231",
-          "date": "2026-12-22T11:27:33-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
-          "size": 366628643,
-          "sha256": "9d126c2189cc46c188db1f72473a66c7f08e51b844843a52a3ed9b6ed557062c"
-        },
-        {
-          "version": "0.2.230-og",
-          "buildVersion": "230",
-          "date": "2026-12-22T05:31:06-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
-          "size": 366405722,
-          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb"
-        },
-        {
-          "version": "xbox-test-4",
-          "buildVersion": "227",
-          "date": "2026-12-22T04:00:42-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
-          "size": 370252987,
-          "sha256": "ae51d7cfa4c6597b87d3b29a950e8ad68e6e48624d4b4ebbde1c2679025fb6bc"
-        },
-        {
-          "version": "0.2.229-og",
-          "buildVersion": "229",
-          "date": "2026-12-22T00:53:36-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
-          "size": 366330653,
-          "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3"
-        },
-        {
-          "version": "0.2.225-og",
-          "buildVersion": "225",
-          "date": "2026-12-21T14:00:12-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
-          "size": 365300883,
-          "sha256": "d387d2f352ae518812546bea36a9ef864d3481102fbd3b23db2648fc40241ec6"
-        },
-        {
-          "version": "0.2.224-og",
-          "buildVersion": "224",
-          "date": "2026-12-21T12:49:23-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
-          "size": 365288724,
-          "sha256": "0a9e889ac99d2873ad54e709749990dc4bfd34d0dfa9a5e91f311e275af5b15e"
-        },
-        {
-          "version": "0.2.221-og",
-          "buildVersion": "221",
-          "date": "2026-12-20T10:34:23-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.221-og/Madeira.Nightly.221.og.ipa",
-          "size": 362005937,
-          "sha256": "02ccfefba4b3c07264c08a11683cfe00e6153c0cc5466ca9c9e9acc525ff29ce"
-        },
-        {
-          "version": "0.2.216-og",
-          "buildVersion": "216",
-          "date": "2026-12-18T18:40:48-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.216-og/Madeira.Nightly.216.og.ipa",
-          "size": 361751285,
-          "sha256": "94fb42f3d963f11bfcbd7321116606f049396e9c925fdcb0eddd757db7d24d2f"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.2.233-og",
-      "versionDate": "2026-12-22T21:41:13-05:00",
-      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-og/Madeira.Nightly.233.og.ipa",
-      "size": 397513957
     },
     {
       "name": "ico-pc",
@@ -543,105 +1288,83 @@
       "size": 111399222
     },
     {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
+      "name": "Zeus",
+      "bundleIdentifier": "app.reiko.zeus",
+      "developerName": "Zeus Team",
+      "subtitle": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
+      "localizedDescription": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.\n\nSource: ryP0",
+      "iconURL": "https://repo.getzeus.app/assets/apps/zeus/icon.png",
+      "category": "other",
       "versions": [
         {
-          "version": "1.7.143",
-          "buildVersion": "512",
-          "date": "2026-12-22T17:16:31-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-512/TwitchUnblock-Test-1.7.143.ipa",
-          "size": 5630106
+          "version": "3.7.5",
+          "date": "2026-12-22T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.5-34.ipa",
+          "size": 36354051
         },
         {
-          "version": "1.7.142",
-          "buildVersion": "511",
-          "date": "2026-12-22T16:53:17-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-511/TwitchUnblock-Test-1.7.142.ipa",
-          "size": 5630099
+          "version": "3.7.4",
+          "date": "2026-12-22T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.4-33.ipa",
+          "size": 35828559
         },
         {
-          "version": "1.7.141",
-          "buildVersion": "510",
-          "date": "2026-12-22T16:17:29-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-510/TwitchUnblock-Test-1.7.141.ipa",
-          "size": 5625458
+          "version": "3.7.3",
+          "date": "2026-12-21T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.3-32.ipa",
+          "size": 35566091
         },
         {
-          "version": "1.7.140",
-          "buildVersion": "509",
-          "date": "2026-12-22T15:29:01-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-509/TwitchUnblock-Test-1.7.140.ipa",
-          "size": 5625687
+          "version": "3.7.2",
+          "date": "2026-12-13T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.2-31.ipa",
+          "size": 35310911
         },
         {
-          "version": "1.7.136",
-          "buildVersion": "505",
-          "date": "2026-12-22T11:20:54-05:00",
-          "localizedDescription": "- Predictions now say \"predict\" instead of \"bet\", like Twitch, and a few more Twitch names in every language\n- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-505/TwitchUnblock-Test-1.7.136.ipa",
-          "size": 5605244
+          "version": "3.7.1",
+          "date": "2026-12-09T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.1-30.ipa",
+          "size": 35180620
         },
         {
-          "version": "1.7.134",
-          "buildVersion": "503",
-          "date": "2026-12-22T10:20:10-05:00",
-          "localizedDescription": "- Translations now use Twitch's own words for its features (emotes, Drops, Highlights, Collections, Schedule, chat modes, stream delay…)",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-503/TwitchUnblock-Test-1.7.134.ipa",
-          "size": 5605115
+          "version": "3.7",
+          "date": "2026-12-09T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7-29.ipa",
+          "size": 35103435
         },
         {
-          "version": "1.7.133",
-          "buildVersion": "502",
-          "date": "2026-12-22T09:18:39-05:00",
-          "localizedDescription": "- New \"Live channels for you\" under your live followed channels on Home: up to 10 lives Twitch recommends, your account's own with the web session, otherwise generic ones in the app's language.\n- \"…'s viewers also watch\": 5 lives close to a channel, on its page (under the live preview) and at the bottom of a live's card in the player (tap the title).\n- New setting \"Recommendations\" (Settings → General, on by default) to turn both lists off.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-502/TwitchUnblock-Test-1.7.133.ipa",
-          "size": 5604695
+          "version": "3.6.3",
+          "date": "2026-12-04T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.3-28.ipa",
+          "size": 33011429
         },
         {
-          "version": "1.7.132",
-          "buildVersion": "501",
-          "date": "2026-12-22T05:01:30-05:00",
-          "localizedDescription": "- Dragging a live's progress bar all the way to the left now opens the recording at its very start instead of jumping back to the live edge.\n- Exported backups are named after the platform, the app version and the date (twitchunblock-ios-1.7.130-2026-12-22.json).\n- New setting \"Blurred background instead of black bars\" (Settings → Player, off by default): a blurred copy of the video fills the bars.\n- Flex mode on the iPhone Duo (iOS 27.1): half folded like a laptop, the video goes above the fold, with the chat or the playback controls below.\n- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-501/TwitchUnblock-Test-1.7.132.ipa",
-          "size": 5554197
+          "version": "3.6.2",
+          "date": "2026-12-04T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.2-27.ipa",
+          "size": 33016165
         },
         {
-          "version": "1.7.131",
-          "buildVersion": "500",
-          "date": "2026-12-22T04:52:13-05:00",
-          "localizedDescription": "- Dragging a live's progress bar all the way to the left now opens the recording at its very start instead of jumping back to the live edge.\n- Exported backups are named after the platform, the app version and the date (twitchunblock-ios-1.7.130-2026-12-22.json).\n- New setting \"Blurred background instead of black bars\" (Settings → Player, off by default): a blurred copy of the video fills the bars.\n- Flex mode on the iPhone Duo (iOS 27.1): half folded like a laptop, the video goes above the fold, with the chat or the playback controls below.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-500/TwitchUnblock-Test-1.7.131.ipa",
-          "size": 5553966
+          "version": "3.6.1",
+          "date": "2026-12-04T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.1-26.ipa",
+          "size": 33010870
         },
         {
-          "version": "1.7.130",
-          "buildVersion": "499",
-          "date": "2026-12-20T07:07:17-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-499/TwitchUnblock-Test-1.7.130.ipa",
-          "size": 5535054
+          "version": "3.6",
+          "date": "2026-12-02T19:00:00-05:00",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6-25.ipa",
+          "size": 32651878
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.7.143",
-      "versionDate": "2026-12-22T17:16:31-05:00",
-      "versionDescription": "- Other improvements and fixes",
-      "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-512/TwitchUnblock-Test-1.7.143.ipa",
-      "size": 5630106
+      "version": "3.7.5",
+      "versionDate": "2026-12-22T19:00:00-05:00",
+      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.5-34.ipa",
+      "size": 36354051
     },
     {
       "name": "alink-apps-plus",
@@ -870,52 +1593,6 @@
       "versionDescription": "Added\nOn Navidrome, Jam: people with an account on the same server hear the same song at the same time, each on their own phone, with a shared queue to add songs to and vote on. Join from Home, with a code, a link or a QR, and hand the lead to somebody else (#90).\nThe Jam goes on if the phone leading it disappears, and whoever leads can leave without ending it for the rest (#90).\nReactions in a Jam: an emoji that floats over everybody's cover (#90).\nSpeaker delay in a Jam, for Bluetooth speakers that sound late (#90).\nThe sheet shown after an update has a button to the Discord server.\nSettings: the numbers of songs and downloads on the profile card open those songs.\nAppearance: a photo of your own, blurred, or a colour behind the whole app, plain or as a gradient.\nAppearance: the background and the accent colour have tabs of their own.\nPressing the tab you are already on scrolls its list back to the top: Home, Explore, Your library and Settings.\nOn Navidrome, a shared link can be sent at a lower quality: pick a bitrate and a format in the share sheet, and the choice is remembered for the next link (#276).\nChanged\nThe twelve community languages are up to date with the new strings.\nFixed\nHistory: a song played in the first moments after opening the app no longer replaces the whole saved history, and opening \"Recently played\" songs right after starting one no longer drops it.\nPodcasts: a show whose feed failed once no longer keeps saying it could not be read when the feed has nothing new since.\nPodcasts: a feed that comes back empty for a moment no longer deletes the show's episodes and their downloads.\nOffline changes: a favorite, rating or playlist changed while the earlier ones were being sent is no longer lost if the connection drops halfway, and a playlist already created is not created twice.\nOffline changes to a playlist's name or visibility are dropped once the server no longer has it, instead of being tried again on every reconnection.\nRemoving a server profile also removes its play history, recent searches, last queue, play counts and unsent offline changes.\nEqualizer: when it is on, the app plays a moment of sound too quiet to hear as it opens, so the loud pop some phones make on the first sound does not land on the first song (#393).\nThe navigation bar no longer turns invisible after closing the player, the queue or the lyrics while the app is busy.\nDownloads the server no longer knows, after a library is added again on Navidrome, are matched to their new ids in the background: the file is kept, or removed when the same song was already downloaded again, so albums stop showing twice offline.\nAfter a server update to Navidrome 0.64 or later, downloads are moved to the new song ids again: the check never concluded the server had changed, so downloaded albums read as not downloaded. Copies downloaded twice, under the old and the new id, no longer stop the repair: the old copy is removed.\nPlayer: after turning the phone on its side and back, the cover no longer stays pinned to the top.\nCasting to a DLNA renderer, the album cover is sent with its DLNA profile, which some renderers need before they show it (#285).\nOffline, Previous goes back to the last downloaded song in the queue instead of restarting the current one when the song just before it is not downloaded.\nOffline, Home no longer shows what another device was playing when the server was last reached.\nOpening the app reads the profile's downloads, settings and libraries once instead of twice.\nOn a library with too few artists to fill every radio on Home, the radios are no longer rebuilt, and replaced, every time the app opens.\nSuggested songs under a playlist keep to the libraries turned on in the profile, instead of suggesting songs from every library on the server (#408).\nHome: a long section title no longer cuts off \"Show all\" beside it.",
       "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.13/resonus-v0.8.13.ipa",
       "size": 22469724
-    },
-    {
-      "name": "YTKACE",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "itzzace0",
-      "localizedDescription": "[YTKACE] YouTube 21.51.1 | YTKACE_21.51.1_1.3.1\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.3.1 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.3.1)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTUHD` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.\n\nSource: YouProEXTRA",
-      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
-      "tintColor": "#FF0000",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "21.51.1",
-          "date": "2026-12-22T15:47:35-05:00",
-          "localizedDescription": "[YTKACE] YouTube 21.51.1 | YTKACE_21.51.1_1.3.1\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.3.1 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.3.1)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTUHD` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa3/YTKACE_21.51.1_1.3.1.ipa",
-          "size": 142897146
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.security.application-groups",
-          "keychain-access-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
-          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth devices.",
-          "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to devices on your local network.",
-          "NSMicrophoneUsageDescription": "Used to record audio for videos.",
-          "NSPhotoLibraryAddUsageDescription": "Used to save videos to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Used to upload photos and videos from your library."
-        }
-      },
-      "version": "21.51.1",
-      "versionDate": "2026-12-22T15:47:35-05:00",
-      "versionDescription": "[YTKACE] YouTube 21.51.1 | YTKACE_21.51.1_1.3.1\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.3.1 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.3.1)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTUHD` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa3/YTKACE_21.51.1_1.3.1.ipa",
-      "size": 142897146
     },
     {
       "name": "GestaltX",
@@ -1710,105 +2387,6 @@
       "size": 24562638
     },
     {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "subtitle": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
-      "localizedDescription": "iOS 26 app data manager, backup & cache cleaner built with Objective-C\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/mumu.pduola.WQManager-a8b053d99b38.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "v0.7.2",
-          "buildVersion": "14",
-          "date": "2026-12-22T05:24:21-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-          "size": 1878423,
-          "sha256": "48fbf1ef3426a0114d0883d4b492c12cf6441d27c0545258b13ea112b9fae6fb"
-        },
-        {
-          "version": "v0.7.1",
-          "buildVersion": "10",
-          "date": "2026-12-10T05:02:06-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-          "size": 1725248,
-          "sha256": "30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63"
-        },
-        {
-          "version": "v0.7.0",
-          "buildVersion": "9",
-          "date": "2026-12-08T04:50:08-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-          "size": 1343436,
-          "sha256": "909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1"
-        },
-        {
-          "version": "v0.6.2",
-          "buildVersion": "8",
-          "date": "2026-12-01T10:15:00-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "size": 1137838,
-          "sha256": "170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6"
-        },
-        {
-          "version": "v0.6.1",
-          "buildVersion": "7",
-          "date": "2026-11-29T00:25:27-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-          "size": 1057835,
-          "sha256": "4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b"
-        },
-        {
-          "version": "v0.6.0",
-          "buildVersion": "6",
-          "date": "2026-11-28T08:39:34-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
-          "size": 1022757,
-          "sha256": "d0ca137fd75572c5d1a97df1669b0d803e5ee3569a7aaa01878f5cba09e90093"
-        },
-        {
-          "version": "v0.5.1",
-          "buildVersion": "5",
-          "date": "2026-11-28T07:15:02-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.1/WQManager-0.5.1-build5-unsigned.ipa",
-          "size": 1013154,
-          "sha256": "63db60b9683a52b201efd64a3f4e5812b11effb86dc6036c449472f988a06dde"
-        },
-        {
-          "version": "v0.5.0",
-          "buildVersion": "1",
-          "date": "2026-11-18T06:48:53-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.0/WQManager-0.5-build1-unsigned.ipa",
-          "size": 952702,
-          "sha256": "88ad2bceb9c5150b3f3117afe8d27ccfb6530d45e0e500bb06a66ac0ca17a708"
-        },
-        {
-          "version": "v0.4.4",
-          "buildVersion": "16",
-          "date": "2026-11-16T08:47:46-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.4.4/WQManager-0.4-build16-unsigned.ipa",
-          "size": 891285,
-          "sha256": "eb1ffeab68b9c9df4801ede2e0d673049bc60a3a7349b430e4398b40d0470894"
-        },
-        {
-          "version": "v0.4.3",
-          "buildVersion": "15",
-          "date": "2026-11-16T06:44:35-05:00",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.4.3/WQManager-0.4-build15-unsigned.ipa",
-          "size": 898803,
-          "sha256": "f8b5fd1bed114eb5ec7581cfd310358877120c95b126f9710a32302f87226e1d"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.7.2",
-      "versionDate": "2026-12-22T05:24:21-05:00",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-      "size": 1878423
-    },
-    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -1906,64 +2484,6 @@
       "versionDate": "2026-12-22T04:21:21-05:00",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
       "size": 70074513
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1576",
-          "date": "2026-12-22T02:41:53-05:00",
-          "localizedDescription": "iCube nightly #1576 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1576.ipa",
-          "size": 146570543,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-22T02:41:53-05:00",
-      "versionDescription": "iCube nightly #1576 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1576.ipa",
-      "size": 146570543
     },
     {
       "name": "VeneraNext",
@@ -2067,82 +2587,6 @@
       "versionDescription": "v1.21.0\n\n修复\n\n• 阅读时网络短暂中断，停在原页也能自动重试加载图片（301）。\n• 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（296）。\n• 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n新增\n\n• 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（301）。\n• 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（295）。\n• 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（163、283）。\n• WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（279、280）。\n• 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（222）。\n• 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（300）。\n• 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n改进\n\n• 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（301、309）。\n• 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（297）。\n• 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（285）。\n• 网络收藏可点击整行添加或移除漫画（281）。\n• 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n• Windows 安装程序和主程序显示一致的完整版本号。\n\nWindows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\nWindows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)",
       "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
       "size": 22276471
-    },
-    {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.61",
-          "buildVersion": "100",
-          "date": "2026-12-22T00:00:00-05:00",
-          "localizedDescription": "• 助手可以管理漫画、小说和音乐源\n• 所有源按计划更新，并说明哪些失败\n• 全新换源面板，作品可自定搜索\n• “现在观看”可加分类栏目，历史记录随你掌控\n• 字幕优先级、隐藏极速线路，播放中直接选季\n• 检测直播源，记住能播的线路\n• 网盘漫画库与新章节角标\n• 按网络设置音质、歌词模糊与播客新集提醒\n• 小说：更易唤出菜单，阅读进度不再倒退\n• 播放及其他修复\n\n• The Assistant Manages Comic, Book and Music Sources\n• Every Source Updates on Schedule, and Says What Failed\n• A New Change Source and Your Own Title Search\n• Category Rows on Watch Now, and History Your Way\n• Subtitle Priority, Hide Fast Lines and Seasons in the Player\n• Check Live Sources and Remembered Lines\n• Cloud Comic Libraries and New-Chapter Badges\n• Audio Quality per Network, Lyrics Blur and Podcast Alerts\n• Novels: An Easier Menu and a Reading Place That Stays\n• Playback and Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
-          "size": 259463961,
-          "sha256": "7d4b34cda87f5719f4d2feaf425fc52d5553e747ad4a30729ee6afac5bebed0d",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.59",
-          "buildVersion": "98",
-          "date": "2026-12-21T00:00:00-05:00",
-          "localizedDescription": "• 漫画支持 Tachiyomi 和 Mihon 扩展\n• 漫画详情页全新设计\n• 漫画翻译会提前进行\n• 漫画浏览、缓存和保存\n• 全新的点播源概览\n• 搜索范围、固定分组和媒体徽章\n• 播放：画中画接着播、AV1 和多季\n• 播客列表和你自己的音乐服务器\n• 用 AI 语音朗读小说\n• Apple TV 及其他修复\n\n• Tachiyomi and Mihon Extensions for Comics\n• A Redesigned Comic Page\n• Comic Translation Reads Ahead\n• Comic Browsing, Caching and Saving\n• A New Sources Overview\n• Search Range, Saved Groups and Media Badges\n• Playback: Next Episode in PiP, AV1 and Seasons\n• Podcast Lists and Your Own Music Servers\n• Read Novels Aloud with AI Voices\n• Apple TV and Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
-          "size": 255200387,
-          "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.58",
-          "buildVersion": "97",
-          "date": "2026-12-20T00:00:00-05:00",
-          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
-          "size": 251686438,
-          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.57",
-          "buildVersion": "96",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "• 订阅再多，点播源页面也不卡死\n• 选“仿真”翻页也能打开小说了\n• 直播断线会自动重连，不再卡死\n• 播放器：提示条、视频标签和长按加速\n• 在右上角编辑“现在观看”和标签栏\n• 漫画源能通过 Cloudflare 验证\n• 搜索和换源\n• 清理缓存能腾出更多空间\n• 音乐修复\n• 其他修复\n\n• Sources Page Handles Hundreds of Subscriptions\n• Novels Open Again with the Curl Page Turn\n• Live Channels Reconnect Instead of Freezing\n• Player: Bars, Tags and Hold to Speed Up\n• Edit Watch Now and the Tab Bar from the Top\n• Comics Get Past Cloudflare Checks\n• Search and Change Source\n• Clear Cache Frees More Space\n• Music Fixes\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
-          "size": 250325534,
-          "sha256": "e3134106716826e7f0254096349f358f11996f204b049dcf05883a4c0f49574b",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.56",
-          "buildVersion": "95",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "• 影片推荐语和全新推荐页\n• “现在观看”显示 TMDB 横幅\n• 更省内存，更少闪退\n• 点播源页面不再卡死\n• mpv 和 AetherEngine 也能播 HLS 和 MP4\n• 每个用户有自己的漫画\n• 网盘\n• 刷新 B 站推荐\n• 播放修复\n• 音乐：前往歌手和专辑\n• 其他修复\n\n• Notes on a Title and a New Recommend Page\n• Watch Now Shows TMDB Art\n• Less Memory, Fewer Quits\n• Sources Page No Longer Freezes\n• mpv and AetherEngine Play HLS and MP4\n• Comics for Each Profile\n• Cloud Drives\n• Refresh Bilibili Recommendations\n• Playback Fixes\n• Music: Go to Artist and Album\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
-          "size": 250201118,
-          "sha256": "f459d8e5569e732cd3229f69573d9c556f4ce6c0214cb86bea66d11f20e6ba7e",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
-        }
-      },
-      "version": "1.8.61",
-      "versionDate": "2026-12-22T00:00:00-05:00",
-      "versionDescription": "• 助手可以管理漫画、小说和音乐源\n• 所有源按计划更新，并说明哪些失败\n• 全新换源面板，作品可自定搜索\n• “现在观看”可加分类栏目，历史记录随你掌控\n• 字幕优先级、隐藏极速线路，播放中直接选季\n• 检测直播源，记住能播的线路\n• 网盘漫画库与新章节角标\n• 按网络设置音质、歌词模糊与播客新集提醒\n• 小说：更易唤出菜单，阅读进度不再倒退\n• 播放及其他修复\n\n• The Assistant Manages Comic, Book and Music Sources\n• Every Source Updates on Schedule, and Says What Failed\n• A New Change Source and Your Own Title Search\n• Category Rows on Watch Now, and History Your Way\n• Subtitle Priority, Hide Fast Lines and Seasons in the Player\n• Check Live Sources and Remembered Lines\n• Cloud Comic Libraries and New-Chapter Badges\n• Audio Quality per Network, Lyrics Blur and Podcast Alerts\n• Novels: An Easier Menu and a Reading Place That Stays\n• Playback and Other Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
-      "size": 259463961
     },
     {
       "name": "PvZ2 Reflourished",
@@ -2659,85 +3103,6 @@
       "versionDate": "2026-12-21T19:11:38-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
       "size": 20670750
-    },
-    {
-      "name": "Zeus",
-      "bundleIdentifier": "app.reiko.zeus",
-      "developerName": "Zeus Team",
-      "subtitle": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
-      "localizedDescription": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.\n\nSource: ryP0",
-      "iconURL": "https://repo.getzeus.app/assets/apps/zeus/icon.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "3.7.3",
-          "date": "2026-12-21T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.3-32.ipa",
-          "size": 35566091
-        },
-        {
-          "version": "3.7.2",
-          "date": "2026-12-13T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.2-31.ipa",
-          "size": 35310911
-        },
-        {
-          "version": "3.7.1",
-          "date": "2026-12-09T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.1-30.ipa",
-          "size": 35180620
-        },
-        {
-          "version": "3.7",
-          "date": "2026-12-09T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7-29.ipa",
-          "size": 35103435
-        },
-        {
-          "version": "3.6.3",
-          "date": "2026-12-04T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.3-28.ipa",
-          "size": 33011429
-        },
-        {
-          "version": "3.6.2",
-          "date": "2026-12-04T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.2-27.ipa",
-          "size": 33016165
-        },
-        {
-          "version": "3.6.1",
-          "date": "2026-12-04T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.1-26.ipa",
-          "size": 33010870
-        },
-        {
-          "version": "3.6",
-          "date": "2026-12-02T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6-25.ipa",
-          "size": 32651878
-        },
-        {
-          "version": "3.5",
-          "date": "2026-11-29T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.5-24.ipa",
-          "size": 31641009
-        },
-        {
-          "version": "3.4",
-          "date": "2026-11-26T19:00:00-05:00",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.4-23.ipa",
-          "size": 33862878
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.7.3",
-      "versionDate": "2026-12-21T19:00:00-05:00",
-      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.3-32.ipa",
-      "size": 35566091
     },
     {
       "name": "iPoGo",
@@ -8916,105 +9281,6 @@
       "size": 168471821
     },
     {
-      "name": "Breeze",
-      "bundleIdentifier": "com.zephyr.breeze",
-      "developerName": "deretame",
-      "subtitle": "GitHub project request: deretame/Breeze.",
-      "localizedDescription": "GitHub project request: deretame/Breeze.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.zephyr.breeze-ca6d6508b60e.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v3.1.4",
-          "buildVersion": "2227",
-          "date": "2026-12-13T22:13:46-05:00",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
-          "size": 29177806,
-          "sha256": "c39629475018685e1100ba2c4ae430728ce85b554d644e116426412306551dba"
-        },
-        {
-          "version": "v3.1.3",
-          "buildVersion": "2226",
-          "date": "2026-12-06T00:42:29-05:00",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
-          "size": 28853719,
-          "sha256": "0f08ae3657b0338ae1ab49c8d029068556b39c2e9500680bb463e42e788a8fca"
-        },
-        {
-          "version": "v3.1.2",
-          "buildVersion": "2226",
-          "date": "2026-12-01T10:26:28-05:00",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
-          "size": 27840901,
-          "sha256": "d1d2189c8331a9e2d5173e9b94708a9080afc982ecbdf5a7ae93e76cd31348f3"
-        },
-        {
-          "version": "v3.1.1",
-          "buildVersion": "2226",
-          "date": "2026-11-30T04:52:33-05:00",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
-          "size": 27816907,
-          "sha256": "c3d58fe66d7829082e2a3485f42ec140f1cabbb9967098cf3b00c29ebab243c3"
-        },
-        {
-          "version": "v3.1.0",
-          "buildVersion": "2226",
-          "date": "2026-11-21T08:52:36-05:00",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
-          "size": 27861953,
-          "sha256": "aa490d7b20e224b2cb52c26cc5774c98c3518137b2d3bef501aa2febc21249b8"
-        },
-        {
-          "version": "v3.0.38",
-          "buildVersion": "2225",
-          "date": "2026-11-15T04:03:41-05:00",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-iOS-v3.0.38.ipa",
-          "size": 27173399,
-          "sha256": "f627f1dc552c662441c02e17722038d5898474a0a1da2ff2126e3212dc00440e"
-        },
-        {
-          "version": "v3.0.37",
-          "buildVersion": "2225",
-          "date": "2026-10-31T05:28:32-04:00",
-          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com.zephyr.breeze/release-ca6d6508b60e004b99c47f07a7e0d6c5546eb9384a91f69ba87c8f470fe1e32f.ipa",
-          "size": 26431983,
-          "sha256": "ca6d6508b60e004b99c47f07a7e0d6c5546eb9384a91f69ba87c8f470fe1e32f"
-        },
-        {
-          "version": "3.0.37",
-          "buildVersion": "2225",
-          "date": "2026-10-31T05:28:32-04:00",
-          "downloadURL": "https://github.com/deretame/Breeze/releases/download/v3.0.37/Breeze-iOS-v3.0.37.ipa",
-          "size": 26431983,
-          "sha256": "ca6d6508b60e004b99c47f07a7e0d6c5546eb9384a91f69ba87c8f470fe1e32f"
-        },
-        {
-          "version": "v3.0.36",
-          "buildVersion": "2224",
-          "date": "2026-10-25T01:46:26-04:00",
-          "downloadURL": "https://github.com/deretame/Breeze/releases/download/v3.0.36/Breeze-iOS-v3.0.36.ipa",
-          "size": 26377539,
-          "sha256": "8886584b808c3ceb48d58a7e50aa9961998f7789996df86fac3c69b51f6df69a"
-        },
-        {
-          "version": "v3.0.35",
-          "buildVersion": "2223",
-          "date": "2026-10-18T01:23:12-04:00",
-          "downloadURL": "https://github.com/deretame/Breeze/releases/download/v3.0.35/Breeze-iOS-v3.0.35.ipa",
-          "size": 26309164,
-          "sha256": "427c5792810a70d61e65ebadd88960fd2b26c5c33078fbd5b535ee973f85e907"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v3.1.4",
-      "versionDate": "2026-12-13T22:13:46-05:00",
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
-      "size": 29177806
-    },
-    {
       "name": "SAVEFORGE",
       "bundleIdentifier": "com.github.infifunk.SAVEFORGE",
       "developerName": "infifunk",
@@ -13465,42 +13731,6 @@
       "versionDescription": "## iPadn 2.3.5\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`）、批量完成提示与可关闭错误横幅。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\n\n### 📦 安装包与签名源\n\n- `iPadn-2.3.5-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.3.5-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n---\n\n### English\n\n**v2.3.5** delivers key stability fixes and highly requested improvements: eliminates **iOS 16.0–16.2 strong-linked symbol crashes**, **iOS 27.2 beta 2 version-history crashes**, and **iPadOS full-screen / Pro mode toolbar & navigation bugs**; adds **multi-platform TestFlight downloads (including Apple TV)** with monochrome client badges, fixes false validation rejections on large/multi-variant games, and polishes the TestFlight detail top blur; opens a searchable, reorderable **177-region Storefront picker** under Settings › Appearance & icon; and resolves FairPlay high-entropy false rejections, login `5020`/2FA messaging, first-time free-app license retries, and multi-IPA batch import interruptions. Both packages are unsigned—sign with your own tool before installing.\n\n#### Fixes & Improvements Since v2.3.4\n\n- **Fix iOS 16/27 Crashes & iPadOS Pro Mode Navigation**\n  - Removes strong-linked iOS 17+/18+ `UnevenRoundedRectangle` and all `.onGeometryChange` usages in favor of backward-compatible paths and geometry observers, resolving launch and view crashes on iOS 16.0 / 16.0.2 / 16.2.\n  - Fixes a crash on iOS 27.2 beta 2 when loading version history on App Detail by stabilizing row layout priorities and shimmer geometry change thresholds.\n  - Fixes missing titles, broken navigation, and leaked cross-tab toolbars in iPadOS full-screen & Pro mode by isolating a single active `NavigationStack` per tab.\n- **TestFlight Apple TV Support, Validation & Hero Blur Fix**\n  - Adds platform switching (`iOS` / `Apple TV`, etc.) on TestFlight detail pages to download Apple TV (tvOS) beta IPAs alongside iOS builds, indexed cleanly per `(bundle, platform)`.\n  - Places monochrome platform icons beside the monochrome TestFlight icon across **Downloads**, **Packages**, **Storage**, **Package Info**, and **Decryption Detail**; displays source, client platform, and accurate minimum OS (e.g., `tvOS`) in task & package details; hides the Install button and skips Auto-Install for Apple TV IPAs just like regular App Store Apple TV downloads.\n  - Fixes false \"validation failed, cleaned up\" errors on large or multi-variant TestFlight games via streaming Mach-O header prefix reads, FAT 32/64-bit `cryptid` inspection, accurate SINF replacement counting, and `packages.full`-first variant selection.\n  - Eliminates the light top-edge blur band on TestFlight detail pages using opaque hero blur and native navigation bar appearance syncing.\n- **Customizable 177 Storefront Regions with Search & Reorder**\n  - Adds **Settings › Appearance & icon › Storefront Regions** covering all **177** Apple App Store regions (including `AF` and `LI`).\n  - Supports instant search by localized name, English name, or ISO‑2 code (with exact ISO‑2 matches ranked first), tap-to-toggle, drag-to-reorder, flag + code display, and one-tap **Reset to Defaults**.\n- **FairPlay, Login/License Retry & Batch Import Fixes**\n  - Fixes on-device FairPlay decryption falsely rejecting legitimate high-entropy plugin binaries (such as `_codecs_cn`) by accepting verified decrypted instruction streams.\n  - Improves App Store sign-in `5020` / 2FA messaging and adds staged `SAPSigner` failure diagnostics.\n  - Automatically invalidates stale version caches and performs short backoff retries after acquiring a free app license so first-time older-version fetches no longer fail on transient `9610` delays.\n  - Fixes multi-IPA batch import in **Packages** prematurely opening a detail sheet mid-batch, adding live `(done/total)` progress, batch completion toast, and a dismissible error banner.\n\n#### Official Telegram Channel & GitHub Issues Archive\n- **Official Telegram Channel**: [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (new builds & source archives land here first).\n- **GitHub Issues Read-Only**: Please post support questions, TestFlight diagnostics, and bug reports under the matching release post in our Telegram channel.\n\n#### TestFlight Experimental Notice & Disclaimer\n- TestFlight download and native installation in `v2.3.x` are **experimental** and depend on Apple server behavior, active per-account invitations, proxy/DNS setup, and device pairing state. Testing with a secondary Apple Account first is recommended, and never share pairing files, tokens, or unencrypted backups (see [README_EN — TestFlight Experimental](README_EN.md#testflight-experimental)).\n- Released under [GPL-2.0-or-later](LICENSE) for authorized personal testing, backups, and research; unaffiliated with Apple Inc., with all account or data risks assumed by the user.\n\n#### Packages\n- `iPadn-2.3.5-unsigned.ipa`: Standard build with Live Activities & Widgets (requires 2 App IDs).\n- `iPadn-2.3.5-lite-unsigned.ipa`: Lite build without extensions (requires 1 App ID; identical core features).\n- AltStore / SideStore / Feather repo: `https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`.\n\n更早版本的更新内容见 [Releases](https://github.com/mengangs/ipadn/releases)。",
       "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
       "size": 50052300
-    },
-    {
-      "name": "iosdm",
-      "bundleIdentifier": "com.iosdm.downloader",
-      "developerName": "amiamii1983",
-      "subtitle": "GitHub project request: amiamii1983/iosdm.",
-      "localizedDescription": "GitHub project request: amiamii1983/iosdm.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iosdm.downloader-5bcdcf3b2ac3.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.0",
-          "buildVersion": "1",
-          "date": "2026-11-23T07:39:02-05:00",
-          "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
-          "size": 1462076,
-          "sha256": "a97094d6b45cdfd8dcbba27e97afe10fc1c208cab051ce18ebca698869f6b15e"
-        },
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-11-23T07:39:02-05:00",
-          "localizedDescription": "## 安装包（未签名 arm64，支持 iOS / iPadOS 15.0+）",
-          "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
-          "size": 1061219,
-          "sha256": "5bcdcf3b2ac35cc86f87ece6b55fadc7007da39de78e23a9672807f06287d737"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.0",
-      "versionDate": "2026-11-23T07:39:02-05:00",
-      "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
-      "size": 1462076
     },
     {
       "name": "Locus",
@@ -130169,6 +130399,14 @@
     }
   ],
   "news": [
+    {
+      "identifier": "new-apps-2026-12-23",
+      "title": "1 new app",
+      "caption": "iFly",
+      "date": "2026-12-23T00:00:00-05:00",
+      "tintColor": "#8A5CF5",
+      "notify": false
+    },
     {
       "identifier": "new-apps-2026-12-22",
       "title": "9 new apps",

@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/23/26 17:38] Every single repo I could find, united.",
+  "subtitle": "[12/24/26 00:04] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -17,6 +17,125 @@
   ],
   "apps": [
     {
+      "name": "Instagram (RyukGram)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Ryuk",
+      "subtitle": "Additional features and fixes by Ryuk based on SCInsta | If you want to donate: - https://ko-fi.com/driftywinds",
+      "localizedDescription": "Just look up information for SCInsta if you're confused about usage\n\nSource: driftywinds' AltStore Repo",
+      "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
+      "tintColor": "#C13584",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://apt.alfhaily.me/cdn/assets/rocket-screenshot1.jpg"
+          },
+          {
+            "imageURL": "https://apt.alfhaily.me/cdn/assets/rocket-screenshot2.jpg"
+          },
+          {
+            "imageURL": "https://apt.alfhaily.me/cdn/assets/rocket-screenshot3.jpg"
+          },
+          {
+            "imageURL": "https://apt.alfhaily.me/cdn/assets/rocket-screenshot4.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "Just look up information for SCInsta if you're confused about usage",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/bce4ba7f-9b48-424c-bfe9-a9d137dbd60R.ipa",
+          "size": 91750400
+        },
+        {
+          "version": "459.1.0",
+          "buildVersion": "1141424969",
+          "date": "2026-12-19T19:00:00-05:00",
+          "localizedDescription": "# [release] RyukGram v2.1.0\n\n### 🆕 New features\n\n#### Interface & theme\n\n- Story ring colors for unseen, close friends and seen rings, solid or gradient, plus colors for single profiles\n- Paper chat theme, a white monochrome look that pairs with Pitch for day and night\n- Chat themes open from the Theme page too\n\n#### Notifications\n\n- Spam protection: a burst of messages alerts once and folds into one notification, with your own limit and window, per chat too\n- Notifications for another signed-in account show which account got them\n- Sender profile picture can be turned on or off per chat\n- Hold the progress bubble to cancel one task or all, and tap it to open the task's screen\n- ZIPs, exports, imports, conversions, HD upgrades, story splits and follow request runs can be cancelled\n- Other progress can use its own pill or bubble style, apart from media downloads\n\n#### Settings & shortcuts\n\n- Greyed out settings say which setting they need, or which one already covers them\n\n#### Feed & filters\n\n- Watch again in feed replays the reel in place instead of opening Reels\n- Muted songs: mute a song from a reel, post, story or audio page menu, and everything using it plays silent\n- Hide GIF and photo comments, or both, with no gaps left behind\n- Sort comments with Instagram's own menu, remembered across posts\n- Hide the comment box under comments\n- No Instagram prompts in Declutter hides feed cards like \"Your device needs a security update\"\n- Hide story rings in followers, following, likes, search, activity and comment lists\n\n#### Reels & player\n\n- Hide friend activity removes Liked by, Followed by and Reposted by under reels\n- Long videos get volume and brightness sliders and PiP in the Playback panel\n- Playback panel opacity, so the video shows through\n- Series action button on the series page too, next to Watch this series\n\n#### Stories\n\n- Hide the reply box on other people's stories\n\n#### Messages\n\n- Export chat from the + menu: any range, as a chat page, PDF, text, JSON or CSV, with media and each person's details\n- Export chat can save only the media, copy it to the Gallery or Photos, leave people out and keep going in the background\n- Exported chats page in Messages settings: preview with search, save as another format, view or save media\n- Deleted messages log keeps drawings and stickers someone removes from a message, with the image\n- Chat lists for notifications, themes, hidden, locked, typing and excluded chats can add group chats by name\n\n#### Profiles & people\n\n- Search a profile's posts or tagged posts by caption, people, #hashtag or @name, with views, likes, shares and audio\n- Hold a search result in any chat or people picker to view the profile\n- Story likes in Spoofing, shown as hearts on your viewers\n\n#### Profile analyzer & follow requests\n\n- Sort, filter and group every account list by type, verification, privacy and category, several filters at once\n\n#### Gallery & editors\n\n- Make GIF from any video, with trim, crop and speed\n- Share as ZIP for selections, folders and user folders, with one folder per user\n- Select folders and user folders too, and Select All takes everything on the page\n- Folders show as cards with their name and size under the cover\n- Confirm sharing and saving: never, from 20 files or always\n\n#### Security & privacy\n\n- Device model: report another iPhone, iOS version and resolution, from a list or your own\n- Device ID reset also clears Instagram's trust token, secure device ID, reinstall markers and iCloud copies\n- Device ID shows live whether masking is on and what's active, with a simpler menu on the login screen\n\n#### Advanced & feature flags\n\n- Google Drive backups: connect your account, back up, restore and pick it as an automatic backup destination\n- Automatic backups save to this iPhone, Google Drive or both, cleaned up by count, age or size\n- Export and Import ask Files or Google Drive when Drive is connected\n- Readable ZIP export with your media and data as normal files\n- Back up now asks what to include, and the content picker shows what each item holds and its size\n- Backup, upload and download show live progress and can be cancelled\n- Option to leave the RyukGram version out of backup file names\n- Feature lab presets: Hold for 2x on feed videos, Reels save button, Following and For you tabs, Explore shortcuts and more\n- Every MobileConfig config and field in Instagram 459 is named, with the new ones marked\n\n### 🛠 Fixes\n\n#### Instagram compatibility\n\n- Works on Instagram 459\n- Stop video autoplay, Reels auto-scroll lock, Bypass DM character limit and Disable background refresh work again\n- Typing alerts, Following feed, DM video saving and the Fixed or Hide on scroll tab bar work again\n- Launch tab lets go when you tap newer tabs like Camera or Friends\n- Like confirmation covers likes on comment previews under feed posts\n- Keep my place holds your spot on the newer home feed layout\n- Story super likes preset works again\n- Mark seen, Hide call, Hide Blend, Hide Label and call confirmations work in Instagram's new centered chat header\n- With one call type hidden, the call button in the centered chat header starts the other\n- View cover works in Instagram's new highlight menu\n- iOS 15: professional dashboard and other newer screens no longer crash\n- iOS 15: no more crashes from newer date, regex and thumbnail calls\n\n#### Messages\n\n- DM peek works again on accounts Instagram stopped offering previews to\n- Images and stickers in the DM drawing tool send again, sized and placed like your drawing\n- Drawings and stickers no longer vanish when dropped next to a kept unsent message\n- Scheduled messages no longer show up as unsent the moment they go out\n- Unsent messages get marked again on accounts with many past unsends\n- One unsent alert per message, none for removed reactions or messages that never reached this device\n- Deleted messages log no longer adds replayable or keep-in-chat media, and logs real view-once media again\n- Deleted messages log keeps story replies and swipe replies with what they answered\n- View-once open alerts track view-once and replayable media instead of keep-in-chat\n- Activity alerts name the person instead of \"Someone\" when their chat wasn't loaded yet\n- Activity status dot no longer flips back after a quick tap or reopening the inbox\n- Silence incoming calls no longer blocks joining a call from the chat or inbox\n- Group chat notifications show the group picture and name, even on a slow connection\n- Notification sender pictures update as soon as someone changes theirs\n- Media caught while Instagram is closed is logged for every account in a group\n- Show in chat stops loading when the message or chat is gone\n- Profile button no longer shows in chat details and other screens that aren't a profile\n- Emoji game score can go past 999,999 (tappedspeeds)\n\n#### Stories & Instants\n\n- Story downloads no longer say No media on some stories\n- Recent stories also hides the recent stories button in the story viewer\n- Only close friends stories hides the others before their stories load\n- Hide watched stories works with seen receipts off, by turning on Keep stories visually seen locally\n- Story cards stay hidden when Instagram loads a batch that has only cards\n- Turn off Instants works without Feature lab turned on\n\n#### Profiles & filters\n\n- Hidden words and accounts apply to posts and reels opened from a chat again, unless Leave DMs alone is on\n- Spoofing and Profile Analyzer show each account's own profile picture after switching accounts\n- Profile Analyzer opens lists and goes back without lag on big accounts\n- Profile Analyzer explains a follower count change when no account in your list changed\n- Declutter counts each hidden item once, and now counts suggested users, grid feed ads and highlights too\n- Grid feed no longer leaves a second stories tray behind when switching back to the normal feed\n\n#### Interface & stability\n\n- Fixed a crash when reading video details on some posts and reposts\n- Reels date updates as you scroll and no longer crashes the app\n- Alerts closed without tapping a button no longer leave the app unresponsive\n- Open links in external browser keeps Instagram's own links in the app\n- Action buttons no longer grow and slide over the other post buttons after a tap\n- Action button menus open out of the button again with the iOS 26 glass morph\n- Media zoom no longer blocks Instagram's hold gestures on feed videos while it's off\n- Reels swipe to profile no longer stalls the back swipe\n- Swipe actions in RyukGram lists no longer snap shut when new activity arrives\n- Light & dark theme schedule switches the moment the phone changes appearance\n- Day & night slots can stay on Default, and picking a look saves to the current slot\n- Light, dark and system are greyed out while a color sets the look\n- Reset to defaults also clears Day & night, keeping a replaced look in your presets\n- Open chats keep the right message bar colors after switching between light and dark\n- Chat header stays readable with a dark chat theme in light mode, or a light one in dark mode\n- New message screen in DMs follows the theme\n- Stories tray no longer shows see-through over posts with gradient themes\n- Gradient themes no longer paint a box behind the location button on the friends map\n- Gallery folder covers no longer show a half dark overlay or white seams\n- Gallery Select All in user folders includes their files, and big shares open again\n- Encryption off saves Gallery files under their real names\n- Keyboard no longer flickers while typing on the login screen\n- Downloads notification settings preview a download instead of a toast\n- Notes Background, Text and Emoji buttons stay on one line on smaller iPhones\n- Settings fill the whole screen on unfolded foldables, and a custom tab bar color fills the side rail\n- iPad: the app no longer snaps back to portrait while a RyukGram screen is open\n- RyukGram popups, menus and pickers no longer turn Instagram sideways with rotation lock off\n- Setup check no longer lists the bundled FLEX as another tweak\n- Unsupported version notice points to the RyukSign store or the official Telegram channel\n\n### ⚠️ Known issues\n\n- Region-muted songs may stay silent where Instagram serves the video without audio\n- Unfollow confirmation is missing on profiles in Instagram 446 and later",
+          "downloadURL": "https://source.ryuksign.com/ipas/ad75bd28fd9888a8219e.ipa",
+          "size": 411191619,
+          "sha256": "a979a904218f379f5ad848d1ef12ff10d0f9d44a0616e02a25f7ac630ed16b74",
+          "minOSVersion": "16.3"
+        },
+        {
+          "version": "458.0.0",
+          "buildVersion": "1131889781",
+          "date": "2026-12-10T19:00:00-05:00",
+          "localizedDescription": "# [release] RyukGram v2.0.0\n\n### 🆕 New features\n\n#### Interface & theme\n\n- Theme colors for the whole app and each tab can be gradients, starting below the header or from the top\n- Named color themes you can put on the whole app, any tab or any profile without touching the rest\n- Presets save your whole look, fonts, chat theme and app icon included, and you pick which parts to save, share or apply\n- Day & night switches between two presets at set times or with light and dark mode\n- Theme page with a live preview of Home, Explore, Messages, Activity and Profile and one-tap background colors\n- Date format per section, its own relative time, a 12 or 24-hour clock everywhere and a separate clock for message times\n- Floating download bubble you can drag anywhere, in five styles\n- Keep the bottom tab bar on an unfolded iPhone Duo, full or phone width\n- Pick the shape of Instagram's own toasts, pill or classic, on iOS 26\n- Hide Muse from your profile, the share sheet and chats\n- Photo picker can sort by date taken instead of date added\n- Ukrainian translation\n\n#### Notifications\n\n- Notification look editor: style, background, roundness, a timer along the toast edge, motion, pulse, vibration and sounds\n- Notifications stack, group repeats with a count, show one at a time or fold a burst into +N more\n- Each notification action can keep its own style, position and duration, with a test button to preview it\n- Notification history keeps 50 to 500 notifications, with a chart and a date filter\n- Profile pictures on DM notifications, even where Instagram leaves them out\n\n#### Settings & shortcuts\n\n- Home shortcut panel with your shortcuts as tiles, also on a tab hold: rearrange, add or remove, pick columns, names and size\n- Pin any switch, choice or settings page to the home shortcut\n- Open Saved and Activity from a tab hold or the home shortcut without adding them to the tab bar\n- Open RyukGram from a button in Instagram's Settings and activity or in the shake menu\n- Keep my place: come back to the same screen and feed post instead of Instagram sending you back to Home\n- Confirm actions can use an undo timer instead of an alert, a countdown toast for all actions or per action\n- Changes that need a restart can wait in a card at the top of settings, with undo for each one\n- Recent changes in Debug lists every setting you changed, with undo and a jump to it\n- Settings search understands other words, like download for save, and points at the row it found\n- Settings home grouped into Instagram, Privacy & control, Extras, Look & feel and App\n- Number choices like retention, intervals and budgets take a custom value, and dates get a picker\n- People lists add who you pick from recent DMs straight away\n- Insights screens open compact with Show more, and ••• > Insights picks the chart style per screen\n- Clear every NEW tag in one tap from Advanced\n- Warning on launch when your Instagram version doesn't match the build\n- Send feedback from About: share a report, open a prefilled GitHub issue or post in Telegram\n\n#### Action buttons\n\n- Button look is set per place, so every RyukGram button on stories, reels, chats and Instants matches, with the action button settable apart and a live preview\n- Choose what tap and hold do on every button\n- Rename actions and sections, change or reset their icons and add your own sections\n- Solid, Blurred or Glass look, for all buttons or each one\n- Actions that need a feature turned on show greyed out with a hint\n- Hide like this hides an account, hashtag, word, AI-labeled posts or older posts in one tap, with undo\n- Copy link for posts, reels, stories and highlights, Close Friends stories included\n- Feed action button can be reordered with the other post buttons\n- Series download button can use a custom icon\n\n#### Feed & filters\n\n- Filters page with shared or per-place rules for Feed, Reels, Stories and Explore: age, type, length, partnerships, ads, AI and more\n- Profiles get their own filters, hiding reels or any post type from their grids, and more posts load to fill the gap\n- Grid feed and Explore's tall reel tiles follow your filters, and filters leave DMs and the posts you open alone\n- Declutter: every hide switch in one place, with what each removed today and this week and one tap to hide every suggestion\n- Filters and Declutter show what they hid with a line or daily bar chart\n- Hidden words take several at once, comma separated\n- Story tray can hide watched stories and muted accounts, or show close friends only\n- Hide people from Explore search, recent searches and suggestions, with an optional lock\n- Accounts first in search: names come back as the account itself, not a keyword search\n- Hide the alert when a song can't play in your country\n- Hide the gift button beside the comment box\n\n#### Reels & player\n\n- Max media quality: feed, reels and stories always play the best video and load full-size photos, on any screen or network\n- Play unavailable audio: plays songs Instagram mutes in your region on posts and reels\n- Video sound: start videos with sound on, even on silent, or muted, until you tap a speaker\n- Silent shutter for photos taken in Instagram's camera\n- Reel action and playback buttons can move into Instagram's ≡ menu, all set up on one Reel buttons page\n- Playback panel redesigned: docked at the bottom, speed picker, volume and brightness, pick and arrange what it shows\n- Expand and PiP pick up reels and stories where Instagram was\n- Rotate button in the expanded viewer, and wide videos and photos can open in landscape\n- Seek buttons in the expanded player with your own step, plus a page for sound, looping, speed and hold speed\n- Hold the skip buttons in the audio and video player to change the skip time\n- Pick how long a reel hold takes before it pauses or opens the menu\n- Play a post's audio without downloading, and open videos in VLC, Infuse or nPlayer\n- Tagged people in the post and reel menus\n- Just watched pill on profiles opened from Reels scrolls their grid to that reel\n- Grid feed can open reels in the Reels viewer\n\n#### Stories\n\n- Stories archive with Archive, Insights and People tabs: views, engagement, audience, top viewers and a weekly heatmap\n- Watched tab in the Stories archive lists stories you watched and liked, by person and day\n- Auto-save stories from people you pick to the Gallery or Photos, while you watch or with a background check\n- Story viewer lists redesigned with stats, filter chips with counts, like rings, relation tags and search\n- Archive viewer menu to see viewers, save, share or delete, with likes and reactions\n- Story viewer history shows stories seen, likes and reactions, viewer rank and a growing chart\n- Saved colors and gradient text for story stickers, backgrounds and text\n- Story music starts at 30 seconds, with the length button going up to 45\n- Hide the Recent stories card between stories, and turn off swipe up to reply\n- Confirm likes on highlights with their own switch\n\n#### Messages\n\n- Chat themes replace chat backgrounds: wallpaper, bubble, text and message bar colors, for all chats or one\n- Chat themes get looks, brightness and contrast, full-screen previews, a generator and schedules by time of day\n- Theme collection to share several themes as one file, and a chat theme menu with thumbnails and your most used first\n- Chat filters above your chats: unread, waiting on you or them, groups, unopened, active now, verified, old and muted\n- Deleted messages log with a summary, type filters, day headers, pinned chats and sent and unsent times\n- Deleted messages insights: deletes over time, by type, who deletes most and busiest hours, also per chat\n- Activity notifications redesigned with per-event modes, an Ignored list and a page per person\n- Activity notifications tell you when someone opens, replays or screenshots a view-once you sent\n- Activity log shows who is online or last seen, time online, peak hour, trends and CSV export\n- Typing status page: show to everyone, hide from everyone with exceptions, hide in chosen chats or follow read receipts\n- Activity status button turns your status off or on for a set time or until morning, with a reminder\n- Auto mark seen is split into on reply and on reaction\n- Hidden chats can send discreet notifications or none, silence RyukGram's typing, online and read alerts about them, and their lock also covers opening one from a profile, link or notification\n- Upload audio redone: pick from videos, Files, Photos, Music or Gallery, then trim, speed, pitch, volume and fades\n- Hold the stickers or saved replies button to send an audio file, and hold Gallery to send from your gallery\n- Expand note music and GIFs in a player with cover art, song name and skips\n- GIF from link: paste a Giphy link or ID into any GIF search in chats, comments or stories\n- Auto-save media can save view-once only or skip it, photos or videos only, without saving anything twice\n- Hold-to-send popup shows 6 or 8 people, in your order or never\n- Hide reels in chats can keep the reels you send\n- Hide the label button business and creator accounts see in chats\n\n#### Instants\n\n- Send in full quality posts a gallery photo or video as a sharp Instant to Friends or Close friends, with edits and text\n- Dual camera takes a photo or a video for each camera\n- Gallery button opens one sheet to pick the camera photo and the dual camera selfie, or switch to full quality\n- Turn off Instants removes it from the inbox, home and camera\n- Instants can ignore Camera Control and the volume buttons\n- Hide the Download Instants app pill and banner\n\n#### Calls\n\n- Auto-record every call or only people you pick, added with + or from the call screen\n- Clip button saves the last seconds of a call, with an option to keep only clips\n- Recordings show thumbnails, durations, incoming or outgoing and a Clip tag, and play in the built-in player\n- Call recordings overview: call time, calls and clips per day, busiest hours, audio vs video and who you record most\n\n#### Profiles & people\n\n- User hub for anyone, from their profile or a chat's + menu: everything saved about them and their per-person switches\n- Hide someone's posts across Feed, Reels, Stories and Explore from the user hub, without unfollowing\n- Visit count on profiles you opened before, with a tracking page that can ignore quick visits\n- Profile picture history keeps old pictures, with a before and after compare and stats\n- Tap a profile update to see old and new side by side, and filter tracked changes by date\n- Visited profiles and Watchlist overviews, with a stats card, trends and a change timeline per profile\n- Media Watch can save older posts slowly, wait for Wi-Fi and stay under a storage limit\n- Spoof pronouns, category, link and an award ring on your profile, also copied when cloning\n- Save spoofed profiles as presets and switch between them\n- Hide story rings and award rings on profiles, for everyone or only accounts your filters hide\n- Profile colors fully restyle profiles that have Instagram's own color\n- Follow indicator styles with a live preview, and square profile tiles\n- Save presets for your note colors\n- Preview on profile and search card details\n\n#### Profile analyzer & follow requests\n\n- Profile Analyzer redesigned: follow balance, relationship rings, growth chart, list or grid layout\n- Profile Analyzer can scan on its own every day to every 2 weeks and tell you who followed or left\n- Compare any two scans to see who came and went\n- Bulk follow, unfollow and remove on every list, newest on top with a today, week or month filter\n- Ghost followers use your saved story viewers, plus a Viewers not following you list\n- Follow requests overview with totals, acceptance rate, wait time and a weekly chart\n- Warn before re-following someone you dropped for not following back\n\n#### Gallery & editors\n\n- Photo editor adds Adjust and Filters: exposure, contrast, warmth and 11 filters with strength\n- Video editor adds Adjust, Filters, Speed, rotate, flip and sound from the Gallery, Files or Music\n- Text in the photo and video editors with your installed fonts, colors, box, outline and neon styles\n- Editors straighten up to 45°, trim finer and open inside any Gallery picker before you send\n- Smart folders: save any filter as a folder that fills itself\n- Gallery filters by size, length and custom dates, sorts by length or account and can hide a user or source\n- Move to folder picker with thumbnails, subfolders, search and new folder\n- Import into the Gallery with an account, date, folder and favorite\n- Search your collections by name in the save sheet\n- Storage shows usage by type and source, the largest files, and can clear the cache past a size\n- File names: pick the prefix, username, source and date format for every saved and shared file\n- Save all can export a ZIP with an offline profile report\n- Photo stories with music save as a photo or a video\n- Audio saved from an audio page can open that page again\n\n#### Security & privacy\n\n- Invisible buttons: RyukGram buttons show nothing but keep working, for all of them or just the places you pick\n- Ghost mode hides activity, typing, seen, story views and view-once opens for a while, on a schedule or from Shortcuts\n- Security & Privacy gathers seen receipts, view-once, typing and Instagram notifications in one place\n- Each lock can ask for the passcode only\n- Option to keep RyukGram data unencrypted\n\n#### Advanced & feature flags\n\n- Automatic backups on your own schedule and contents, saved to Files, with reminders and a Shortcuts link\n- Safari extension opens group invites, shared links, audio pages and ig.me links in RyukGram\n- Keep running in background can use location instead of silent audio, so your music keeps playing\n- Feature flag presets for story super likes and a friends row above your chats\n- Installation check: Instagram version, other tweaks, notifications, keychain, background refresh and certificate days\n- Share log file adds device and install details with personal IDs hidden\n- Instagram API page with usage, limits, recent slowdowns and a resume button\n- Launch Instagram once without RyukGram, and clear the app badge\n- Feature lab on the settings home: search, your changes, new flags, watch a screen and a new flag browser\n- Feature lab presets of your own: add any changed flag, switch each one and share them\n- More tested presets, grouped by area: chat details, friend map, photo comments, Search saves, New Saved and more\n- Every MobileConfig config and field in Instagram 457 and 458 is named, with the new ones marked\n\n### 🛠 Fixes\n\n#### Instagram compatibility\n\n- Works on Instagram 457 and 458\n- Story mark seen, mentions and story tools work with Instagram's new story viewer\n- Audio page download works on Instagram's new audio page\n- Do not save recent searches also hides the searches already saved\n- Following feed and Following as the main feed work on every account\n- OLED and custom themes cover the new home, the Following tab, audio pages and your story's viewer list\n- Disable home button refresh and scroll work on every home layout\n- Saved tab and shortcut open Instagram's new Saved screen with search\n- Hide Explore grid, reels tap mode and the reels scrubber work on Instagram's new layouts\n- Expanded view shows the whole reel again on the newer reels player\n- HD download and PiP no longer fail with \"Could not extract video URL\" on some reels\n- Songs from music categories open in Instagram's player so you can trim them\n- Suppress surveys also hides the survey card at the top of the feed\n- Shared links drop every Instagram tracker, new ones included\n- Activity tab keeps the tab bar visible\n- Video calls no longer crash on iOS 15 when the camera turns on\n- Stories no longer crash on open on iOS 15, and the home feed loads every time\n- Hide followers and hide me from lists are removed, Instagram blocks them now\n\n#### Messages\n\n- Sideloaded installs keep deleted messages, view-once capture and chat sounds working with Instagram closed, on every account\n- Saving and marking view-once photos and videos works again on accounts with Instagram's newer disappearing-media viewer\n- Instagram no longer freezes in Messages with keep deleted messages on\n- Seen under your last message updates again with local DM seen on\n- Send view receipts stays on after a restart, and marking a view-once seen no longer lets the next one through\n- Message peek works on accounts with a free preview limit\n- Hide Plus upsells also removes the See preview paywall and peek upsells\n- Auto-save media no longer misses what arrives while you're on another account\n- Hidden chats stay shown after a restart when Hide again is set to Never\n- Full last active date shows in chats again\n- Deleted messages from others are readable in light mode again\n- Shared reel and audio links opened in RyukGram go to the right page\n\n#### Stories & Instants\n\n- Story peek works on the new story tray, plays videos and no longer shows See preview\n- Muted accounts stay at the end of the story tray with local story seen on, and your own ring no longer looks watched\n- Story downloads always keep the account in the file name\n- Holding the story text color dropper opens the full color picker again\n- Liking a repost likes it instead of asking for the note like confirm\n- Remove screenshot alert also stops Instagram logging screenshots of stories, posts and profiles\n- Confirm Instants capture works on every camera layout and no longer puts one picture in both dual views\n- Instants marked seen stay seen after a restart\n- Instants download no longer saves the Add yours sticker instead of the photo\n- Instants from the gallery no longer fall back to the camera photo\n- Instants buttons stay in place on every header layout\n\n#### Profiles & filters\n\n- Profile Analyzer no longer lists people who follow you as not following back\n- Follows and unfollows from analyzer lists show after the next scan\n- Watchlist follow-back checks use fewer Instagram requests\n- Last active no longer shows 1970 when Instagram has no time for someone\n- Hidden words match whole words, so \"cat\" no longer hides \"category\"\n- Hide AI content no longer hides posts Instagram hasn't labeled as AI\n- Filters never hide your own posts, comments or story, or a post or reel you open from a profile\n- Reel date no longer covers the profile picture in reels opened from DMs, profiles or Explore\n- Tab bar no longer keeps a colored profile's color after you leave it\n- Profiles opened from Profile Analyzer follow your theme\n\n#### Interface & stability\n\n- Settings left at their default no longer read as off after a restart\n- App icon, the Classic navigation preset and Disable all tweak options apply fully and stay after a restart\n- Instagram Plus Apply restarts right away and its switches no longer ask to restart each time\n- Opening the Gallery right after launch no longer freezes Instagram\n- Gallery filters no longer list people from locked folders\n- Download progress moves smoothly and quick downloads no longer sit at 0%\n- Expanded videos start right away, and call recordings open without freezing\n- Confirm Reels refresh also asks when you tap the Reels tab again\n- Notifications show during calls\n- Backups and restores keep running when the screen locks\n- Songs saved in music categories keep their cover and play after their links expire\n- GIF favorites no longer show Instagram's empty message over your favorites\n\n### ⚠️ Known issues\n\n- Unfollow confirmation is missing on profiles in Instagram 446 and later",
+          "downloadURL": "https://source.ryuksign.com/ipas/c5cc089f54b8d7edb56f.ipa",
+          "size": 407796554,
+          "sha256": "2315da7241e6fbee158a679dc4cf0ee0216857163f9f3d25426635674cb66b75",
+          "minOSVersion": "16.3"
+        },
+        {
+          "version": "456.0.0",
+          "buildVersion": "1114925422",
+          "date": "2026-11-21T19:00:00-05:00",
+          "localizedDescription": "# [release] RyukGram v1.6.0\n\n### 🆕 New features\n\n#### Interface & theme\n\n- Theme colors for the whole app or each tab, tab bar color and opacity, keyboard color, and solid or gradient profile backgrounds for you, people you pick or everyone, keeping Instagram's own profile colors by default\n- Themes also cover Instagram's own settings pages\n- Pick any system or Instagram icon for each tab in Edit tabs\n- Story and chat buttons each get one settings page with a live preview, and can move into the story menu or the chat + menu with tap and hold working the same\n- Each action button's Configure page can change that button's icon\n- Custom fonts in the post and reel text tools, each surface switchable in Theme > Fonts\n- Confirm before a status bar tap scrolls to the top or a double tap likes a repost\n- Hide Meta AI > Create also hides Restyle in the story editor\n- Instagram Plus: bigger message peek sizes, and hold the Instagram logo to pick Plus app icons\n\n#### Feed & filters\n\n- Content filters in General: ads, AI-labeled posts, reels and stories, and hidden words and accounts per surface, with optional per-account lists\n- Engagement filters can also hide posts and reels above a like, comment, view or repost count\n- Hide music, restyle, trending, suggested reels, suggested accounts, Instants or survey cards between stories, one by one\n- Hide the emoji bar above the comment box\n- Opening something RyukGram hides tells you why it's missing\n\n#### Reels\n\n- Reel date next to the author, tap for the full date\n- Reels limit: always-allowed places like Messages, a custom day start, and a strict mode countdown before RyukGram settings open\n- Disable scrolling reels can apply only outside the Reels tab\n- Auto scroll can stop at the end of a reel instead of moving on\n- Hold Controls can open the playback panel when you hold a reel\n- Download every episode of a series from a profile's Series tab\n\n#### Stories\n\n- Hide the comments on stories, and optionally the comment button\n- The story action button lists every link in a story, tracking removed, to open, copy or share\n- Hold someone in story mentions to open their profile or picture, or copy their username, link, name or ID\n- Hold previous or next in the story playback panel to jump to another person\n- Meta glasses mode in Stories > Advanced edits story photos and videos with the glasses tools\n- Stories archive and the viewer list show each viewer's poll, quiz and slider answer with the results on top, searchable\n- Expired stories opened from the Gallery open the highlight they're in\n\n#### Messages\n\n- Keep disappearing messages after they're seen or time out, log them with their media and tag them as Disappeared\n- Allow screenshots of disappearing DM photos and videos\n- Auto-save photos and videos from people you pick, view-once included, into a Gallery folder per person or Photos, with optional HD\n- Unsend several of your messages at once from the Delete for you selection\n- Per-chat notifications: deliver quietly, hide the text or the name and text, or set a sound, from the chat + menu or the new Instagram notifications page\n- Leave chat after seen returns to the inbox once you mark a chat seen\n- Accurate active status lets you pick how often presence refreshes, and offline alerts use the time someone actually left\n- Hold the inbox status dot to turn your activity status off for 1 hour, 8 hours or until tomorrow\n- Hidden chats stay out of unread badges and DM search, hide again when you choose and can show a hidden icon, and locked chats can show a lock icon\n- Hide story rings in the inbox and chat header\n- Messages action button can show on normal chat photos and videos\n\n#### Instants\n\n- Confirm Instants capture keeps the exact photo you tapped, lets you watch a video before sending and applies without a restart\n- Exclude people from manual seen, or block only the people you pick\n- Move to the next Instant after marking one seen\n\n#### Profiles & watchlist\n\n- Profile Analyzer Growth card with a trend line and a full growth page, plus change markers on the header counts\n- Deleting a wrong latest scan rolls the analyzer back to the scan before it\n- Watchlist saves new notes with the song and clip time, per account or by default, and Media Watch saves new highlight items per highlight\n- Watchlist and Visited profiles can be tabs and home shortcuts\n- Hide your followers and following lists or yourself from other people's lists, and swap the Message button in your own lists for Following or Remove\n- Follow buttons in analyzer lists, the grid feed and follow requests ask first when follow or unfollow confirm is on\n- Open link from clipboard also takes usernames\n\n#### Saving & gallery\n\n- Save all can save tagged posts and save straight to Photos\n- Download audio from feed, reels, stories and disappearing DM action menus, and Copy media copies the photo or video itself\n- Image comments opened full screen get a download button, and comment menus can copy the image or GIF itself\n- Lock single Gallery folders with your passcode, hidden everywhere until unlocked\n- Gallery settings can show auto-saved DMs in their own folder, with other media or hidden\n- Media viewer: Live Text on photos and paused videos, hold a video for 2x, and a menu with speed, save frame, AirPlay and Picture in Picture\n- Hold the speed row and slide to fine-tune playback speed in 0.05× steps\n- Free crop in the video editor\n- Chat background editor previews bubble colors, with their own color, gradient and text color for your messages and theirs\n\n#### Security & privacy\n\n- Everything RyukGram saves is encrypted on the device under unreadable names and stays out of the Files app, existing data and older backups convert automatically\n- Lock the stories archive, notification history and follow requests with your passcode\n\n#### Advanced & feature flags\n\n- Instagram files: browse Instagram's own folders, read plists and logs, and import, rename, move or share files and folders\n- Storage page shows Instagram's cache next to RyukGram data, with clearing and auto-clear in one place\n- Notification check shows whether this install gets full, partial or no notifications and how to fix it\n- Disable accounts limit to add more accounts than Instagram allows\n- Hold any switch in settings to copy a Shortcuts link that turns it on, off or toggles it\n- Instagram API page shows when Instagram asked to slow down and when checks resume\n- Tested feature flag presets, one switch each: new home, classic tab bar and inbox, story GIF replies, hold like to react, reels hold menu, comments header, profile reels sorting, keep music playing and more\n- Every MobileConfig config and field in Instagram 455 and 456 is named, with the new ones marked\n\n### 🛠 Fixes\n\n#### Instagram compatibility\n\n- Read receipts, the unlocked composer, story buttons, native DM saving, voice message downloads, sticker export, Meta AI menu hiding and keep deleted messages work on Instagram 456\n- Reels downloads, expand, carousels and the multi-finger gesture work again on 455 and 456, now with the quality picker\n- Reels action button, Picture in Picture, frame grab, like confirmation and tap to mute work again on 455, photo reels and account switches included\n- Story playback controls, auto-advance stop, mentions, marking seen and Show quiz answer work again on 455\n- Following feed, story tray filters, Stories Archive video detection and hiding feed videos work again on 455\n- Home shortcut, DM inbox header buttons and the home refresh and scroll options work on Instagram's new home and inbox\n- Follow requests tracking and Confirm follow work again on accounts where they stopped\n- Splitting long story videos opens again on the newer story gallery\n- Holding the DM inbox title reveals hidden chats when it shows \"Messages\"\n- Compact save sheet works with Instagram's new save sheet\n- Confirm Instants capture asks before every photo and video with the new shutter, and No never sends\n\n#### Messages & stories\n\n- Holding a message opens reactions again instead of copying its text\n- View-once capture while Instagram is closed works in disappearing chats and with several accounts logged in\n- Holding a locked chat no longer previews it\n- Selecting messages with Delete for you works with the unlocked composer on\n- Chat background colors stay on voice messages while playing and after holding\n- Saving a message with several photos or videos goes through RyukGram's save menu, and native saving applies without a restart\n- Unsent messages are kept and marked on all your accounts, stay out of your other accounts' chats, and the unsent tag no longer overlaps text or clips on wide media\n- Deleting from the deleted messages log also removes the kept message, and the log names 1:1 chats after the other person\n- Chats read locally keep the orange eye, and marking a story seen on one account no longer lets your other accounts' views through\n- Stories you've seen locally move to the end of the tray\n- Story viewer filters search every viewer, and Stories Archive no longer shows 0 viewers on the new story tray\n- Mark all in the story seen menu moves on to the next person with Advance on mark seen\n- View-once media waits while a menu or share sheet is open\n- Story and DM media buttons survive folding an iPhone Duo and act on the right story when stories sit side by side\n- Bypass \"You can't send messages\" keeps the Accept and Decline bar on requests\n\n#### Media & downloads\n\n- HDR gallery videos sent as Instants keep their colors, play smoothly and stop at the end\n- Lossless CRF 0 encoding saves again\n- Bulk HD downloads no longer crash when they finish\n- Holding a profile picture to save it works again on profiles\n- Favorite GIFs keep their previews\n- Export works on your own cutout stickers and on GIPHY stickers in chats\n- Save all shows in the profile menu without the Gallery and saves to Photos then\n\n#### Interface & stability\n\n- Follow status tag gets its own row under the follower counts\n- Inbox header buttons no longer cover your username\n- RyukGram settings as a tab keep their cards with OLED, and RyukGram screens follow the theme's light or dark choice\n- Toasts no longer vanish when the menu that opened them closes\n- Instagram Plus fonts show unlocked, and Plus only lists features that work without a subscription\n- Reels and story speed applies on every account\n- Custom fonts no longer freeze settings or crash story text\n- Clearing device data no longer crashes, and cache auto-clear runs once per launch and keeps RyukGram files\n- Crash reports skip restarts and app switcher quits, and MobileConfig restarts no longer trip the crash guard\n- Reels limit counts every reel, feed reels count toward Feed, and profile reels no longer jump with the session limit\n- Switching accounts applies that account's profile, theme, tab bar and Messages-only mode right away, and Messages-only turns on without a restart\n- Locked tabs respect Lock every time and stay hidden in the app switcher, and cancelling a lock no longer leaves the app covered\n- Spotify and other apps keep playing when Instagram opens\n- MobileConfig string and double settings show their real type and apply\n- Profile Analyzer paces scans of large accounts\n- Declining Confirm follow no longer logs a request\n- Hide Meta AI keeps the Drafts tab\n- Slovak translation fixes, thanks to @dddaaadddooo\n\n### ⚠️ Known issues\n\n- Unfollow confirmation is missing on profiles in Instagram 446 and later",
+          "downloadURL": "https://source.ryuksign.com/ipas/7df9c5576919b003ebdb.ipa",
+          "size": 397136545,
+          "sha256": "c773aac1ffe245a4871ef5553c2ac8b0af69749c6e200f33e23077e17096a10a",
+          "minOSVersion": "16.3"
+        },
+        {
+          "version": "453.0.0",
+          "buildVersion": "1099096960",
+          "date": "2026-10-28T20:00:00-04:00",
+          "localizedDescription": "# [release] RyukGram v1.5.1\n\n### 🆕 New features\n\n#### Interface\n\n- Native liquid glass tab bar on iOS 26 and later, with its options under Tab bar > Liquid glass\n- Expanded photos and videos rotate to landscape while the rest of Instagram stays portrait\n- Hide ads covers sponsored posts between comments\n- Hide Meta AI removes the Meta AI button from the share sheet\n\n#### Reels & stories\n\n- Long videos get an action button, a playback panel with speed, scrubber, skip, sound and save frame, and a menu button hold option\n- Hide live streams from the stories tray and the reels feed\n- Split long story videos into back to back parts instead of trimming, from Photos or the Gallery\n- Stories archive groups posts into one card per story, with tap-through and swipe to the next story\n- Stories archive can keep thumbnails only, with viewers, counts and the full download while the link lives\n\n#### Profiles & data\n\n- Spoofed counts take an optional base so they show from 0, plus optional random daily growth\n- Logs and archives can show data saved on your other accounts, under Profiles > Show data from\n- Audio categories are shared across all your accounts\n\n#### Instagram feature flags\n\n- MobileConfig is now Instagram feature flags at the top of Advanced, with a shorter notice and one tap to turn it on, replacing the old experimental features menu\n- Select several configs or params to turn overrides off, back on or reset them at once\n- Sort by recently changed, name or number\n- Record reads shows which configs Instagram reads during an action\n- Every config and field in Instagram 453 is named, with the new ones marked\n\n### 🛠 Fixes\n\n#### Instagram compatibility\n\n- Reel photo downloads, long press save, expanded reel photos, vanish swipe, doom-scroll limit and chat peek work again on 453\n- Reel refresh confirmation and the tab button refresh option work again on 452\n- Story auto-advance and playback pause work with Instagram's new story viewer\n- Instants buttons show on the new Instants layout\n- Withdrawn follow requests show as cancelled, and unfollowing no longer logs a request\n- Custom story fonts no longer crash the font picker with Instagram's remote fonts\n\n#### Media & downloads\n\n- Download all saves carousel videos as videos and asks quality once, with per item picks, audio only and video only\n- Save all no longer skips carousels, fills partly saved posts and saves a story once across highlights\n- Save frame on reels captures the on-screen frame\n- Cancelling a download stops only that one, even mid-encode, and clears its files\n- Send an image as your doodle works without drawing first\n- Call recordings capture the other side's video in more cases and no longer flash on quality changes\n- Your camera in call recordings lands where you place it, with rounded corners and a live layout preview\n\n#### Interface & stability\n\n- Saved tab no longer crashes, and added tabs no longer jump to Activity or show the previous account after switching\n- iPhone Duo keeps the side tab bar with hidden tabs, and holding Home opens settings\n- Long post spoof counts no longer push the saves count off screen\n- Restoring a backup brings back every setting, including toggles from older versions\n- Backup only asks for accounts when per-account data is ticked\n- Data with an undetected owner shows as Unknown in backups and Storage\n\n### ⚠️ Known issues\n\n- Unfollow confirmation is missing on profiles in Instagram 446 and later",
+          "downloadURL": "https://source.ryuksign.com/ipas/c6c34d6f4cdd462f9449.ipa",
+          "size": 311291379,
+          "sha256": "76b32674d224437af1cc8607d0e3a0298f5bd3a41427f455c1ee8fb78a85dac4",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.associated-appclip-app-identifiers",
+          "com.apple.security.application-groups",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "get-task-allow",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.networking.HotspotConfiguration",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "keychain-access-groups",
+          "com.apple.developer.avfoundation.multitasking-camera-access",
+          "com.apple.developer.usernotifications.filtering",
+          "aps-environment",
+          "com.apple.developer.networking.wifi-info"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "This app requires Bluetooth access for connecting to nearby devices.",
+          "NSCalendarsUsageDescription": "This app requires access to your calendars for social event integration.",
+          "NSCameraUsageDescription": "This app requires camera access to capture photos and videos.",
+          "NSContactsUsageDescription": "This app requires access to your contacts for enhanced social features.",
+          "NSFaceIDUsageDescription": "This app requires Face ID for secure authentication.",
+          "NSFocusStatusUsageDescription": "This app uses focus status to optimize notifications.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "This app requires location access even when in the background for geotagging.",
+          "NSLocationUsageDescription": "This app requires location access to provide local content.",
+          "NSLocationWhenInUseUsageDescription": "This app requires location access while using the app.",
+          "NSMicrophoneUsageDescription": "This app requires microphone access for recording audio and videos.",
+          "NSPhotoLibraryAddUsageDescription": "This app requires access to add photos to your library.",
+          "NSPhotoLibraryUsageDescription": "This app requires access to your photo library.",
+          "NSUserTrackingUsageDescription": "This app uses tracking to deliver personalized content."
+        }
+      },
+      "version": "460.0.0",
+      "versionDate": "2026-12-24T00:00:00-05:00",
+      "versionDescription": "Just look up information for SCInsta if you're confused about usage",
+      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/bce4ba7f-9b48-424c-bfe9-a9d137dbd60R.ipa",
+      "size": 91750400
+    },
+    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -28,7 +147,7 @@
         {
           "version": "1.8.64",
           "buildVersion": "103",
-          "date": "2026-12-23T17:38:20-05:00",
+          "date": "2026-12-24T00:00:00-05:00",
           "localizedDescription": "• iPhone 和 iPad 换上新播放器控件\n• 为大屏重新设计：iPad 和 Mac\n• 直播：边看边换台\n• 收藏更好整理\n• 点播源和搜索\n• 下载、网盘视频和弹幕更快\n• 小说、漫画和音乐\n• 节日不再占位置\n• 修复\n\n• New Player Controls on iPhone and iPad\n• Made for Big Screens: iPad and Mac\n• Live TV: Change Channels Without Leaving\n• Favorites, Better Organized\n• Sources and Search\n• Faster Downloads, Drive Videos and Danmaku\n• Novels, Comics and Music\n• Holidays, Out of the Way\n• Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.64/Yingxia-1.8.64-ios.ipa",
           "size": 261774001,
@@ -87,10 +206,380 @@
         }
       },
       "version": "1.8.64",
-      "versionDate": "2026-12-23T17:38:20-05:00",
+      "versionDate": "2026-12-24T00:00:00-05:00",
       "versionDescription": "• iPhone 和 iPad 换上新播放器控件\n• 为大屏重新设计：iPad 和 Mac\n• 直播：边看边换台\n• 收藏更好整理\n• 点播源和搜索\n• 下载、网盘视频和弹幕更快\n• 小说、漫画和音乐\n• 节日不再占位置\n• 修复\n\n• New Player Controls on iPhone and iPad\n• Made for Big Screens: iPad and Mac\n• Live TV: Change Channels Without Leaving\n• Favorites, Better Organized\n• Sources and Search\n• Faster Downloads, Drive Videos and Danmaku\n• Novels, Comics and Music\n• Holidays, Out of the Way\n• Fixes",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.64/Yingxia-1.8.64-ios.ipa",
       "size": 261774001
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#FF6900",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1798071344",
+          "marketingVersion": "1.0.0+1798071344",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1798071344) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798071344/iFly-1.0.0-1798071344.ipa",
+          "size": 111917433,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-24T00:00:00-05:00",
+      "versionDescription": "iFly 1.0.0 (build 1798071344) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798071344/iFly-1.0.0-1798071344.ipa",
+      "size": 111917433
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "subtitle": "Use your iPhone and computers together.",
+      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
+      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.4.1",
+          "buildVersion": "155",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
+          "size": 5707205,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.5",
+          "buildVersion": "132",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+          "size": 4517062,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.4",
+          "buildVersion": "126",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "size": 4414945,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "buildVersion": "121",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "size": 4315769,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "46",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
+          "size": 2732258,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
+          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
+          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
+          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
+          "NSMicrophoneUsageDescription": "Send this microphone's sound to your computer, while you let it.",
+          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
+        }
+      },
+      "version": "3.4.1",
+      "versionDate": "2026-12-24T00:00:00-05:00",
+      "versionDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
+      "size": 5707205
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11787",
+          "marketingVersion": "3.4.0-alpha.20261224.b92a07f",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "Alpha build b92a07f · 2026-12-24\n\nChanges in this build:\n• [Agent] fix(input): isolate iOS library header focus updates (#4134)\n• [Agent] feat(input): navigate the iOS library header and customize controller shortcuts (#4133)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 826626764,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-24T00:00:00-05:00",
+      "versionDescription": "Alpha build b92a07f · 2026-12-24\n\nChanges in this build:\n• [Agent] fix(input): isolate iOS library header focus updates (#4134)\n• [Agent] feat(input): navigate the iOS library header and customize controller shortcuts (#4133)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 826626764
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "搜书快一点，读书舒服一点。",
+      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。\n\nSource: 小浣熊阅读",
+      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#315C50",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/bookshelf.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/search.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/reader.png",
+            "width": 1206,
+            "height": 2622
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.27",
+          "buildVersion": "42",
+          "date": "2026-12-23T23:54:57-05:00",
+          "localizedDescription": "小浣熊阅读 0.1.27（构建 42），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复「文件」中部分 `.legadobackup` 备份变灰无法选择的问题。选错文件时提示重新选择，合并前仍需校验和预览。\n- 自动备份可选 WebDAV 或 iCloud Drive 文件夹。支持在备份和恢复时分别选择是否带上阅读排版、页眉页脚、配色和自定义背景；修复 iCloud 未下载占位文件被遗漏或覆盖单本进度、自动文件夹无法更换，以及日间外观恢复到夜间设备残留夜间状态的问题。\n- 修复回翻跨章时闪出章首、快速连续跨章翻页偶发错位及预览正文重新断行的问题。连续翻页最高加速到两倍，停顿或换方向后恢复常速。\n- 书架「更多」新增「显示未读章节数」，适用于宫格、列表和紧凑列表，并修复部分书籍章节数未回填及跨源同名书加入无提示的问题。\n- 修复听书暂停后切换段落导致休眠定时冻结、插图小说误判漫画模式、目录变更后划线丢失、有声书未跳过独立字幕章节，以及书源 Cookie 持久化、规则回退与模板解析、本地书容器路径恢复、RSS / TXT 目录规则、深链导入和 iOS 15 输入框/菜单兼容等问题。\n\n换机时可在备份和恢复页面分别勾选阅读外观。含外观的备份需要使用 0.1.27 或更高版本恢复。要通过 iCloud Drive 同步，请在各设备选择同一个 iCloud Drive 私人文件夹。选择「我的 iPhone」或「我的 iPad」只会保存在本机。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成核心与模拟器回归，尚未验证真机安装和 iCloud 多设备同步。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
+          "size": 32342148,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描书源和净化规则的导入二维码。",
+          "NSPhotoLibraryAddUsageDescription": "用于保存阅读页面中的图片到照片图库。"
+        }
+      },
+      "version": "0.1.27",
+      "versionDate": "2026-12-23T23:54:57-05:00",
+      "versionDescription": "小浣熊阅读 0.1.27（构建 42），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复「文件」中部分 `.legadobackup` 备份变灰无法选择的问题。选错文件时提示重新选择，合并前仍需校验和预览。\n- 自动备份可选 WebDAV 或 iCloud Drive 文件夹。支持在备份和恢复时分别选择是否带上阅读排版、页眉页脚、配色和自定义背景；修复 iCloud 未下载占位文件被遗漏或覆盖单本进度、自动文件夹无法更换，以及日间外观恢复到夜间设备残留夜间状态的问题。\n- 修复回翻跨章时闪出章首、快速连续跨章翻页偶发错位及预览正文重新断行的问题。连续翻页最高加速到两倍，停顿或换方向后恢复常速。\n- 书架「更多」新增「显示未读章节数」，适用于宫格、列表和紧凑列表，并修复部分书籍章节数未回填及跨源同名书加入无提示的问题。\n- 修复听书暂停后切换段落导致休眠定时冻结、插图小说误判漫画模式、目录变更后划线丢失、有声书未跳过独立字幕章节，以及书源 Cookie 持久化、规则回退与模板解析、本地书容器路径恢复、RSS / TXT 目录规则、深链导入和 iOS 15 输入框/菜单兼容等问题。\n\n换机时可在备份和恢复页面分别勾选阅读外观。含外观的备份需要使用 0.1.27 或更高版本恢复。要通过 iCloud Drive 同步，请在各设备选择同一个 iCloud Drive 私人文件夹。选择「我的 iPhone」或「我的 iPad」只会保存在本机。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成核心与模拟器回归，尚未验证真机安装和 iCloud 多设备同步。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
+      "size": 32342148
+    },
+    {
+      "name": "NusaNX",
+      "bundleIdentifier": "com.nusanx.studio",
+      "developerName": "optimalabsistem",
+      "localizedDescription": "NusaNX\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nusanx.studio-feded6fb2265.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "NusaNX-0.5.1",
+          "buildVersion": "57",
+          "date": "2026-12-23T23:26:11-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa",
+          "size": 13815977,
+          "sha256": "b35b631634297ad292f1e739efc9bdd255e18d4fce597aa6699adbd29dfbdcec"
+        },
+        {
+          "version": "NusaNX-0.5",
+          "buildVersion": "50",
+          "date": "2026-12-23T08:15:07-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
+          "size": 12739643,
+          "sha256": "ac3c869347907f7b6e09bab939de1a2c63f992cf68a54623f2bc5cc33fec48da"
+        },
+        {
+          "version": "NusaNX-0.4",
+          "buildVersion": "40",
+          "date": "2026-12-12T22:28:35-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
+          "size": 12293158,
+          "sha256": "ce431fefe99f7510782cba56c26f7f2ed176804e20cad7847e0c297e259ce8b8"
+        },
+        {
+          "version": "NusaNX-0.3.1",
+          "buildVersion": "4",
+          "date": "2026-11-29T06:54:38-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
+          "size": 11600073,
+          "sha256": "85accee38e065dab4e78ae969665ae774ee1475b4f623c003b1a10ea7c9082bb"
+        },
+        {
+          "version": "NusaNX-0.3",
+          "buildVersion": "3",
+          "date": "2026-11-28T09:35:58-05:00",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3/NusaNX.0.3.ipa",
+          "size": 11544337,
+          "sha256": "a90668fc841f0cf5918ee9a5c5872a9b880f1045926f43acb1c813f641158cc6"
+        },
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-11-18T10:08:38-05:00",
+          "localizedDescription": "## Fixed & Improved",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/v0.1.1-beta/NusaNX.0.1.1.Beta.ipa",
+          "size": 4820492,
+          "sha256": "feded6fb2265381c1ec011148f4322fadea141cab6ad495bdbb6fe11b14f0a5a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "NusaNX-0.5.1",
+      "versionDate": "2026-12-23T23:26:11-05:00",
+      "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa",
+      "size": 13815977
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1627",
+          "date": "2026-12-23T23:24:04-05:00",
+          "localizedDescription": "iCube nightly #1627 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1627.ipa",
+          "size": 146726272,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-23T23:24:04-05:00",
+      "versionDescription": "iCube nightly #1627 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1627.ipa",
+      "size": 146726272
     },
     {
       "name": "Madeira",
@@ -100,6 +589,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
       "category": "other",
       "versions": [
+        {
+          "version": "0.2.236-og",
+          "buildVersion": "236",
+          "date": "2026-12-23T22:20:19-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.236-og/Madeira.Nightly.236.og.ipa",
+          "size": 413406178,
+          "sha256": "b938ad03bbb78996843682af0367c55760ad382fa3725b34762675f591dfe879"
+        },
         {
           "version": "0.2.235-og",
           "buildVersion": "235",
@@ -171,82 +668,705 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
           "size": 370252987,
           "sha256": "ae51d7cfa4c6597b87d3b29a950e8ad68e6e48624d4b4ebbde1c2679025fb6bc"
-        },
-        {
-          "version": "0.2.229-og",
-          "buildVersion": "229",
-          "date": "2026-12-22T00:53:36-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
-          "size": 366330653,
-          "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.2.235-og",
-      "versionDate": "2026-12-23T17:05:27-05:00",
-      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.235-og/Madeira.Nightly.235.og.ipa",
-      "size": 405524873
+      "version": "0.2.236-og",
+      "versionDate": "2026-12-23T22:20:19-05:00",
+      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.236-og/Madeira.Nightly.236.og.ipa",
+      "size": 413406178
     },
     {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
+      "name": "ZYX",
+      "bundleIdentifier": "com.henrywizzrd.zyx",
+      "developerName": "henrywizzrd",
+      "subtitle": "ZYX music which change your way listening and using music app",
+      "localizedDescription": "ZYX music which change your way listening and using music app\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.henrywizzrd.zyx-9262ab63c42b.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "test-build-695",
+          "buildVersion": "695",
+          "date": "2026-12-23T21:47:28-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-695/Zyx-unsigned.ipa",
+          "size": 46669849,
+          "sha256": "d37952603a6ddd954deb6db2281efce0642c978d8f07f81be70dfef7d05b3f0b"
+        },
+        {
+          "version": "v1.5.0",
+          "buildVersion": "693",
+          "date": "2026-12-23T21:21:21-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+          "size": 46669852,
+          "sha256": "fe5196d718c7b3a2b2e4b154d4488b1a893bcb2a9d75caa586d3e58ee675b099"
+        },
+        {
+          "version": "ios-native-latest",
+          "buildVersion": "141",
+          "date": "2026-12-18T09:00:55-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
+          "size": 3617019,
+          "sha256": "5310e6c95e99008e9ecc532ff14fc880e07c991fd94b59fb2879d46f00d0eaee"
+        },
+        {
+          "version": "v1.4.0",
+          "buildVersion": "581",
+          "date": "2026-12-12T05:35:05-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.4.0/Zyx-unsigned.ipa",
+          "size": 44498514,
+          "sha256": "fac896f2bbd4db1f8fc4a40140fa8876e235c6b13f501f9042737e4f8d907fae"
+        },
+        {
+          "version": "lab-latest",
+          "buildVersion": "358",
+          "date": "2026-12-06T23:23:06-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/lab-latest/ZYX-Lab-unsigned.ipa",
+          "size": 28368486,
+          "sha256": "2c708e05b9488d0cba6604b3de03a4dfb658966f289db2088bba076848693fe5"
+        },
+        {
+          "version": "beta-latest",
+          "buildVersion": "356",
+          "date": "2026-12-06T22:35:12-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
+          "size": 28367840,
+          "sha256": "58a875bb61ec77bcaba10aebf4794ebdc51a41f6d2c6454e1e46a307202fb5e2"
+        },
+        {
+          "version": "v1.3.0",
+          "buildVersion": "355",
+          "date": "2026-12-06T01:08:40-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.3.0/Zyx-unsigned.ipa",
+          "size": 28356788,
+          "sha256": "583d268f3b0db48b4c9e6d9cb14ac8e9a424cbc24456db7775c097f9e0311ce4"
+        },
+        {
+          "version": "v1.2.0",
+          "buildVersion": "1",
+          "date": "2026-11-28T10:44:10-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.2.0/Zyx-unsigned.ipa",
+          "size": 24964268,
+          "sha256": "7980e2a7493f72ed20e227da82ed70a5e63e36da2f12a3226eb614c8295824fb"
+        },
+        {
+          "version": "v1.1.2",
+          "buildVersion": "1",
+          "date": "2026-11-23T04:07:31-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.1.2/Zyx-unsigned.ipa",
+          "size": 24715971,
+          "sha256": "ce6aafb4a8548d821676bf81d404b196f9db45f7fea37cad53ba05dce80801f3"
+        },
+        {
+          "version": "v1.1.1",
+          "buildVersion": "1",
+          "date": "2026-11-21T23:42:58-05:00",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.1.1/Zyx-unsigned.ipa",
+          "size": 24691302,
+          "sha256": "ac6b770570d3d005c743e314683a4f59fc38202d7fbd974a4a22222b06d59d6e"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "test-build-695",
+      "versionDate": "2026-12-23T21:47:28-05:00",
+      "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-695/Zyx-unsigned.ipa",
+      "size": 46669849
+    },
+    {
+      "name": "iLoaderX",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "localizedDescription": "iLoaderX\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "a0d5bd5139e37e743b9176586a706e9d221d9111",
+          "buildVersion": "85",
+          "date": "2026-12-23T20:46:50-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a0d5bd5139e37e743b9176586a706e9d221d9111-d7def6614c7d.tipa",
+          "size": 26027570,
+          "sha256": "d7def6614c7d204b672ca731b650779fd31577bb605aa56febc80c1ddac0f222"
+        },
+        {
+          "version": "2010a6c3d6eed3947aabd18b08486d84bf7b70e9",
+          "buildVersion": "84",
+          "date": "2026-12-23T20:10:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2010a6c3d6eed3947aabd18b08486d84bf7b70e9-92423909fba1.tipa",
+          "size": 26053562,
+          "sha256": "92423909fba19300937ca2572166cf63afb96c057f399966c3d07ac395cc85f9"
+        },
+        {
+          "version": "a9e7823c610e3f98c395e34998467f24d6aaa81f",
+          "buildVersion": "83",
+          "date": "2026-12-23T19:25:52-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a9e7823c610e3f98c395e34998467f24d6aaa81f-b0ef2301e800.tipa",
+          "size": 26062877,
+          "sha256": "b0ef2301e800d0637104f0e3f648899c46c050930bb3b4b12e5645f8fd6191bd"
+        },
+        {
+          "version": "7b4a8b403ec246c79b66767d5c8c9dcb03849f6b",
+          "buildVersion": "82",
+          "date": "2026-12-23T19:02:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-7b4a8b403ec246c79b66767d5c8c9dcb03849f6b-72d007850b8d.tipa",
+          "size": 26018979,
+          "sha256": "72d007850b8d570e9c1c2d1c57e299723555d5ffceee2289f2635f6e3cb0e564"
+        },
+        {
+          "version": "a6a53916f32fea031d94b2b6d1aa78ef6c68fb9a",
+          "buildVersion": "81",
+          "date": "2026-12-23T18:44:08-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a6a53916f32fea031d94b2b6d1aa78ef6c68fb9a-26261a19bbdc.tipa",
+          "size": 25995686,
+          "sha256": "26261a19bbdc0e047c82fb7b269dfa3b3a3e5073c4844853a8475e4f0db93c98"
+        },
+        {
+          "version": "5b4ea00708d7822fee7d194bc00382ea56121ecb",
+          "buildVersion": "79",
+          "date": "2026-12-23T18:12:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5b4ea00708d7822fee7d194bc00382ea56121ecb-26b0d847fe41.tipa",
+          "size": 25856410,
+          "sha256": "26b0d847fe418f73f78745741269c5923b67d486d61fd0b9de1408b8b180b8e2"
+        },
+        {
+          "version": "v1.7.6",
+          "buildVersion": "76",
+          "date": "2026-12-23T12:33:53-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
+          "size": 25531745,
+          "sha256": "925f61c160ccdfecce29372988fe32281a4fbdb9c3e22fbbfed44b4711baf187"
+        },
+        {
+          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
+          "buildVersion": "74",
+          "date": "2026-12-23T09:32:00-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
+          "size": 25619947,
+          "sha256": "2137bb4d2c856bf0d523b2fd883fa661d20ae0a9257f1ff5b87615d1a9e3d02f"
+        },
+        {
+          "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
+          "buildVersion": "73",
+          "date": "2026-12-21T19:11:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
+          "size": 20670750,
+          "sha256": "8d770f4ad5a01220b709fbaaf6cee3a5375ce3e0f3ed6ffe52f4a864e68e2357"
+        },
+        {
+          "version": "v1.7.5",
+          "buildVersion": "72",
+          "date": "2026-12-21T17:31:42-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
+          "size": 25197182,
+          "sha256": "4c49b429f396fb34d7f2fadb036b728dc8f684e4f158ccd36c8b568d6adb6c1a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "a0d5bd5139e37e743b9176586a706e9d221d9111",
+      "versionDate": "2026-12-23T20:46:50-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a0d5bd5139e37e743b9176586a706e9d221d9111-d7def6614c7d.tipa",
+      "size": 26027570
+    },
+    {
+      "name": "Mori",
+      "bundleIdentifier": "com.mori.downloader",
+      "developerName": "coflyn",
+      "subtitle": "GitHub project request: coflyn/Mori.",
+      "localizedDescription": "GitHub project request: coflyn/Mori.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mori.downloader-3a24eb95ad6c.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v4.10.0",
+          "buildVersion": "29",
+          "date": "2026-12-23T20:37:13-05:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
+          "size": 2337623,
+          "sha256": "429df7efce541e4de1096c179a03957fad09e4baecae31d64014e0e46c079848"
+        },
+        {
+          "version": "v4.9.0",
+          "buildVersion": "28",
+          "date": "2026-12-16T18:28:40-05:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+          "size": 2293453,
+          "sha256": "2c5310669c6809fca9ffd7c88139297ca7efc69b658ef828697b23d9f1ff058e"
+        },
+        {
+          "version": "v4.8.0",
+          "buildVersion": "27",
+          "date": "2026-12-04T18:24:59-05:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
+          "size": 2289238,
+          "sha256": "2571c30e130237d44148a74fc1bf55d5a9236ca890f5c016fb262fb326e3db65"
+        },
+        {
+          "version": "v4.7.0",
+          "buildVersion": "26",
+          "date": "2026-11-28T18:55:44-05:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+          "size": 2257092,
+          "sha256": "cc01b50d5ad7f3486395d075fb883334f6e840c0d9808bc4d072f29a715bb6b0"
+        },
+        {
+          "version": "v4.6.1",
+          "buildVersion": "25",
+          "date": "2026-11-20T18:44:31-05:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
+          "size": 2214932,
+          "sha256": "1534f031815a897164daf7dc5f4a25a7bab44bf89a405f374ab892d2fdd7cd8a"
+        },
+        {
+          "version": "v4.6.0",
+          "buildVersion": "24",
+          "date": "2026-11-13T20:33:39-05:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.0/Mori-v4.6.0-iOS-Unsigned.ipa",
+          "size": 2179675,
+          "sha256": "942777662d45ffe522135ed2fffe22048812ca910c009870d96e6b53d35a3f2c"
+        },
+        {
+          "version": "v4.5.2",
+          "date": "2026-11-05T17:21:43-05:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.5.2/Mori-v4.5.2-iOS-Unsigned.ipa",
+          "size": 2099534
+        },
+        {
+          "version": "v4.5.1",
+          "buildVersion": "22",
+          "date": "2026-10-18T19:51:48-04:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.5.1/Mori-v4.5.1-iOS-Unsigned.ipa",
+          "size": 2099521,
+          "sha256": "8ca33f3c06a29cc8c7886768e38b28138209438558a017c1c1655cbcc28be07c"
+        },
+        {
+          "version": "764be7645de73b995f7e7d8404205f8d9333bfe3",
+          "buildVersion": "22",
+          "date": "2026-10-18T19:48:45-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-13c4e5b3e7f84bb88355b99695fe1aa2-764be7645de73b995f7e7d8404205f8d9333bfe3-8ca33f3c06a2.ipa",
+          "size": 2099521,
+          "sha256": "8ca33f3c06a29cc8c7886768e38b28138209438558a017c1c1655cbcc28be07c"
+        },
+        {
+          "version": "v4.5.0",
+          "buildVersion": "21",
+          "date": "2026-10-14T21:42:18-04:00",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.5.0/Mori-v4.5.0-iOS-Unsigned.ipa",
+          "size": 2096767,
+          "sha256": "3a24eb95ad6c3e9c59c018da485b5f3c177764cf83424cf29a4e377ecf4a5ebe"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v4.10.0",
+      "versionDate": "2026-12-23T20:37:13-05:00",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
+      "size": 2337623
+    },
+    {
+      "name": "YT Music",
+      "bundleIdentifier": "com.google.ios.youtube.music.maxmusic",
+      "developerName": "YouTube",
+      "subtitle": "Mod by Mark02-2012",
+      "localizedDescription": "This is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, YouMusicPiP, VolumeBoostYT and Downloading. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS\n\nSource: ryP0",
+      "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+      "tintColor": "#848EF9",
+      "category": "social",
+      "versions": [
+        {
+          "version": "9.51.1",
+          "date": "2026-12-23T19:00:00-05:00",
+          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.4_9.51.1.ipa",
+          "size": 111689208
+        },
+        {
+          "version": "9.45.2",
+          "date": "2026-11-07T19:00:00-05:00",
+          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.45.2.ipa",
+          "size": 107182055
+        },
+        {
+          "version": "9.43.2",
+          "buildVersion": "9.43.2",
+          "date": "2026-10-23T20:00:00-04:00",
+          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.43.2.ipa",
+          "size": 107825399,
+          "sha256": "a88f8913718d27e048450de3fbf78e2833c695725bf9f207ac418abfe1b57a8a"
+        },
+        {
+          "version": "9.42.2",
+          "buildVersion": "9.42.2",
+          "date": "2026-10-17T20:00:00-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.42.2-25957d094098.ipa",
+          "size": 107426171,
+          "sha256": "25957d0940989d1971afc353348d91213ea88a92c24d1f5dcb34da7df35e4518"
+        },
+        {
+          "version": "9.41.2",
+          "buildVersion": "9.41.2",
+          "date": "2026-10-13T20:00:00-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.41.2-b61e8c8f6ef6.ipa",
+          "size": 107159481,
+          "sha256": "b61e8c8f6ef6ec4a278f8d84b86f9d8ff58dcf1b0e6fb96b1dd8527884ede95a"
+        },
+        {
+          "version": "9.40.2",
+          "buildVersion": "9.40.2",
+          "date": "2026-10-07T20:00:00-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.40.2-09c26c1ba9b4.ipa",
+          "size": 106848660,
+          "sha256": "09c26c1ba9b4a9fe955c0b4930a2da022b9b24c96bf47563dfe8a8f42ea5cb70"
+        },
+        {
+          "version": "9.39.2",
+          "buildVersion": "9.39.2",
+          "date": "2026-09-24T20:00:00-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.39.2-62ea6b4eaaca.ipa",
+          "size": 107055900,
+          "sha256": "62ea6b4eaacad8c12559747df9fe0b93145a5b1357d65ec8e40af13b31a898dd"
+        },
+        {
+          "version": "9.37.2",
+          "buildVersion": "9.37.2",
+          "date": "2026-09-16T20:00:00-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.37.2-ac9e50e355d6.ipa",
+          "size": 106518711
+        },
+        {
+          "version": "9.36.1",
+          "buildVersion": "9.36.1",
+          "date": "2026-09-08T20:00:00-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.36.1-677272934813.ipa",
+          "size": 106420283
+        },
+        {
+          "version": "9.35.2",
+          "date": "2026-08-30T20:00:00-04:00",
+          "localizedDescription": "This uses 9.35.2 version of YouTube Music.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.35.2.ipa",
+          "size": 105888307
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "9.51.1",
+      "versionDate": "2026-12-23T19:00:00-05:00",
+      "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.4_9.51.1.ipa",
+      "size": 111689208
+    },
+    {
+      "name": "alink-apps-plus",
+      "bundleIdentifier": "com.pcgger.alink.apps.plus",
+      "developerName": "pcgger",
+      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
+      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.3.3-build296",
+          "buildVersion": "296",
+          "date": "2026-12-23T18:55:05-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.3-build296/ALink-Apps-Plus-1.3.3-build296.ipa",
+          "size": 579383981,
+          "sha256": "7a583bb30311781e7405bc0dbb99f6148f6312a647a88ff8a337f2082e5f9545"
+        },
+        {
+          "version": "v1.3.2-build290",
+          "buildVersion": "290",
+          "date": "2026-12-22T16:58:08-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.2-build290/ALink-Apps-Plus-1.3.2-build290.ipa",
+          "size": 579326560,
+          "sha256": "aaea1af3b2a8f0eba6d947372f0d6753a7988f9df17a887c9df065880852de9a"
+        },
+        {
+          "version": "v1.3.1-build289",
+          "buildVersion": "289",
+          "date": "2026-12-21T16:47:07-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.1-build289/ALink-Apps-Plus-1.3.1-build289.ipa",
+          "size": 579314280,
+          "sha256": "e8bbb7ab9e4e7f45fe9917e4c54a8b45b708e56c1ca5c6f75a9aa412da6bbfea"
+        },
+        {
+          "version": "v1.3.0-build288",
+          "buildVersion": "288",
+          "date": "2026-12-20T16:36:47-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.0-build288/ALink-Apps-Plus-1.3.0-build288.ipa",
+          "size": 579289756,
+          "sha256": "928334052119e88ef41fe6c1620f86de27f8544f2869ffc809f23a5773c65dd3"
+        },
+        {
+          "version": "v1.2.10-build287",
+          "buildVersion": "287",
+          "date": "2026-12-20T16:08:17-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build287/ALink-Apps-Plus-1.2.10-build287.ipa",
+          "size": 579290330,
+          "sha256": "afbf959d6e94db4954cf9ac525e7798c283c4e3946bd35ec2c35a534620f421f"
+        },
+        {
+          "version": "v1.2.10-build279",
+          "buildVersion": "279",
+          "date": "2026-12-18T20:00:17-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build279/ALink-Apps-Plus-1.2.10-build279.ipa",
+          "size": 579224459,
+          "sha256": "0f616abec8e4cea1ebb10404b4455fb49043eb8c8dcc8cc7eadd920c56e547c5"
+        },
+        {
+          "version": "v1.2.9-build274",
+          "buildVersion": "274",
+          "date": "2026-12-18T02:05:18-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build274/ALink-Apps-Plus-1.2.9-build274.ipa",
+          "size": 579193870,
+          "sha256": "7b6a0df2e3b31af3f37664d35d0470948a2e675c5b346cf0d0ab22103704f803"
+        },
+        {
+          "version": "v1.2.9-build273",
+          "buildVersion": "273",
+          "date": "2026-12-18T01:06:55-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build273/ALink-Apps-Plus-1.2.9-build273.ipa",
+          "size": 579184050,
+          "sha256": "1da7eebd0a7af42a821efd705a72bb26e98947b7e61191532c55edb196a390cc"
+        },
+        {
+          "version": "v1.2.8-build272",
+          "buildVersion": "272",
+          "date": "2026-12-17T19:51:45-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.8-build272/ALink-Apps-Plus-1.2.8-build272.ipa",
+          "size": 529366124,
+          "sha256": "fed1d0c33ececb3542a0f97033b4507ba3f4929fda662b746ab4e70e2861a16e"
+        },
+        {
+          "version": "v1.2.7-build271",
+          "buildVersion": "271",
+          "date": "2026-12-17T16:42:37-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.7-build271/ALink-Apps-Plus-1.2.7-build271.ipa",
+          "size": 529361178,
+          "sha256": "83957eccc26083c90db2aac306190c7b30c7fee4ac4f6f110ba908257c80ac3f"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.3.3-build296",
+      "versionDate": "2026-12-23T18:55:05-05:00",
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.3-build296/ALink-Apps-Plus-1.3.3-build296.ipa",
+      "size": 579383981
+    },
+    {
+      "name": "Horizon PE",
+      "bundleIdentifier": "dev.horizon.pocketedition",
+      "developerName": "shopifygav222",
+      "subtitle": "Horizon ios port made with much better controls and care.",
+      "localizedDescription": "Horizon ios port made with much better controls and care.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.horizon.pocketedition-082f097ed6bc.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.1.6",
+          "buildVersion": "421",
+          "date": "2026-12-23T18:10:22-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
+          "size": 55936918,
+          "sha256": "b0abb82b3c6805dce6bc88275f1b42ad1435ac2945fd25edb5583c433fcdda46"
+        },
+        {
+          "version": "v1.1.5",
+          "buildVersion": "410",
+          "date": "2026-12-20T00:16:53-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
+          "size": 55808647,
+          "sha256": "fa40cfaa837111adb49d96b04fffb141acda303c63dcc9037a79202a1e81a276"
+        },
+        {
+          "version": "v1.1.4",
+          "buildVersion": "357",
+          "date": "2026-12-02T18:54:19-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.4/HorizonPE-1.1.4.ipa",
+          "size": 55629460,
+          "sha256": "36c5b722c5e0c1edbcfaeb29953fdb35fa3d78875816163abc019fe128e692cb"
+        },
+        {
+          "version": "v1.1.3",
+          "buildVersion": "347",
+          "date": "2026-12-02T01:36:59-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.3/HorizonPE-1.1.3.ipa",
+          "size": 55631339,
+          "sha256": "a77b59c5e57104786da9942788b217a5b58d91e3d4db4b4a7da39c0e3c15a490"
+        },
+        {
+          "version": "v1.1.2",
+          "buildVersion": "331",
+          "date": "2026-12-01T03:39:43-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.2/HorizonPE-1.1.2.ipa",
+          "size": 55638766,
+          "sha256": "224b77d6a891c14156c65e5da31fe69a39d8698bf15b7e9e67750f3826ccd3bb"
+        },
+        {
+          "version": "v1.1.1",
+          "buildVersion": "280",
+          "date": "2026-11-28T00:49:43-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.1/HorizonPE-1.1.1.ipa",
+          "size": 55561586,
+          "sha256": "e16665320bd59cada63b9281c7301beb13a175f1d9f3619a32cac1f633faab06"
+        },
+        {
+          "version": "1.1.0",
+          "buildVersion": "237",
+          "date": "2026-11-26T23:24:09-05:00",
+          "localizedDescription": "**Horizon Pocket Edition 1.1.0: a much newer game engine, better touch controls, and mods from the catalog built into the app for you.**",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.0/HorizonPE-1.1.0.ipa",
+          "size": 55572676,
+          "sha256": "082f097ed6bc33435c905e54ae9811adb7324d55073ca2f97634d568a933cb1b"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.1.6",
+      "versionDate": "2026-12-23T18:10:22-05:00",
+      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
+      "size": 55936918
+    },
+    {
+      "name": "NekoSurf",
+      "bundleIdentifier": "com.wrngwrld.Chanyan",
+      "developerName": "wrngwrld",
+      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
+      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
+      "iconURL": "https://raw.githubusercontent.com/NekoSurf/NekoSurf/main/assets/icons/icon.png",
+      "tintColor": "#6DD4EC",
+      "category": "entertainment",
       "screenshots": {
         "iphone": [
           {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+            "imageURL": "https://i.imgur.com/B40QWPl.png"
           },
           {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+            "imageURL": "https://i.imgur.com/IAfnXoA.png"
           }
         ]
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "buildVersion": "1620",
-          "date": "2026-12-23T16:53:07-05:00",
-          "localizedDescription": "iCube nightly #1620 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1620.ipa",
-          "size": 146730642,
+          "version": "0.13.1",
+          "buildVersion": "351",
+          "date": "2026-12-23T18:09:18-05:00",
+          "localizedDescription": "Tapping a quote shows its post over the thread without losing your place, holding a post or picture saves it with one hand, the viewer has thumbnails and a way to the post, threads can be highlighted by keyword, posts can be replied to from the app and whole conversations hidden, the offline gallery shows all your offline threads' media, shuffled if you like, galleries save several files at once, and NekoSurf downloads its own updates on Android.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B351/Runner.ipa",
+          "size": 177651044,
           "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "308",
+          "date": "2026-11-13T11:12:46-05:00",
+          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
+          "size": 34224809,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.1",
+          "buildVersion": "300",
+          "date": "2026-11-09T15:33:00-05:00",
+          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
+          "size": 33419927,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.12.0",
+          "buildVersion": "293",
+          "date": "2026-10-29T06:38:10-04:00",
+          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
+          "size": 33123987,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.11.5",
+          "buildVersion": "286",
+          "date": "2026-10-16T18:13:00-04:00",
+          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
+          "size": 32500000,
+          "minOSVersion": "17.6"
+        },
+        {
+          "version": "0.11.4",
+          "buildVersion": "64",
+          "date": "2026-05-27T14:00:00-04:00",
+          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
+          "size": 42600000,
+          "minOSVersion": "17.6"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.0",
-      "versionDate": "2026-12-23T16:53:07-05:00",
-      "versionDescription": "iCube nightly #1620 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1620.ipa",
-      "size": 146730642
+      "version": "0.13.1",
+      "versionDate": "2026-12-23T18:09:18-05:00",
+      "versionDescription": "Tapping a quote shows its post over the thread without losing your place, holding a post or picture saves it with one hand, the viewer has thumbnails and a way to the post, threads can be highlighted by keyword, posts can be replied to from the app and whole conversations hidden, the offline gallery shows all your offline threads' media, shuffled if you like, galleries save several files at once, and NekoSurf downloads its own updates on Android.",
+      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B351/Runner.ipa",
+      "size": 177651044
+    },
+    {
+      "name": "YTMACE",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "itzzace0",
+      "localizedDescription": "YTMACE 0.2.1 | YouTube Music 9.51.1 | YTMACE_0.2.1_YouTubeMusic_9.51.1\n\nWhat's new:\r\n• iOS 15 and 16 support: the tweak now works on YouTube Music 8.21.3 (the last version for iOS 15) and 9.39.2 (the last for iOS 16)\r\n• iOS 16 IPA built on YouTube Music 9.39.2\r\n• Translate Lyrics: the Translate button in Lyrics works without Premium, with romanization for Korean, Japanese and other scripts (Player)\r\n\r\nFixed:\r\n• Tapping the lock screen player or Dynamic Island not opening the app when sideloaded\r\n• Now Playing showing in the Dynamic Island while the app is open with Background Play on\r\n• Speed button always showing 1x\r\n• Mini player sitting too high on some layouts\r\n\r\nTwo IPAs are published. Use the 9.51.1 one unless you're on iOS 16. On iOS 15, use the tweak package with YouTube Music 8.21.3.\n\nSource: YouProEXTRA",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
+      "tintColor": "#FF0000",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.51.1",
+          "date": "2026-12-23T16:47:40-05:00",
+          "localizedDescription": "YTMACE 0.2.1 | YouTube Music 9.51.1 | YTMACE_0.2.1_YouTubeMusic_9.51.1\n\nWhat's new:\r\n• iOS 15 and 16 support: the tweak now works on YouTube Music 8.21.3 (the last version for iOS 15) and 9.39.2 (the last for iOS 16)\r\n• iOS 16 IPA built on YouTube Music 9.39.2\r\n• Translate Lyrics: the Translate button in Lyrics works without Premium, with romanization for Korean, Japanese and other scripts (Player)\r\n\r\nFixed:\r\n• Tapping the lock screen player or Dynamic Island not opening the app when sideloaded\r\n• Now Playing showing in the Dynamic Island while the app is open with Background Play on\r\n• Speed button always showing 1x\r\n• Mini player sitting too high on some layouts\r\n\r\nTwo IPAs are published. Use the 9.51.1 one unless you're on iOS 16. On iOS 15, use the tweak package with YouTube Music 8.21.3.",
+          "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
+          "size": 106362885
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
+          "com.apple.developer.siri",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
+          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
+        }
+      },
+      "version": "9.51.1",
+      "versionDate": "2026-12-23T16:47:40-05:00",
+      "versionDescription": "YTMACE 0.2.1 | YouTube Music 9.51.1 | YTMACE_0.2.1_YouTubeMusic_9.51.1\n\nWhat's new:\r\n• iOS 15 and 16 support: the tweak now works on YouTube Music 8.21.3 (the last version for iOS 15) and 9.39.2 (the last for iOS 16)\r\n• iOS 16 IPA built on YouTube Music 9.39.2\r\n• Translate Lyrics: the Translate button in Lyrics works without Premium, with romanization for Korean, Japanese and other scripts (Player)\r\n\r\nFixed:\r\n• Tapping the lock screen player or Dynamic Island not opening the app when sideloaded\r\n• Now Playing showing in the Dynamic Island while the app is open with Background Play on\r\n• Speed button always showing 1x\r\n• Mini player sitting too high on some layouts\r\n\r\nTwo IPAs are published. Use the 9.51.1 one unless you're on iOS 16. On iOS 15, use the tweak package with YouTube Music 8.21.3.",
+      "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
+      "size": 106362885
     },
     {
       "name": "reynard-browser",
@@ -422,104 +1542,6 @@
       "versionDate": "2026-12-23T13:20:36-05:00",
       "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
       "size": 113509728
-    },
-    {
-      "name": "iLoaderX",
-      "bundleIdentifier": "com.iamgasgass.iloaderx",
-      "developerName": "iamgasgass",
-      "localizedDescription": "iLoaderX\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.7.6",
-          "buildVersion": "76",
-          "date": "2026-12-23T12:33:53-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
-          "size": 25531745,
-          "sha256": "925f61c160ccdfecce29372988fe32281a4fbdb9c3e22fbbfed44b4711baf187"
-        },
-        {
-          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
-          "buildVersion": "74",
-          "date": "2026-12-23T09:32:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
-          "size": 25619947,
-          "sha256": "2137bb4d2c856bf0d523b2fd883fa661d20ae0a9257f1ff5b87615d1a9e3d02f"
-        },
-        {
-          "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
-          "buildVersion": "73",
-          "date": "2026-12-21T19:11:38-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
-          "size": 20670750,
-          "sha256": "8d770f4ad5a01220b709fbaaf6cee3a5375ce3e0f3ed6ffe52f4a864e68e2357"
-        },
-        {
-          "version": "v1.7.5",
-          "buildVersion": "72",
-          "date": "2026-12-21T17:31:42-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
-          "size": 25197182,
-          "sha256": "4c49b429f396fb34d7f2fadb036b728dc8f684e4f158ccd36c8b568d6adb6c1a"
-        },
-        {
-          "version": "d416bc4c5bf51a4c2e624dfe1818cd2256944c61",
-          "buildVersion": "70",
-          "date": "2026-12-21T14:38:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d416bc4c5bf51a4c2e624dfe1818cd2256944c61-faf92a5657d0.tipa",
-          "size": 25283319,
-          "sha256": "faf92a5657d0de68e14de8a083a7f564db1835564b8630c2d3f07af5d3c877b8"
-        },
-        {
-          "version": "d9de822a30cde168d534fd50b9a02c7c5e57e37f",
-          "buildVersion": "69",
-          "date": "2026-12-20T16:34:40-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d9de822a30cde168d534fd50b9a02c7c5e57e37f-2c2bc127d0dd.tipa",
-          "size": 25276174,
-          "sha256": "2c2bc127d0dde5a551a6b2816f595854a5a194715f0feebd2dbf75456bbbcf24"
-        },
-        {
-          "version": "v1.7.4",
-          "buildVersion": "67",
-          "date": "2026-12-18T13:25:09-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
-          "size": 20670490,
-          "sha256": "bc283c5c4fe074616add2367fa63731050e395c2ecbb2644d441b87444bdc018"
-        },
-        {
-          "version": "736d81115d7b0c5e50ec3714375e535a90ce0bcd",
-          "buildVersion": "65",
-          "date": "2026-12-17T16:51:55-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-6518554b5b1b.ipa",
-          "size": 20670469,
-          "sha256": "6518554b5b1bb9484acaa0389ea98fc94da91a86b9c4f4c1ea73079063153f7e"
-        },
-        {
-          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
-          "buildVersion": "64",
-          "date": "2026-12-17T14:33:17-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-4e270fb4fb6a.tipa",
-          "size": 20763060,
-          "sha256": "4e270fb4fb6a89227b0ec6e6e43fa78aeee5b126532c5ee144eb4b6effac02b2"
-        },
-        {
-          "version": "f81f4417f14e087ab4441c63c6ab6b179d7494ee",
-          "buildVersion": "63",
-          "date": "2026-12-17T12:23:28-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f81f4417f14e087ab4441c63c6ab6b179d7494ee-1b3be4f3c2ed.tipa",
-          "size": 20755844,
-          "sha256": "1b3be4f3c2edf256bc73896a4f7fff48ae4c329c196659133d4b0b02f272582e"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.7.6",
-      "versionDate": "2026-12-23T12:33:53-05:00",
-      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
-      "size": 25531745
     },
     {
       "name": "WQFiles",
@@ -776,65 +1798,6 @@
       "versionDate": "2026-12-23T09:36:41-05:00",
       "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
       "size": 17084938
-    },
-    {
-      "name": "NusaNX",
-      "bundleIdentifier": "com.nusanx.studio",
-      "developerName": "optimalabsistem",
-      "localizedDescription": "NusaNX\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nusanx.studio-feded6fb2265.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "NusaNX-0.5",
-          "buildVersion": "50",
-          "date": "2026-12-23T08:15:07-05:00",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
-          "size": 12739643,
-          "sha256": "ac3c869347907f7b6e09bab939de1a2c63f992cf68a54623f2bc5cc33fec48da"
-        },
-        {
-          "version": "NusaNX-0.4",
-          "buildVersion": "40",
-          "date": "2026-12-12T22:28:35-05:00",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
-          "size": 12293158,
-          "sha256": "ce431fefe99f7510782cba56c26f7f2ed176804e20cad7847e0c297e259ce8b8"
-        },
-        {
-          "version": "NusaNX-0.3.1",
-          "buildVersion": "4",
-          "date": "2026-11-29T06:54:38-05:00",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
-          "size": 11600073,
-          "sha256": "85accee38e065dab4e78ae969665ae774ee1475b4f623c003b1a10ea7c9082bb"
-        },
-        {
-          "version": "NusaNX-0.3",
-          "buildVersion": "3",
-          "date": "2026-11-28T09:35:58-05:00",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3/NusaNX.0.3.ipa",
-          "size": 11544337,
-          "sha256": "a90668fc841f0cf5918ee9a5c5872a9b880f1045926f43acb1c813f641158cc6"
-        },
-        {
-          "version": "0.1",
-          "buildVersion": "1",
-          "date": "2026-11-18T10:08:38-05:00",
-          "localizedDescription": "## Fixed & Improved",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/v0.1.1-beta/NusaNX.0.1.1.Beta.ipa",
-          "size": 4820492,
-          "sha256": "feded6fb2265381c1ec011148f4322fadea141cab6ad495bdbb6fe11b14f0a5a"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "NusaNX-0.5",
-      "versionDate": "2026-12-23T08:15:07-05:00",
-      "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
-      "size": 12739643
     },
     {
       "name": "Spotube",
@@ -1416,63 +2379,53 @@
       "size": 130097628
     },
     {
-      "name": "iFly",
-      "bundleIdentifier": "com.joemattiello.iFly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#FF6900",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-          }
-        ]
-      },
+      "name": "Pocket8",
+      "bundleIdentifier": "com.jevon.pocket8",
+      "developerName": "Jevon Lipsey",
+      "subtitle": "An iOS Native Emulator for the PICO-8 fantasy console. Free and Open Source.",
+      "localizedDescription": "The official source for Pocket8.\n\nSource: Pocket8",
+      "iconURL": "https://raw.githubusercontent.com/jevonlipsey/pico-ios/refs/heads/main/assets/icon.png",
+      "tintColor": "#8E2DE2",
       "versions": [
         {
-          "version": "1.0.0",
-          "buildVersion": "1798063426",
-          "marketingVersion": "1.0.0+1798063426",
+          "version": "2.0.0",
+          "buildVersion": "16",
           "date": "2026-12-23T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1798063426) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798063426/iFly-1.0.0-1798063426.ipa",
-          "size": 111916540,
-          "minOSVersion": "17.4"
+          "localizedDescription": "v2.0: Rebuilt around the PICO-8 engine.\n\n• Nine free games to start with\n• Multicart games work\n• Move and resize every touch button\n• Menus work with a controller, up to 8 players\n• Fast forward, CRT screen effects, GIF sharing\n• Safer save states, and backups in one file\n• New: play with iPhones and iPads nearby, sync through iCloud Drive",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
+          "size": 4912862,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.6.2",
+          "buildVersion": "11",
+          "date": "2026-01-22T00:00:00-05:00",
+          "localizedDescription": "v1.6.2: Small BBS to Scoped Storage fixes",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+          "size": 19479747,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.6.1",
+          "buildVersion": "10",
+          "date": "2026-01-21T00:00:00-05:00",
+          "localizedDescription": "v1.6.1: Plumbing Update - Optimizations & Maintenance",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.1/pocket8.ipa",
+          "size": 19479442,
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "To play together with other devices nearby."
+        }
       },
-      "version": "1.0.0",
+      "version": "2.0.0",
       "versionDate": "2026-12-23T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1798063426) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798063426/iFly-1.0.0-1798063426.ipa",
-      "size": 111916540
+      "versionDescription": "v2.0: Rebuilt around the PICO-8 engine.\n\n• Nine free games to start with\n• Multicart games work\n• Move and resize every touch button\n• Menus work with a controller, up to 8 players\n• Fast forward, CRT screen effects, GIF sharing\n• Safer save states, and backups in one file\n• New: play with iPhones and iPads nearby, sync through iCloud Drive",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
+      "size": 4912862
     },
     {
       "name": "RewindBox",
@@ -1587,140 +2540,6 @@
       "versionDescription": "⚠️ **IMPORTANT — BACK UP YOUR SAVES FIRST!**\nBefore updating, please copy your save files outside the RewindBox app (via the Apple **Files** app → `On My iPhone` → `RewindBox`). Recent sideloading/certificate refresh issues can reset the iOS app container and wipe in-app saves or save states.\n\nEverything since RewindBox 0.0.11 (Build 721), brought together in one major update.\n\n## ✨ New Consoles & Native Apple Metal Engines\n\n- **Switch 2 (S2Arm+) *(experimental)*:** Embedded Switch 2 engine (iPhone 16 Pro Max and newer) with `.nup` import, automatic GPU shader precompilation on import, and MetalFX Frame Interpolation.\n- **Xbox 360 (XeniOS):** Embedded Xbox 360 core (`2.4.1`) with its own playlist, JIT helper, touch controls, and in-game menu.\n- **3DS (Azahar+), PS1 (Beetle+) & DS (DeSmuME+):** Brand-new standalone native Apple Metal engines with MetalFX Spatial, Frame Interpolation (up to 120 Hz on ProMotion), cheats, HD textures, live skins, AirPlay/dual-screen layouts, and RetroAchievements.\n\n## 🎮 Major Engine Upgrades\n\n- **Switch (MeloNX+):** New native Metal renderer *(experimental)* alongside MoltenVK, major RAM/GC optimizations, and redesigned Mods / Cheats menus.\n- **GameCube & Wii (Dolphin+):** Updated core, new fast **CIR+** cached interpreter, Dual Core enabled by default, Metal 4 shader upgrades, visual controller mapper, and RetroAchievements.\n- **PS3 (RPCS3+):** Core 984 with native Metal 4 renderer *(experimental)*, crash & stability fixes, and Artemis cheats.\n- **PS2 (ARMSX2+):** Full Metal graphics settings, Vulkan (MoltenVK) backend switcher, and PS2 patch catalog.\n- **GBA & 2D (Libretro):** Built-in **HD 2D Mode** (directional xBRZ on Metal, no external packs needed), GBA MetalFX resolution selector, Libretro JIT helper, and PSP right-stick camera profiles.\n\n## 🛠️ App & Features\n\n- **RewindTranslation:** Offline real-time on-device translation across all engines.\n- **iPhone Duo Support:** Compiled with Xcode 27.1 / iOS 27.1 SDK (`UIRequiresFullScreen = false`) + hinge-aware dual-screen layouts.\n- **100% Gamepad Menus:** Full controller navigation across all 10 pause menus, customizable controller shortcut, and screen wake-lock while playing with a controller.\n- **Unified Perf HUD & RetroAchievements:** Shared HUD with live thermal load + in-game achievements, live progress, and active challenges across engines.\n- **New Auto-Synced Catalogues & QoL:** Expanded Cheats, Enhancements, HD Textures & Metal-verified Slang shaders, automatic `.m3u` multi-disc grouping, sharper 3D boxes, batch duplicate cleaner, lower-latency Chromecast receiver, and updated RewindBox Discord link in About.\n\n## Testing and known limits\n\nThe Build 968 IPA (`RewindBox-0.0.12.ipa`, CI run `51195054559`, trigger commit `2b4ce1f45`) passed offline verification (`passed-offline-checks`, `SHA256SUMS` and signer receipt matched, 4/4 offline validators exited `0`). Flutter and native CI test suites were marked `not-run` under the current delivery recipe. This complete Build 968 package has not been gameplay-validated on a physical iPhone or iPhone Duo yet. Switch 2 (`S2Arm+`), the MeloNX+ native Metal renderer, and the RPCS3+ native Metal 4 renderer remain **experimental**.",
       "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
       "size": 373145082
-    },
-    {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "Inuka Asith",
-      "subtitle": "Use your iPhone and computers together.",
-      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
-      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#5E5CE6",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "154",
-          "date": "2026-12-23T00:00:00-05:00",
-          "localizedDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
-          "size": 5707204,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.5",
-          "buildVersion": "132",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
-          "size": 4517062,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.4",
-          "buildVersion": "126",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-          "size": 4414945,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.3",
-          "buildVersion": "121",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-          "size": 4315769,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.0",
-          "buildVersion": "46",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
-          "size": 2732258,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
-          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
-          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
-          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
-          "NSMicrophoneUsageDescription": "Send this microphone's sound to your computer, while you let it.",
-          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-23T00:00:00-05:00",
-      "versionDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
-      "size": 5707204
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11784",
-          "marketingVersion": "3.4.0-alpha.20261223.66c37db",
-          "date": "2026-12-23T00:00:00-05:00",
-          "localizedDescription": "Alpha build 66c37db · 2026-12-23\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#4131)\n• Frame the paused game and adapt SkinKit controls to light and dark appearance (#4130)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827328512,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-23T00:00:00-05:00",
-      "versionDescription": "Alpha build 66c37db · 2026-12-23\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#4131)\n• Frame the paused game and adapt SkinKit controls to light and dark appearance (#4130)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 827328512
     },
     {
       "name": "Ultimate Lemmix",
@@ -2006,105 +2825,6 @@
       "versionDate": "2026-12-22T19:00:00-05:00",
       "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.5-34.ipa",
       "size": 36354051
-    },
-    {
-      "name": "alink-apps-plus",
-      "bundleIdentifier": "com.pcgger.alink.apps.plus",
-      "developerName": "pcgger",
-      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
-      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.3.2-build290",
-          "buildVersion": "290",
-          "date": "2026-12-22T16:58:08-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.2-build290/ALink-Apps-Plus-1.3.2-build290.ipa",
-          "size": 579326560,
-          "sha256": "aaea1af3b2a8f0eba6d947372f0d6753a7988f9df17a887c9df065880852de9a"
-        },
-        {
-          "version": "v1.3.1-build289",
-          "buildVersion": "289",
-          "date": "2026-12-21T16:47:07-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.1-build289/ALink-Apps-Plus-1.3.1-build289.ipa",
-          "size": 579314280,
-          "sha256": "e8bbb7ab9e4e7f45fe9917e4c54a8b45b708e56c1ca5c6f75a9aa412da6bbfea"
-        },
-        {
-          "version": "v1.3.0-build288",
-          "buildVersion": "288",
-          "date": "2026-12-20T16:36:47-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.0-build288/ALink-Apps-Plus-1.3.0-build288.ipa",
-          "size": 579289756,
-          "sha256": "928334052119e88ef41fe6c1620f86de27f8544f2869ffc809f23a5773c65dd3"
-        },
-        {
-          "version": "v1.2.10-build287",
-          "buildVersion": "287",
-          "date": "2026-12-20T16:08:17-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build287/ALink-Apps-Plus-1.2.10-build287.ipa",
-          "size": 579290330,
-          "sha256": "afbf959d6e94db4954cf9ac525e7798c283c4e3946bd35ec2c35a534620f421f"
-        },
-        {
-          "version": "v1.2.10-build279",
-          "buildVersion": "279",
-          "date": "2026-12-18T20:00:17-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build279/ALink-Apps-Plus-1.2.10-build279.ipa",
-          "size": 579224459,
-          "sha256": "0f616abec8e4cea1ebb10404b4455fb49043eb8c8dcc8cc7eadd920c56e547c5"
-        },
-        {
-          "version": "v1.2.9-build274",
-          "buildVersion": "274",
-          "date": "2026-12-18T02:05:18-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build274/ALink-Apps-Plus-1.2.9-build274.ipa",
-          "size": 579193870,
-          "sha256": "7b6a0df2e3b31af3f37664d35d0470948a2e675c5b346cf0d0ab22103704f803"
-        },
-        {
-          "version": "v1.2.9-build273",
-          "buildVersion": "273",
-          "date": "2026-12-18T01:06:55-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build273/ALink-Apps-Plus-1.2.9-build273.ipa",
-          "size": 579184050,
-          "sha256": "1da7eebd0a7af42a821efd705a72bb26e98947b7e61191532c55edb196a390cc"
-        },
-        {
-          "version": "v1.2.8-build272",
-          "buildVersion": "272",
-          "date": "2026-12-17T19:51:45-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.8-build272/ALink-Apps-Plus-1.2.8-build272.ipa",
-          "size": 529366124,
-          "sha256": "fed1d0c33ececb3542a0f97033b4507ba3f4929fda662b746ab4e70e2861a16e"
-        },
-        {
-          "version": "v1.2.7-build271",
-          "buildVersion": "271",
-          "date": "2026-12-17T16:42:37-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.7-build271/ALink-Apps-Plus-1.2.7-build271.ipa",
-          "size": 529361178,
-          "sha256": "83957eccc26083c90db2aac306190c7b30c7fee4ac4f6f110ba908257c80ac3f"
-        },
-        {
-          "version": "v1.2.6-build255",
-          "buildVersion": "255",
-          "date": "2026-12-16T12:53:39-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.6-build255/ALink-Apps-Plus-1.2.6-build255.ipa",
-          "size": 582445094,
-          "sha256": "0aea74390eaf87bd851e94779df102d183307ac1a0fb86ac81c249a7c1ab3774"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.3.2-build290",
-      "versionDate": "2026-12-22T16:58:08-05:00",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.2-build290/ALink-Apps-Plus-1.3.2-build290.ipa",
-      "size": 579326560
     },
     {
       "name": "Resonus",
@@ -5113,74 +5833,6 @@
       "size": 890438
     },
     {
-      "name": "Horizon PE",
-      "bundleIdentifier": "dev.horizon.pocketedition",
-      "developerName": "shopifygav222",
-      "subtitle": "Horizon ios port made with much better controls and care.",
-      "localizedDescription": "Horizon ios port made with much better controls and care.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.horizon.pocketedition-082f097ed6bc.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.1.5",
-          "buildVersion": "410",
-          "date": "2026-12-20T00:16:53-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
-          "size": 55808647,
-          "sha256": "fa40cfaa837111adb49d96b04fffb141acda303c63dcc9037a79202a1e81a276"
-        },
-        {
-          "version": "v1.1.4",
-          "buildVersion": "357",
-          "date": "2026-12-02T18:54:19-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.4/HorizonPE-1.1.4.ipa",
-          "size": 55629460,
-          "sha256": "36c5b722c5e0c1edbcfaeb29953fdb35fa3d78875816163abc019fe128e692cb"
-        },
-        {
-          "version": "v1.1.3",
-          "buildVersion": "347",
-          "date": "2026-12-02T01:36:59-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.3/HorizonPE-1.1.3.ipa",
-          "size": 55631339,
-          "sha256": "a77b59c5e57104786da9942788b217a5b58d91e3d4db4b4a7da39c0e3c15a490"
-        },
-        {
-          "version": "v1.1.2",
-          "buildVersion": "331",
-          "date": "2026-12-01T03:39:43-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.2/HorizonPE-1.1.2.ipa",
-          "size": 55638766,
-          "sha256": "224b77d6a891c14156c65e5da31fe69a39d8698bf15b7e9e67750f3826ccd3bb"
-        },
-        {
-          "version": "v1.1.1",
-          "buildVersion": "280",
-          "date": "2026-11-28T00:49:43-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.1/HorizonPE-1.1.1.ipa",
-          "size": 55561586,
-          "sha256": "e16665320bd59cada63b9281c7301beb13a175f1d9f3619a32cac1f633faab06"
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "237",
-          "date": "2026-11-26T23:24:09-05:00",
-          "localizedDescription": "**Horizon Pocket Edition 1.1.0: a much newer game engine, better touch controls, and mods from the catalog built into the app for you.**",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.0/HorizonPE-1.1.0.ipa",
-          "size": 55572676,
-          "sha256": "082f097ed6bc33435c905e54ae9811adb7324d55073ca2f97634d568a933cb1b"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.1.5",
-      "versionDate": "2026-12-20T00:16:53-05:00",
-      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
-      "size": 55808647
-    },
-    {
       "name": "RyukGram (Duplicate)",
       "bundleIdentifier": "com.ryuk.ryukgram",
       "developerName": "Ryuk",
@@ -5253,47 +5905,6 @@
       "versionDescription": "# [release] RyukGram v2.1.0\n\n### 🆕 New features\n\n#### Interface & theme\n\n- Story ring colors for unseen, close friends and seen rings, solid or gradient, plus colors for single profiles\n- Paper chat theme, a white monochrome look that pairs with Pitch for day and night\n- Chat themes open from the Theme page too\n\n#### Notifications\n\n- Spam protection: a burst of messages alerts once and folds into one notification, with your own limit and window, per chat too\n- Notifications for another signed-in account show which account got them\n- Sender profile picture can be turned on or off per chat\n- Hold the progress bubble to cancel one task or all, and tap it to open the task's screen\n- ZIPs, exports, imports, conversions, HD upgrades, story splits and follow request runs can be cancelled\n- Other progress can use its own pill or bubble style, apart from media downloads\n\n#### Settings & shortcuts\n\n- Greyed out settings say which setting they need, or which one already covers them\n\n#### Feed & filters\n\n- Watch again in feed replays the reel in place instead of opening Reels\n- Muted songs: mute a song from a reel, post, story or audio page menu, and everything using it plays silent\n- Hide GIF and photo comments, or both, with no gaps left behind\n- Sort comments with Instagram's own menu, remembered across posts\n- Hide the comment box under comments\n- No Instagram prompts in Declutter hides feed cards like \"Your device needs a security update\"\n- Hide story rings in followers, following, likes, search, activity and comment lists\n\n#### Reels & player\n\n- Hide friend activity removes Liked by, Followed by and Reposted by under reels\n- Long videos get volume and brightness sliders and PiP in the Playback panel\n- Playback panel opacity, so the video shows through\n- Series action button on the series page too, next to Watch this series\n\n#### Stories\n\n- Hide the reply box on other people's stories\n\n#### Messages\n\n- Export chat from the + menu: any range, as a chat page, PDF, text, JSON or CSV, with media and each person's details\n- Export chat can save only the media, copy it to the Gallery or Photos, leave people out and keep going in the background\n- Exported chats page in Messages settings: preview with search, save as another format, view or save media\n- Deleted messages log keeps drawings and stickers someone removes from a message, with the image\n- Chat lists for notifications, themes, hidden, locked, typing and excluded chats can add group chats by name\n\n#### Profiles & people\n\n- Search a profile's posts or tagged posts by caption, people, #hashtag or @name, with views, likes, shares and audio\n- Hold a search result in any chat or people picker to view the profile\n- Story likes in Spoofing, shown as hearts on your viewers\n\n#### Profile analyzer & follow requests\n\n- Sort, filter and group every account list by type, verification, privacy and category, several filters at once\n\n#### Gallery & editors\n\n- Make GIF from any video, with trim, crop and speed\n- Share as ZIP for selections, folders and user folders, with one folder per user\n- Select folders and user folders too, and Select All takes everything on the page\n- Folders show as cards with their name and size under the cover\n- Confirm sharing and saving: never, from 20 files or always\n\n#### Security & privacy\n\n- Device model: report another iPhone, iOS version and resolution, from a list or your own\n- Device ID reset also clears Instagram's trust token, secure device ID, reinstall markers and iCloud copies\n- Device ID shows live whether masking is on and what's active, with a simpler menu on the login screen\n\n#### Advanced & feature flags\n\n- Google Drive backups: connect your account, back up, restore and pick it as an automatic backup destination\n- Automatic backups save to this iPhone, Google Drive or both, cleaned up by count, age or size\n- Export and Import ask Files or Google Drive when Drive is connected\n- Readable ZIP export with your media and data as normal files\n- Back up now asks what to include, and the content picker shows what each item holds and its size\n- Backup, upload and download show live progress and can be cancelled\n- Option to leave the RyukGram version out of backup file names\n- Feature lab presets: Hold for 2x on feed videos, Reels save button, Following and For you tabs, Explore shortcuts and more\n- Every MobileConfig config and field in Instagram 459 is named, with the new ones marked\n\n### 🛠 Fixes\n\n#### Instagram compatibility\n\n- Works on Instagram 459\n- Stop video autoplay, Reels auto-scroll lock, Bypass DM character limit and Disable background refresh work again\n- Typing alerts, Following feed, DM video saving and the Fixed or Hide on scroll tab bar work again\n- Launch tab lets go when you tap newer tabs like Camera or Friends\n- Like confirmation covers likes on comment previews under feed posts\n- Keep my place holds your spot on the newer home feed layout\n- Story super likes preset works again\n- Mark seen, Hide call, Hide Blend, Hide Label and call confirmations work in Instagram's new centered chat header\n- With one call type hidden, the call button in the centered chat header starts the other\n- View cover works in Instagram's new highlight menu\n- iOS 15: professional dashboard and other newer screens no longer crash\n- iOS 15: no more crashes from newer date, regex and thumbnail calls\n\n#### Messages\n\n- DM peek works again on accounts Instagram stopped offering previews to\n- Images and stickers in the DM drawing tool send again, sized and placed like your drawing\n- Drawings and stickers no longer vanish when dropped next to a kept unsent message\n- Scheduled messages no longer show up as unsent the moment they go out\n- Unsent messages get marked again on accounts with many past unsends\n- One unsent alert per message, none for removed reactions or messages that never reached this device\n- Deleted messages log no longer adds replayable or keep-in-chat media, and logs real view-once media again\n- Deleted messages log keeps story replies and swipe replies with what they answered\n- View-once open alerts track view-once and replayable media instead of keep-in-chat\n- Activity alerts name the person instead of \"Someone\" when their chat wasn't loaded yet\n- Activity status dot no longer flips back after a quick tap or reopening the inbox\n- Silence incoming calls no longer blocks joining a call from the chat or inbox\n- Group chat notifications show the group picture and name, even on a slow connection\n- Notification sender pictures update as soon as someone changes theirs\n- Media caught while Instagram is closed is logged for every account in a group\n- Show in chat stops loading when the message or chat is gone\n- Profile button no longer shows in chat details and other screens that aren't a profile\n- Emoji game score can go past 999,999 (tappedspeeds)\n\n#### Stories & Instants\n\n- Story downloads no longer say No media on some stories\n- Recent stories also hides the recent stories button in the story viewer\n- Only close friends stories hides the others before their stories load\n- Hide watched stories works with seen receipts off, by turning on Keep stories visually seen locally\n- Story cards stay hidden when Instagram loads a batch that has only cards\n- Turn off Instants works without Feature lab turned on\n\n#### Profiles & filters\n\n- Hidden words and accounts apply to posts and reels opened from a chat again, unless Leave DMs alone is on\n- Spoofing and Profile Analyzer show each account's own profile picture after switching accounts\n- Profile Analyzer opens lists and goes back without lag on big accounts\n- Profile Analyzer explains a follower count change when no account in your list changed\n- Declutter counts each hidden item once, and now counts suggested users, grid feed ads and highlights too\n- Grid feed no longer leaves a second stories tray behind when switching back to the normal feed\n\n#### Interface & stability\n\n- Fixed a crash when reading video details on some posts and reposts\n- Reels date updates as you scroll and no longer crashes the app\n- Alerts closed without tapping a button no longer leave the app unresponsive\n- Open links in external browser keeps Instagram's own links in the app\n- Action buttons no longer grow and slide over the other post buttons after a tap\n- Action button menus open out of the button again with the iOS 26 glass morph\n- Media zoom no longer blocks Instagram's hold gestures on feed videos while it's off\n- Reels swipe to profile no longer stalls the back swipe\n- Swipe actions in RyukGram lists no longer snap shut when new activity arrives\n- Light & dark theme schedule switches the moment the phone changes appearance\n- Day & night slots can stay on Default, and picking a look saves to the current slot\n- Light, dark and system are greyed out while a color sets the look\n- Reset to defaults also clears Day & night, keeping a replaced look in your presets\n- Open chats keep the right message bar colors after switching between light and dark\n- Chat header stays readable with a dark chat theme in light mode, or a light one in dark mode\n- New message screen in DMs follows the theme\n- Stories tray no longer shows see-through over posts with gradient themes\n- Gradient themes no longer paint a box behind the location button on the friends map\n- Gallery folder covers no longer show a half dark overlay or white seams\n- Gallery Select All in user folders includes their files, and big shares open again\n- Encryption off saves Gallery files under their real names\n- Keyboard no longer flickers while typing on the login screen\n- Downloads notification settings preview a download instead of a toast\n- Notes Background, Text and Emoji buttons stay on one line on smaller iPhones\n- Settings fill the whole screen on unfolded foldables, and a custom tab bar color fills the side rail\n- iPad: the app no longer snaps back to portrait while a RyukGram screen is open\n- RyukGram popups, menus and pickers no longer turn Instagram sideways with rotation lock off\n- Setup check no longer lists the bundled FLEX as another tweak\n- Unsupported version notice points to the RyukSign store or the official Telegram channel\n\n### ⚠️ Known issues\n\n- Region-muted songs may stay silent where Instagram serves the video without audio\n- Unfollow confirmation is missing on profiles in Instagram 446 and later",
       "downloadURL": "https://source.ryuksign.com/ipas/afb6e483e9e6f4b9ba82.ipa",
       "size": 337234306
-    },
-    {
-      "name": "YTMusicUltimate",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "dayanch96",
-      "localizedDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.51.1 | YTMusicUltimate_9.51.1_2.4.1\n\nSource: YouProEXTRA",
-      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
-      "tintColor": "#FF0000",
-      "versions": [
-        {
-          "version": "9.51.1",
-          "date": "2026-12-19T18:26:34-05:00",
-          "localizedDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.51.1 | YTMusicUltimate_9.51.1_2.4.1",
-          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa55/YTMusicUltimate_9.51.1_2.4.1.ipa",
-          "size": 110210824
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.security.application-groups",
-          "keychain-access-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
-          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
-          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
-        }
-      },
-      "version": "9.51.1",
-      "versionDate": "2026-12-19T18:26:34-05:00",
-      "versionDescription": "YTMusicUltimate 2.4.1 | YTMusic 9.51.1 | YTMusicUltimate_9.51.1_2.4.1",
-      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa55/YTMusicUltimate_9.51.1_2.4.1.ipa",
-      "size": 110210824
     },
     {
       "name": "Factorio",
@@ -5798,91 +6409,6 @@
       "size": 58150512
     },
     {
-      "name": "NekoSurf",
-      "bundleIdentifier": "com.wrngwrld.Chanyan",
-      "developerName": "wrngwrld",
-      "subtitle": "🍀 4chan image board viewer for iOS and Android, written in Flutter",
-      "localizedDescription": "NekoSurf is a fast, privacy-friendly 4chan viewer built with Flutter for iOS and Android.\n\nIt is designed for smooth browsing with modern card-based layouts, media-first navigation, and practical quality-of-life tools for everyday use.\n\nSource: NekoSurf",
-      "iconURL": "https://raw.githubusercontent.com/NekoSurf/NekoSurf/main/assets/icons/icon.png",
-      "tintColor": "#6DD4EC",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://i.imgur.com/B40QWPl.png"
-          },
-          {
-            "imageURL": "https://i.imgur.com/IAfnXoA.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.13.1",
-          "buildVersion": "342",
-          "date": "2026-12-19T05:08:59-05:00",
-          "localizedDescription": "Polls on the Boards tab can now ask a question you answer in your own words, which only the developer reads.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B342/Runner.ipa",
-          "size": 177583723,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.13.0",
-          "buildVersion": "308",
-          "date": "2026-11-13T11:12:46-05:00",
-          "localizedDescription": "New privacy settings keep NSFW boards hidden until you tap the flame, saved files out of the Files app, history only while the app is open and the app out of the app switcher.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.0%2B308/Runner.ipa",
-          "size": 34224809,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.1",
-          "buildVersion": "300",
-          "date": "2026-11-09T15:33:00-05:00",
-          "localizedDescription": "Videos in threads start sooner and up to four play at once, they wait out 4chan's download limits and say so, and on iPhone scrolling no longer stutters when the next one starts; swiping back to the home screen no longer jumps, and the Bookmarks tab starts with a summary card.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.1%2B300/Runner.ipa",
-          "size": 33419927,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.0",
-          "buildVersion": "293",
-          "date": "2026-10-29T06:38:10-04:00",
-          "localizedDescription": "Fixes a crash when leaving the app during a fullscreen video, and the iPhone update notice now waits until TestFlight has the update.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.12.0%2B293/Runner.ipa",
-          "size": 33123987,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.11.5",
-          "buildVersion": "286",
-          "date": "2026-10-16T18:13:00-04:00",
-          "localizedDescription": "Full visual redesign with new dashboard, media viewer, and saved attachments interface.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.5%2B286/Runner.ipa",
-          "size": 32500000,
-          "minOSVersion": "17.6"
-        },
-        {
-          "version": "0.11.4",
-          "buildVersion": "64",
-          "date": "2026-05-27T14:00:00-04:00",
-          "localizedDescription": "This update makes NekoSurf feel smoother and easier to use.\n\n- Replies are now truly threaded, so conversations are much easier to follow.\n- Media viewing is now unified across threads and saved attachments for a more consistent experience.\n- Saved attachments and thread UI were cleaned up, improving reliability and overall polish.\n- Overall: better conversation flow, cleaner media experience, and a nicer day-to-day feel.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.11.4/Runner.ipa",
-          "size": 42600000,
-          "minOSVersion": "17.6"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.13.1",
-      "versionDate": "2026-12-19T05:08:59-05:00",
-      "versionDescription": "Polls on the Boards tab can now ask a question you answer in your own words, which only the developer reads.",
-      "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B342/Runner.ipa",
-      "size": 177583723
-    },
-    {
       "name": "MusicSimp",
       "bundleIdentifier": "com.maxrave.simpmusic",
       "developerName": "maxrave-dev",
@@ -6144,105 +6670,6 @@
       "versionDate": "2026-12-18T12:33:10-05:00",
       "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios/Arcveil-unsigned.ipa",
       "size": 30273500
-    },
-    {
-      "name": "ZYX",
-      "bundleIdentifier": "com.henrywizzrd.zyx",
-      "developerName": "henrywizzrd",
-      "subtitle": "ZYX music which change your way listening and using music app",
-      "localizedDescription": "ZYX music which change your way listening and using music app\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.henrywizzrd.zyx-9262ab63c42b.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "ios-native-latest",
-          "buildVersion": "141",
-          "date": "2026-12-18T09:00:55-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
-          "size": 3617019,
-          "sha256": "5310e6c95e99008e9ecc532ff14fc880e07c991fd94b59fb2879d46f00d0eaee"
-        },
-        {
-          "version": "v1.4.0",
-          "buildVersion": "581",
-          "date": "2026-12-12T05:35:05-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.4.0/Zyx-unsigned.ipa",
-          "size": 44498514,
-          "sha256": "fac896f2bbd4db1f8fc4a40140fa8876e235c6b13f501f9042737e4f8d907fae"
-        },
-        {
-          "version": "lab-latest",
-          "buildVersion": "358",
-          "date": "2026-12-06T23:23:06-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/lab-latest/ZYX-Lab-unsigned.ipa",
-          "size": 28368486,
-          "sha256": "2c708e05b9488d0cba6604b3de03a4dfb658966f289db2088bba076848693fe5"
-        },
-        {
-          "version": "beta-latest",
-          "buildVersion": "356",
-          "date": "2026-12-06T22:35:12-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
-          "size": 28367840,
-          "sha256": "58a875bb61ec77bcaba10aebf4794ebdc51a41f6d2c6454e1e46a307202fb5e2"
-        },
-        {
-          "version": "v1.3.0",
-          "buildVersion": "355",
-          "date": "2026-12-06T01:08:40-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.3.0/Zyx-unsigned.ipa",
-          "size": 28356788,
-          "sha256": "583d268f3b0db48b4c9e6d9cb14ac8e9a424cbc24456db7775c097f9e0311ce4"
-        },
-        {
-          "version": "v1.2.0",
-          "buildVersion": "1",
-          "date": "2026-11-28T10:44:10-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.2.0/Zyx-unsigned.ipa",
-          "size": 24964268,
-          "sha256": "7980e2a7493f72ed20e227da82ed70a5e63e36da2f12a3226eb614c8295824fb"
-        },
-        {
-          "version": "v1.1.2",
-          "buildVersion": "1",
-          "date": "2026-11-23T04:07:31-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.1.2/Zyx-unsigned.ipa",
-          "size": 24715971,
-          "sha256": "ce6aafb4a8548d821676bf81d404b196f9db45f7fea37cad53ba05dce80801f3"
-        },
-        {
-          "version": "v1.1.1",
-          "buildVersion": "1",
-          "date": "2026-11-21T23:42:58-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.1.1/Zyx-unsigned.ipa",
-          "size": 24691302,
-          "sha256": "ac6b770570d3d005c743e314683a4f59fc38202d7fbd974a4a22222b06d59d6e"
-        },
-        {
-          "version": "v1.1.0",
-          "buildVersion": "1",
-          "date": "2026-11-21T11:03:01-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.1.0/Zyx-unsigned.ipa",
-          "size": 24693094,
-          "sha256": "97f6964371dc72389ededa9e6e2cad4312d8fcf40018dc9dc2466a3946e462f7"
-        },
-        {
-          "version": "test-build-149",
-          "buildVersion": "1",
-          "date": "2026-11-21T03:43:29-05:00",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-149/Zyx-unsigned.ipa",
-          "size": 24691230,
-          "sha256": "5e55260a5152a7bf074c0e4cc2956482a331f0fcaf58ea542bc1898a4aa1c781"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "ios-native-latest",
-      "versionDate": "2026-12-18T09:00:55-05:00",
-      "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
-      "size": 3617019
     },
     {
       "name": "Atlas Client",
@@ -7013,58 +7440,6 @@
       "versionDate": "2026-12-17T23:09:18-05:00",
       "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
       "size": 40083240
-    },
-    {
-      "name": "小浣熊阅读",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "subtitle": "搜书快一点，读书舒服一点。",
-      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。\n\nSource: 小浣熊阅读",
-      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#315C50",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/bookshelf.png",
-            "width": 1206,
-            "height": 2622
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/search.png",
-            "width": 1206,
-            "height": 2622
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/images/reader.png",
-            "width": 1206,
-            "height": 2622
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.1.26",
-          "buildVersion": "41",
-          "date": "2026-12-17T22:51:55-05:00",
-          "localizedDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
-          "size": 32155485,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "用于扫描书源和净化规则的导入二维码。",
-          "NSPhotoLibraryAddUsageDescription": "用于保存阅读页面中的图片到照片图库。"
-        }
-      },
-      "version": "0.1.26",
-      "versionDate": "2026-12-17T22:51:55-05:00",
-      "versionDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
-      "size": 32155485
     },
     {
       "name": "dusklight",
@@ -7913,103 +8288,6 @@
       "versionDescription": "• Facebook updated to v591.0.0",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v591.0.0.+.iQFace.v1.2.ipa",
       "size": 269009155
-    },
-    {
-      "name": "Mori",
-      "bundleIdentifier": "com.mori.downloader",
-      "developerName": "coflyn",
-      "subtitle": "GitHub project request: coflyn/Mori.",
-      "localizedDescription": "GitHub project request: coflyn/Mori.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mori.downloader-3a24eb95ad6c.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v4.9.0",
-          "buildVersion": "28",
-          "date": "2026-12-16T18:28:40-05:00",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
-          "size": 2293453,
-          "sha256": "2c5310669c6809fca9ffd7c88139297ca7efc69b658ef828697b23d9f1ff058e"
-        },
-        {
-          "version": "v4.8.0",
-          "buildVersion": "27",
-          "date": "2026-12-04T18:24:59-05:00",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
-          "size": 2289238,
-          "sha256": "2571c30e130237d44148a74fc1bf55d5a9236ca890f5c016fb262fb326e3db65"
-        },
-        {
-          "version": "v4.7.0",
-          "buildVersion": "26",
-          "date": "2026-11-28T18:55:44-05:00",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
-          "size": 2257092,
-          "sha256": "cc01b50d5ad7f3486395d075fb883334f6e840c0d9808bc4d072f29a715bb6b0"
-        },
-        {
-          "version": "v4.6.1",
-          "buildVersion": "25",
-          "date": "2026-11-20T18:44:31-05:00",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
-          "size": 2214932,
-          "sha256": "1534f031815a897164daf7dc5f4a25a7bab44bf89a405f374ab892d2fdd7cd8a"
-        },
-        {
-          "version": "v4.6.0",
-          "buildVersion": "24",
-          "date": "2026-11-13T20:33:39-05:00",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.0/Mori-v4.6.0-iOS-Unsigned.ipa",
-          "size": 2179675,
-          "sha256": "942777662d45ffe522135ed2fffe22048812ca910c009870d96e6b53d35a3f2c"
-        },
-        {
-          "version": "v4.5.2",
-          "date": "2026-11-05T17:21:43-05:00",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.5.2/Mori-v4.5.2-iOS-Unsigned.ipa",
-          "size": 2099534
-        },
-        {
-          "version": "v4.5.1",
-          "buildVersion": "22",
-          "date": "2026-10-18T19:51:48-04:00",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.5.1/Mori-v4.5.1-iOS-Unsigned.ipa",
-          "size": 2099521,
-          "sha256": "8ca33f3c06a29cc8c7886768e38b28138209438558a017c1c1655cbcc28be07c"
-        },
-        {
-          "version": "764be7645de73b995f7e7d8404205f8d9333bfe3",
-          "buildVersion": "22",
-          "date": "2026-10-18T19:48:45-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-13c4e5b3e7f84bb88355b99695fe1aa2-764be7645de73b995f7e7d8404205f8d9333bfe3-8ca33f3c06a2.ipa",
-          "size": 2099521,
-          "sha256": "8ca33f3c06a29cc8c7886768e38b28138209438558a017c1c1655cbcc28be07c"
-        },
-        {
-          "version": "v4.5.0",
-          "buildVersion": "21",
-          "date": "2026-10-14T21:42:18-04:00",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.5.0/Mori-v4.5.0-iOS-Unsigned.ipa",
-          "size": 2096767,
-          "sha256": "3a24eb95ad6c3e9c59c018da485b5f3c177764cf83424cf29a4e377ecf4a5ebe"
-        },
-        {
-          "version": "5fa30254d62d799707006297fd95ab14174e207b",
-          "buildVersion": "21",
-          "date": "2026-10-14T21:40:01-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-13c4e5b3e7f84bb88355b99695fe1aa2-5fa30254d62d799707006297fd95ab14174e207b-f67e76fe8cf1.ipa",
-          "size": 2096765,
-          "sha256": "f67e76fe8cf13f149da8bca68d6afbfe783e223173f132cc1b04db77a0d2679e"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v4.9.0",
-      "versionDate": "2026-12-16T18:28:40-05:00",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
-      "size": 2293453
     },
     {
       "name": "Skyrim for iOS",
@@ -16379,93 +16657,6 @@
       "versionDate": "2026-11-08T16:48:08-05:00",
       "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
       "size": 4322369
-    },
-    {
-      "name": "YT Music",
-      "bundleIdentifier": "com.google.ios.youtube.music.maxmusic",
-      "developerName": "YouTube",
-      "subtitle": "Mod by Mark02-2012",
-      "localizedDescription": "This is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, YouMusicPiP, VolumeBoostYT and Downloading. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS\n\nSource: ryP0",
-      "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "tintColor": "#848EF9",
-      "category": "social",
-      "versions": [
-        {
-          "version": "9.45.2",
-          "date": "2026-11-07T19:00:00-05:00",
-          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.45.2.ipa",
-          "size": 107182055
-        },
-        {
-          "version": "9.43.2",
-          "buildVersion": "9.43.2",
-          "date": "2026-10-23T20:00:00-04:00",
-          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.43.2.ipa",
-          "size": 107825399,
-          "sha256": "a88f8913718d27e048450de3fbf78e2833c695725bf9f207ac418abfe1b57a8a"
-        },
-        {
-          "version": "9.42.2",
-          "buildVersion": "9.42.2",
-          "date": "2026-10-17T20:00:00-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.42.2-25957d094098.ipa",
-          "size": 107426171,
-          "sha256": "25957d0940989d1971afc353348d91213ea88a92c24d1f5dcb34da7df35e4518"
-        },
-        {
-          "version": "9.41.2",
-          "buildVersion": "9.41.2",
-          "date": "2026-10-13T20:00:00-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.41.2-b61e8c8f6ef6.ipa",
-          "size": 107159481,
-          "sha256": "b61e8c8f6ef6ec4a278f8d84b86f9d8ff58dcf1b0e6fb96b1dd8527884ede95a"
-        },
-        {
-          "version": "9.40.2",
-          "buildVersion": "9.40.2",
-          "date": "2026-10-07T20:00:00-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.40.2-09c26c1ba9b4.ipa",
-          "size": 106848660,
-          "sha256": "09c26c1ba9b4a9fe955c0b4930a2da022b9b24c96bf47563dfe8a8f42ea5cb70"
-        },
-        {
-          "version": "9.39.2",
-          "buildVersion": "9.39.2",
-          "date": "2026-09-24T20:00:00-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.39.2-62ea6b4eaaca.ipa",
-          "size": 107055900,
-          "sha256": "62ea6b4eaacad8c12559747df9fe0b93145a5b1357d65ec8e40af13b31a898dd"
-        },
-        {
-          "version": "9.37.2",
-          "buildVersion": "9.37.2",
-          "date": "2026-09-16T20:00:00-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.37.2-ac9e50e355d6.ipa",
-          "size": 106518711
-        },
-        {
-          "version": "9.36.1",
-          "buildVersion": "9.36.1",
-          "date": "2026-09-08T20:00:00-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/maxmusic-9.36.1-677272934813.ipa",
-          "size": 106420283
-        },
-        {
-          "version": "9.35.2",
-          "date": "2026-08-30T20:00:00-04:00",
-          "localizedDescription": "This uses 9.35.2 version of YouTube Music.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.35.2.ipa",
-          "size": 105888307
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "9.45.2",
-      "versionDate": "2026-11-07T19:00:00-05:00",
-      "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.45.2.ipa",
-      "size": 107182055
     },
     {
       "name": "OpenRAC-iOS",
@@ -72093,44 +72284,6 @@
       "versionDescription": "Are you looking to take control of your fitness journey and track your daily activity? Look no further than the Pedometer &amp; Step Counter IPA app, a. IOS 11 And Up",
       "downloadURL": "https://file.ipaomtk.com/ipa/StepCounter-ipaomtk.com_2.1.5.ipa",
       "size": 34623980
-    },
-    {
-      "name": "Pocket8",
-      "bundleIdentifier": "com.jevon.pocket8",
-      "developerName": "Jevon Lipsey",
-      "subtitle": "An iOS Native Emulator for the PICO-8 fantasy console. Free and Open Source.",
-      "localizedDescription": "The official source for Pocket8.\n\nSource: Pocket8",
-      "iconURL": "https://raw.githubusercontent.com/jevonlipsey/pico-ios/refs/heads/main/assets/icon.png",
-      "tintColor": "#8E2DE2",
-      "versions": [
-        {
-          "version": "1.6.2",
-          "buildVersion": "11",
-          "date": "2026-01-22T00:00:00-05:00",
-          "localizedDescription": "v1.6.2: Small BBS to Scoped Storage fixes",
-          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
-          "size": 19479747,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.6.1",
-          "buildVersion": "10",
-          "date": "2026-01-21T00:00:00-05:00",
-          "localizedDescription": "v1.6.1: Plumbing Update - Optimizations & Maintenance",
-          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.1/pocket8.ipa",
-          "size": 19479442,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.6.2",
-      "versionDate": "2026-01-22T00:00:00-05:00",
-      "versionDescription": "v1.6.2: Small BBS to Scoped Storage fixes",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
-      "size": 19479747
     },
     {
       "name": "Gallery Cleaner : Swipe Delete",
@@ -130560,14 +130713,6 @@
       "title": "1 new app",
       "caption": "Atlas Client",
       "date": "2026-12-18T00:00:00-05:00",
-      "tintColor": "#8A5CF5",
-      "notify": false
-    },
-    {
-      "identifier": "new-apps-2026-12-17",
-      "title": "115 new apps",
-      "caption": "3105, 77U-BETA, APP, ARMSX2 (Nightly), ARMSX2 (Stable), AetherPS4, AieBeep, AirliftSilence-iOS, and 107 more",
-      "date": "2026-12-17T00:00:00-05:00",
       "tintColor": "#8A5CF5",
       "notify": false
     }

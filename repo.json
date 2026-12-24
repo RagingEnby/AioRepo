@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/24/26 00:04] Every single repo I could find, united.",
+  "subtitle": "[12/24/26 08:21] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 149 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -16,6 +16,694 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "localizedDescription": "SideInstaller\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
+      "tintColor": "#FF2D55",
+      "category": "other",
+      "versions": [
+        {
+          "version": "b473fe78d44ca7e3bbaaa61c78a80a38e92997f6",
+          "buildVersion": "1",
+          "date": "2026-12-24T07:10:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-b473fe78d44ca7e3bbaaa61c78a80a38e92997f6-e79fed2109a8.ipa",
+          "size": 13488634,
+          "sha256": "e79fed2109a8862de9844651614783ba4bebbb2bbd415b43c496609358f6c420"
+        },
+        {
+          "version": "v2.7.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T06:56:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.0-f310c21b55da.ipa",
+          "size": 13479664,
+          "sha256": "f310c21b55da8f83bd71fb035845a1dcdd434678a0d13c120ca3408c7a980b59"
+        },
+        {
+          "version": "6b5a152d753c774048d1c60efda92bf352ddc947",
+          "buildVersion": "1",
+          "date": "2026-12-24T06:20:41-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-6b5a152d753c774048d1c60efda92bf352ddc947-f310c21b55da.ipa",
+          "size": 13479664,
+          "sha256": "f310c21b55da8f83bd71fb035845a1dcdd434678a0d13c120ca3408c7a980b59"
+        },
+        {
+          "version": "v2.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T13:52:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.6.0-25a2f47785e1.ipa",
+          "size": 13030842,
+          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346"
+        },
+        {
+          "version": "v2.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-10T06:15:15-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+          "size": 12088921,
+          "sha256": "0f684287ff18635673c1df88bc355944ca88edf0ed62703b099b386f402b24bf"
+        },
+        {
+          "version": "v2.4.2",
+          "buildVersion": "1",
+          "date": "2026-12-07T04:15:00-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
+          "size": 12014652,
+          "sha256": "fefb1eb935a8f0e11f1a821fd7cdf97bdc76f60783bcd5554aa25d84bb4f6385"
+        },
+        {
+          "version": "v2.4.1",
+          "buildVersion": "1",
+          "date": "2026-12-04T03:36:13-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
+          "size": 11996821,
+          "sha256": "620a204073f98705288ad9d29e4b61d312a3579d7daef83fc8d6dc0adcb0627b"
+        },
+        {
+          "version": "v2.4.0",
+          "buildVersion": "1",
+          "date": "2026-11-30T17:11:26-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
+          "size": 11989802,
+          "sha256": "197548951227d01af31a3b40015084fdd90da712247b50136d83cf2465ff4f32"
+        },
+        {
+          "version": "v2.1.0",
+          "buildVersion": "1",
+          "date": "2026-11-16T13:27:35-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
+          "size": 10860622,
+          "sha256": "5b69089fa88d00d18c4ae8ce8ed5d665d8a15220e06aad953b13446cb3d4a529"
+        },
+        {
+          "version": "v2.0.1",
+          "buildVersion": "1",
+          "date": "2026-11-12T15:00:38-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
+          "size": 10770716,
+          "sha256": "7637cdf901bfd7d8c553530065852c8d1cca5019a706709227ab7ec673cfadc0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "b473fe78d44ca7e3bbaaa61c78a80a38e92997f6",
+      "versionDate": "2026-12-24T07:10:32-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-b473fe78d44ca7e3bbaaa61c78a80a38e92997f6-e79fed2109a8.ipa",
+      "size": 13488634
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1654",
+          "date": "2026-12-24T07:02:29-05:00",
+          "localizedDescription": "iCube nightly #1654 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1654.ipa",
+          "size": 146765987,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-24T07:02:29-05:00",
+      "versionDescription": "iCube nightly #1654 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1654.ipa",
+      "size": 146765987
+    },
+    {
+      "name": "Horizon PE",
+      "bundleIdentifier": "dev.horizon.pocketedition",
+      "developerName": "shopifygav222",
+      "subtitle": "Horizon ios port made with much better controls and care.",
+      "localizedDescription": "Horizon ios port made with much better controls and care.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.horizon.pocketedition-082f097ed6bc.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.1.7",
+          "buildVersion": "438",
+          "date": "2026-12-24T06:56:39-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.7/HorizonPE-1.1.7.ipa",
+          "size": 55971900,
+          "sha256": "bb926bf93ea9b2fa9307f78c169265ae6002d5e097669e117b8f43ae8ac32272"
+        },
+        {
+          "version": "v1.1.6",
+          "buildVersion": "421",
+          "date": "2026-12-23T18:10:22-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
+          "size": 55936918,
+          "sha256": "b0abb82b3c6805dce6bc88275f1b42ad1435ac2945fd25edb5583c433fcdda46"
+        },
+        {
+          "version": "v1.1.5",
+          "buildVersion": "410",
+          "date": "2026-12-20T00:16:53-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
+          "size": 55808647,
+          "sha256": "fa40cfaa837111adb49d96b04fffb141acda303c63dcc9037a79202a1e81a276"
+        },
+        {
+          "version": "v1.1.4",
+          "buildVersion": "357",
+          "date": "2026-12-02T18:54:19-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.4/HorizonPE-1.1.4.ipa",
+          "size": 55629460,
+          "sha256": "36c5b722c5e0c1edbcfaeb29953fdb35fa3d78875816163abc019fe128e692cb"
+        },
+        {
+          "version": "v1.1.3",
+          "buildVersion": "347",
+          "date": "2026-12-02T01:36:59-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.3/HorizonPE-1.1.3.ipa",
+          "size": 55631339,
+          "sha256": "a77b59c5e57104786da9942788b217a5b58d91e3d4db4b4a7da39c0e3c15a490"
+        },
+        {
+          "version": "v1.1.2",
+          "buildVersion": "331",
+          "date": "2026-12-01T03:39:43-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.2/HorizonPE-1.1.2.ipa",
+          "size": 55638766,
+          "sha256": "224b77d6a891c14156c65e5da31fe69a39d8698bf15b7e9e67750f3826ccd3bb"
+        },
+        {
+          "version": "v1.1.1",
+          "buildVersion": "280",
+          "date": "2026-11-28T00:49:43-05:00",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.1/HorizonPE-1.1.1.ipa",
+          "size": 55561586,
+          "sha256": "e16665320bd59cada63b9281c7301beb13a175f1d9f3619a32cac1f633faab06"
+        },
+        {
+          "version": "1.1.0",
+          "buildVersion": "237",
+          "date": "2026-11-26T23:24:09-05:00",
+          "localizedDescription": "**Horizon Pocket Edition 1.1.0: a much newer game engine, better touch controls, and mods from the catalog built into the app for you.**",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.0/HorizonPE-1.1.0.ipa",
+          "size": 55572676,
+          "sha256": "082f097ed6bc33435c905e54ae9811adb7324d55073ca2f97634d568a933cb1b"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.1.7",
+      "versionDate": "2026-12-24T06:56:39-05:00",
+      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.7/HorizonPE-1.1.7.ipa",
+      "size": 55971900
+    },
+    {
+      "name": "Tools for Autodarts",
+      "bundleIdentifier": "com.boltapi.autodarts-tools",
+      "developerName": "Tobias Thiele",
+      "subtitle": "Enhance your Autodarts experience",
+      "localizedDescription": "Tools for Autodarts is a browser extension that enhances your gaming experience on autodarts.com. It adds numerous quality-of-life features, customization options, and advanced functionality to make your Autodarts experience more enjoyable and personalized.\n\nSource: Autodarts Tools Source",
+      "iconURL": "https://i.imgur.com/I4ZLN8l.png",
+      "tintColor": "#6156E2",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.7.0",
+          "buildVersion": "2026122401",
+          "date": "2026-12-24T06:22:02-05:00",
+          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
+          "size": 14274782,
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "3.6.0",
+          "buildVersion": "2026121501",
+          "date": "2026-12-15T04:48:50-05:00",
+          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
+          "size": 14261124,
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "3.5.0",
+          "buildVersion": "2026120701",
+          "date": "2026-12-07T05:28:48-05:00",
+          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
+          "size": 14228315,
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "3.4.0",
+          "buildVersion": "2026102001",
+          "date": "2026-10-20T04:07:15-04:00",
+          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
+          "size": 14187295,
+          "minOSVersion": "15.6"
+        },
+        {
+          "version": "3.3.0",
+          "buildVersion": "2026100501",
+          "date": "2026-10-05T04:40:52-04:00",
+          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
+          "size": 14119463,
+          "minOSVersion": "15.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.7.0",
+      "versionDate": "2026-12-24T06:22:02-05:00",
+      "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
+      "size": 14274782
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.3.3",
+          "buildVersion": "236",
+          "date": "2026-12-24T06:05:15-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "size": 413401883,
+          "sha256": "e60aa76f5d5306dd99ed43861ae94b5a193be0313a1d652b1a03071464a26820"
+        },
+        {
+          "version": "696a531ef9cec47b0142ecb825a5e06e15ea7694",
+          "buildVersion": "236",
+          "date": "2026-12-24T04:55:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-696a531ef9cec47b0142ecb825a5e06e15ea7694-516a6c00922a.ipa",
+          "size": 263710005,
+          "sha256": "516a6c00922a9000164464e043e18f594d13896bf35643c5678d02efc52a7fc1"
+        },
+        {
+          "version": "v0.3.2",
+          "buildVersion": "235",
+          "date": "2026-12-24T04:54:32-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
+          "size": 405523884,
+          "sha256": "6edf0e4da4de64cc23bd0c44eec7e0fdba2d6b42927e3d9183b9deee785d2edf"
+        },
+        {
+          "version": "7077bf84c12ec640206e607cb48aaf89b44085f4",
+          "buildVersion": "235",
+          "date": "2026-12-24T03:27:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-7077bf84c12ec640206e607cb48aaf89b44085f4-1220d2065d4a.ipa",
+          "size": 255708558,
+          "sha256": "1220d2065d4af936f2c434c0043e6c2d0406680f66a9cf4402858e1a36e9b8ad"
+        },
+        {
+          "version": "v0.3.1",
+          "buildVersion": "234",
+          "date": "2026-12-24T03:25:26-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.1/Madeira-0.3.1.ipa",
+          "size": 402593416,
+          "sha256": "461a53d58c0a64bd61e9e23951cb6db94c3e6e0d1e92a2998b2e20fdc98c1b3d"
+        },
+        {
+          "version": "88810d8b84e93a6935ce384ca25183ca6cda3a78",
+          "buildVersion": "234",
+          "date": "2026-12-24T02:54:42-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-88810d8b84e93a6935ce384ca25183ca6cda3a78-37ffc9198071.ipa",
+          "size": 252842499,
+          "sha256": "37ffc9198071b501cccc4e7edc21de3f46e2b0abc3181fac19b41cd6a60b87c9"
+        },
+        {
+          "version": "8375bc24cb4a675d7ec1f4acbc4947737fcb2a7a",
+          "buildVersion": "233",
+          "date": "2026-12-24T01:21:06-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-8375bc24cb4a675d7ec1f4acbc4947737fcb2a7a-d51620bbe712.ipa",
+          "size": 247604981,
+          "sha256": "d51620bbe7121f290312c032f6a0d6776c4037e32d342318d7dc9b8f9093b003"
+        },
+        {
+          "version": "d11793fbc92c480a20abf499c2f040e5663460b8",
+          "buildVersion": "233",
+          "date": "2026-12-24T00:28:26-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d11793fbc92c480a20abf499c2f040e5663460b8-8056fbaeae49.ipa",
+          "size": 247604675,
+          "sha256": "8056fbaeae49f2be10132c25d76e9582051a609c178ab8a3cd46edfd1dca6579"
+        },
+        {
+          "version": "v0.3.0",
+          "buildVersion": "233",
+          "date": "2026-12-24T00:23:51-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
+          "size": 397516646,
+          "sha256": "3a8865b1561b035062650fa6261015324ccf30b67747be288ea402e8c163550d"
+        },
+        {
+          "version": "0.2.236-og",
+          "buildVersion": "236",
+          "date": "2026-12-23T22:20:19-05:00",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.236-og/Madeira.Nightly.236.og.ipa",
+          "size": 413406178,
+          "sha256": "b938ad03bbb78996843682af0367c55760ad382fa3725b34762675f591dfe879"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.3.3",
+      "versionDate": "2026-12-24T06:05:15-05:00",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+      "size": 413401883
+    },
+    {
+      "name": "IPA WATCH",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "ahalotaibi",
+      "subtitle": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases",
+      "localizedDescription": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.ipawatch.app-512c14ab13d2.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.3.8",
+          "buildVersion": "1",
+          "date": "2026-12-24T03:59:41-05:00",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.8/IPA-Watch-1.3.8-unsigned.ipa",
+          "size": 116050825,
+          "sha256": "3aa0e191bdebca9a86549bf487bdcee841c60ed29ca618c2b83b2a5926a070d9"
+        },
+        {
+          "version": "v1.3.7",
+          "buildVersion": "1",
+          "date": "2026-12-20T03:15:20-05:00",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
+          "size": 10948741,
+          "sha256": "19e2dbd943a598c03a7d70897c2fdd986a79037081fd69c35aa13703fd7784b6"
+        },
+        {
+          "version": "v1.3.6",
+          "buildVersion": "1",
+          "date": "2026-12-16T07:15:59-05:00",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+          "size": 6921220,
+          "sha256": "454313c79addb7a8236c3734863b10a402e1148301c8ba05d42e8b2ca2d38fd1"
+        },
+        {
+          "version": "v1.3.5",
+          "buildVersion": "1",
+          "date": "2026-12-15T00:57:07-05:00",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
+          "size": 6871426,
+          "sha256": "a8fd58324563a0e0e1130c029d0c2f924021ed9cab7c01fd723802957a54d7b0"
+        },
+        {
+          "version": "v1.3.4",
+          "buildVersion": "90",
+          "date": "2026-12-13T06:28:51-05:00",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
+          "size": 6591045,
+          "sha256": "dbe59dd7ad21c357a744cb7f3300f97416bec89533a20ac5c29f50db6d4c3a5e"
+        },
+        {
+          "version": "v1.3.3",
+          "buildVersion": "76",
+          "date": "2026-12-12T06:13:45-05:00",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
+          "size": 6633185,
+          "sha256": "73aee1aa46e4511056eecb372432b43f15dd1826fc66800388401cce93b52d3d"
+        },
+        {
+          "version": "v1.3.1",
+          "buildVersion": "65",
+          "date": "2026-12-10T00:01:42-05:00",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.1/IPA-Watch-1.3.1-build-65-unsigned.ipa",
+          "size": 6416438,
+          "sha256": "969561d283e87f29c38c63322728688d60b574508ca67271f2a7a1348e4176bb"
+        },
+        {
+          "version": "v1.3.0",
+          "buildVersion": "53",
+          "date": "2026-12-08T22:30:17-05:00",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.0/IPA-Watch-1.3.0-build-53-unsigned.ipa",
+          "size": 4144185,
+          "sha256": "9dd761bd4925bb8cad00e2a5ee219035ac92cbc7d48cb7fedbca15bf7b3c80fe"
+        },
+        {
+          "version": "1.1.0",
+          "buildVersion": "42",
+          "date": "2026-12-06T00:49:13-05:00",
+          "localizedDescription": "## What's new",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.1.0/IPA-Watch-1.1.0-build-42-unsigned.ipa",
+          "size": 3443130,
+          "sha256": "512c14ab13d219091cbd6bb7b0802549f37cd9220f24c5d1e8bcc8c3773d7881"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.3.8",
+      "versionDate": "2026-12-24T03:59:41-05:00",
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.8/IPA-Watch-1.3.8-unsigned.ipa",
+      "size": 116050825
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "GitHub project request: pxx917144686/APP.",
+      "localizedDescription": "GitHub project request: pxx917144686/APP.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pxx917144686.App-2f9f54d5a495.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "3.3.1",
+          "buildVersion": "1",
+          "date": "2026-12-24T03:52:22-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "size": 70117452,
+          "sha256": "947369803f6e054091e3dcfc159c72c2d038757406b3197599190bb71aac2d54"
+        },
+        {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T04:21:21-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "size": 70074513,
+          "sha256": "0f5143f8e3851acb8c3150dbfea957ace0531e30198ab297bc0a7571a36490e3"
+        },
+        {
+          "version": "3.2.9",
+          "buildVersion": "1",
+          "date": "2026-12-21T23:48:11-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+          "size": 70114894,
+          "sha256": "4d6ac6f1618414bd0894dfa149a578ae88d59c7d32d0f6c898ddb304134b5a47"
+        },
+        {
+          "version": "3.2.8",
+          "buildVersion": "1",
+          "date": "2026-12-21T12:31:01-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+          "size": 70067686,
+          "sha256": "a7eb8f81541d040cc50712bf929a571a40329fdaff9a9d75f223cca7e9853811"
+        },
+        {
+          "version": "3.2.7",
+          "buildVersion": "1",
+          "date": "2026-12-20T22:26:03-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
+          "size": 70386762,
+          "sha256": "3b4294f8a661d1d75c82f73e91bf0fc20f296a72e919e7983e723436d652ddf5"
+        },
+        {
+          "version": "3.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20T09:50:23-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+          "size": 70396121,
+          "sha256": "39668abafa99fa753cfd49f7c56458b4819ef31877f4dc0421a51253159a5be5"
+        },
+        {
+          "version": "3.2.5",
+          "buildVersion": "1",
+          "date": "2026-12-19T18:44:18-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
+          "size": 70327636,
+          "sha256": "121fa3835d3e84f96b8fe5ee046f09fd0ef585e1eb736e53a2a16d16cbd76811"
+        },
+        {
+          "version": "3.2.4",
+          "buildVersion": "1",
+          "date": "2026-12-18T22:56:37-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
+          "size": 70320106,
+          "sha256": "156bb49974c024080a8c292ced2134de876a0a7f960d3d79db65d8cabb0209e0"
+        },
+        {
+          "version": "3.2.3",
+          "buildVersion": "1",
+          "date": "2026-12-18T09:55:37-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
+          "size": 75418082,
+          "sha256": "2e645bf8305f54e9c03bf2a4b12cc79e28a4e27a9acad29d66fa0dabbf7d53ad"
+        },
+        {
+          "version": "3.2.2",
+          "buildVersion": "1",
+          "date": "2026-12-17T19:47:00-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
+          "size": 75436904,
+          "sha256": "047d5afb9218813161bfb27f07edf1e696f3e7a4ec3fa2df4ff1941defdd05eb"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T03:52:22-05:00",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+      "size": 70117452
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "PiliPlus\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.piliplus-6cccd84c5459.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
+          "buildVersion": "5702",
+          "date": "2026-12-24T02:27:17-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c9e6c2f78fb11f5ecad8533881e39d192595a312-25994e659c7b.ipa",
+          "size": 25124468,
+          "sha256": "25994e659c7b09c807ec450b474a037b9bf1a3bef9ab33c584515e72954c4656"
+        },
+        {
+          "version": "7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3",
+          "buildVersion": "5700",
+          "date": "2026-12-24T01:57:18-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3-acf3d5ae05cc.ipa",
+          "size": 25121704,
+          "sha256": "acf3d5ae05cc88d04e2198db4c5369653daeb23d371fab44b5155fe4779951dc"
+        },
+        {
+          "version": "72422c23d816e7d0b227f43f8917b04a1e2c2dd2",
+          "buildVersion": "5689",
+          "date": "2026-12-18T02:01:47-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-72422c23d816e7d0b227f43f8917b04a1e2c2dd2-728f985227e4.ipa",
+          "size": 25125360,
+          "sha256": "728f985227e4bfd861275bcde9c2d5ceddc8d3fe22afbe1a6b4b0b24dd266959"
+        },
+        {
+          "version": "7929ad2322678278d5e88df0736b3871af00a8aa",
+          "buildVersion": "5681",
+          "date": "2026-12-14T23:14:11-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7929ad2322678278d5e88df0736b3871af00a8aa-1785f099796a.ipa",
+          "size": 25117101,
+          "sha256": "1785f099796a4dce3639ea90a9f3cc5ffcc99e21c3a27a32661b973463f07ed8"
+        },
+        {
+          "version": "d1fdfa18618360f85386334789d20c58a169647a",
+          "buildVersion": "5680",
+          "date": "2026-12-13T23:42:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
+          "size": 25119556,
+          "sha256": "6e6319ca4f1e22487e1827fb4667679c91b46e3cebeb3b39555f835bab649a47"
+        },
+        {
+          "version": "1002a58fa27e106e74615b6176ef88e10ae37633",
+          "buildVersion": "5679",
+          "date": "2026-12-13T23:30:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1002a58fa27e106e74615b6176ef88e10ae37633-58c952c366bf.ipa",
+          "size": 25119422,
+          "sha256": "58c952c366bfc9954a75da015a203bb98197780f376da2306193e7478beae3d3"
+        },
+        {
+          "version": "cc14046fe1af6a1722e3929fa44e835d1a82ef5e",
+          "buildVersion": "5674",
+          "date": "2026-12-13T04:52:49-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cc14046fe1af6a1722e3929fa44e835d1a82ef5e-cc70eafc1d15.ipa",
+          "size": 25109623,
+          "sha256": "cc70eafc1d15d93f483e6effd10716f07545dc9fac2e71d4357a781db9759974"
+        },
+        {
+          "version": "2.2.1",
+          "buildVersion": "5655",
+          "date": "2026-11-14T03:14:54-05:00",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79"
+        },
+        {
+          "version": "9999f21d4ad638e5190a84dd4648a89f7cadbce7",
+          "buildVersion": "5651",
+          "date": "2026-11-13T08:01:28-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-9999f21d4ad638e5190a84dd4648a89f7cadbce7-c36c11b08e74.ipa",
+          "size": 25080117,
+          "sha256": "c36c11b08e74af826c883d0668d284617d64026c901ecfa31c1c16f4e1643db8"
+        },
+        {
+          "version": "915276c87db37e5f361f5d30a0ed5dfe5ed7563a",
+          "buildVersion": "5649",
+          "date": "2026-11-12T03:27:08-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-915276c87db37e5f361f5d30a0ed5dfe5ed7563a-23191159703a.ipa",
+          "size": 25082755,
+          "sha256": "23191159703a03588da56ca779d4e06f66adf32d54befb2cc55f8a372effe393"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
+      "versionDate": "2026-12-24T02:27:17-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c9e6c2f78fb11f5ecad8533881e39d192595a312-25994e659c7b.ipa",
+      "size": 25124468
+    },
     {
       "name": "Instagram (RyukGram)",
       "bundleIdentifier": "com.burbn.instagram",
@@ -145,6 +833,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.65",
+          "buildVersion": "104",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "• 更省电，更省内存\n• 界面切换更流畅\n• 换源页面更清爽\n• 网盘与共享文件夹\n• 小说和漫画\n• 音乐\n• 看视频\n• 修复\n\n• Quieter and Lighter\n• Smoother Transitions\n• A Cleaner Switch Source\n• Cloud Drives and Shared Folders\n• Novels and Comics\n• Music\n• Watching\n• Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.65/Yingxia-1.8.65-ios.ipa",
+          "size": 262319751,
+          "sha256": "2a1fcd2af09d9d8c43dbdac80e9a2f15745ef0e8543709f7cd414db8cbd51e6c",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.64",
           "buildVersion": "103",
           "date": "2026-12-24T00:00:00-05:00",
@@ -183,16 +881,6 @@
           "size": 255200387,
           "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.58",
-          "buildVersion": "97",
-          "date": "2026-12-20T00:00:00-05:00",
-          "localizedDescription": "• “音乐”里可以听播客了\n• 歌单：调整顺序、分享，还有映匣热播\n• 相似歌曲、伴奏版和播放顺序\n• 歌词有了 Apple Music 式动效\n• iPhone 和 iPad 播放器更简洁\n• 漫画和小说\n• 点播源滑动流畅，登录信息随 iCloud 同步\n• 发现：新增 Prime Video 和迪士尼，加载失败会自动重试\n• 播放修复\n• 储存空间、消息和助手\n\n• Podcasts in Music\n• Playlists: Arrange, Share and See What's Popular\n• Similar Songs, Instrumentals and Play Order\n• Lyrics That Move Like Apple Music\n• A Simpler Player on iPhone and iPad\n• Comics and Novels\n• Sources: Smooth Scrolling and Synced Sign-ins\n• Discover: Prime Video, Disney and Fewer Try Agains\n• Player Fixes\n• Storage, Messages and the Assistant",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
-          "size": 251686438,
-          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -205,11 +893,11 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
         }
       },
-      "version": "1.8.64",
+      "version": "1.8.65",
       "versionDate": "2026-12-24T00:00:00-05:00",
-      "versionDescription": "• iPhone 和 iPad 换上新播放器控件\n• 为大屏重新设计：iPad 和 Mac\n• 直播：边看边换台\n• 收藏更好整理\n• 点播源和搜索\n• 下载、网盘视频和弹幕更快\n• 小说、漫画和音乐\n• 节日不再占位置\n• 修复\n\n• New Player Controls on iPhone and iPad\n• Made for Big Screens: iPad and Mac\n• Live TV: Change Channels Without Leaving\n• Favorites, Better Organized\n• Sources and Search\n• Faster Downloads, Drive Videos and Danmaku\n• Novels, Comics and Music\n• Holidays, Out of the Way\n• Fixes",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.64/Yingxia-1.8.64-ios.ipa",
-      "size": 261774001
+      "versionDescription": "• 更省电，更省内存\n• 界面切换更流畅\n• 换源页面更清爽\n• 网盘与共享文件夹\n• 小说和漫画\n• 音乐\n• 看视频\n• 修复\n\n• Quieter and Lighter\n• Smoother Transitions\n• A Cleaner Switch Source\n• Cloud Drives and Shared Folders\n• Novels and Comics\n• Music\n• Watching\n• Fixes",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.65/Yingxia-1.8.65-ios.ipa",
+      "size": 262319751
     },
     {
       "name": "iFly",
@@ -251,12 +939,12 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1798071344",
-          "marketingVersion": "1.0.0+1798071344",
+          "buildVersion": "1798113958",
+          "marketingVersion": "1.0.0+1798113958",
           "date": "2026-12-24T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1798071344) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798071344/iFly-1.0.0-1798071344.ipa",
-          "size": 111917433,
+          "localizedDescription": "iFly 1.0.0 (build 1798113958) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798113958/iFly-1.0.0-1798113958.ipa",
+          "size": 112094613,
           "minOSVersion": "17.4"
         }
       ],
@@ -266,9 +954,9 @@
       },
       "version": "1.0.0",
       "versionDate": "2026-12-24T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1798071344) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798071344/iFly-1.0.0-1798071344.ipa",
-      "size": 111917433
+      "versionDescription": "iFly 1.0.0 (build 1798113958) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798113958/iFly-1.0.0-1798113958.ipa",
+      "size": 112094613
     },
     {
       "name": "TwinDesk",
@@ -304,11 +992,11 @@
       "versions": [
         {
           "version": "3.4.1",
-          "buildVersion": "155",
+          "buildVersion": "159",
           "date": "2026-12-24T00:00:00-05:00",
           "localizedDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
           "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-          "size": 5707205,
+          "size": 5708407,
           "minOSVersion": "16.0"
         },
         {
@@ -364,7 +1052,32 @@
       "versionDate": "2026-12-24T00:00:00-05:00",
       "versionDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
       "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-      "size": 5707205
+      "size": 5708407
+    },
+    {
+      "name": "Mornye",
+      "bundleIdentifier": "com.zarz.mornye",
+      "developerName": "zarzet",
+      "localizedDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.\n\nSource: Mornye Source",
+      "iconURL": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/images/logo.png",
+      "versions": [
+        {
+          "version": "5.6.0",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
+          "size": 41835656
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.6.0",
+      "versionDate": "2026-12-24T00:00:00-05:00",
+      "versionDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
+      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
+      "size": 41835656
     },
     {
       "name": "Provenance Alpha",
@@ -522,162 +1235,6 @@
       "versionDate": "2026-12-23T23:26:11-05:00",
       "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa",
       "size": 13815977
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1627",
-          "date": "2026-12-23T23:24:04-05:00",
-          "localizedDescription": "iCube nightly #1627 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1627.ipa",
-          "size": 146726272,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-23T23:24:04-05:00",
-      "versionDescription": "iCube nightly #1627 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1627.ipa",
-      "size": 146726272
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "0.2.236-og",
-          "buildVersion": "236",
-          "date": "2026-12-23T22:20:19-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.236-og/Madeira.Nightly.236.og.ipa",
-          "size": 413406178,
-          "sha256": "b938ad03bbb78996843682af0367c55760ad382fa3725b34762675f591dfe879"
-        },
-        {
-          "version": "0.2.235-og",
-          "buildVersion": "235",
-          "date": "2026-12-23T17:05:27-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.235-og/Madeira.Nightly.235.og.ipa",
-          "size": 405524873,
-          "sha256": "c54cba24888e92503ae370a262625e800d4db8a3e2db315e1d5a74d845429610"
-        },
-        {
-          "version": "0.2.234-og",
-          "buildVersion": "234",
-          "date": "2026-12-23T10:26:07-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.234-og/Madeira.Nightly.234.og.ipa",
-          "size": 402645229,
-          "sha256": "cb26c7cb31fbec62781e2db951a8fcdfc05235f58d6421632b18d420a77b4f76"
-        },
-        {
-          "version": "0.2.233-xbox-2",
-          "buildVersion": "233",
-          "date": "2026-12-23T08:26:37-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-2/Madeira.Nightly.0.2.233.Xbox.2.ipa",
-          "size": 402463011,
-          "sha256": "438403d38dc1fab90c4706aacfa4910323306e657c06c2f5f6f589f7916a61d7"
-        },
-        {
-          "version": "0.2.233-xbox-1",
-          "buildVersion": "233",
-          "date": "2026-12-23T00:08:14-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-1/Madeira.Nightly.0.2.233.Xbox.1.ipa",
-          "size": 402454496,
-          "sha256": "2141262b91f6647cffcde1227ecdc90055d4a04b2133818a0b5e1d3bc8262f37"
-        },
-        {
-          "version": "0.2.233-og",
-          "buildVersion": "233",
-          "date": "2026-12-22T21:41:13-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-og/Madeira.Nightly.233.og.ipa",
-          "size": 397513957,
-          "sha256": "29508970425f1699cd232a2b7141ad5e4e4382757660f35748e9d33e3274263e"
-        },
-        {
-          "version": "0.2.232-og",
-          "buildVersion": "232",
-          "date": "2026-12-22T16:13:35-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
-          "size": 397394889,
-          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1"
-        },
-        {
-          "version": "0.2.231-og",
-          "buildVersion": "231",
-          "date": "2026-12-22T11:27:33-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
-          "size": 366628643,
-          "sha256": "9d126c2189cc46c188db1f72473a66c7f08e51b844843a52a3ed9b6ed557062c"
-        },
-        {
-          "version": "0.2.230-og",
-          "buildVersion": "230",
-          "date": "2026-12-22T05:31:06-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
-          "size": 366405722,
-          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb"
-        },
-        {
-          "version": "xbox-test-4",
-          "buildVersion": "227",
-          "date": "2026-12-22T04:00:42-05:00",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
-          "size": 370252987,
-          "sha256": "ae51d7cfa4c6597b87d3b29a950e8ad68e6e48624d4b4ebbde1c2679025fb6bc"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.2.236-og",
-      "versionDate": "2026-12-23T22:20:19-05:00",
-      "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.236-og/Madeira.Nightly.236.og.ipa",
-      "size": 413406178
     },
     {
       "name": "ZYX",
@@ -1164,82 +1721,6 @@
       "versionDate": "2026-12-23T18:55:05-05:00",
       "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.3-build296/ALink-Apps-Plus-1.3.3-build296.ipa",
       "size": 579383981
-    },
-    {
-      "name": "Horizon PE",
-      "bundleIdentifier": "dev.horizon.pocketedition",
-      "developerName": "shopifygav222",
-      "subtitle": "Horizon ios port made with much better controls and care.",
-      "localizedDescription": "Horizon ios port made with much better controls and care.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.horizon.pocketedition-082f097ed6bc.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.1.6",
-          "buildVersion": "421",
-          "date": "2026-12-23T18:10:22-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
-          "size": 55936918,
-          "sha256": "b0abb82b3c6805dce6bc88275f1b42ad1435ac2945fd25edb5583c433fcdda46"
-        },
-        {
-          "version": "v1.1.5",
-          "buildVersion": "410",
-          "date": "2026-12-20T00:16:53-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
-          "size": 55808647,
-          "sha256": "fa40cfaa837111adb49d96b04fffb141acda303c63dcc9037a79202a1e81a276"
-        },
-        {
-          "version": "v1.1.4",
-          "buildVersion": "357",
-          "date": "2026-12-02T18:54:19-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.4/HorizonPE-1.1.4.ipa",
-          "size": 55629460,
-          "sha256": "36c5b722c5e0c1edbcfaeb29953fdb35fa3d78875816163abc019fe128e692cb"
-        },
-        {
-          "version": "v1.1.3",
-          "buildVersion": "347",
-          "date": "2026-12-02T01:36:59-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.3/HorizonPE-1.1.3.ipa",
-          "size": 55631339,
-          "sha256": "a77b59c5e57104786da9942788b217a5b58d91e3d4db4b4a7da39c0e3c15a490"
-        },
-        {
-          "version": "v1.1.2",
-          "buildVersion": "331",
-          "date": "2026-12-01T03:39:43-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.2/HorizonPE-1.1.2.ipa",
-          "size": 55638766,
-          "sha256": "224b77d6a891c14156c65e5da31fe69a39d8698bf15b7e9e67750f3826ccd3bb"
-        },
-        {
-          "version": "v1.1.1",
-          "buildVersion": "280",
-          "date": "2026-11-28T00:49:43-05:00",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.1/HorizonPE-1.1.1.ipa",
-          "size": 55561586,
-          "sha256": "e16665320bd59cada63b9281c7301beb13a175f1d9f3619a32cac1f633faab06"
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "237",
-          "date": "2026-11-26T23:24:09-05:00",
-          "localizedDescription": "**Horizon Pocket Edition 1.1.0: a much newer game engine, better touch controls, and mods from the catalog built into the app for you.**",
-          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.0/HorizonPE-1.1.0.ipa",
-          "size": 55572676,
-          "sha256": "082f097ed6bc33435c905e54ae9811adb7324d55073ca2f97634d568a933cb1b"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.1.6",
-      "versionDate": "2026-12-23T18:10:22-05:00",
-      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
-      "size": 55936918
     },
     {
       "name": "NekoSurf",
@@ -3545,105 +4026,6 @@
       "size": 24562638
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "GitHub project request: pxx917144686/APP.",
-      "localizedDescription": "GitHub project request: pxx917144686/APP.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pxx917144686.App-2f9f54d5a495.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "3.3.0",
-          "buildVersion": "1",
-          "date": "2026-12-22T04:21:21-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-          "size": 70074513,
-          "sha256": "0f5143f8e3851acb8c3150dbfea957ace0531e30198ab297bc0a7571a36490e3"
-        },
-        {
-          "version": "3.2.9",
-          "buildVersion": "1",
-          "date": "2026-12-21T23:48:11-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
-          "size": 70114894,
-          "sha256": "4d6ac6f1618414bd0894dfa149a578ae88d59c7d32d0f6c898ddb304134b5a47"
-        },
-        {
-          "version": "3.2.8",
-          "buildVersion": "1",
-          "date": "2026-12-21T12:31:01-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-          "size": 70067686,
-          "sha256": "a7eb8f81541d040cc50712bf929a571a40329fdaff9a9d75f223cca7e9853811"
-        },
-        {
-          "version": "3.2.7",
-          "buildVersion": "1",
-          "date": "2026-12-20T22:26:03-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
-          "size": 70386762,
-          "sha256": "3b4294f8a661d1d75c82f73e91bf0fc20f296a72e919e7983e723436d652ddf5"
-        },
-        {
-          "version": "3.2.6",
-          "buildVersion": "1",
-          "date": "2026-12-20T09:50:23-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
-          "size": 70396121,
-          "sha256": "39668abafa99fa753cfd49f7c56458b4819ef31877f4dc0421a51253159a5be5"
-        },
-        {
-          "version": "3.2.5",
-          "buildVersion": "1",
-          "date": "2026-12-19T18:44:18-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
-          "size": 70327636,
-          "sha256": "121fa3835d3e84f96b8fe5ee046f09fd0ef585e1eb736e53a2a16d16cbd76811"
-        },
-        {
-          "version": "3.2.4",
-          "buildVersion": "1",
-          "date": "2026-12-18T22:56:37-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
-          "size": 70320106,
-          "sha256": "156bb49974c024080a8c292ced2134de876a0a7f960d3d79db65d8cabb0209e0"
-        },
-        {
-          "version": "3.2.3",
-          "buildVersion": "1",
-          "date": "2026-12-18T09:55:37-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
-          "size": 75418082,
-          "sha256": "2e645bf8305f54e9c03bf2a4b12cc79e28a4e27a9acad29d66fa0dabbf7d53ad"
-        },
-        {
-          "version": "3.2.2",
-          "buildVersion": "1",
-          "date": "2026-12-17T19:47:00-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
-          "size": 75436904,
-          "sha256": "047d5afb9218813161bfb27f07edf1e696f3e7a4ec3fa2df4ff1941defdd05eb"
-        },
-        {
-          "version": "3.2.1",
-          "buildVersion": "1",
-          "date": "2026-12-17T07:59:40-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
-          "size": 75207197,
-          "sha256": "145b2739a81dede01af87117ad2a074f96983395b7a8431addae7792d445d2bc"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.3.0",
-      "versionDate": "2026-12-22T04:21:21-05:00",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-      "size": 70074513
-    },
-    {
       "name": "VeneraNext",
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "Cyril Peng",
@@ -5251,105 +5633,6 @@
       "size": 91007343
     },
     {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "localizedDescription": "SideInstaller\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
-      "tintColor": "#FF2D55",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v2.6.0",
-          "buildVersion": "1",
-          "date": "2026-12-20T13:52:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.6.0-25a2f47785e1.ipa",
-          "size": 13030842,
-          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346"
-        },
-        {
-          "version": "v2.5.0",
-          "buildVersion": "1",
-          "date": "2026-12-10T06:15:15-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
-          "size": 12088921,
-          "sha256": "0f684287ff18635673c1df88bc355944ca88edf0ed62703b099b386f402b24bf"
-        },
-        {
-          "version": "v2.4.2",
-          "buildVersion": "1",
-          "date": "2026-12-07T04:15:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
-          "size": 12014652,
-          "sha256": "fefb1eb935a8f0e11f1a821fd7cdf97bdc76f60783bcd5554aa25d84bb4f6385"
-        },
-        {
-          "version": "v2.4.1",
-          "buildVersion": "1",
-          "date": "2026-12-04T03:36:13-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
-          "size": 11996821,
-          "sha256": "620a204073f98705288ad9d29e4b61d312a3579d7daef83fc8d6dc0adcb0627b"
-        },
-        {
-          "version": "v2.4.0",
-          "buildVersion": "1",
-          "date": "2026-11-30T17:11:26-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
-          "size": 11989802,
-          "sha256": "197548951227d01af31a3b40015084fdd90da712247b50136d83cf2465ff4f32"
-        },
-        {
-          "version": "v2.1.0",
-          "buildVersion": "1",
-          "date": "2026-11-16T13:27:35-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
-          "size": 10860622,
-          "sha256": "5b69089fa88d00d18c4ae8ce8ed5d665d8a15220e06aad953b13446cb3d4a529"
-        },
-        {
-          "version": "v2.0.1",
-          "buildVersion": "1",
-          "date": "2026-11-12T15:00:38-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
-          "size": 10770716,
-          "sha256": "7637cdf901bfd7d8c553530065852c8d1cca5019a706709227ab7ec673cfadc0"
-        },
-        {
-          "version": "v2.0.0",
-          "buildVersion": "1",
-          "date": "2026-11-12T11:22:11-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
-          "size": 10634541,
-          "sha256": "f07738dc8bd16607bcf150a131c730e77b0f1c539bdcf857aaa565c2f8db182e"
-        },
-        {
-          "version": "v1.7.0",
-          "buildVersion": "1",
-          "date": "2026-11-09T12:55:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
-          "size": 10739837,
-          "sha256": "47b88cb666a400a51e8f3fc601c07a8299a384bb4685e7287d59d131152cbeb1"
-        },
-        {
-          "version": "v1.6.5",
-          "buildVersion": "1",
-          "date": "2026-11-02T17:21:12-05:00",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
-          "size": 10380171,
-          "sha256": "0ae47fc35e8024d14438feccfb5e990851a15795494fe6b6f7aa8afe2dc4a4e2"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v2.6.0",
-      "versionDate": "2026-12-20T13:52:22-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.6.0-25a2f47785e1.ipa",
-      "size": 13030842
-    },
-    {
       "name": "Neroli",
       "bundleIdentifier": "org.jmillz269.neroli",
       "developerName": "JMillz269",
@@ -5648,90 +5931,6 @@
       "versionDate": "2026-12-20T06:08:48-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.20-81ef4afd57a9.ipa",
       "size": 43185569
-    },
-    {
-      "name": "IPA WATCH",
-      "bundleIdentifier": "org.ipawatch.app",
-      "developerName": "ahalotaibi",
-      "subtitle": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases",
-      "localizedDescription": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.ipawatch.app-512c14ab13d2.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.3.7",
-          "buildVersion": "1",
-          "date": "2026-12-20T03:15:20-05:00",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
-          "size": 10948741,
-          "sha256": "19e2dbd943a598c03a7d70897c2fdd986a79037081fd69c35aa13703fd7784b6"
-        },
-        {
-          "version": "v1.3.6",
-          "buildVersion": "1",
-          "date": "2026-12-16T07:15:59-05:00",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
-          "size": 6921220,
-          "sha256": "454313c79addb7a8236c3734863b10a402e1148301c8ba05d42e8b2ca2d38fd1"
-        },
-        {
-          "version": "v1.3.5",
-          "buildVersion": "1",
-          "date": "2026-12-15T00:57:07-05:00",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
-          "size": 6871426,
-          "sha256": "a8fd58324563a0e0e1130c029d0c2f924021ed9cab7c01fd723802957a54d7b0"
-        },
-        {
-          "version": "v1.3.4",
-          "buildVersion": "90",
-          "date": "2026-12-13T06:28:51-05:00",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
-          "size": 6591045,
-          "sha256": "dbe59dd7ad21c357a744cb7f3300f97416bec89533a20ac5c29f50db6d4c3a5e"
-        },
-        {
-          "version": "v1.3.3",
-          "buildVersion": "76",
-          "date": "2026-12-12T06:13:45-05:00",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
-          "size": 6633185,
-          "sha256": "73aee1aa46e4511056eecb372432b43f15dd1826fc66800388401cce93b52d3d"
-        },
-        {
-          "version": "v1.3.1",
-          "buildVersion": "65",
-          "date": "2026-12-10T00:01:42-05:00",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.1/IPA-Watch-1.3.1-build-65-unsigned.ipa",
-          "size": 6416438,
-          "sha256": "969561d283e87f29c38c63322728688d60b574508ca67271f2a7a1348e4176bb"
-        },
-        {
-          "version": "v1.3.0",
-          "buildVersion": "53",
-          "date": "2026-12-08T22:30:17-05:00",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.0/IPA-Watch-1.3.0-build-53-unsigned.ipa",
-          "size": 4144185,
-          "sha256": "9dd761bd4925bb8cad00e2a5ee219035ac92cbc7d48cb7fedbca15bf7b3c80fe"
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "42",
-          "date": "2026-12-06T00:49:13-05:00",
-          "localizedDescription": "## What's new",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.1.0/IPA-Watch-1.1.0-build-42-unsigned.ipa",
-          "size": 3443130,
-          "sha256": "512c14ab13d219091cbd6bb7b0802549f37cd9220f24c5d1e8bcc8c3773d7881"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.3.7",
-      "versionDate": "2026-12-20T03:15:20-05:00",
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
-      "size": 10948741
     },
     {
       "name": "CarCanvas",
@@ -6797,104 +6996,6 @@
       "size": 9576766
     },
     {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "localizedDescription": "PiliPlus\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.piliplus-6cccd84c5459.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "72422c23d816e7d0b227f43f8917b04a1e2c2dd2",
-          "buildVersion": "5689",
-          "date": "2026-12-18T02:01:47-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-72422c23d816e7d0b227f43f8917b04a1e2c2dd2-728f985227e4.ipa",
-          "size": 25125360,
-          "sha256": "728f985227e4bfd861275bcde9c2d5ceddc8d3fe22afbe1a6b4b0b24dd266959"
-        },
-        {
-          "version": "7929ad2322678278d5e88df0736b3871af00a8aa",
-          "buildVersion": "5681",
-          "date": "2026-12-14T23:14:11-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7929ad2322678278d5e88df0736b3871af00a8aa-1785f099796a.ipa",
-          "size": 25117101,
-          "sha256": "1785f099796a4dce3639ea90a9f3cc5ffcc99e21c3a27a32661b973463f07ed8"
-        },
-        {
-          "version": "d1fdfa18618360f85386334789d20c58a169647a",
-          "buildVersion": "5680",
-          "date": "2026-12-13T23:42:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
-          "size": 25119556,
-          "sha256": "6e6319ca4f1e22487e1827fb4667679c91b46e3cebeb3b39555f835bab649a47"
-        },
-        {
-          "version": "1002a58fa27e106e74615b6176ef88e10ae37633",
-          "buildVersion": "5679",
-          "date": "2026-12-13T23:30:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1002a58fa27e106e74615b6176ef88e10ae37633-58c952c366bf.ipa",
-          "size": 25119422,
-          "sha256": "58c952c366bfc9954a75da015a203bb98197780f376da2306193e7478beae3d3"
-        },
-        {
-          "version": "cc14046fe1af6a1722e3929fa44e835d1a82ef5e",
-          "buildVersion": "5674",
-          "date": "2026-12-13T04:52:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cc14046fe1af6a1722e3929fa44e835d1a82ef5e-cc70eafc1d15.ipa",
-          "size": 25109623,
-          "sha256": "cc70eafc1d15d93f483e6effd10716f07545dc9fac2e71d4357a781db9759974"
-        },
-        {
-          "version": "2.2.1",
-          "buildVersion": "5655",
-          "date": "2026-11-14T03:14:54-05:00",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-          "size": 25053075,
-          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79"
-        },
-        {
-          "version": "9999f21d4ad638e5190a84dd4648a89f7cadbce7",
-          "buildVersion": "5651",
-          "date": "2026-11-13T08:01:28-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-9999f21d4ad638e5190a84dd4648a89f7cadbce7-c36c11b08e74.ipa",
-          "size": 25080117,
-          "sha256": "c36c11b08e74af826c883d0668d284617d64026c901ecfa31c1c16f4e1643db8"
-        },
-        {
-          "version": "915276c87db37e5f361f5d30a0ed5dfe5ed7563a",
-          "buildVersion": "5649",
-          "date": "2026-11-12T03:27:08-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-915276c87db37e5f361f5d30a0ed5dfe5ed7563a-23191159703a.ipa",
-          "size": 25082755,
-          "sha256": "23191159703a03588da56ca779d4e06f66adf32d54befb2cc55f8a372effe393"
-        },
-        {
-          "version": "bd93f479262637f03a91efbbd05b660b194e0943",
-          "buildVersion": "5640",
-          "date": "2026-11-10T07:22:01-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-bd93f479262637f03a91efbbd05b660b194e0943-121fa34378a0.ipa",
-          "size": 25029882,
-          "sha256": "121fa34378a03f37ecdae600b3d99b120cc09ac615ccefa6e14c7716d212c4e1"
-        },
-        {
-          "version": "c5cd0f281a9dca98b3017c2b3ec312f965ace05d",
-          "buildVersion": "5640",
-          "date": "2026-11-10T04:35:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c5cd0f281a9dca98b3017c2b3ec312f965ace05d-15829d053ffd.ipa",
-          "size": 25028027,
-          "sha256": "15829d053ffdcabee53ca24a7e4465f62c95ccf2a49cc24aa8bedd1f17345c88"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "72422c23d816e7d0b227f43f8917b04a1e2c2dd2",
-      "versionDate": "2026-12-18T02:01:47-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-72422c23d816e7d0b227f43f8917b04a1e2c2dd2-728f985227e4.ipa",
-      "size": 25125360
-    },
-    {
       "name": "BuildBox",
       "bundleIdentifier": "com.mikevillarroel.buildbox",
       "developerName": "MikeBuilds",
@@ -7139,31 +7240,6 @@
       "versionDescription": "VortX can start loading the next episode with six minutes left. Play Next and the countdown use the same prepared video. This beta also fixes an Apple TV playback crash, improves Skip Intro and makes player controls easier to read.",
       "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-tvOS-v0.5.8-beta.3-ci.ipa",
       "size": 74406387
-    },
-    {
-      "name": "Mornye",
-      "bundleIdentifier": "com.zarz.mornye",
-      "developerName": "zarzet",
-      "localizedDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.\n\nSource: Mornye Source",
-      "iconURL": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/assets/images/logo.png",
-      "versions": [
-        {
-          "version": "5.5.5",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
-          "size": 39977719
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.5.5",
-      "versionDate": "2026-12-18T00:00:00-05:00",
-      "versionDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
-      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
-      "size": 39977719
     },
     {
       "name": "Venera",
@@ -8789,6 +8865,38 @@
       "size": 17399661
     },
     {
+      "name": "RyukSign",
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "developerName": "faroukbmiled",
+      "subtitle": "On-device iOS app signer and installer.",
+      "localizedDescription": "RyukSign is an on-device app signer and installer for iOS, derived from Feather (by claration). Sign and install apps with a .p12 / .mobileprovision pair, manage tweaks (.dylib/.deb/.framework/.bundle/.appex), transfer files over HTTP/WebDAV, and track app updates — entirely on-device.\n\nSource: RyukSign Repository",
+      "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/repo-icon.png",
+      "tintColor": "#C96FAD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "date": "2026-12-15T16:48:57-05:00",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+          "size": 22798634
+        },
+        {
+          "version": "4.4.0",
+          "date": "2026-12-10T03:58:18-05:00",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "size": 22580668
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.5.0",
+      "versionDate": "2026-12-15T16:48:57-05:00",
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+      "size": 22798634
+    },
+    {
       "name": "Nsfmw ios",
       "bundleIdentifier": "com.bep1s.nfsmwios",
       "developerName": "erdogan-k",
@@ -8816,66 +8924,6 @@
       "versionDescription": "PAL Europe (English, \\pal_eu\\, \\default.xex\\ SHA-256 \\e2ea2ff1...\\) build of NFSMW Recompiled for iOS v0.6.2, with bundled \\NativeShaders\\ and \\HudUpscale.mlmodelc\\.",
       "downloadURL": "https://github.com/erdogan-k/nfsmw-ios/releases/download/v0.6.2-pal-eu/NFSMW-PAL-EU-0.6.2.ipa",
       "size": 30800476
-    },
-    {
-      "name": "Tools for Autodarts",
-      "bundleIdentifier": "com.boltapi.autodarts-tools",
-      "developerName": "Tobias Thiele",
-      "subtitle": "Enhance your Autodarts experience",
-      "localizedDescription": "Tools for Autodarts is a browser extension that enhances your gaming experience on autodarts.com. It adds numerous quality-of-life features, customization options, and advanced functionality to make your Autodarts experience more enjoyable and personalized.\n\nSource: Autodarts Tools Source",
-      "iconURL": "https://i.imgur.com/I4ZLN8l.png",
-      "tintColor": "#6156E2",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "3.6.0",
-          "buildVersion": "2026121501",
-          "date": "2026-12-15T04:48:50-05:00",
-          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
-          "size": 14261124,
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "3.5.0",
-          "buildVersion": "2026120701",
-          "date": "2026-12-07T05:28:48-05:00",
-          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
-          "size": 14228315,
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "3.4.0",
-          "buildVersion": "2026102001",
-          "date": "2026-10-20T04:07:15-04:00",
-          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
-          "size": 14187295,
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "3.3.0",
-          "buildVersion": "2026100501",
-          "date": "2026-10-05T04:40:52-04:00",
-          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
-          "size": 14119463,
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "3.2.0",
-          "buildVersion": "2026100301",
-          "date": "2026-10-03T12:47:30-04:00",
-          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
-          "size": 14069358,
-          "minOSVersion": "15.6"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.6.0",
-      "versionDate": "2026-12-15T04:48:50-05:00",
-      "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/latest/download/autodarts-tools-ios.ipa",
-      "size": 14261124
     },
     {
       "name": "keyreach",
@@ -11064,32 +11112,6 @@
       "versionDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.",
       "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
       "size": 6845016
-    },
-    {
-      "name": "RyukSign",
-      "bundleIdentifier": "ryuk2.anoxclan.com",
-      "developerName": "faroukbmiled",
-      "subtitle": "On-device iOS app signer and installer.",
-      "localizedDescription": "RyukSign is an on-device app signer and installer for iOS, derived from Feather (by claration). Sign and install apps with a .p12 / .mobileprovision pair, manage tweaks (.dylib/.deb/.framework/.bundle/.appex), transfer files over HTTP/WebDAV, and track app updates — entirely on-device.\n\nSource: RyukSign Repository",
-      "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/repo-icon.png",
-      "tintColor": "#C96FAD",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "4.4.0",
-          "date": "2026-12-10T03:58:18-05:00",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
-          "size": 22580668
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.4.0",
-      "versionDate": "2026-12-10T03:58:18-05:00",
-      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
-      "size": 22580668
     },
     {
       "name": "lsx4",

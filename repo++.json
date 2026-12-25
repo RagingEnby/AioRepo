@@ -1,12 +1,37 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/25/26 08:09] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/25/26 17:31] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Uplens",
+      "bundleIdentifier": "app.uplens",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
+      "versions": [
+        {
+          "version": "4.5.2",
+          "date": "2026-12-25T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 179615533
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.5.2",
+      "versionDate": "2026-12-25T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 179615533
+    },
     {
       "name": "DtdSounds",
       "bundleIdentifier": "com.dtd.aroundu",
@@ -4254,31 +4279,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Swiftgram_13.5_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 102003797
-    },
-    {
-      "name": "Uplens",
-      "bundleIdentifier": "app.uplens",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
-      "versions": [
-        {
-          "version": "4.5.1",
-          "date": "2026-12-12T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 179510135
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.5.1",
-      "versionDate": "2026-12-12T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 179510135
     },
     {
       "name": "RunGo",

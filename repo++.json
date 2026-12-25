@@ -1,12 +1,87 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/24/26 17:32] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/25/26 08:09] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "DtdSounds",
+      "bundleIdentifier": "com.dtd.aroundu",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-25T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/DtdSounds_2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 189528596
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.7",
+      "versionDate": "2026-12-25T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/DtdSounds_2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 189528596
+    },
+    {
+      "name": "SimplyDraw",
+      "bundleIdentifier": "com.joytunes.Draw",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "versions": [
+        {
+          "version": "1.35.0",
+          "date": "2026-12-25T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/SimplyDraw_1.35.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 104958107
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.35.0",
+      "versionDate": "2026-12-25T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/SimplyDraw_1.35.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 104958107
+    },
+    {
+      "name": "Wallcraft",
+      "bundleIdentifier": "com.wallpaperscraft.wallpapers",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png",
+      "versions": [
+        {
+          "version": "3.45",
+          "date": "2026-12-25T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Wallcraft_3.45_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 130061827
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.45",
+      "versionDate": "2026-12-25T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Wallcraft_3.45_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 130061827
+    },
     {
       "name": "GentlerStreak",
       "bundleIdentifier": "app.gentler.activity",
@@ -992,31 +1067,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/FitnessAI_26.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 107920183
-    },
-    {
-      "name": "SimplyDraw",
-      "bundleIdentifier": "com.joytunes.Draw",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
-      "versions": [
-        {
-          "version": "1.33.0",
-          "date": "2026-12-22T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/SimplyDraw_1.33.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 71495692
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.33.0",
-      "versionDate": "2026-12-22T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/SimplyDraw_1.33.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 71495692
     },
     {
       "name": "Lyfta",
@@ -5892,31 +5942,6 @@
       "size": 122408755
     },
     {
-      "name": "Wallcraft",
-      "bundleIdentifier": "com.wallpaperscraft.wallpapers",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png",
-      "versions": [
-        {
-          "version": "3.44",
-          "date": "2026-11-23T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2026/Wallcraft_3.44_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 130057815
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.44",
-      "versionDate": "2026-11-23T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2026/Wallcraft_3.44_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 130057815
-    },
-    {
       "name": "CLIME",
       "bundleIdentifier": "com.apalonapps.radarfree",
       "developerName": "Unknown",
@@ -6616,31 +6641,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-10-2026/DesignLab_5.57.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 115948511
-    },
-    {
-      "name": "DtdSounds",
-      "bundleIdentifier": "com.dtd.aroundu",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
-      "versions": [
-        {
-          "version": "2.6",
-          "date": "2026-10-24T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/DtdSounds_2.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 188431708
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.6",
-      "versionDate": "2026-10-24T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/DtdSounds_2.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 188431708
     },
     {
       "name": "UpNote",

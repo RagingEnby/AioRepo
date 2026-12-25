@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/24/26 17:32] Every single repo I could find, united.",
+  "subtitle": "[12/24/26 23:51] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -16,6 +16,519 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "localizedDescription": "3uFPSync-iOS\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "eaae95a78abe4ba16be5c3515637733434882a52",
+          "buildVersion": "1",
+          "date": "2026-12-24T23:21:17-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-eaae95a78abe4ba16be5c3515637733434882a52-66a4db408e8b.ipa",
+          "size": 6882489,
+          "sha256": "66a4db408e8b5da001e1c2cf9a7496f96baa498d4890c84f7a5a9c37fbe152d9"
+        },
+        {
+          "version": "29d210bd577fbfa14573e571ff1fa8a9236ead68",
+          "buildVersion": "12",
+          "date": "2026-12-22T06:31:31-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-29d210bd577fbfa14573e571ff1fa8a9236ead68-cfdca7d016cb.ipa",
+          "size": 6034256,
+          "sha256": "cfdca7d016cb25907937939733df611854399b7dc07641ffbedf2d38090761f5"
+        },
+        {
+          "version": "3aec71f5d67ad436af03bc45b3f534fa4dedebc5",
+          "buildVersion": "11",
+          "date": "2026-12-22T06:17:42-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-3aec71f5d67ad436af03bc45b3f534fa4dedebc5-0a800825dfcb.ipa",
+          "size": 6033899,
+          "sha256": "0a800825dfcb1b7324017dabbd1a0d3849ace6de9835d3317bd5401ee4953653"
+        },
+        {
+          "version": "b72d0321aac61e515e3944b6d43b1eace7612d73",
+          "buildVersion": "10",
+          "date": "2026-12-22T06:10:20-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-b72d0321aac61e515e3944b6d43b1eace7612d73-813aaa8ad82d.ipa",
+          "size": 6033970,
+          "sha256": "813aaa8ad82d4108a819e950fb42823e861e35bf680da13b2b161dd07b229571"
+        },
+        {
+          "version": "e559e7cc16c766d70fa6f715526c4e47e136bea6",
+          "buildVersion": "9",
+          "date": "2026-12-22T05:59:44-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e559e7cc16c766d70fa6f715526c4e47e136bea6-14c34634bd0d.ipa",
+          "size": 6033920,
+          "sha256": "14c34634bd0db0305f8fdf82429b6855d9a85ecfbbf718c28429299a81ec2346"
+        },
+        {
+          "version": "96dcafc80c14b84092bfd780d79236df0946bc7c",
+          "buildVersion": "8",
+          "date": "2026-12-22T05:26:42-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96dcafc80c14b84092bfd780d79236df0946bc7c-938e1431dab7.ipa",
+          "size": 6033922,
+          "sha256": "938e1431dab7e2c8c82b67619576253f7ae30a68bd2893b896a2c04b21790917"
+        },
+        {
+          "version": "bc01020913357f7ae858fb3db6d4c73acefd3923",
+          "buildVersion": "7",
+          "date": "2026-12-22T04:42:25-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-bc01020913357f7ae858fb3db6d4c73acefd3923-41e8b5f36ea3.ipa",
+          "size": 6033415,
+          "sha256": "41e8b5f36ea381350dee050fe0c46af51eec31932e1a59b8a6bb9ba83ec0e89f"
+        },
+        {
+          "version": "1.0.6",
+          "buildVersion": "6",
+          "date": "2026-12-21T11:20:45-05:00",
+          "localizedDescription": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "size": 6033058,
+          "sha256": "f95529508f76613456ea3c97919addc9bd99a50d8f26d6ec74aef0412cdaaf17"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "eaae95a78abe4ba16be5c3515637733434882a52",
+      "versionDate": "2026-12-24T23:21:17-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-eaae95a78abe4ba16be5c3515637733434882a52-66a4db408e8b.ipa",
+      "size": 6882489
+    },
+    {
+      "name": "Nuvio",
+      "bundleIdentifier": "com.nuvio.media",
+      "developerName": "NuvioMedia",
+      "localizedDescription": "Nuvio\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nuvio.media-ae4da6ce2738.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "fac7ce0a23330177d83870b7e7c062a7c99fa27c",
+          "buildVersion": "169",
+          "date": "2026-12-24T22:32:49-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-fac7ce0a23330177d83870b7e7c062a7c99fa27c-dfa61cb41d74.ipa",
+          "size": 93425280,
+          "sha256": "dfa61cb41d74484b98ff40434bec12c112448c6356b3c9b7ace37a52626fc02b"
+        },
+        {
+          "version": "1.1.0-beta.10",
+          "buildVersion": "168",
+          "date": "2026-12-21T08:17:56-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
+          "size": 93103064,
+          "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c"
+        },
+        {
+          "version": "94be015af2a91823c277a7ead3ff294dbad1d4f3",
+          "buildVersion": "168",
+          "date": "2026-12-21T02:02:01-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-94be015af2a91823c277a7ead3ff294dbad1d4f3-7e8a9fdfba4d.ipa",
+          "size": 93103064,
+          "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c"
+        },
+        {
+          "version": "1.1.0-beta.9",
+          "buildVersion": "167",
+          "date": "2026-12-15T23:45:04-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
+          "size": 92996675,
+          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
+        },
+        {
+          "version": "8f68717f403473ad4fd776fcf713b491f4370df8",
+          "buildVersion": "167",
+          "date": "2026-12-15T19:20:49-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-8f68717f403473ad4fd776fcf713b491f4370df8-2048bf139375.ipa",
+          "size": 92996675,
+          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
+        },
+        {
+          "version": "1.1.0-beta.8",
+          "buildVersion": "166",
+          "date": "2026-12-13T06:53:38-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/nuvio-1.1.0-beta.8-full-release.ipa",
+          "size": 92384695,
+          "sha256": "5f80d55895c9d0c4e1b5acaded894f56e1019f903cb8bb87cd475d657ec472b9"
+        },
+        {
+          "version": "1.1.0-beta.7",
+          "buildVersion": "165",
+          "date": "2026-12-10T11:18:20-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
+          "size": 90968450,
+          "sha256": "1bd4fd91363c8f890de5e6ad9c651b76f46065ea752372acf79f0507db0ccff4"
+        },
+        {
+          "version": "1.1.0-beta.6",
+          "buildVersion": "164",
+          "date": "2026-12-07T16:37:59-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
+          "size": 86012361,
+          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530"
+        },
+        {
+          "version": "30f3990fe1dd0edccc4d067780153c6fcf323bbb",
+          "buildVersion": "164",
+          "date": "2026-12-07T13:48:33-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-30f3990fe1dd0edccc4d067780153c6fcf323bbb-54ac878d59c1.ipa",
+          "size": 86012361,
+          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530"
+        },
+        {
+          "version": "1.1.0-beta.5",
+          "buildVersion": "163",
+          "date": "2026-12-04T13:03:13-05:00",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/nuvio-1.1.0-beta.5-full-release.ipa",
+          "size": 85799562,
+          "sha256": "8a51bc83478aa87a29f459cc38c56f99093967902b10e014357bcef5e4ece18c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "fac7ce0a23330177d83870b7e7c062a7c99fa27c",
+      "versionDate": "2026-12-24T22:32:49-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-fac7ce0a23330177d83870b7e7c062a7c99fa27c-dfa61cb41d74.ipa",
+      "size": 93425280
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
+      "localizedDescription": "GitHub project request: ResistanceTo/MiniWatts.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.zhaohe.MiniWatts-bc13785763ec.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.8.0",
+          "buildVersion": "30",
+          "date": "2026-12-24T22:29:55-05:00",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319,
+          "sha256": "c76bd0c4edb6bda2fc60618c57a413b0ae74f37826804bed22b2e7d7b0c42fcb"
+        },
+        {
+          "version": "53183884698e28ad568bb051c5da21680b188e8c",
+          "buildVersion": "30",
+          "date": "2026-12-24T22:03:31-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-53183884698e28ad568bb051c5da21680b188e8c-21cc08103ed1.ipa",
+          "size": 3533308,
+          "sha256": "21cc08103ed10942abe27767e702e817a83a10e74aeb64a4b314dffb7883c2c5"
+        },
+        {
+          "version": "c4b997ef4c9095ff28bc748da7c107dae42edf2c",
+          "buildVersion": "31",
+          "date": "2026-12-24T21:35:58-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-c4b997ef4c9095ff28bc748da7c107dae42edf2c-509812d62158.ipa",
+          "size": 3529541,
+          "sha256": "509812d62158046dd85c5c8d4f991b0db8ef162a0d291cd67ecacc8c08895798"
+        },
+        {
+          "version": "50621aa24cfabcdb11a6941548af89f968a3fed9",
+          "buildVersion": "27",
+          "date": "2026-12-21T02:53:42-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-50621aa24cfabcdb11a6941548af89f968a3fed9-612d625d1196.ipa",
+          "size": 3383904,
+          "sha256": "612d625d11965058ff10eb9c3fc72ef8a78eb3fc5f39723fcf04bd93e9b9282d"
+        },
+        {
+          "version": "43773f8df8cf6b4774c45b437cdeb81168cdf91a",
+          "buildVersion": "25",
+          "date": "2026-12-17T00:51:52-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-43773f8df8cf6b4774c45b437cdeb81168cdf91a-98d756d8b51a.ipa",
+          "size": 3517705,
+          "sha256": "98d756d8b51ac3a748475148fbc0cf99fedb1a6bc3153a87b9dfa98cb60e6776"
+        },
+        {
+          "version": "v1.7.1",
+          "buildVersion": "23",
+          "date": "2026-12-06T00:02:49-05:00",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
+          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32"
+        },
+        {
+          "version": "v1.7.0",
+          "date": "2026-11-07T03:08:32-05:00",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
+          "size": 3374224
+        },
+        {
+          "version": "0b519fda61dfd7b766d4be05fdaa2114f295d5e4",
+          "buildVersion": "22",
+          "date": "2026-11-07T02:50:35-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-zhaohe-miniwatts-c828cf18-0b519fda61dfd7b766d4be05fdaa2114f295d5e4-81d7ff1afaea.ipa",
+          "size": 3374229,
+          "sha256": "81d7ff1afaea8ef0d7b71f02d834709b327cc8a758f954091bf6bb89f8e23885"
+        },
+        {
+          "version": "v1.6.0",
+          "buildVersion": "21",
+          "date": "2026-10-26T23:11:13-04:00",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing. https://github.com/ResistanceTo/MiniWatts#install ## 改进 - **iPhone 18 Pro 高功率充电时会提示读数可能只有一半。** 在 iPhone 18 Pro 系列上用有线充电、协商功率超过 30 W 时，表盘旁会显示\"可能只读到一半\"，功率页和适配器页也会说明原因：这种情况下输入和电芯两侧的传感器都可能只测到一半功率。数值本身不做修正。 - **新增\"电量核对\"。** 充电时，App 会把电量上升的速度换算成功率，和电芯传感器在同一段时间里测到的功率对比。如果电量涨得明显比传感器测到的快（1.6 倍以上），表盘旁会显示\"读数偏低\"，并给出两边的数值；如果两边一致，会显示核对通过，上面那条\"可能只读到一半\"的提示也会隐藏。电量要上涨至少 3% 才能给出结果，通常需要几分钟。 - **传感器按 SMC key 识别，重复的读数会合并。** iOS 27 上每个传感器都会出现两份，以前只取第一份，现在取两份的平均值；发热页的列表里每个传感器也只出现一次。发热页和原始数据会在传感器名旁边标出 key（比如电池温度偏高的那个是 `TG0B`）。 - **电池能量按机型给默认值。** iPhone 18 Pro Max 为 21.75 Wh，iPhone 17 Pro Max 为 19.7 Wh，其他机型仍是 15 Wh。设置 → 电池能量 里会显示本机型的额定值，点\"使用\"即可填入。已经手动设置过的值保持不变。 - **原始数据新增\"Derived power checks\"一节。** 这一节记录半功率提示是否生效，以及电量核对的结果。 ## 修复 - 适配器：iPhone 18 Pro 高功率充电时，读数偏低不再被误判成线材或接口的问题；在无法确认读数完整时，不计算线路电阻和电流利用率。 ## 注意 - iPhone 18 Pro 高功率充电时，完整的输入功率仍然读不到：另一路充电电流没有可读的传感器。这个版本只能提示和核对，不能补上缺失的功率；这段时间的充电记录里的能量统计也仍然偏低。 - \"电量核对\"还没有在 iPhone 18 Pro 上验证过。如果你有这台手机，请在 45 W 充电、电量上涨几个百分点之后，从 设置 → 原始数据 复制导出并反馈。 - 如果你的机型不在上面的列表里，请在 设置 → 电池能量 里填入正确的数值，否则电量核对可能一直给不出结论。 - 部分发现来自 ChargeSpeed 作者在 iPhone 18 Pro Max 上的实测。 --- ## Improvements - **The iPhone 18 Pro now warns when a reading may be half.** On an iPhone 18 Pro model charging by cable on a profile above 30 W, the dial shows \"may read half\", and the Power and Adapter pages explain why: in that mode both the input and the cell sensors can see only half the power. The numbers themselves are not corrected. - **New battery level check.** While charging, the app turns the battery level's rise into watts and compares it with what the cell sensors measured over the same stretch. If the level rises much faster (1.6× or more), the dial shows \"reading low\" with both figures; if they agree, the check says so and the \"may read half\" warning is hidden. It needs at least a 3% rise, usually a few minutes. - **Sensors are identified by SMC key, and duplicate copies are merged.** iOS 27 publishes every sensor twice. The app used to take the first copy; it now averages the two, and each sensor appears once on the Thermal page. The Thermal page and Raw data show the key beside the name (the battery sensor that runs hot is `TG0B`). - **Battery energy defaults by model.** 21.75 Wh for the iPhone 18 Pro Max, 19.7 Wh for the iPhone 17 Pro Max, 15 Wh otherwise. Settings → Battery energy shows your model's rating with a \"Use\" button. A value you set yourself is kept. - **Raw data gains a \"Derived power checks\" section**, recording whether the half-reading warning applies and the battery level check's result. ## Fixes - Adapter: on an iPhone 18 Pro at high power, a low reading is no longer blamed on the cable or plugs; path resistance and current utilisation are not worked out while the reading may be incomplete. ## Notes - On an iPhone 18 Pro at high power the full input still cannot be read: the second charging path has no readable sensor. This version can warn and cross-check, not fill in the missing power, and energy totals recorded during that time are still low. - The battery level check has not been verified on an iPhone 18 Pro. If you have one, charge at 45 W, let the level rise a few percent, then copy the dump from Settings → Raw data and report it. - If your model is not in the list above, set Settings → Battery energy to its rating, or the level check may never reach a verdict. - Some of these findings come from measurements by ChargeSpeed's author on an iPhone 18 Pro Max. **Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.5.1...v1.6.0",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
+          "size": 3332420,
+          "sha256": "093f5af9b4294b985fb11ba0b45793853333a5f06792e3cbe2c2823d60c94506"
+        },
+        {
+          "version": "6213abc51f8c1b2e955066a09fb264c8f9eddd72",
+          "buildVersion": "21",
+          "date": "2026-10-26T23:10:07-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-zhaohe-miniwatts-c828cf18-6213abc51f8c1b2e955066a09fb264c8f9eddd72-093f5af9b429.ipa",
+          "size": 3332420,
+          "sha256": "093f5af9b4294b985fb11ba0b45793853333a5f06792e3cbe2c2823d60c94506"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.8.0",
+      "versionDate": "2026-12-24T22:29:55-05:00",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+      "size": 3533319
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "PiliPlus\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.piliplus-6cccd84c5459.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "d4417ea6e2abcae562282d33e23f6a5f6ec2f99d",
+          "buildVersion": "5705",
+          "date": "2026-12-24T22:22:58-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d4417ea6e2abcae562282d33e23f6a5f6ec2f99d-b81cb2f1ffe9.ipa",
+          "size": 25133763,
+          "sha256": "b81cb2f1ffe940ec5dd201e4db71249775fc6bb29dd223ce81f35573894be385"
+        },
+        {
+          "version": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
+          "buildVersion": "5702",
+          "date": "2026-12-24T02:27:17-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c9e6c2f78fb11f5ecad8533881e39d192595a312-25994e659c7b.ipa",
+          "size": 25124468,
+          "sha256": "25994e659c7b09c807ec450b474a037b9bf1a3bef9ab33c584515e72954c4656"
+        },
+        {
+          "version": "7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3",
+          "buildVersion": "5700",
+          "date": "2026-12-24T01:57:18-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3-acf3d5ae05cc.ipa",
+          "size": 25121704,
+          "sha256": "acf3d5ae05cc88d04e2198db4c5369653daeb23d371fab44b5155fe4779951dc"
+        },
+        {
+          "version": "72422c23d816e7d0b227f43f8917b04a1e2c2dd2",
+          "buildVersion": "5689",
+          "date": "2026-12-18T02:01:47-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-72422c23d816e7d0b227f43f8917b04a1e2c2dd2-728f985227e4.ipa",
+          "size": 25125360,
+          "sha256": "728f985227e4bfd861275bcde9c2d5ceddc8d3fe22afbe1a6b4b0b24dd266959"
+        },
+        {
+          "version": "7929ad2322678278d5e88df0736b3871af00a8aa",
+          "buildVersion": "5681",
+          "date": "2026-12-14T23:14:11-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7929ad2322678278d5e88df0736b3871af00a8aa-1785f099796a.ipa",
+          "size": 25117101,
+          "sha256": "1785f099796a4dce3639ea90a9f3cc5ffcc99e21c3a27a32661b973463f07ed8"
+        },
+        {
+          "version": "d1fdfa18618360f85386334789d20c58a169647a",
+          "buildVersion": "5680",
+          "date": "2026-12-13T23:42:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
+          "size": 25119556,
+          "sha256": "6e6319ca4f1e22487e1827fb4667679c91b46e3cebeb3b39555f835bab649a47"
+        },
+        {
+          "version": "1002a58fa27e106e74615b6176ef88e10ae37633",
+          "buildVersion": "5679",
+          "date": "2026-12-13T23:30:02-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1002a58fa27e106e74615b6176ef88e10ae37633-58c952c366bf.ipa",
+          "size": 25119422,
+          "sha256": "58c952c366bfc9954a75da015a203bb98197780f376da2306193e7478beae3d3"
+        },
+        {
+          "version": "cc14046fe1af6a1722e3929fa44e835d1a82ef5e",
+          "buildVersion": "5674",
+          "date": "2026-12-13T04:52:49-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cc14046fe1af6a1722e3929fa44e835d1a82ef5e-cc70eafc1d15.ipa",
+          "size": 25109623,
+          "sha256": "cc70eafc1d15d93f483e6effd10716f07545dc9fac2e71d4357a781db9759974"
+        },
+        {
+          "version": "2.2.1",
+          "buildVersion": "5655",
+          "date": "2026-11-14T03:14:54-05:00",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79"
+        },
+        {
+          "version": "9999f21d4ad638e5190a84dd4648a89f7cadbce7",
+          "buildVersion": "5651",
+          "date": "2026-11-13T08:01:28-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-9999f21d4ad638e5190a84dd4648a89f7cadbce7-c36c11b08e74.ipa",
+          "size": 25080117,
+          "sha256": "c36c11b08e74af826c883d0668d284617d64026c901ecfa31c1c16f4e1643db8"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "d4417ea6e2abcae562282d33e23f6a5f6ec2f99d",
+      "versionDate": "2026-12-24T22:22:58-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d4417ea6e2abcae562282d33e23f6a5f6ec2f99d-b81cb2f1ffe9.ipa",
+      "size": 25133763
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8",
+          "buildVersion": "306",
+          "date": "2026-12-24T20:02:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8-7211c39db81c.ipa",
+          "size": 277041302,
+          "sha256": "7211c39db81c4ca440ee6bc47dae0c983544a00f2b631ef4166c8a0e53f08a2d"
+        },
+        {
+          "version": "2b0cafa4503b13373d3b4dfa27b46c9868b70417",
+          "buildVersion": "306",
+          "date": "2026-12-24T19:22:14-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-2b0cafa4503b13373d3b4dfa27b46c9868b70417-dd6940370365.ipa",
+          "size": 277041284,
+          "sha256": "dd69403703659f36f2376d42c72de4ceaca4e51507dae1a36b892fee431be87c"
+        },
+        {
+          "version": "v0.3.6",
+          "buildVersion": "306",
+          "date": "2026-12-24T18:35:44-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
+          "sha256": "3e086fa239eae50a995959fbfabc762adc77a18142a05e3238857fe928cf64f6"
+        },
+        {
+          "version": "cb1374f7b3113c0896a2f5f2cfbf7918a94ae224",
+          "buildVersion": "306",
+          "date": "2026-12-24T17:31:21-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-cb1374f7b3113c0896a2f5f2cfbf7918a94ae224-f9d84b1550a7.ipa",
+          "size": 277041062,
+          "sha256": "f9d84b1550a769bbe5eb429736f35dbc4c531ebf33b75a82c977b2ee1b8fa99c"
+        },
+        {
+          "version": "f49b4acec62e02991441abe5592e42a11f604687",
+          "buildVersion": "304",
+          "date": "2026-12-24T11:44:47-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-f49b4acec62e02991441abe5592e42a11f604687-6fac4f9de209.ipa",
+          "size": 276668539,
+          "sha256": "6fac4f9de209c9db028ce53b2a4f55eaea276519789e76df615dd4d7ca6afe42"
+        },
+        {
+          "version": "v0.3.4",
+          "buildVersion": "304",
+          "date": "2026-12-24T11:41:45-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+          "size": 426374210,
+          "sha256": "39d468d67f649e9dbd72eb35de9958154dd29ce4a80a83b3acb4debe211c6839"
+        },
+        {
+          "version": "9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f",
+          "buildVersion": "304",
+          "date": "2026-12-24T10:40:17-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f-f5a32238442e.ipa",
+          "size": 276669816,
+          "sha256": "f5a32238442e97d1296daaca699ac2fed01b65834416562b8d21f5fc3c3a3dee"
+        },
+        {
+          "version": "v0.3.3",
+          "buildVersion": "236",
+          "date": "2026-12-24T06:05:15-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "size": 413401883,
+          "sha256": "e60aa76f5d5306dd99ed43861ae94b5a193be0313a1d652b1a03071464a26820"
+        },
+        {
+          "version": "696a531ef9cec47b0142ecb825a5e06e15ea7694",
+          "buildVersion": "236",
+          "date": "2026-12-24T04:55:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-696a531ef9cec47b0142ecb825a5e06e15ea7694-516a6c00922a.ipa",
+          "size": 263710005,
+          "sha256": "516a6c00922a9000164464e043e18f594d13896bf35643c5678d02efc52a7fc1"
+        },
+        {
+          "version": "v0.3.2",
+          "buildVersion": "235",
+          "date": "2026-12-24T04:54:32-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
+          "size": 405523884,
+          "sha256": "6edf0e4da4de64cc23bd0c44eec7e0fdba2d6b42927e3d9183b9deee785d2edf"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8",
+      "versionDate": "2026-12-24T20:02:51-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8-7211c39db81c.ipa",
+      "size": 277041302
+    },
+    {
+      "name": "RyukSign",
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "developerName": "faroukbmiled",
+      "subtitle": "On-device iOS app signer and installer.",
+      "localizedDescription": "RyukSign is an on-device app signer and installer for iOS, derived from Feather (by claration). Sign and install apps with a .p12 / .mobileprovision pair, manage tweaks (.dylib/.deb/.framework/.bundle/.appex), transfer files over HTTP/WebDAV, and track app updates — entirely on-device.\n\nSource: RyukSign Repository",
+      "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/repo-icon.png",
+      "tintColor": "#C96FAD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.8.0",
+          "date": "2026-12-24T17:45:37-05:00",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
+          "size": 55602180
+        },
+        {
+          "version": "4.5.0",
+          "date": "2026-12-15T16:48:57-05:00",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+          "size": 22798634
+        },
+        {
+          "version": "4.4.0",
+          "date": "2026-12-10T03:58:18-05:00",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "size": 22580668
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.8.0",
+      "versionDate": "2026-12-24T17:45:37-05:00",
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
+      "size": 55602180
+    },
     {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
@@ -913,104 +1426,6 @@
       "size": 19460742
     },
     {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "f49b4acec62e02991441abe5592e42a11f604687",
-          "buildVersion": "304",
-          "date": "2026-12-24T11:44:47-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-f49b4acec62e02991441abe5592e42a11f604687-6fac4f9de209.ipa",
-          "size": 276668539,
-          "sha256": "6fac4f9de209c9db028ce53b2a4f55eaea276519789e76df615dd4d7ca6afe42"
-        },
-        {
-          "version": "v0.3.4",
-          "buildVersion": "304",
-          "date": "2026-12-24T11:41:45-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
-          "size": 426374210,
-          "sha256": "39d468d67f649e9dbd72eb35de9958154dd29ce4a80a83b3acb4debe211c6839"
-        },
-        {
-          "version": "9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f",
-          "buildVersion": "304",
-          "date": "2026-12-24T10:40:17-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f-f5a32238442e.ipa",
-          "size": 276669816,
-          "sha256": "f5a32238442e97d1296daaca699ac2fed01b65834416562b8d21f5fc3c3a3dee"
-        },
-        {
-          "version": "v0.3.3",
-          "buildVersion": "236",
-          "date": "2026-12-24T06:05:15-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
-          "size": 413401883,
-          "sha256": "e60aa76f5d5306dd99ed43861ae94b5a193be0313a1d652b1a03071464a26820"
-        },
-        {
-          "version": "696a531ef9cec47b0142ecb825a5e06e15ea7694",
-          "buildVersion": "236",
-          "date": "2026-12-24T04:55:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-696a531ef9cec47b0142ecb825a5e06e15ea7694-516a6c00922a.ipa",
-          "size": 263710005,
-          "sha256": "516a6c00922a9000164464e043e18f594d13896bf35643c5678d02efc52a7fc1"
-        },
-        {
-          "version": "v0.3.2",
-          "buildVersion": "235",
-          "date": "2026-12-24T04:54:32-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
-          "size": 405523884,
-          "sha256": "6edf0e4da4de64cc23bd0c44eec7e0fdba2d6b42927e3d9183b9deee785d2edf"
-        },
-        {
-          "version": "7077bf84c12ec640206e607cb48aaf89b44085f4",
-          "buildVersion": "235",
-          "date": "2026-12-24T03:27:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-7077bf84c12ec640206e607cb48aaf89b44085f4-1220d2065d4a.ipa",
-          "size": 255708558,
-          "sha256": "1220d2065d4af936f2c434c0043e6c2d0406680f66a9cf4402858e1a36e9b8ad"
-        },
-        {
-          "version": "v0.3.1",
-          "buildVersion": "234",
-          "date": "2026-12-24T03:25:26-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.1/Madeira-0.3.1.ipa",
-          "size": 402593416,
-          "sha256": "461a53d58c0a64bd61e9e23951cb6db94c3e6e0d1e92a2998b2e20fdc98c1b3d"
-        },
-        {
-          "version": "88810d8b84e93a6935ce384ca25183ca6cda3a78",
-          "buildVersion": "234",
-          "date": "2026-12-24T02:54:42-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-88810d8b84e93a6935ce384ca25183ca6cda3a78-37ffc9198071.ipa",
-          "size": 252842499,
-          "sha256": "37ffc9198071b501cccc4e7edc21de3f46e2b0abc3181fac19b41cd6a60b87c9"
-        },
-        {
-          "version": "8375bc24cb4a675d7ec1f4acbc4947737fcb2a7a",
-          "buildVersion": "233",
-          "date": "2026-12-24T01:21:06-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-8375bc24cb4a675d7ec1f4acbc4947737fcb2a7a-d51620bbe712.ipa",
-          "size": 247604981,
-          "sha256": "d51620bbe7121f290312c032f6a0d6776c4037e32d342318d7dc9b8f9093b003"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "f49b4acec62e02991441abe5592e42a11f604687",
-      "versionDate": "2026-12-24T11:44:47-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-f49b4acec62e02991441abe5592e42a11f604687-6fac4f9de209.ipa",
-      "size": 276668539
-    },
-    {
       "name": "Resonus",
       "bundleIdentifier": "com.juananzzz.resonus",
       "developerName": "juananzzz",
@@ -1792,104 +2207,6 @@
       "versionDate": "2026-12-24T03:52:22-05:00",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
       "size": 70117452
-    },
-    {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "localizedDescription": "PiliPlus\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.piliplus-6cccd84c5459.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
-          "buildVersion": "5702",
-          "date": "2026-12-24T02:27:17-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c9e6c2f78fb11f5ecad8533881e39d192595a312-25994e659c7b.ipa",
-          "size": 25124468,
-          "sha256": "25994e659c7b09c807ec450b474a037b9bf1a3bef9ab33c584515e72954c4656"
-        },
-        {
-          "version": "7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3",
-          "buildVersion": "5700",
-          "date": "2026-12-24T01:57:18-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3-acf3d5ae05cc.ipa",
-          "size": 25121704,
-          "sha256": "acf3d5ae05cc88d04e2198db4c5369653daeb23d371fab44b5155fe4779951dc"
-        },
-        {
-          "version": "72422c23d816e7d0b227f43f8917b04a1e2c2dd2",
-          "buildVersion": "5689",
-          "date": "2026-12-18T02:01:47-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-72422c23d816e7d0b227f43f8917b04a1e2c2dd2-728f985227e4.ipa",
-          "size": 25125360,
-          "sha256": "728f985227e4bfd861275bcde9c2d5ceddc8d3fe22afbe1a6b4b0b24dd266959"
-        },
-        {
-          "version": "7929ad2322678278d5e88df0736b3871af00a8aa",
-          "buildVersion": "5681",
-          "date": "2026-12-14T23:14:11-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7929ad2322678278d5e88df0736b3871af00a8aa-1785f099796a.ipa",
-          "size": 25117101,
-          "sha256": "1785f099796a4dce3639ea90a9f3cc5ffcc99e21c3a27a32661b973463f07ed8"
-        },
-        {
-          "version": "d1fdfa18618360f85386334789d20c58a169647a",
-          "buildVersion": "5680",
-          "date": "2026-12-13T23:42:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
-          "size": 25119556,
-          "sha256": "6e6319ca4f1e22487e1827fb4667679c91b46e3cebeb3b39555f835bab649a47"
-        },
-        {
-          "version": "1002a58fa27e106e74615b6176ef88e10ae37633",
-          "buildVersion": "5679",
-          "date": "2026-12-13T23:30:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1002a58fa27e106e74615b6176ef88e10ae37633-58c952c366bf.ipa",
-          "size": 25119422,
-          "sha256": "58c952c366bfc9954a75da015a203bb98197780f376da2306193e7478beae3d3"
-        },
-        {
-          "version": "cc14046fe1af6a1722e3929fa44e835d1a82ef5e",
-          "buildVersion": "5674",
-          "date": "2026-12-13T04:52:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cc14046fe1af6a1722e3929fa44e835d1a82ef5e-cc70eafc1d15.ipa",
-          "size": 25109623,
-          "sha256": "cc70eafc1d15d93f483e6effd10716f07545dc9fac2e71d4357a781db9759974"
-        },
-        {
-          "version": "2.2.1",
-          "buildVersion": "5655",
-          "date": "2026-11-14T03:14:54-05:00",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-          "size": 25053075,
-          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79"
-        },
-        {
-          "version": "9999f21d4ad638e5190a84dd4648a89f7cadbce7",
-          "buildVersion": "5651",
-          "date": "2026-11-13T08:01:28-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-9999f21d4ad638e5190a84dd4648a89f7cadbce7-c36c11b08e74.ipa",
-          "size": 25080117,
-          "sha256": "c36c11b08e74af826c883d0668d284617d64026c901ecfa31c1c16f4e1643db8"
-        },
-        {
-          "version": "915276c87db37e5f361f5d30a0ed5dfe5ed7563a",
-          "buildVersion": "5649",
-          "date": "2026-11-12T03:27:08-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-915276c87db37e5f361f5d30a0ed5dfe5ed7563a-23191159703a.ipa",
-          "size": 25082755,
-          "sha256": "23191159703a03588da56ca779d4e06f66adf32d54befb2cc55f8a372effe393"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
-      "versionDate": "2026-12-24T02:27:17-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c9e6c2f78fb11f5ecad8533881e39d192595a312-25994e659c7b.ipa",
-      "size": 25124468
     },
     {
       "name": "Instagram (RyukGram)",
@@ -4575,81 +4892,6 @@
       "size": 32316235
     },
     {
-      "name": "3uFPSync-iOS",
-      "bundleIdentifier": "com.sociart.fpsync",
-      "developerName": "soci-art",
-      "localizedDescription": "3uFPSync-iOS\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "29d210bd577fbfa14573e571ff1fa8a9236ead68",
-          "buildVersion": "12",
-          "date": "2026-12-22T06:31:31-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-29d210bd577fbfa14573e571ff1fa8a9236ead68-cfdca7d016cb.ipa",
-          "size": 6034256,
-          "sha256": "cfdca7d016cb25907937939733df611854399b7dc07641ffbedf2d38090761f5"
-        },
-        {
-          "version": "3aec71f5d67ad436af03bc45b3f534fa4dedebc5",
-          "buildVersion": "11",
-          "date": "2026-12-22T06:17:42-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-3aec71f5d67ad436af03bc45b3f534fa4dedebc5-0a800825dfcb.ipa",
-          "size": 6033899,
-          "sha256": "0a800825dfcb1b7324017dabbd1a0d3849ace6de9835d3317bd5401ee4953653"
-        },
-        {
-          "version": "b72d0321aac61e515e3944b6d43b1eace7612d73",
-          "buildVersion": "10",
-          "date": "2026-12-22T06:10:20-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-b72d0321aac61e515e3944b6d43b1eace7612d73-813aaa8ad82d.ipa",
-          "size": 6033970,
-          "sha256": "813aaa8ad82d4108a819e950fb42823e861e35bf680da13b2b161dd07b229571"
-        },
-        {
-          "version": "e559e7cc16c766d70fa6f715526c4e47e136bea6",
-          "buildVersion": "9",
-          "date": "2026-12-22T05:59:44-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e559e7cc16c766d70fa6f715526c4e47e136bea6-14c34634bd0d.ipa",
-          "size": 6033920,
-          "sha256": "14c34634bd0db0305f8fdf82429b6855d9a85ecfbbf718c28429299a81ec2346"
-        },
-        {
-          "version": "96dcafc80c14b84092bfd780d79236df0946bc7c",
-          "buildVersion": "8",
-          "date": "2026-12-22T05:26:42-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96dcafc80c14b84092bfd780d79236df0946bc7c-938e1431dab7.ipa",
-          "size": 6033922,
-          "sha256": "938e1431dab7e2c8c82b67619576253f7ae30a68bd2893b896a2c04b21790917"
-        },
-        {
-          "version": "bc01020913357f7ae858fb3db6d4c73acefd3923",
-          "buildVersion": "7",
-          "date": "2026-12-22T04:42:25-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-bc01020913357f7ae858fb3db6d4c73acefd3923-41e8b5f36ea3.ipa",
-          "size": 6033415,
-          "sha256": "41e8b5f36ea381350dee050fe0c46af51eec31932e1a59b8a6bb9ba83ec0e89f"
-        },
-        {
-          "version": "1.0.6",
-          "buildVersion": "6",
-          "date": "2026-12-21T11:20:45-05:00",
-          "localizedDescription": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
-          "size": 6033058,
-          "sha256": "f95529508f76613456ea3c97919addc9bd99a50d8f26d6ec74aef0412cdaaf17"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "29d210bd577fbfa14573e571ff1fa8a9236ead68",
-      "versionDate": "2026-12-22T06:31:31-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-29d210bd577fbfa14573e571ff1fa8a9236ead68-cfdca7d016cb.ipa",
-      "size": 6034256
-    },
-    {
       "name": "VeneraNext",
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "Cyril Peng",
@@ -5840,104 +6082,6 @@
       "versionDescription": "WhatsApp WGold (Hacked) v26.49.74 (197.07 MB) — Sidelix App Store release.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/342/app_330_nabzclan_sidelix.ipa",
       "size": 206638546
-    },
-    {
-      "name": "Nuvio",
-      "bundleIdentifier": "com.nuvio.media",
-      "developerName": "NuvioMedia",
-      "localizedDescription": "Nuvio\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nuvio.media-ae4da6ce2738.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "1.1.0-beta.10",
-          "buildVersion": "168",
-          "date": "2026-12-21T08:17:56-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
-          "size": 93103064,
-          "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c"
-        },
-        {
-          "version": "94be015af2a91823c277a7ead3ff294dbad1d4f3",
-          "buildVersion": "168",
-          "date": "2026-12-21T02:02:01-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-94be015af2a91823c277a7ead3ff294dbad1d4f3-7e8a9fdfba4d.ipa",
-          "size": 93103064,
-          "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c"
-        },
-        {
-          "version": "1.1.0-beta.9",
-          "buildVersion": "167",
-          "date": "2026-12-15T23:45:04-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
-          "size": 92996675,
-          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
-        },
-        {
-          "version": "8f68717f403473ad4fd776fcf713b491f4370df8",
-          "buildVersion": "167",
-          "date": "2026-12-15T19:20:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-8f68717f403473ad4fd776fcf713b491f4370df8-2048bf139375.ipa",
-          "size": 92996675,
-          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
-        },
-        {
-          "version": "1.1.0-beta.8",
-          "buildVersion": "166",
-          "date": "2026-12-13T06:53:38-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/nuvio-1.1.0-beta.8-full-release.ipa",
-          "size": 92384695,
-          "sha256": "5f80d55895c9d0c4e1b5acaded894f56e1019f903cb8bb87cd475d657ec472b9"
-        },
-        {
-          "version": "1.1.0-beta.7",
-          "buildVersion": "165",
-          "date": "2026-12-10T11:18:20-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
-          "size": 90968450,
-          "sha256": "1bd4fd91363c8f890de5e6ad9c651b76f46065ea752372acf79f0507db0ccff4"
-        },
-        {
-          "version": "1.1.0-beta.6",
-          "buildVersion": "164",
-          "date": "2026-12-07T16:37:59-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
-          "size": 86012361,
-          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530"
-        },
-        {
-          "version": "30f3990fe1dd0edccc4d067780153c6fcf323bbb",
-          "buildVersion": "164",
-          "date": "2026-12-07T13:48:33-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-30f3990fe1dd0edccc4d067780153c6fcf323bbb-54ac878d59c1.ipa",
-          "size": 86012361,
-          "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530"
-        },
-        {
-          "version": "1.1.0-beta.5",
-          "buildVersion": "163",
-          "date": "2026-12-04T13:03:13-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/nuvio-1.1.0-beta.5-full-release.ipa",
-          "size": 85799562,
-          "sha256": "8a51bc83478aa87a29f459cc38c56f99093967902b10e014357bcef5e4ece18c"
-        },
-        {
-          "version": "1.1.0-beta.4",
-          "buildVersion": "162",
-          "date": "2026-11-28T16:58:29-05:00",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.4/nuvio-1.1.0-beta.4-full-release.ipa",
-          "size": 84760048,
-          "sha256": "9e71fe795137cb150e871ef58d629c9d07a0fa09321d8a9b97cd7a3102d81d7c"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.1.0-beta.10",
-      "versionDate": "2026-12-21T08:17:56-05:00",
-      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
-      "size": 93103064
     },
     {
       "name": "TrollSign",
@@ -12359,105 +12503,6 @@
       "size": 1137548
     },
     {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "ResistanceTo",
-      "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
-      "localizedDescription": "GitHub project request: ResistanceTo/MiniWatts.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.zhaohe.MiniWatts-bc13785763ec.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "43773f8df8cf6b4774c45b437cdeb81168cdf91a",
-          "buildVersion": "25",
-          "date": "2026-12-17T00:51:52-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-43773f8df8cf6b4774c45b437cdeb81168cdf91a-98d756d8b51a.ipa",
-          "size": 3517705,
-          "sha256": "98d756d8b51ac3a748475148fbc0cf99fedb1a6bc3153a87b9dfa98cb60e6776"
-        },
-        {
-          "version": "v1.7.1",
-          "buildVersion": "23",
-          "date": "2026-12-06T00:02:49-05:00",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-          "size": 3381818,
-          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32"
-        },
-        {
-          "version": "v1.7.0",
-          "date": "2026-11-07T03:08:32-05:00",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-          "size": 3374224
-        },
-        {
-          "version": "0b519fda61dfd7b766d4be05fdaa2114f295d5e4",
-          "buildVersion": "22",
-          "date": "2026-11-07T02:50:35-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-zhaohe-miniwatts-c828cf18-0b519fda61dfd7b766d4be05fdaa2114f295d5e4-81d7ff1afaea.ipa",
-          "size": 3374229,
-          "sha256": "81d7ff1afaea8ef0d7b71f02d834709b327cc8a758f954091bf6bb89f8e23885"
-        },
-        {
-          "version": "v1.6.0",
-          "buildVersion": "21",
-          "date": "2026-10-26T23:11:13-04:00",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing. https://github.com/ResistanceTo/MiniWatts#install ## 改进 - **iPhone 18 Pro 高功率充电时会提示读数可能只有一半。** 在 iPhone 18 Pro 系列上用有线充电、协商功率超过 30 W 时，表盘旁会显示\"可能只读到一半\"，功率页和适配器页也会说明原因：这种情况下输入和电芯两侧的传感器都可能只测到一半功率。数值本身不做修正。 - **新增\"电量核对\"。** 充电时，App 会把电量上升的速度换算成功率，和电芯传感器在同一段时间里测到的功率对比。如果电量涨得明显比传感器测到的快（1.6 倍以上），表盘旁会显示\"读数偏低\"，并给出两边的数值；如果两边一致，会显示核对通过，上面那条\"可能只读到一半\"的提示也会隐藏。电量要上涨至少 3% 才能给出结果，通常需要几分钟。 - **传感器按 SMC key 识别，重复的读数会合并。** iOS 27 上每个传感器都会出现两份，以前只取第一份，现在取两份的平均值；发热页的列表里每个传感器也只出现一次。发热页和原始数据会在传感器名旁边标出 key（比如电池温度偏高的那个是 `TG0B`）。 - **电池能量按机型给默认值。** iPhone 18 Pro Max 为 21.75 Wh，iPhone 17 Pro Max 为 19.7 Wh，其他机型仍是 15 Wh。设置 → 电池能量 里会显示本机型的额定值，点\"使用\"即可填入。已经手动设置过的值保持不变。 - **原始数据新增\"Derived power checks\"一节。** 这一节记录半功率提示是否生效，以及电量核对的结果。 ## 修复 - 适配器：iPhone 18 Pro 高功率充电时，读数偏低不再被误判成线材或接口的问题；在无法确认读数完整时，不计算线路电阻和电流利用率。 ## 注意 - iPhone 18 Pro 高功率充电时，完整的输入功率仍然读不到：另一路充电电流没有可读的传感器。这个版本只能提示和核对，不能补上缺失的功率；这段时间的充电记录里的能量统计也仍然偏低。 - \"电量核对\"还没有在 iPhone 18 Pro 上验证过。如果你有这台手机，请在 45 W 充电、电量上涨几个百分点之后，从 设置 → 原始数据 复制导出并反馈。 - 如果你的机型不在上面的列表里，请在 设置 → 电池能量 里填入正确的数值，否则电量核对可能一直给不出结论。 - 部分发现来自 ChargeSpeed 作者在 iPhone 18 Pro Max 上的实测。 --- ## Improvements - **The iPhone 18 Pro now warns when a reading may be half.** On an iPhone 18 Pro model charging by cable on a profile above 30 W, the dial shows \"may read half\", and the Power and Adapter pages explain why: in that mode both the input and the cell sensors can see only half the power. The numbers themselves are not corrected. - **New battery level check.** While charging, the app turns the battery level's rise into watts and compares it with what the cell sensors measured over the same stretch. If the level rises much faster (1.6× or more), the dial shows \"reading low\" with both figures; if they agree, the check says so and the \"may read half\" warning is hidden. It needs at least a 3% rise, usually a few minutes. - **Sensors are identified by SMC key, and duplicate copies are merged.** iOS 27 publishes every sensor twice. The app used to take the first copy; it now averages the two, and each sensor appears once on the Thermal page. The Thermal page and Raw data show the key beside the name (the battery sensor that runs hot is `TG0B`). - **Battery energy defaults by model.** 21.75 Wh for the iPhone 18 Pro Max, 19.7 Wh for the iPhone 17 Pro Max, 15 Wh otherwise. Settings → Battery energy shows your model's rating with a \"Use\" button. A value you set yourself is kept. - **Raw data gains a \"Derived power checks\" section**, recording whether the half-reading warning applies and the battery level check's result. ## Fixes - Adapter: on an iPhone 18 Pro at high power, a low reading is no longer blamed on the cable or plugs; path resistance and current utilisation are not worked out while the reading may be incomplete. ## Notes - On an iPhone 18 Pro at high power the full input still cannot be read: the second charging path has no readable sensor. This version can warn and cross-check, not fill in the missing power, and energy totals recorded during that time are still low. - The battery level check has not been verified on an iPhone 18 Pro. If you have one, charge at 45 W, let the level rise a few percent, then copy the dump from Settings → Raw data and report it. - If your model is not in the list above, set Settings → Battery energy to its rating, or the level check may never reach a verdict. - Some of these findings come from measurements by ChargeSpeed's author on an iPhone 18 Pro Max. **Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.5.1...v1.6.0",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
-          "size": 3332420,
-          "sha256": "093f5af9b4294b985fb11ba0b45793853333a5f06792e3cbe2c2823d60c94506"
-        },
-        {
-          "version": "6213abc51f8c1b2e955066a09fb264c8f9eddd72",
-          "buildVersion": "21",
-          "date": "2026-10-26T23:10:07-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-zhaohe-miniwatts-c828cf18-6213abc51f8c1b2e955066a09fb264c8f9eddd72-093f5af9b429.ipa",
-          "size": 3332420,
-          "sha256": "093f5af9b4294b985fb11ba0b45793853333a5f06792e3cbe2c2823d60c94506"
-        },
-        {
-          "version": "v1.5.1",
-          "buildVersion": "20",
-          "date": "2026-10-12T22:45:39-04:00",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing. https://github.com/ResistanceTo/MiniWatts#install ## 改进 - **输入读数不完整时，不再当作输入功率显示。** 在 iPad Pro 和 iPhone 18 Pro Max 上，输入传感器只测到了一部分功率（比如实际 43.5 W 只显示 21.8 W）。现在当进入电芯的功率比输入读数还大时，表盘改为显示\"进入电池\"的功率，不再计算效率和适配器利用率，并在功率页和适配器页说明原因。 - **电池温度改用中位数。** 部分机型有四个同名的电池温度传感器，其中一个明显偏高。\"电池\"读数、热力图上的电池标记和分区标题现在都用中位数，四个读数仍然逐个列出。 - **异常温度不再参与计算。** 以下读数不再计入热力图和最高温度，但仍保留在\"原始数据\"里，并注明原因：低于 −10 °C 的 PMU 传感器、高于 85 °C 而结温对不上的充电芯片温度、恰好为 0.0 °C 的传感器。 - **支持 iPad。** 支持横竖屏，内容不再横向拉满。iPad 的传感器对应关系还没有验证，数据仅供参考。 - **文案更准确。** \"来自充电器\"改为\"手机接口处 / 充电线圈处\"；适配器页注明额定功率是协商出的上限，不是功率计读数。 - **原始数据更便于反馈。** 每个传感器带上服务编号，并列出被排除的读数。 ## 修复 - 适配器：供电规格列表里不再出现\"65.5 V × 65.53 A\"这样的无效档位。 - 实时活动：App 在前台时，读数变化 0.05 就会更新，不再等到变化 0.2 W 或 0.5 °C。 ## 注意 - 这些修复是根据用户反馈的数据做的，没有在对应机型的真机上验证过。如果你的机型上读数仍然不对，请在 设置 → 原始数据 里复制导出并反馈。 - iPhone 18 Pro Max 高功率充电时的完整输入功率仍然读不到，需要该机型在 45 W 状态下的原始数据导出。 - App 退到后台后，灵动岛上的读数会停住，这是系统限制；想持续看实时读数请使用悬浮表。 --- ## Improvements - **An incomplete input reading is no longer shown as the input.** On an iPad Pro and an iPhone 18 Pro Max the input sensors see only part of the power (21.8 W shown for a real 43.5 W, for one). When more power is reaching the cell than the input reading accounts for, the dial now shows the \"into battery\" figure, efficiency and adapter utilisation are not worked out, and the Power and Adapter pages say why. - **Battery temperature is a median.** Some models have four battery temperature sensors under one name, one of them reading clearly high. The Battery readout, the heat map's battery pin and the zone header all use the median now; all four are still listed. - **Impossible temperatures are left out.** These no longer reach the heat map or the hottest reading, and stay in Raw data with a reason: a PMU sensor below −10 °C, a charge-IC temperature above 85 °C that its junction sensor does not back up, and a sensor at exactly 0.0 °C. - **iPad support.** All orientations, and content no longer stretches edge to edge. The sensor mapping on iPad is unverified, so treat its numbers with care. - **More accurate wording.** \"From charger\" is now \"At phone port\" / \"At charging coil\", and the Adapter page says the rating is a negotiated ceiling, not a wall-meter reading. - **Raw data is easier to report from.** Every sensor carries its service index, and excluded readings are listed. ## Fixes - Adapter: the profile list no longer shows an invalid \"65.5 V × 65.53 A\" entry. - Live Activity: with the app in front, it updates on a 0.05 change instead of waiting for 0.2 W or 0.5 °C. ## Notes - These fixes were made from data users reported and were not verified on those devices. If readings still look wrong on your model, copy the dump from Settings → Raw data and report it. - On an iPhone 18 Pro Max the full input power at high-power charging still cannot be read; a Raw data dump taken at 45 W on that model is needed. - Once the app is in the background the Dynamic Island reading stops. That is a system limit; use the floating meter for a live reading. **Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.5.0...v1.5.1",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.1/MiniWatts-unsigned.ipa",
-          "size": 3305290,
-          "sha256": "3325a991710d3b9cb9bbd8e2bd37c2a5e8ab48edc3cbb8abdb23aae06a7853e0"
-        },
-        {
-          "version": "3a27d400b1e180172e78dc46ebe3ae3974254e1a",
-          "buildVersion": "20",
-          "date": "2026-10-12T22:43:31-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-zhaohe-miniwatts-c828cf18-3a27d400b1e180172e78dc46ebe3ae3974254e1a-3325a991710d.ipa",
-          "size": 3305290,
-          "sha256": "3325a991710d3b9cb9bbd8e2bd37c2a5e8ab48edc3cbb8abdb23aae06a7853e0"
-        },
-        {
-          "version": "5b45ff2c888b83b107c6a5076d8a3ced9c6a007e",
-          "buildVersion": "22",
-          "date": "2026-10-12T22:25:09-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-zhaohe-miniwatts-c828cf18-5b45ff2c888b83b107c6a5076d8a3ced9c6a007e-a5e53d1d07b8.ipa",
-          "size": 3305288,
-          "sha256": "a5e53d1d07b86f44792c9557ef43fc2d651adefb1542eff76679282c5adb198f"
-        },
-        {
-          "version": "v1.5.0",
-          "buildVersion": "19",
-          "date": "2026-10-10T03:18:40-04:00",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.0/MiniWatts-unsigned.ipa",
-          "size": 3284306,
-          "sha256": "bc13785763ec9ac224710dcf831c8030a318560f409bbcb8d54d23c6379a83e4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "43773f8df8cf6b4774c45b437cdeb81168cdf91a",
-      "versionDate": "2026-12-17T00:51:52-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-43773f8df8cf6b4774c45b437cdeb81168cdf91a-98d756d8b51a.ipa",
-      "size": 3517705
-    },
-    {
       "name": "Facebook++",
       "bundleIdentifier": "com.facebook.Facebook",
       "developerName": "Michael Lema",
@@ -13135,38 +13180,6 @@
       "versionDate": "2026-12-15T19:00:00-05:00",
       "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
       "size": 17399661
-    },
-    {
-      "name": "RyukSign",
-      "bundleIdentifier": "ryuk2.anoxclan.com",
-      "developerName": "faroukbmiled",
-      "subtitle": "On-device iOS app signer and installer.",
-      "localizedDescription": "RyukSign is an on-device app signer and installer for iOS, derived from Feather (by claration). Sign and install apps with a .p12 / .mobileprovision pair, manage tweaks (.dylib/.deb/.framework/.bundle/.appex), transfer files over HTTP/WebDAV, and track app updates — entirely on-device.\n\nSource: RyukSign Repository",
-      "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/repo-icon.png",
-      "tintColor": "#C96FAD",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "4.5.0",
-          "date": "2026-12-15T16:48:57-05:00",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
-          "size": 22798634
-        },
-        {
-          "version": "4.4.0",
-          "date": "2026-12-10T03:58:18-05:00",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
-          "size": 22580668
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.5.0",
-      "versionDate": "2026-12-15T16:48:57-05:00",
-      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
-      "size": 22798634
     },
     {
       "name": "Nsfmw ios",

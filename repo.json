@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/25/26 17:31] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 148 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[12/25/26 23:49] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 158 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -28,7 +28,7 @@
         {
           "version": "1.4",
           "buildVersion": "27",
-          "date": "2026-12-25T17:31:42-05:00",
+          "date": "2026-12-25T23:49:16-05:00",
           "localizedDescription": "Apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\n\nNew:\n- Use Face ID or Touch ID to unlock Android and sign in to apps. Turn it on under Security on Home.\n- Android and this device can share copied text in both directions without tapping each time. Turn on Clipboard under Capabilities on Home.\n- Android apps can find printers, speakers and other devices on your local network. Turn on Device discovery under Capabilities on Home.\n- With VoiceOver on, Back, Home, Overview, Volume, Settings and Power appear as keys at the bottom of the screen instead of on the side (a folding iPhone keeps its side keys).\n- Andarium is now also in Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese. New Android profiles use this device’s language by default, or the language you set for Andarium in iOS Settings. They also use this device’s voices for text to speech by default.\n- Android’s security patch level is now December 1, 2026.\n\nFixes and improvements:\n- Fixed crashes in some 32-bit apps that show web pages.\n- Fixed Android sometimes having no sound until you restart it, and Android sometimes staying silent after a call or after sound from another app.\n- Fewer freezes while another app prepares its graphics, or when opening Android’s system screens for the first time.\n- VoiceOver no longer speaks at the same time as Android’s screen reader.",
           "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
           "size": 1288224509,
@@ -115,7 +115,7 @@
         "privacy": {}
       },
       "version": "1.4",
-      "versionDate": "2026-12-25T17:31:42-05:00",
+      "versionDate": "2026-12-25T23:49:16-05:00",
       "versionDescription": "Apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\n\nNew:\n- Use Face ID or Touch ID to unlock Android and sign in to apps. Turn it on under Security on Home.\n- Android and this device can share copied text in both directions without tapping each time. Turn on Clipboard under Capabilities on Home.\n- Android apps can find printers, speakers and other devices on your local network. Turn on Device discovery under Capabilities on Home.\n- With VoiceOver on, Back, Home, Overview, Volume, Settings and Power appear as keys at the bottom of the screen instead of on the side (a folding iPhone keeps its side keys).\n- Andarium is now also in Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese. New Android profiles use this device’s language by default, or the language you set for Andarium in iOS Settings. They also use this device’s voices for text to speech by default.\n- Android’s security patch level is now December 1, 2026.\n\nFixes and improvements:\n- Fixed crashes in some 32-bit apps that show web pages.\n- Fixed Android sometimes having no sound until you restart it, and Android sometimes staying silent after a call or after sound from another app.\n- Fewer freezes while another app prepares its graphics, or when opening Android’s system screens for the first time.\n- VoiceOver no longer speaks at the same time as Android’s screen reader.",
       "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
       "size": 1288224509
@@ -132,7 +132,7 @@
         {
           "version": "1.8.66",
           "buildVersion": "105",
-          "date": "2026-12-25T17:31:42-05:00",
+          "date": "2026-12-25T23:49:16-05:00",
           "localizedDescription": "• 看视频\n• 小说和漫画\n• 音乐、播客和电台\n• 源、服务器与直播\n• 用户与隐私\n• 修复\n\n• Watching\n• Novels and Comics\n• Music, Podcasts and Radio\n• Sources, Servers and Live TV\n• Profiles and Privacy\n• Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.66/Yingxia-1.8.66-ios.ipa",
           "size": 272398401,
@@ -191,10 +191,902 @@
         }
       },
       "version": "1.8.66",
-      "versionDate": "2026-12-25T17:31:42-05:00",
+      "versionDate": "2026-12-25T23:49:16-05:00",
       "versionDescription": "• 看视频\n• 小说和漫画\n• 音乐、播客和电台\n• 源、服务器与直播\n• 用户与隐私\n• 修复\n\n• Watching\n• Novels and Comics\n• Music, Podcasts and Radio\n• Sources, Servers and Live TV\n• Profiles and Privacy\n• Fixes",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.66/Yingxia-1.8.66-ios.ipa",
       "size": 272398401
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "subtitle": "Use your iPhone and computers together.",
+      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
+      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.5.1",
+          "buildVersion": "177",
+          "date": "2026-12-25T23:49:16-05:00",
+          "localizedDescription": "A new look with glass icons, Home cards that come and go with what is happening, and French and Indonesian. On an iPad, the computer's controls on Home are no longer cut off.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
+          "size": 6294852,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.4.2",
+          "buildVersion": "163",
+          "date": "2026-12-25T00:00:00-05:00",
+          "localizedDescription": "The computer's virtual desktops in the Deck: switch, or drag a window onto one. The gamepad can be a DualShock 4, with its touchpad and gyro.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
+          "size": 5762227,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.4.1",
+          "buildVersion": "159",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
+          "size": 5708407,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.5",
+          "buildVersion": "132",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+          "size": 4517062,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.4",
+          "buildVersion": "126",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "size": 4414945,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "buildVersion": "121",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "size": 4315769,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "46",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
+          "size": 2732258,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
+          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
+          "NSFaceIDUsageDescription": "Confirm it’s you before restarting, shutting down or unlocking a computer of your mesh, or answering a pairing.",
+          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
+          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
+          "NSMicrophoneUsageDescription": "Send this microphone's sound to your computer, while you let it.",
+          "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen.",
+          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
+        }
+      },
+      "version": "3.5.1",
+      "versionDate": "2026-12-25T23:49:16-05:00",
+      "versionDescription": "A new look with glass icons, Home cards that come and go with what is happening, and French and Indonesian. On an iPad, the computer's controls on Home are no longer cut off.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
+      "size": 6294852
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11817",
+          "marketingVersion": "3.4.0-alpha.20261226.4846ac6",
+          "date": "2026-12-25T23:49:16-05:00",
+          "localizedDescription": "Alpha build 4846ac6 · 2026-12-26\n\nChanges in this build:\n• cheats scripts updates\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 827671747,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-25T23:49:16-05:00",
+      "versionDescription": "Alpha build 4846ac6 · 2026-12-26\n\nChanges in this build:\n• cheats scripts updates\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 827671747
+    },
+    {
+      "name": "DroidDeck-iOS",
+      "bundleIdentifier": "com.droiddeck.ios",
+      "developerName": "Droid-Deck",
+      "localizedDescription": "DroidDeck-iOS\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.3.17",
+          "buildVersion": "115",
+          "date": "2026-12-25T22:30:01-05:00",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.17/DroidDeck.ipa",
+          "size": 5389951,
+          "sha256": "77a500d7d9f125a00485042f24c1e63d1b3b3606d0f32d610ed0a2a3ec1b0cb2"
+        },
+        {
+          "version": "v0.3.16",
+          "buildVersion": "113",
+          "date": "2026-12-25T22:10:21-05:00",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
+          "size": 5389932,
+          "sha256": "adba034c9c15a29082bc3363c85a40379462527803621b1d423964435bd5d253"
+        },
+        {
+          "version": "v0.3.15",
+          "buildVersion": "110",
+          "date": "2026-12-25T18:40:58-05:00",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.15/DroidDeck.ipa",
+          "size": 5389930,
+          "sha256": "866fcfbb99c0bc011723ad0952acee88c2b1da3746ae009b4902b83482b4a55b"
+        },
+        {
+          "version": "v0.3.14",
+          "buildVersion": "108",
+          "date": "2026-12-25T17:45:33-05:00",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.14/DroidDeck.ipa",
+          "size": 5389933,
+          "sha256": "f5637eeb182f70513441d928da88518cd941efe361426010c9b6c868b625f39b"
+        },
+        {
+          "version": "21aa6b197a6c62c1b2354b67621f63c8f487e197",
+          "buildVersion": "106",
+          "date": "2026-12-25T15:03:54-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-21aa6b197a6c62c1b2354b67621f63c8f487e197-a8369af4e69d.ipa",
+          "size": 5389905,
+          "sha256": "a8369af4e69ded19ae0ead49ce1336eb89f45676c1e4190ae0b66214dbf4b4e6"
+        },
+        {
+          "version": "a3c9e6713d525455d17b42246f0e791af4ff7bf0",
+          "buildVersion": "105",
+          "date": "2026-12-25T14:38:56-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a3c9e6713d525455d17b42246f0e791af4ff7bf0-eb19ff8a26c1.ipa",
+          "size": 5389894,
+          "sha256": "eb19ff8a26c11d7984037c227a6bdee2d114a8566219ac0ce6c842ddd86b834c"
+        },
+        {
+          "version": "v0.3.13",
+          "buildVersion": "103",
+          "date": "2026-12-25T13:46:11-05:00",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
+          "size": 5389578,
+          "sha256": "e92919959bc026a768c05ef008c991bdf4ff18faecc060ebe2b4720144f4376b"
+        },
+        {
+          "version": "2c4c270f293ae82e91d3b0c3ea9e1d475a141039",
+          "buildVersion": "101",
+          "date": "2026-12-25T13:29:52-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2c4c270f293ae82e91d3b0c3ea9e1d475a141039-50ed33b07496.ipa",
+          "size": 5389423,
+          "sha256": "50ed33b07496a99deedb67c0c2d687ac9dc2c0b3527082ed15bd0b5dc1719910"
+        },
+        {
+          "version": "v0.3.12",
+          "buildVersion": "100",
+          "date": "2026-12-25T13:17:17-05:00",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.12/DroidDeck.ipa",
+          "size": 5389414,
+          "sha256": "ca37cb3dceca5316cd9a56a22b0f59d2c3b29db79fa1b778b4b7f24cb20fb72c"
+        },
+        {
+          "version": "v0.3.11",
+          "buildVersion": "98",
+          "date": "2026-12-25T13:02:13-05:00",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
+          "size": 5388638,
+          "sha256": "a55df6338b229b4cd9abcf6f969c1891dd67d2a1a9ffc513197e637ab5f03404"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.3.17",
+      "versionDate": "2026-12-25T22:30:01-05:00",
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.17/DroidDeck.ipa",
+      "size": 5389951
+    },
+    {
+      "name": "BrogueCE-1.15.1-zh-ios",
+      "bundleIdentifier": "com.broguece.ios-zh",
+      "developerName": "asac123",
+      "subtitle": "GitHub project request: asac123/BrogueCE-1.15.1-zh-ios.",
+      "localizedDescription": "GitHub project request: asac123/BrogueCE-1.15.1-zh-ios.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.broguece.ios-zh-49dbc325c561.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "v8.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-25T22:15:39-05:00",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "size": 1502380,
+          "sha256": "6f2fae4c7149025751ffb9db7c33a3bdbf30fe2bb99afb2699d523d118a2b9f6"
+        },
+        {
+          "version": "v8.0",
+          "buildVersion": "1",
+          "date": "2026-12-12T10:42:36-05:00",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "size": 1502380,
+          "sha256": "6f2fae4c7149025751ffb9db7c33a3bdbf30fe2bb99afb2699d523d118a2b9f6"
+        },
+        {
+          "version": "v7.2",
+          "buildVersion": "1",
+          "date": "2026-12-06T19:46:09-05:00",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+          "size": 1501595,
+          "sha256": "3b2c6044bde648d14bd46c70ed5b4be255a322e7c78b25430cb9096daa7237a8"
+        },
+        {
+          "version": "1.15.1",
+          "buildVersion": "1",
+          "date": "2026-12-01T03:45:34-05:00",
+          "localizedDescription": "Brogue CE 1.15.1 的 iPhone 中文版。",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
+          "size": 1502796,
+          "sha256": "49dbc325c561f3f7b9fd043d0c6c395ebadcf80638a6f439075dc5ffb1f36c1d"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v8.0.1",
+      "versionDate": "2026-12-25T22:15:39-05:00",
+      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
+      "size": 1502380
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1673",
+          "date": "2026-12-25T22:14:30-05:00",
+          "localizedDescription": "iCube nightly #1673 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1673.ipa",
+          "size": 145849589,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-25T22:14:30-05:00",
+      "versionDescription": "iCube nightly #1673 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1673.ipa",
+      "size": 145849589
+    },
+    {
+      "name": "Xenios",
+      "bundleIdentifier": "com.xenios.app",
+      "developerName": "Xenios",
+      "localizedDescription": "Xenios XBOX360 emulator port for iOS.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
+      "tintColor": "#FF5733",
+      "category": "games",
+      "versions": [
+        {
+          "version": "release-v2.4.8-build-12688",
+          "buildVersion": "12688",
+          "date": "2026-12-25T21:56:36-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12688-a7949439b3f7.ipa",
+          "size": 54794778,
+          "sha256": "a7949439b3f7ab0a900eab036e2172db680d814dc9688f112aff6984e305505e"
+        },
+        {
+          "version": "release-v2.4.7-build-12582",
+          "buildVersion": "12582",
+          "date": "2026-12-21T20:27:04-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.7-build-12582-7204609608cb.ipa",
+          "size": 46913203,
+          "sha256": "7204609608cb495a11f509747de499becf08e1b48a4950f18c6fa4e33b0b0f8d"
+        },
+        {
+          "version": "release-v2.4.6-build-12579",
+          "buildVersion": "12579",
+          "date": "2026-12-21T11:38:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.6-build-12579-35da51dfcfe0.ipa",
+          "size": 46913181,
+          "sha256": "35da51dfcfe0ba4e0a0c12b2a985e075466132e389abbe6d3f49a1f752bc84e6"
+        },
+        {
+          "version": "release-v2.4.5-build-12570",
+          "buildVersion": "12570",
+          "date": "2026-12-20T06:23:09-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
+          "size": 46836401,
+          "sha256": "31704d7631d675fa2af674b4fcf2694cd90572112e244f45c36c7e764e1030dd"
+        },
+        {
+          "version": "release-v2.4.4-build-12561",
+          "buildVersion": "12561",
+          "date": "2026-12-20T02:46:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
+          "size": 46424308,
+          "sha256": "e6b9b3782f3a84282a31b44e102a078ccbe4ada181053e06180e92ae60ea5ad1"
+        },
+        {
+          "version": "release-v2.4.3-build-12550",
+          "buildVersion": "12550",
+          "date": "2026-12-19T23:11:11-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.3-build-12550-c95550d240c4.ipa",
+          "size": 46417616,
+          "sha256": "c95550d240c4b0a6005f61dd6853de54593ea7bd9b6f4df537b24030403111cf"
+        },
+        {
+          "version": "release-v2.4.2-build-12542",
+          "buildVersion": "12542",
+          "date": "2026-12-19T11:40:45-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.2-build-12542-0bce818378d0.ipa",
+          "size": 46409091,
+          "sha256": "0bce818378d06359e1c8a756e9885431d81a4c3b846308aad23759bc748baf46"
+        },
+        {
+          "version": "release-v2.4.1-build-12502",
+          "buildVersion": "12502",
+          "date": "2026-12-18T08:12:50-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.1-build-12502-82df54a4e47a.ipa",
+          "size": 46291771,
+          "sha256": "82df54a4e47a8036da7ce8e6dc08f1d83c0305513747a27089de0db5acb596e2"
+        },
+        {
+          "version": "0f5a12441c2c871f7d880044d80bea5fc7cb6931",
+          "buildVersion": "12437",
+          "date": "2026-12-17T08:25:59-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-0f5a12441c2c871f7d880044d80bea5fc7cb6931-ca9705e575f5.ipa",
+          "size": 46116525,
+          "sha256": "ca9705e575f5e11a489801500c0f10c6669cac25bf6bbe144d1f78d6f6914266"
+        },
+        {
+          "version": "18cb3a1890b06d9837c2c52a485e5a74bb6641cc",
+          "buildVersion": "12436",
+          "date": "2026-12-17T07:55:27-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-18cb3a1890b06d9837c2c52a485e5a74bb6641cc-1dd590635f91.ipa",
+          "size": 46116551,
+          "sha256": "1dd590635f91b698bab6b1ac2cf8c6bff8381f557f89aa791a5d83ee99a1074f"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "local.sandboxed-jit"
+        ],
+        "privacy": {}
+      },
+      "version": "release-v2.4.8-build-12688",
+      "versionDate": "2026-12-25T21:56:36-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12688-a7949439b3f7.ipa",
+      "size": 54794778
+    },
+    {
+      "name": "ico-pc",
+      "bundleIdentifier": "com.defnf.icopc",
+      "developerName": "nathanialf",
+      "localizedDescription": "ico-pc\n\nSource: ryP0",
+      "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.12.8",
+          "buildVersion": "0.12.8",
+          "date": "2026-12-25T20:47:34-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
+          "size": 11828653,
+          "sha256": "b2d30ee346a1a4d07cc78a6a56f11a0aa969af4b8d517107a2f218ec8d4e3683"
+        },
+        {
+          "version": "v0.12.7",
+          "buildVersion": "0.12.7",
+          "date": "2026-12-22T19:36:13-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-ios-unsigned.ipa",
+          "size": 11733491,
+          "sha256": "fa77bdc4e5724bad02dc4ea73b8061254cfd269f95296e2c66c6e9fa65652378"
+        },
+        {
+          "version": "v0.12.6",
+          "buildVersion": "0.12.6",
+          "date": "2026-12-19T02:49:18-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
+          "size": 11654356,
+          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
+        },
+        {
+          "version": "2601abb634d3d086a8ab5c6e6f96968331812102",
+          "buildVersion": "0.12.6",
+          "date": "2026-12-19T02:39:44-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-2601abb634d3d086a8ab5c6e6f96968331812102-66594e0571c9.ipa",
+          "size": 11654356,
+          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
+        },
+        {
+          "version": "v0.12.5",
+          "buildVersion": "0.12.5",
+          "date": "2026-12-15T07:28:59-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
+          "size": 11639890,
+          "sha256": "711f762e40f1604a981695e1bf00119d6668076bc5fa9ba3636c70c960a7c949"
+        },
+        {
+          "version": "v0.12.4",
+          "buildVersion": "0.12.4",
+          "date": "2026-12-12T15:04:15-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.4/ico-pc-v0.12.4-ios-unsigned.ipa",
+          "size": 11561074,
+          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
+        },
+        {
+          "version": "9c8a8461a8aecf8b7a94e2320bf91205ba284864",
+          "buildVersion": "0.12.4",
+          "date": "2026-12-12T14:53:44-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-9c8a8461a8aecf8b7a94e2320bf91205ba284864-3391e204b6c3.ipa",
+          "size": 11561074,
+          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
+        },
+        {
+          "version": "v0.12.3",
+          "buildVersion": "0.12.3",
+          "date": "2026-12-10T18:27:13-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-ios-unsigned.ipa",
+          "size": 11537410,
+          "sha256": "ce5e6d8e3a0f5e223d95b2b712006cda009c9d4cbd95a621a8e3b9e45f3b0ac3"
+        },
+        {
+          "version": "v0.12.2",
+          "buildVersion": "0.12.2",
+          "date": "2026-12-08T10:24:22-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-ios-unsigned.ipa",
+          "size": 11483617,
+          "sha256": "dbadac5816eb8abf9ce00578b370fe5e98ae589d3b4fad4c293132f35517dc02"
+        },
+        {
+          "version": "v0.12.1",
+          "buildVersion": "0.12.1",
+          "date": "2026-12-07T02:39:22-05:00",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
+          "size": 11349965,
+          "sha256": "0cdb992be6d4a91f4daf144a76926387322659ce33701c17ce67ba98c79d67bf"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.12.8",
+      "versionDate": "2026-12-25T20:47:34-05:00",
+      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
+      "size": 11828653
+    },
+    {
+      "name": "Cartouche",
+      "bundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+      "developerName": "clabeuhtegrite",
+      "localizedDescription": "Cartouche\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.clabeuhtegrite.cartouche-182a6211f1f4.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.25.0",
+          "buildVersion": "0.25.0",
+          "date": "2026-12-25T20:16:41-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.25.0/Cartouche-0.25.0.ipa",
+          "size": 32525189,
+          "sha256": "5465ac69c46006b5b83bbc2739a4bbe11279c896166f8512aab18db182f7aca9"
+        },
+        {
+          "version": "v0.24.0",
+          "buildVersion": "0.24.0",
+          "date": "2026-12-22T08:12:55-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.24.0/Cartouche-0.24.0.ipa",
+          "size": 32316235,
+          "sha256": "81d35b3349fddbcc467ace11fec9a7d13b616b8d6b260d12823163a0aa0ad706"
+        },
+        {
+          "version": "v0.23.0",
+          "buildVersion": "0.23.0",
+          "date": "2026-12-17T07:41:46-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0.ipa",
+          "size": 32238082,
+          "sha256": "7e4e7b5abe8de206430fbd26da4340fbb694bfdf33eb149522f354f1345db278"
+        },
+        {
+          "version": "v0.22.0",
+          "buildVersion": "0.22.0",
+          "date": "2026-12-13T07:22:53-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.22.0/Cartouche-0.22.0.ipa",
+          "size": 32160440,
+          "sha256": "495ccf8944d7efef48072902904e3b36d9eeaca94529785ae830b651e7f89401"
+        },
+        {
+          "version": "v0.21.1",
+          "buildVersion": "0.21.1",
+          "date": "2026-12-10T10:08:43-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.1/Cartouche-0.21.1.ipa",
+          "size": 32146615,
+          "sha256": "6c14744df1c9749ff62cfe64f31ddffb45252da3b225cb6398b04b2b49c8e913"
+        },
+        {
+          "version": "v0.21.0",
+          "buildVersion": "0.21.0",
+          "date": "2026-12-09T05:12:08-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.0/Cartouche-0.21.0-SideStore.ipa",
+          "size": 32074897,
+          "sha256": "9110292e392e132f8a3a1f17b2e76d6e4d6bcef40383860f17a8ab11411d6520"
+        },
+        {
+          "version": "v0.20.0",
+          "buildVersion": "0.20.0",
+          "date": "2026-12-05T06:53:43-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0.ipa",
+          "size": 32070317,
+          "sha256": "be90f2e90cc59176e5e36539f061e15bbab715adf8e5d9056225a502504f1f4f"
+        },
+        {
+          "version": "v0.19.0",
+          "buildVersion": "0.19.0",
+          "date": "2026-12-01T10:21:35-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.19.0/Cartouche-0.19.0.ipa",
+          "size": 31680448,
+          "sha256": "532294767f1f6c11c18760aeb3205209eb2c3eacc87aa4dce334682b69aa7681"
+        },
+        {
+          "version": "v0.18.0",
+          "buildVersion": "0.18.0",
+          "date": "2026-11-29T07:49:50-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.18.0/Cartouche-0.18.0.ipa",
+          "size": 30972513,
+          "sha256": "f90409b1090a08dab0a778a3f845dae600d20aaee7dae602506f77651cec3362"
+        },
+        {
+          "version": "v0.17.0",
+          "buildVersion": "0.17.0",
+          "date": "2026-11-27T11:11:32-05:00",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.17.0/Cartouche-0.17.0.ipa",
+          "size": 30912903,
+          "sha256": "81052d66a55c99a33c04afd72e1a92725a7fa5feda3d359c6b666ec671b54688"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.25.0",
+      "versionDate": "2026-12-25T20:16:41-05:00",
+      "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.25.0/Cartouche-0.25.0.ipa",
+      "size": 32525189
+    },
+    {
+      "name": "Postal 2",
+      "bundleIdentifier": "com.postal2.ios",
+      "developerName": "erdogan-k",
+      "subtitle": "Postal 2 for ios",
+      "localizedDescription": "Postal 2 for ios\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.postal2.ios-4e1024de255f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "ios-v31",
+          "buildVersion": "1",
+          "date": "2026-12-25T19:40:57-05:00",
+          "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v31/Postal2-iOS-v31-unsigned.ipa",
+          "size": 37795418,
+          "sha256": "05e4db316809fcf2483584f90c79d6c0fe36f4ca89c22a198c07626a7a776482"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-21T13:41:05-05:00",
+          "localizedDescription": "Add a native iOS keyboard prompt to enter game console commands. Unsigned IPA; physical device testing pending.",
+          "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
+          "size": 38285021,
+          "sha256": "4e1024de255f8bb4249f12f4301223eb223978e07a75a9d6f505d38a5857aff3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "ios-v31",
+      "versionDate": "2026-12-25T19:40:57-05:00",
+      "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v31/Postal2-iOS-v31-unsigned.ipa",
+      "size": 37795418
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "d7b30a32968c794f43ca5c8e3c249404b272703e",
+          "buildVersion": "306",
+          "date": "2026-12-25T19:33:19-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d7b30a32968c794f43ca5c8e3c249404b272703e-77a0f17d1d04.ipa",
+          "size": 284323627,
+          "sha256": "77a0f17d1d0483dfd5041b2a54f3ac9e9505768b12d225f7fce6557685e75b0b"
+        },
+        {
+          "version": "4adaa8b6279d445f16c3090162bf392a4d467298",
+          "buildVersion": "306",
+          "date": "2026-12-25T18:17:13-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-4adaa8b6279d445f16c3090162bf392a4d467298-b08f7b71052f.ipa",
+          "size": 284323357,
+          "sha256": "b08f7b71052f13b14168b7e40e91f5b61e2ff3e2aa1f7d3fb1dd77f2799bc355"
+        },
+        {
+          "version": "34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8",
+          "buildVersion": "306",
+          "date": "2026-12-24T20:02:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8-7211c39db81c.ipa",
+          "size": 277041302,
+          "sha256": "7211c39db81c4ca440ee6bc47dae0c983544a00f2b631ef4166c8a0e53f08a2d"
+        },
+        {
+          "version": "2b0cafa4503b13373d3b4dfa27b46c9868b70417",
+          "buildVersion": "306",
+          "date": "2026-12-24T19:22:14-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-2b0cafa4503b13373d3b4dfa27b46c9868b70417-dd6940370365.ipa",
+          "size": 277041284,
+          "sha256": "dd69403703659f36f2376d42c72de4ceaca4e51507dae1a36b892fee431be87c"
+        },
+        {
+          "version": "v0.3.6",
+          "buildVersion": "306",
+          "date": "2026-12-24T18:35:44-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
+          "sha256": "3e086fa239eae50a995959fbfabc762adc77a18142a05e3238857fe928cf64f6"
+        },
+        {
+          "version": "cb1374f7b3113c0896a2f5f2cfbf7918a94ae224",
+          "buildVersion": "306",
+          "date": "2026-12-24T17:31:21-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-cb1374f7b3113c0896a2f5f2cfbf7918a94ae224-f9d84b1550a7.ipa",
+          "size": 277041062,
+          "sha256": "f9d84b1550a769bbe5eb429736f35dbc4c531ebf33b75a82c977b2ee1b8fa99c"
+        },
+        {
+          "version": "f49b4acec62e02991441abe5592e42a11f604687",
+          "buildVersion": "304",
+          "date": "2026-12-24T11:44:47-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-f49b4acec62e02991441abe5592e42a11f604687-6fac4f9de209.ipa",
+          "size": 276668539,
+          "sha256": "6fac4f9de209c9db028ce53b2a4f55eaea276519789e76df615dd4d7ca6afe42"
+        },
+        {
+          "version": "v0.3.4",
+          "buildVersion": "304",
+          "date": "2026-12-24T11:41:45-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+          "size": 426374210,
+          "sha256": "39d468d67f649e9dbd72eb35de9958154dd29ce4a80a83b3acb4debe211c6839"
+        },
+        {
+          "version": "9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f",
+          "buildVersion": "304",
+          "date": "2026-12-24T10:40:17-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f-f5a32238442e.ipa",
+          "size": 276669816,
+          "sha256": "f5a32238442e97d1296daaca699ac2fed01b65834416562b8d21f5fc3c3a3dee"
+        },
+        {
+          "version": "v0.3.3",
+          "buildVersion": "236",
+          "date": "2026-12-24T06:05:15-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "size": 413401883,
+          "sha256": "e60aa76f5d5306dd99ed43861ae94b5a193be0313a1d652b1a03071464a26820"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "d7b30a32968c794f43ca5c8e3c249404b272703e",
+      "versionDate": "2026-12-25T19:33:19-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d7b30a32968c794f43ca5c8e3c249404b272703e-77a0f17d1d04.ipa",
+      "size": 284323627
+    },
+    {
+      "name": "paper-cut",
+      "bundleIdentifier": "io.github.ttyd-port.us",
+      "developerName": "LLCOOLT",
+      "localizedDescription": "paper-cut\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.ttyd-port.us-b4cd76232697.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.7.1",
+          "buildVersion": "10",
+          "date": "2026-12-25T17:32:33-05:00",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-eu-ios-unsigned.ipa",
+          "size": 184399,
+          "sha256": "8cc531b581ececf24b09d204fbf9393a84620322a477e51da106b63fdd4176b3"
+        },
+        {
+          "version": "v0.7.0",
+          "buildVersion": "10",
+          "date": "2026-12-14T07:50:42-05:00",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-eu-ios-unsigned.ipa",
+          "size": 180393,
+          "sha256": "b9bba50956f5d17c46043711397c1155ec7518128dc2026ddf23610c738fb961"
+        },
+        {
+          "version": "v0.6.0",
+          "buildVersion": "10",
+          "date": "2026-11-28T13:23:10-05:00",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-eu-ios-unsigned.ipa",
+          "size": 26478028,
+          "sha256": "d24673f76f5e1d501ac6bcac2b2a73122a4b1354443054c17a56fbcb251b18ef"
+        },
+        {
+          "version": "v0.5.1",
+          "buildVersion": "10",
+          "date": "2026-11-15T08:51:06-05:00",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.5.1/papercut-0.5.1-eu-ios-unsigned.ipa",
+          "size": 16329265,
+          "sha256": "0c242401fd973bb9e3a65e511d6c9cb2398fd0356f7defe4e48c8b73a9384dd7"
+        },
+        {
+          "version": "v0.5.0",
+          "buildVersion": "10",
+          "date": "2026-11-10T16:18:28-05:00",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.5.0/papercut-0.5.0-eu-ios-unsigned.ipa",
+          "size": 15206646,
+          "sha256": "f64de98019e14a9ceb1d6abf1203a4ae866a8de00eb1a01d6663a15348aee402"
+        },
+        {
+          "version": "v0.4.1",
+          "buildVersion": "1",
+          "date": "2026-11-06T19:34:09-05:00",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/io.github.ttyd-port.jp/release-baefc07f31b00fe9dbbb2e924e78074e43fc66a15f0aff1550932b99cfc5ca79.ipa",
+          "size": 13398112,
+          "sha256": "baefc07f31b00fe9dbbb2e924e78074e43fc66a15f0aff1550932b99cfc5ca79"
+        },
+        {
+          "version": "0.4.1",
+          "buildVersion": "1",
+          "date": "2026-11-06T19:34:09-05:00",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/io.github.ttyd-port.us/release-b4cd7623269799fd0c078617ef50ddef4cfc808944b9cb12f32282f6d8bf481e.ipa",
+          "size": 13437510,
+          "sha256": "b4cd7623269799fd0c078617ef50ddef4cfc808944b9cb12f32282f6d8bf481e"
+        },
+        {
+          "version": "v0.4.0",
+          "buildVersion": "1",
+          "date": "2026-11-05T16:51:56-05:00",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.4.0/papercut-0.4.0-us-ios-unsigned.ipa",
+          "size": 13361264,
+          "sha256": "ba0a90e20a9a4756722ef2594747e427553820f077725b80864dc1ac284b23f6"
+        },
+        {
+          "version": "v0.3.0",
+          "buildVersion": "1",
+          "date": "2026-11-04T20:10:59-05:00",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.3.0/papercut-0.3.0-us-ios-unsigned.ipa",
+          "size": 11862160,
+          "sha256": "64840b44a12c06c58a15a3b89173ece775e74246c794182cdf0950b26afc2abf"
+        },
+        {
+          "version": "v0.2.0",
+          "buildVersion": "1",
+          "date": "2026-11-03T18:30:19-05:00",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.2.0/papercut-0.2.0-us-ios-unsigned.ipa",
+          "size": 10606886,
+          "sha256": "601f2186fbd9267062cb43d382b0776cfa2ba15838ae6dd1f918cf78a3488f23"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.7.1",
+      "versionDate": "2026-12-25T17:32:33-05:00",
+      "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-eu-ios-unsigned.ipa",
+      "size": 184399
     },
     {
       "name": "WQFiles",
@@ -558,80 +1450,6 @@
       "size": 402549818
     },
     {
-      "name": "DroidDeck-iOS",
-      "bundleIdentifier": "com.droiddeck.ios",
-      "developerName": "Droid-Deck",
-      "localizedDescription": "DroidDeck-iOS\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "21aa6b197a6c62c1b2354b67621f63c8f487e197",
-          "buildVersion": "106",
-          "date": "2026-12-25T15:03:54-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-21aa6b197a6c62c1b2354b67621f63c8f487e197-a8369af4e69d.ipa",
-          "size": 5389905,
-          "sha256": "a8369af4e69ded19ae0ead49ce1336eb89f45676c1e4190ae0b66214dbf4b4e6"
-        },
-        {
-          "version": "a3c9e6713d525455d17b42246f0e791af4ff7bf0",
-          "buildVersion": "105",
-          "date": "2026-12-25T14:38:56-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a3c9e6713d525455d17b42246f0e791af4ff7bf0-eb19ff8a26c1.ipa",
-          "size": 5389894,
-          "sha256": "eb19ff8a26c11d7984037c227a6bdee2d114a8566219ac0ce6c842ddd86b834c"
-        },
-        {
-          "version": "v0.3.13",
-          "buildVersion": "103",
-          "date": "2026-12-25T13:46:11-05:00",
-          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
-          "size": 5389578,
-          "sha256": "e92919959bc026a768c05ef008c991bdf4ff18faecc060ebe2b4720144f4376b"
-        },
-        {
-          "version": "2c4c270f293ae82e91d3b0c3ea9e1d475a141039",
-          "buildVersion": "101",
-          "date": "2026-12-25T13:29:52-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2c4c270f293ae82e91d3b0c3ea9e1d475a141039-50ed33b07496.ipa",
-          "size": 5389423,
-          "sha256": "50ed33b07496a99deedb67c0c2d687ac9dc2c0b3527082ed15bd0b5dc1719910"
-        },
-        {
-          "version": "v0.3.12",
-          "buildVersion": "100",
-          "date": "2026-12-25T13:17:17-05:00",
-          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.12/DroidDeck.ipa",
-          "size": 5389414,
-          "sha256": "ca37cb3dceca5316cd9a56a22b0f59d2c3b29db79fa1b778b4b7f24cb20fb72c"
-        },
-        {
-          "version": "v0.3.11",
-          "buildVersion": "98",
-          "date": "2026-12-25T13:02:13-05:00",
-          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
-          "size": 5388638,
-          "sha256": "a55df6338b229b4cd9abcf6f969c1891dd67d2a1a9ffc513197e637ab5f03404"
-        },
-        {
-          "version": "69d6aea369371fb8fe21ef272ca224ce4d151329",
-          "buildVersion": "97",
-          "date": "2026-12-25T12:23:06-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.droiddeck.ios-f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c.ipa",
-          "size": 5388633,
-          "sha256": "f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "21aa6b197a6c62c1b2354b67621f63c8f487e197",
-      "versionDate": "2026-12-25T15:03:54-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-21aa6b197a6c62c1b2354b67621f63c8f487e197-a8369af4e69d.ipa",
-      "size": 5389905
-    },
-    {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
@@ -943,6 +1761,15 @@
           "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
           "size": 17129605,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.4.1",
+          "buildVersion": "573",
+          "date": "2026-12-14T08:43:36-05:00",
+          "localizedDescription": "> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+          "size": 16942510,
           "minOSVersion": "26.0"
         }
       ],
@@ -1577,64 +2404,6 @@
       "versionDate": "2026-12-25T05:19:45-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-14a6e0f8691c8ed1478436128681408536a0a51a-7fa3a61cea95.ipa",
       "size": 31603621
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1671",
-          "date": "2026-12-25T04:46:33-05:00",
-          "localizedDescription": "iCube nightly #1671 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1671.ipa",
-          "size": 145848648,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-25T04:46:33-05:00",
-      "versionDescription": "iCube nightly #1671 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1671.ipa",
-      "size": 145848648
     },
     {
       "name": "PiliPlus",
@@ -2352,111 +3121,6 @@
       "size": 29566630
     },
     {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "Inuka Asith",
-      "subtitle": "Use your iPhone and computers together.",
-      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
-      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#5E5CE6",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "3.4.2",
-          "buildVersion": "163",
-          "date": "2026-12-25T00:00:00-05:00",
-          "localizedDescription": "The computer's virtual desktops in the Deck: switch, or drag a window onto one. The gamepad can be a DualShock 4, with its touchpad and gyro.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
-          "size": 5762227,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.4.1",
-          "buildVersion": "159",
-          "date": "2026-12-24T00:00:00-05:00",
-          "localizedDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-          "size": 5708407,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.5",
-          "buildVersion": "132",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
-          "size": 4517062,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.4",
-          "buildVersion": "126",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-          "size": 4414945,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.3",
-          "buildVersion": "121",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-          "size": 4315769,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.0",
-          "buildVersion": "46",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
-          "size": 2732258,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
-          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
-          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
-          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn't on screen. It never stores or sends where you are.",
-          "NSMicrophoneUsageDescription": "Send this microphone's sound to your computer, while you let it.",
-          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
-        }
-      },
-      "version": "3.4.2",
-      "versionDate": "2026-12-25T00:00:00-05:00",
-      "versionDescription": "The computer's virtual desktops in the Deck: switch, or drag a window onto one. The gamepad can be a DualShock 4, with its touchpad and gyro.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
-      "size": 5762227
-    },
-    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -2553,104 +3217,6 @@
       "versionDate": "2026-12-24T22:29:55-05:00",
       "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
       "size": 3533319
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8",
-          "buildVersion": "306",
-          "date": "2026-12-24T20:02:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8-7211c39db81c.ipa",
-          "size": 277041302,
-          "sha256": "7211c39db81c4ca440ee6bc47dae0c983544a00f2b631ef4166c8a0e53f08a2d"
-        },
-        {
-          "version": "2b0cafa4503b13373d3b4dfa27b46c9868b70417",
-          "buildVersion": "306",
-          "date": "2026-12-24T19:22:14-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-2b0cafa4503b13373d3b4dfa27b46c9868b70417-dd6940370365.ipa",
-          "size": 277041284,
-          "sha256": "dd69403703659f36f2376d42c72de4ceaca4e51507dae1a36b892fee431be87c"
-        },
-        {
-          "version": "v0.3.6",
-          "buildVersion": "306",
-          "date": "2026-12-24T18:35:44-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
-          "size": 426678915,
-          "sha256": "3e086fa239eae50a995959fbfabc762adc77a18142a05e3238857fe928cf64f6"
-        },
-        {
-          "version": "cb1374f7b3113c0896a2f5f2cfbf7918a94ae224",
-          "buildVersion": "306",
-          "date": "2026-12-24T17:31:21-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-cb1374f7b3113c0896a2f5f2cfbf7918a94ae224-f9d84b1550a7.ipa",
-          "size": 277041062,
-          "sha256": "f9d84b1550a769bbe5eb429736f35dbc4c531ebf33b75a82c977b2ee1b8fa99c"
-        },
-        {
-          "version": "f49b4acec62e02991441abe5592e42a11f604687",
-          "buildVersion": "304",
-          "date": "2026-12-24T11:44:47-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-f49b4acec62e02991441abe5592e42a11f604687-6fac4f9de209.ipa",
-          "size": 276668539,
-          "sha256": "6fac4f9de209c9db028ce53b2a4f55eaea276519789e76df615dd4d7ca6afe42"
-        },
-        {
-          "version": "v0.3.4",
-          "buildVersion": "304",
-          "date": "2026-12-24T11:41:45-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
-          "size": 426374210,
-          "sha256": "39d468d67f649e9dbd72eb35de9958154dd29ce4a80a83b3acb4debe211c6839"
-        },
-        {
-          "version": "9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f",
-          "buildVersion": "304",
-          "date": "2026-12-24T10:40:17-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f-f5a32238442e.ipa",
-          "size": 276669816,
-          "sha256": "f5a32238442e97d1296daaca699ac2fed01b65834416562b8d21f5fc3c3a3dee"
-        },
-        {
-          "version": "v0.3.3",
-          "buildVersion": "236",
-          "date": "2026-12-24T06:05:15-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
-          "size": 413401883,
-          "sha256": "e60aa76f5d5306dd99ed43861ae94b5a193be0313a1d652b1a03071464a26820"
-        },
-        {
-          "version": "696a531ef9cec47b0142ecb825a5e06e15ea7694",
-          "buildVersion": "236",
-          "date": "2026-12-24T04:55:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-696a531ef9cec47b0142ecb825a5e06e15ea7694-516a6c00922a.ipa",
-          "size": 263710005,
-          "sha256": "516a6c00922a9000164464e043e18f594d13896bf35643c5678d02efc52a7fc1"
-        },
-        {
-          "version": "v0.3.2",
-          "buildVersion": "235",
-          "date": "2026-12-24T04:54:32-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
-          "size": 405523884,
-          "sha256": "6edf0e4da4de64cc23bd0c44eec7e0fdba2d6b42927e3d9183b9deee785d2edf"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8",
-      "versionDate": "2026-12-24T20:02:51-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-34a2c9c2a8f7b9a4b19b4cd5fa70ac84d80fa9c8-7211c39db81c.ipa",
-      "size": 277041302
     },
     {
       "name": "RyukSign",
@@ -3662,44 +4228,6 @@
       "versionDescription": "Mornye is written in Flutter and uses installable extensions for metadata and audio downloads.",
       "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
       "size": 41835656
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11798",
-          "marketingVersion": "3.4.0-alpha.20261224.fb93145",
-          "date": "2026-12-24T00:00:00-05:00",
-          "localizedDescription": "Alpha build fb93145 · 2026-12-24\n\nChanges in this build:\n• fix: bind migrated Xcode products and align mGBA with the patching deployment floor\n• fix: resolve shared packages in the three standalone cores and preserve PVUI timeout evidence\n• fix: prevent cached source modules shadowing binary packages in bridge tests\n• refactor: share archive formats and achievement utilities and fix manual package validation\n• refactor: consume five shared utility XCFrameworks across Provenance and core packages\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827447590,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-24T00:00:00-05:00",
-      "versionDescription": "Alpha build fb93145 · 2026-12-24\n\nChanges in this build:\n• fix: bind migrated Xcode products and align mGBA with the patching deployment floor\n• fix: resolve shared packages in the three standalone cores and preserve PVUI timeout evidence\n• fix: prevent cached source modules shadowing binary packages in bridge tests\n• refactor: share archive formats and achievement utilities and fix manual package validation\n• refactor: consume five shared utility XCFrameworks across Provenance and core packages\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 827447590
     },
     {
       "name": "NusaNX",
@@ -5155,104 +5683,6 @@
       "size": 90123905
     },
     {
-      "name": "ico-pc",
-      "bundleIdentifier": "com.defnf.icopc",
-      "developerName": "nathanialf",
-      "localizedDescription": "ico-pc\n\nSource: ryP0",
-      "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.12.7",
-          "buildVersion": "0.12.7",
-          "date": "2026-12-22T19:36:13-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-ios-unsigned.ipa",
-          "size": 11733491,
-          "sha256": "fa77bdc4e5724bad02dc4ea73b8061254cfd269f95296e2c66c6e9fa65652378"
-        },
-        {
-          "version": "v0.12.6",
-          "buildVersion": "0.12.6",
-          "date": "2026-12-19T02:49:18-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
-          "size": 11654356,
-          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
-        },
-        {
-          "version": "2601abb634d3d086a8ab5c6e6f96968331812102",
-          "buildVersion": "0.12.6",
-          "date": "2026-12-19T02:39:44-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-2601abb634d3d086a8ab5c6e6f96968331812102-66594e0571c9.ipa",
-          "size": 11654356,
-          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729"
-        },
-        {
-          "version": "v0.12.5",
-          "buildVersion": "0.12.5",
-          "date": "2026-12-15T07:28:59-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
-          "size": 11639890,
-          "sha256": "711f762e40f1604a981695e1bf00119d6668076bc5fa9ba3636c70c960a7c949"
-        },
-        {
-          "version": "v0.12.4",
-          "buildVersion": "0.12.4",
-          "date": "2026-12-12T15:04:15-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.4/ico-pc-v0.12.4-ios-unsigned.ipa",
-          "size": 11561074,
-          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
-        },
-        {
-          "version": "9c8a8461a8aecf8b7a94e2320bf91205ba284864",
-          "buildVersion": "0.12.4",
-          "date": "2026-12-12T14:53:44-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-9c8a8461a8aecf8b7a94e2320bf91205ba284864-3391e204b6c3.ipa",
-          "size": 11561074,
-          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547"
-        },
-        {
-          "version": "v0.12.3",
-          "buildVersion": "0.12.3",
-          "date": "2026-12-10T18:27:13-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-ios-unsigned.ipa",
-          "size": 11537410,
-          "sha256": "ce5e6d8e3a0f5e223d95b2b712006cda009c9d4cbd95a621a8e3b9e45f3b0ac3"
-        },
-        {
-          "version": "v0.12.2",
-          "buildVersion": "0.12.2",
-          "date": "2026-12-08T10:24:22-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-ios-unsigned.ipa",
-          "size": 11483617,
-          "sha256": "dbadac5816eb8abf9ce00578b370fe5e98ae589d3b4fad4c293132f35517dc02"
-        },
-        {
-          "version": "v0.12.1",
-          "buildVersion": "0.12.1",
-          "date": "2026-12-07T02:39:22-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
-          "size": 11349965,
-          "sha256": "0cdb992be6d4a91f4daf144a76926387322659ce33701c17ce67ba98c79d67bf"
-        },
-        {
-          "version": "v0.12.0",
-          "buildVersion": "0.12.0",
-          "date": "2026-12-03T14:34:31-05:00",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
-          "size": 11131948,
-          "sha256": "9cceddc5fdfce3a2350423783b3482fd0f18ad786bd1a701e602e6a580f393eb"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.12.7",
-      "versionDate": "2026-12-22T19:36:13-05:00",
-      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-ios-unsigned.ipa",
-      "size": 11733491
-    },
-    {
       "name": "DRIV3R-for-iOS",
       "bundleIdentifier": "com.bc.driv3rios",
       "developerName": "b4ttycre4se",
@@ -5619,104 +6049,6 @@
       "versionDescription": "Changes in this release\nrelease: 3.0.1\n\n✨新增功能\n- 封面预览支持完整显示种子长标题，标题悬浮在底部，横版封面也能居中显示。\n\n🐛修复问题\n- 修复从详情页返回列表时封面短暂消失的问题。\n- 提高夜间模式下种子文字的对比度，让标题更易读。\n\n\nSecure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `200`\n- Source commit: `4f0f382d38239c3c92e4e4c2c4426bc454277046`\n\n📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute",
       "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.0.1/pt_mate-3.0.1-unsigned.ipa",
       "size": 15711420
-    },
-    {
-      "name": "Cartouche",
-      "bundleIdentifier": "io.github.clabeuhtegrite.cartouche",
-      "developerName": "clabeuhtegrite",
-      "localizedDescription": "Cartouche\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.clabeuhtegrite.cartouche-182a6211f1f4.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.24.0",
-          "buildVersion": "0.24.0",
-          "date": "2026-12-22T08:12:55-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.24.0/Cartouche-0.24.0.ipa",
-          "size": 32316235,
-          "sha256": "81d35b3349fddbcc467ace11fec9a7d13b616b8d6b260d12823163a0aa0ad706"
-        },
-        {
-          "version": "v0.23.0",
-          "buildVersion": "0.23.0",
-          "date": "2026-12-17T07:41:46-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0.ipa",
-          "size": 32238082,
-          "sha256": "7e4e7b5abe8de206430fbd26da4340fbb694bfdf33eb149522f354f1345db278"
-        },
-        {
-          "version": "v0.22.0",
-          "buildVersion": "0.22.0",
-          "date": "2026-12-13T07:22:53-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.22.0/Cartouche-0.22.0.ipa",
-          "size": 32160440,
-          "sha256": "495ccf8944d7efef48072902904e3b36d9eeaca94529785ae830b651e7f89401"
-        },
-        {
-          "version": "v0.21.1",
-          "buildVersion": "0.21.1",
-          "date": "2026-12-10T10:08:43-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.1/Cartouche-0.21.1.ipa",
-          "size": 32146615,
-          "sha256": "6c14744df1c9749ff62cfe64f31ddffb45252da3b225cb6398b04b2b49c8e913"
-        },
-        {
-          "version": "v0.21.0",
-          "buildVersion": "0.21.0",
-          "date": "2026-12-09T05:12:08-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.0/Cartouche-0.21.0-SideStore.ipa",
-          "size": 32074897,
-          "sha256": "9110292e392e132f8a3a1f17b2e76d6e4d6bcef40383860f17a8ab11411d6520"
-        },
-        {
-          "version": "v0.20.0",
-          "buildVersion": "0.20.0",
-          "date": "2026-12-05T06:53:43-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0.ipa",
-          "size": 32070317,
-          "sha256": "be90f2e90cc59176e5e36539f061e15bbab715adf8e5d9056225a502504f1f4f"
-        },
-        {
-          "version": "v0.19.0",
-          "buildVersion": "0.19.0",
-          "date": "2026-12-01T10:21:35-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.19.0/Cartouche-0.19.0.ipa",
-          "size": 31680448,
-          "sha256": "532294767f1f6c11c18760aeb3205209eb2c3eacc87aa4dce334682b69aa7681"
-        },
-        {
-          "version": "v0.18.0",
-          "buildVersion": "0.18.0",
-          "date": "2026-11-29T07:49:50-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.18.0/Cartouche-0.18.0.ipa",
-          "size": 30972513,
-          "sha256": "f90409b1090a08dab0a778a3f845dae600d20aaee7dae602506f77651cec3362"
-        },
-        {
-          "version": "v0.17.0",
-          "buildVersion": "0.17.0",
-          "date": "2026-11-27T11:11:32-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.17.0/Cartouche-0.17.0.ipa",
-          "size": 30912903,
-          "sha256": "81052d66a55c99a33c04afd72e1a92725a7fa5feda3d359c6b666ec671b54688"
-        },
-        {
-          "version": "v0.16.2",
-          "buildVersion": "0.16.2",
-          "date": "2026-11-26T09:05:55-05:00",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.16.2/Cartouche-0.16.2.ipa",
-          "size": 30638897,
-          "sha256": "263f5c4321255c6f93c35a84fff8526fcb0e01c1794897bd616a62c37fb535b9"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.24.0",
-      "versionDate": "2026-12-22T08:12:55-05:00",
-      "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.24.0/Cartouche-0.24.0.ipa",
-      "size": 32316235
     },
     {
       "name": "VeneraNext",
@@ -6138,108 +6470,6 @@
       "size": 1054859
     },
     {
-      "name": "Xenios",
-      "bundleIdentifier": "com.xenios.app",
-      "developerName": "Xenios",
-      "localizedDescription": "Xenios XBOX360 emulator port for iOS.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
-      "tintColor": "#FF5733",
-      "category": "games",
-      "versions": [
-        {
-          "version": "release-v2.4.7-build-12582",
-          "buildVersion": "12582",
-          "date": "2026-12-21T20:27:04-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.7-build-12582-7204609608cb.ipa",
-          "size": 46913203,
-          "sha256": "7204609608cb495a11f509747de499becf08e1b48a4950f18c6fa4e33b0b0f8d"
-        },
-        {
-          "version": "release-v2.4.6-build-12579",
-          "buildVersion": "12579",
-          "date": "2026-12-21T11:38:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.6-build-12579-35da51dfcfe0.ipa",
-          "size": 46913181,
-          "sha256": "35da51dfcfe0ba4e0a0c12b2a985e075466132e389abbe6d3f49a1f752bc84e6"
-        },
-        {
-          "version": "release-v2.4.5-build-12570",
-          "buildVersion": "12570",
-          "date": "2026-12-20T06:23:09-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
-          "size": 46836401,
-          "sha256": "31704d7631d675fa2af674b4fcf2694cd90572112e244f45c36c7e764e1030dd"
-        },
-        {
-          "version": "release-v2.4.4-build-12561",
-          "buildVersion": "12561",
-          "date": "2026-12-20T02:46:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
-          "size": 46424308,
-          "sha256": "e6b9b3782f3a84282a31b44e102a078ccbe4ada181053e06180e92ae60ea5ad1"
-        },
-        {
-          "version": "release-v2.4.3-build-12550",
-          "buildVersion": "12550",
-          "date": "2026-12-19T23:11:11-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.3-build-12550-c95550d240c4.ipa",
-          "size": 46417616,
-          "sha256": "c95550d240c4b0a6005f61dd6853de54593ea7bd9b6f4df537b24030403111cf"
-        },
-        {
-          "version": "release-v2.4.2-build-12542",
-          "buildVersion": "12542",
-          "date": "2026-12-19T11:40:45-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.2-build-12542-0bce818378d0.ipa",
-          "size": 46409091,
-          "sha256": "0bce818378d06359e1c8a756e9885431d81a4c3b846308aad23759bc748baf46"
-        },
-        {
-          "version": "release-v2.4.1-build-12502",
-          "buildVersion": "12502",
-          "date": "2026-12-18T08:12:50-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.1-build-12502-82df54a4e47a.ipa",
-          "size": 46291771,
-          "sha256": "82df54a4e47a8036da7ce8e6dc08f1d83c0305513747a27089de0db5acb596e2"
-        },
-        {
-          "version": "0f5a12441c2c871f7d880044d80bea5fc7cb6931",
-          "buildVersion": "12437",
-          "date": "2026-12-17T08:25:59-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-0f5a12441c2c871f7d880044d80bea5fc7cb6931-ca9705e575f5.ipa",
-          "size": 46116525,
-          "sha256": "ca9705e575f5e11a489801500c0f10c6669cac25bf6bbe144d1f78d6f6914266"
-        },
-        {
-          "version": "18cb3a1890b06d9837c2c52a485e5a74bb6641cc",
-          "buildVersion": "12436",
-          "date": "2026-12-17T07:55:27-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-18cb3a1890b06d9837c2c52a485e5a74bb6641cc-1dd590635f91.ipa",
-          "size": 46116551,
-          "sha256": "1dd590635f91b698bab6b1ac2cf8c6bff8381f557f89aa791a5d83ee99a1074f"
-        },
-        {
-          "version": "release-v2.4.0-build-12434",
-          "buildVersion": "12434",
-          "date": "2026-12-17T07:40:14-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12434-dbd5c090f014.ipa",
-          "size": 46116535,
-          "sha256": "dbd5c090f014c2d64adf4586d6356a5a9b519961ad3bbda209f47df5d102e833"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "get-task-allow",
-          "local.sandboxed-jit"
-        ],
-        "privacy": {}
-      },
-      "version": "release-v2.4.7-build-12582",
-      "versionDate": "2026-12-21T20:27:04-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.7-build-12582-7204609608cb.ipa",
-      "size": 46913203
-    },
-    {
       "name": "iPoGo",
       "bundleIdentifier": "com.nianticlabs.pokemongo",
       "developerName": "iPoGo",
@@ -6482,35 +6712,6 @@
       "versionDescription": "Mangatan 1.3.5 (build 227)\n\nWatch with two subtitle tracks\n\nKeep your primary subtitles at the bottom of the video and show a translation at the top. Open Secondary subtitles in the player to choose another text track or import a subtitle file.\n\nTurn on Only on hover to hide the second track until you move the pointer over it. On a touchscreen, press and hold the subtitle area to reveal it.\n\nJimaku searches now include ASS, SSA and WebVTT alongside SRT. Downloads keep the correct file extension when two tracks share a name.\n\nNovels and dictionary lookups\n\n• Fixed a sync issue that could leave the novel list empty when Chimahon listed imported EPUBs in both novel lists.\n• On supported LNReader sources that offer a whole book without individual chapters, select Download EPUB on the book’s details page.\n• EPUB covers keep their proportions when you resize the reader. Paged layouts also keep the current illustration in view.\n• Improved stability when scanning text inside a dictionary popup to look up another word.\n\nShare logs with a bug report\n\nOpen Settings → About → Share logs to create \"Mangatan-logs.txt\" with recent app activity, errors, available stack traces, the app version and device details. You can share the file even when log saving is off.\n\nIf a problem closes the app, turn on Save logs across restarts before reproducing it. Reopen Mangatan and use Share logs to include the end of the previous session. Review the file before posting it publicly.",
       "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.5/Mangatan-v1.3.5-build.227-8411e04-ios.ipa",
       "size": 139797191
-    },
-    {
-      "name": "Postal 2",
-      "bundleIdentifier": "com.postal2.ios",
-      "developerName": "erdogan-k",
-      "subtitle": "Postal 2 for ios",
-      "localizedDescription": "Postal 2 for ios\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.postal2.ios-4e1024de255f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-21T13:41:05-05:00",
-          "localizedDescription": "Add a native iOS keyboard prompt to enter game console commands. Unsigned IPA; physical device testing pending.",
-          "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
-          "size": 38285021,
-          "sha256": "4e1024de255f8bb4249f12f4301223eb223978e07a75a9d6f505d38a5857aff3"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.0",
-      "versionDate": "2026-12-21T13:41:05-05:00",
-      "versionDescription": "Add a native iOS keyboard prompt to enter game console commands. Unsigned IPA; physical device testing pending.",
-      "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
-      "size": 38285021
     },
     {
       "name": "Beholder 2",
@@ -13889,104 +14090,6 @@
       "size": 27575878
     },
     {
-      "name": "paper-cut",
-      "bundleIdentifier": "io.github.ttyd-port.us",
-      "developerName": "LLCOOLT",
-      "localizedDescription": "paper-cut\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.ttyd-port.us-b4cd76232697.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.7.0",
-          "buildVersion": "10",
-          "date": "2026-12-14T07:50:42-05:00",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-eu-ios-unsigned.ipa",
-          "size": 180393,
-          "sha256": "b9bba50956f5d17c46043711397c1155ec7518128dc2026ddf23610c738fb961"
-        },
-        {
-          "version": "v0.6.0",
-          "buildVersion": "10",
-          "date": "2026-11-28T13:23:10-05:00",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-eu-ios-unsigned.ipa",
-          "size": 26478028,
-          "sha256": "d24673f76f5e1d501ac6bcac2b2a73122a4b1354443054c17a56fbcb251b18ef"
-        },
-        {
-          "version": "v0.5.1",
-          "buildVersion": "10",
-          "date": "2026-11-15T08:51:06-05:00",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.5.1/papercut-0.5.1-eu-ios-unsigned.ipa",
-          "size": 16329265,
-          "sha256": "0c242401fd973bb9e3a65e511d6c9cb2398fd0356f7defe4e48c8b73a9384dd7"
-        },
-        {
-          "version": "v0.5.0",
-          "buildVersion": "10",
-          "date": "2026-11-10T16:18:28-05:00",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.5.0/papercut-0.5.0-eu-ios-unsigned.ipa",
-          "size": 15206646,
-          "sha256": "f64de98019e14a9ceb1d6abf1203a4ae866a8de00eb1a01d6663a15348aee402"
-        },
-        {
-          "version": "v0.4.1",
-          "buildVersion": "1",
-          "date": "2026-11-06T19:34:09-05:00",
-          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/io.github.ttyd-port.jp/release-baefc07f31b00fe9dbbb2e924e78074e43fc66a15f0aff1550932b99cfc5ca79.ipa",
-          "size": 13398112,
-          "sha256": "baefc07f31b00fe9dbbb2e924e78074e43fc66a15f0aff1550932b99cfc5ca79"
-        },
-        {
-          "version": "0.4.1",
-          "buildVersion": "1",
-          "date": "2026-11-06T19:34:09-05:00",
-          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/io.github.ttyd-port.us/release-b4cd7623269799fd0c078617ef50ddef4cfc808944b9cb12f32282f6d8bf481e.ipa",
-          "size": 13437510,
-          "sha256": "b4cd7623269799fd0c078617ef50ddef4cfc808944b9cb12f32282f6d8bf481e"
-        },
-        {
-          "version": "v0.4.0",
-          "buildVersion": "1",
-          "date": "2026-11-05T16:51:56-05:00",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.4.0/papercut-0.4.0-us-ios-unsigned.ipa",
-          "size": 13361264,
-          "sha256": "ba0a90e20a9a4756722ef2594747e427553820f077725b80864dc1ac284b23f6"
-        },
-        {
-          "version": "v0.3.0",
-          "buildVersion": "1",
-          "date": "2026-11-04T20:10:59-05:00",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.3.0/papercut-0.3.0-us-ios-unsigned.ipa",
-          "size": 11862160,
-          "sha256": "64840b44a12c06c58a15a3b89173ece775e74246c794182cdf0950b26afc2abf"
-        },
-        {
-          "version": "v0.2.0",
-          "buildVersion": "1",
-          "date": "2026-11-03T18:30:19-05:00",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.2.0/papercut-0.2.0-us-ios-unsigned.ipa",
-          "size": 10606886,
-          "sha256": "601f2186fbd9267062cb43d382b0776cfa2ba15838ae6dd1f918cf78a3488f23"
-        },
-        {
-          "version": "v0.1.0",
-          "buildVersion": "1",
-          "date": "2026-10-26T14:44:51-04:00",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.1.0/ttyd-port-0.1.0-us-ios-unsigned.ipa",
-          "size": 10314316,
-          "sha256": "8c392ff24245ffa94178906428ebc4c3046ec12325175d15fbac85c848ee1d56"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.7.0",
-      "versionDate": "2026-12-14T07:50:42-05:00",
-      "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-eu-ios-unsigned.ipa",
-      "size": 180393
-    },
-    {
       "name": "CyPort",
       "bundleIdentifier": "com.example.cyport",
       "developerName": "Thijs2004",
@@ -14620,50 +14723,6 @@
       "versionDescription": "Venera Prime 2.8.5\n\n本次更新\n\n- 批量检测漫画源 #77（@meaninglesslyy）：在漫画源管理页选择「检测全部漫画源」，勾选要检查的源。应用会逐个尝试读取样例章节和图片，可在当前源完成后停止。检测可能消耗阅读额度。\n- 自选聚合搜索源 #76（@suppermanzero）：聚合搜索可以单独保存常用源，支持全选和取消全选。普通搜索的选择不受影响。\n- 按漫画跳过首尾页 #75（@Placidh）：在阅读设置中打开「本漫画跳过首尾页」，分别填写开头和结尾的页数。瀑布流也会应用此设置。短章节若会被全部跳过，仍会完整显示。两项都设为 0 即可恢复。\n- 章节拖选 #71（@JieZhiF）：在漫画详情页的下载选章窗口，长按后拖动即可连续选择章节，拖到列表边缘会自动滚动。\n- 多选批量下载 #56（@Cid0110）：在历史记录中多选漫画后可批量下载。历史记录和本地收藏夹都会先去重，再将任务批量加入队列。\n- 收藏夹标题 #68（@suppermanzero）：总览页的文件夹名称最多显示两行，卡片高度会随文字缩放调整。\n- 刷新本地库 #73（@JieZhiF）：合并重复的目录扫描，异步读取文件，减少大型漫画库刷新时的界面卡顿。\n- Android 自定义目录丢失 #69（@JieZhiF）：原 SAF 目录被外部删除后，重新选择存储路径时可确认跳过迁移。清理已放弃的下载时也会处理旧目录缺失的情况。切换路径无法找回已删除的文件。\n- 单图刷新 #49（@sakana155）：修正单图查看时刷新未生效的问题。手机上偶发纯黑图片的原始场景尚未复现，请在再次遇到时尝试刷新并反馈结果。\n\n请更新后验证并反馈\n\n请相关问题的提出者安装 2.8.5，按原步骤复查。若已解决，请在原 issue 确认并关闭仍开放的条目。若问题仍在，请补充版本、系统与设备、漫画源、操作步骤和必要的日志或录屏。已关闭的条目也可留言或重新打开。\n\n请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 不会自动关闭问题，也不代表所有设备、漫画源和服务端均已验证。\n\n历史待确认问题\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #61 | @libai4hao | Windows 重启恢复下载后，打开「清理已放弃的下载」，检查仍在下载的目录是否已从清理候选中排除。 |\n\n验证范围\n\n使用 Flutter 3.41.4 在 Linux 上执行自动化测试，合计 415 项通过、2 项跳过（补齐发布说明后重跑发布检查通过）。静态分析无错误或警告，保留一处既有代码风格提示。本次未在真机上验证覆盖升级、Android 目录授权、Windows 下载恢复或第三方漫画源的实际表现。\n\nAI 模型：OpenAI GPT-6（Codex）｜参与范围：版本更新、测试与发布说明",
       "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.5/venera-prime-ios-2.8.5%2B285.ipa",
       "size": 16769594
-    },
-    {
-      "name": "BrogueCE-1.15.1-zh-ios",
-      "bundleIdentifier": "com.broguece.ios-zh",
-      "developerName": "asac123",
-      "subtitle": "GitHub project request: asac123/BrogueCE-1.15.1-zh-ios.",
-      "localizedDescription": "GitHub project request: asac123/BrogueCE-1.15.1-zh-ios.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.broguece.ios-zh-49dbc325c561.png",
-      "category": "games",
-      "versions": [
-        {
-          "version": "v8.0",
-          "buildVersion": "1",
-          "date": "2026-12-12T10:42:36-05:00",
-          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
-          "size": 1502380,
-          "sha256": "6f2fae4c7149025751ffb9db7c33a3bdbf30fe2bb99afb2699d523d118a2b9f6"
-        },
-        {
-          "version": "v7.2",
-          "buildVersion": "1",
-          "date": "2026-12-06T19:46:09-05:00",
-          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
-          "size": 1501595,
-          "sha256": "3b2c6044bde648d14bd46c70ed5b4be255a322e7c78b25430cb9096daa7237a8"
-        },
-        {
-          "version": "1.15.1",
-          "buildVersion": "1",
-          "date": "2026-12-01T03:45:34-05:00",
-          "localizedDescription": "Brogue CE 1.15.1 的 iPhone 中文版。",
-          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
-          "size": 1502796,
-          "sha256": "49dbc325c561f3f7b9fd043d0c6c395ebadcf80638a6f439075dc5ffb1f36c1d"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v8.0",
-      "versionDate": "2026-12-12T10:42:36-05:00",
-      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
-      "size": 1502380
     },
     {
       "name": "Camlo",

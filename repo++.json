@@ -1,12 +1,62 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/25/26 17:31] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/25/26 23:49] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Overdrop",
+      "bundleIdentifier": "com.weather.overdrop",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+      "versions": [
+        {
+          "version": "2.6.3",
+          "date": "2026-12-25T23:49:16-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Overdrop_2.6.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 238772003
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.6.3",
+      "versionDate": "2026-12-25T23:49:16-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Overdrop_2.6.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 238772003
+    },
+    {
+      "name": "Stndrd",
+      "bundleIdentifier": "uni.cbum",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+      "versions": [
+        {
+          "version": "4.2.1",
+          "date": "2026-12-25T23:49:16-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Stndrd_4.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 101288974
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.2.1",
+      "versionDate": "2026-12-25T23:49:16-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Stndrd_4.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 101288974
+    },
     {
       "name": "Uplens",
       "bundleIdentifier": "app.uplens",
@@ -1846,31 +1896,6 @@
       "size": 239842823
     },
     {
-      "name": "Stndrd",
-      "bundleIdentifier": "uni.cbum",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
-      "versions": [
-        {
-          "version": "4.2.0",
-          "date": "2026-12-21T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Stndrd_4.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 100302879
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.2.0",
-      "versionDate": "2026-12-21T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Stndrd_4.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 100302879
-    },
-    {
       "name": "Minutes",
       "bundleIdentifier": "ventures.slam.minutes",
       "developerName": "Unknown",
@@ -2544,31 +2569,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SODA_10.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 195454462
-    },
-    {
-      "name": "Overdrop",
-      "bundleIdentifier": "com.weather.overdrop",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
-      "versions": [
-        {
-          "version": "2.6.0",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 237709804
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.6.0",
-      "versionDate": "2026-12-18T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 237709804
     },
     {
       "name": "ProCCD",

@@ -31,7 +31,7 @@ func TestGolden(t *testing.T) {
 				t.Fatal(err)
 			}
 			r := &sourceResult{Status: statusOK, Parsed: src}
-			apps := mergeApps([]*sourceResult{r}, nil)
+			apps, _ := mergeApps([]*sourceResult{r}, nil, nil)
 			for _, a := range apps {
 				fixCategory(a)
 				a.attribute()

@@ -7,7 +7,10 @@ import (
 // maxVersions caps the versions kept per app to keep the output small.
 const maxVersions = 10
 
-// mergeApps picks one app per bundle ID across all usable sources.
+// mergeApps picks one app per bundle ID across all usable sources, once for
+// the main repo and once for the spam repo. Copies that match spam compete
+// only with each other, so a modded copy cannot push the clean app out of the
+// main repo. A bundle ID with both kinds of copy is in both results.
 //
 // Sources are visited in result order (tier, then URL), and a later copy
 // replaces the current pick when:
@@ -22,13 +25,17 @@ const maxVersions = 10
 // The pick then gains the versions of every other copy by the same
 // developer, so users can roll back to builds that only one mirror still
 // lists. Apps matching block are dropped.
-func mergeApps(results []*sourceResult, block ruleSet) []*App {
+func mergeApps(results []*sourceResult, block, spam ruleSet) (mainApps, spamApps []*App) {
+	type key struct {
+		bundleID string
+		spam     bool
+	}
 	type group struct {
 		pick   *App
 		copies []*App
 	}
-	groups := map[string]*group{}
-	var order []string
+	groups := map[key]*group{}
+	var order []key
 	for _, r := range results {
 		if !r.usable() {
 			continue
@@ -42,10 +49,11 @@ func mergeApps(results []*sourceResult, block ruleSet) []*App {
 			if block.match(app) {
 				continue
 			}
-			g, ok := groups[app.BundleIdentifier]
+			k := key{app.BundleIdentifier, spam.match(app)}
+			g, ok := groups[k]
 			if !ok {
-				groups[app.BundleIdentifier] = &group{pick: app, copies: []*App{app}}
-				order = append(order, app.BundleIdentifier)
+				groups[k] = &group{pick: app, copies: []*App{app}}
+				order = append(order, k)
 				continue
 			}
 			g.copies = append(g.copies, app)
@@ -55,9 +63,8 @@ func mergeApps(results []*sourceResult, block ruleSet) []*App {
 		}
 	}
 
-	out := make([]*App, 0, len(order))
-	for _, id := range order {
-		g := groups[id]
+	for _, k := range order {
+		g := groups[k]
 		app := g.pick
 		for _, c := range g.copies {
 			if c != app && sameDeveloper(c, app) {
@@ -69,9 +76,13 @@ func mergeApps(results []*sourceResult, block ruleSet) []*App {
 			app.Versions = app.Versions[:maxVersions]
 		}
 		app.syncLegacy()
-		out = append(out, app)
+		if k.spam {
+			spamApps = append(spamApps, app)
+		} else {
+			mainApps = append(mainApps, app)
+		}
 	}
-	return out
+	return mainApps, spamApps
 }
 
 func replaces(c, cur *App) bool {

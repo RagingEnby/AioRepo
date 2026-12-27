@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"maps"
 	"os"
+	"slices"
 	"time"
 
 	"github.com/RagingEnby/AioRepo/internal/fetch"
@@ -63,15 +64,10 @@ func runUpdate(ctx context.Context) error {
 		return fmt.Errorf("no sources could be fetched, refusing to overwrite output")
 	}
 
-	var mainApps, spam []*App
-	for _, app := range mergeApps(results, blockRules) {
+	mainApps, spamApps := mergeApps(results, blockRules, spamRules)
+	for _, app := range slices.Concat(mainApps, spamApps) {
 		fixCategory(app)
 		app.attribute()
-		if spamRules.match(app) {
-			spam = append(spam, app)
-		} else {
-			mainApps = append(mainApps, app)
-		}
 	}
 
 	if os.Getenv("AIOREPO_FORCE") != "1" {
@@ -97,7 +93,7 @@ func runUpdate(ctx context.Context) error {
 		opt  buildOptions
 	}{
 		{kindMain, mainApps, opt},
-		{kindSpam, spam, buildOptions{now: now}},
+		{kindSpam, spamApps, buildOptions{now: now}},
 	} {
 		wrote, err := writeIfChanged(w.kind.file, buildSource(w.kind, w.apps, w.opt))
 		if err != nil {

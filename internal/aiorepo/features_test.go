@@ -95,12 +95,12 @@ func TestMergeTiers(t *testing.T) {
 	older := testApp("com.x", "Dev", "0.9", "2023-01-01T00:00:00Z")
 	hijack := testApp("com.x", "Someone", "9.0", "2025-01-01T00:00:00Z")
 	update := testApp("com.x", "dev", "1.1", "2024-06-01T00:00:00Z")
-	got := mergeApps([]*sourceResult{
+	got, _ := mergeApps([]*sourceResult{
 		result(tierManual, "manual", trusted),
 		result(tierFound, "appdb0", older),
 		result(tierFound, "appdb1", hijack),
 		result(tierFound, "appdb2", update),
-	}, nil)
+	}, nil, nil)
 	if len(got) != 1 {
 		t.Fatalf("got %d apps", len(got))
 	}
@@ -123,10 +123,10 @@ func TestMergeTiers(t *testing.T) {
 func TestMergeSameTier(t *testing.T) {
 	pal := testApp("com.pal", "D", "1", "2024-01-01T00:00:00Z")
 	pal.isPAL = true
-	got := mergeApps([]*sourceResult{
+	got, _ := mergeApps([]*sourceResult{
 		result(tierFound, "a", testApp("com.x", "A", "1", "2024-01-01T00:00:00Z")),
 		result(tierFound, "b", testApp("com.x", "B", "2", "2025-01-01T00:00:00Z"), pal, &App{BundleIdentifier: "com.none"}),
-	}, nil)
+	}, nil, nil)
 	if len(got) != 1 || got[0].Version != "2" {
 		t.Errorf("got %v, want only the newer com.x", got)
 	}
@@ -139,12 +139,35 @@ func TestMergeBlockAndCap(t *testing.T) {
 	}
 	b := testApp("com.b", "Bad", "1", "2024-01-01T00:00:00Z")
 	block, _ := parseRules("developer is bad")
-	got := mergeApps([]*sourceResult{result(0, "s", a, b)}, block)
+	got, _ := mergeApps([]*sourceResult{result(0, "s", a, b)}, block, nil)
 	if len(got) != 1 || got[0].BundleIdentifier != "com.a" {
 		t.Fatalf("blocked app kept: %v", got)
 	}
 	if n := len(got[0].Versions); n != maxVersions {
 		t.Errorf("versions = %d, want %d", n, maxVersions)
+	}
+}
+
+func TestMergeKeepsCleanAppBesideSpamCopy(t *testing.T) {
+	spam, err := parseRules("subtitle prefix Injected with")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, spamFirst := range []bool{false, true} {
+		clean := testApp("com.x", "Dev", "1", "2024-01-01T00:00:00Z")
+		modded := testApp("com.x", "Dev", "2", "2025-01-01T00:00:00Z")
+		modded.Subtitle = "Injected with tweaks"
+		apps := []*App{clean, modded}
+		if spamFirst {
+			apps = []*App{modded, clean}
+		}
+		gotMain, gotSpam := mergeApps([]*sourceResult{result(tierFound, "a", apps[0]), result(tierFound, "b", apps[1])}, nil, spam)
+		if len(gotMain) != 1 || gotMain[0] != clean || len(clean.Versions) != 1 {
+			t.Errorf("spamFirst=%v: main = %v, want only the clean app with its own version", spamFirst, gotMain)
+		}
+		if len(gotSpam) != 1 || gotSpam[0] != modded || len(modded.Versions) != 1 {
+			t.Errorf("spamFirst=%v: spam = %v, want only the modded app with its own version", spamFirst, gotSpam)
+		}
 	}
 }
 

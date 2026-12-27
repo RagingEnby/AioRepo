@@ -6,16 +6,16 @@ package aiorepo
 // already been checked against what the classic decoder accepts.
 
 type Source struct {
-	Name         string   `json:"name"`
-	Identifier   string   `json:"identifier"`
-	Subtitle     string   `json:"subtitle,omitempty"`
-	Description  string   `json:"description,omitempty"`
-	IconURL      string   `json:"iconURL,omitempty"`
-	Website      string   `json:"website,omitempty"`
-	PatreonURL   string   `json:"patreonURL,omitempty"`
-	FeaturedApps []string `json:"featuredApps,omitempty"`
-	Apps         []*App   `json:"apps"`
-	News         []any    `json:"news"`
+	Name         string     `json:"name"`
+	Identifier   string     `json:"identifier"`
+	Subtitle     string     `json:"subtitle,omitempty"`
+	Description  string     `json:"description,omitempty"`
+	IconURL      string     `json:"iconURL,omitempty"`
+	Website      string     `json:"website,omitempty"`
+	PatreonURL   string     `json:"patreonURL,omitempty"`
+	FeaturedApps []string   `json:"featuredApps,omitempty"`
+	Apps         []*App     `json:"apps"`
+	News         []NewsItem `json:"news"`
 }
 
 type App struct {

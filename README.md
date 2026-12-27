@@ -5,7 +5,6 @@ Inclusion of an app in this repository does NOT indicate endorsement. This proje
 ## Sources
 I scrape the following sources to get a list of AltSources:
 - `urls.txt` which is a static file I have in this repo of manually added repositories
-- https://choco-ipa-library-v2.onrender.com/
 - https://appdb.to/
 All of these are used to gather a collection of AltSources which are then scraped to export their apps into one json file, `repo.json`.
 

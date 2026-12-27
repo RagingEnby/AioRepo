@@ -4,6 +4,7 @@ import (
 	"context"
 	"crypto/sha256"
 	"fmt"
+	"maps"
 	"sync"
 	"time"
 
@@ -13,8 +14,8 @@ import (
 // Fetch status of one source in a run.
 const (
 	statusOK        = "ok"        // fetched and parsed
-	statusCached    = "cached"    // unchanged since last run (304)
-	statusStale     = "stale"     // failed, so last run's copy was used
+	statusCached    = "cached"    // unchanged since the last good fetch (304)
+	statusStale     = "stale"     // failed, so the last good copy was used
 	statusFailed    = "failed"    // failed with no usable copy
 	statusDuplicate = "duplicate" // same content as another URL in this run
 )
@@ -25,14 +26,12 @@ const maxLinks = 200
 type sourceResult struct {
 	sourceURL
 	Status   string
-	Error    string
-	Latency  time.Duration
 	Failures int
 	Parsed   *ParsedSource
 }
 
 func (r *sourceResult) usable() bool {
-	return r.Parsed != nil && (r.Status == statusOK || r.Status == statusCached || r.Status == statusStale)
+	return r.Parsed != nil && r.Status != statusDuplicate
 }
 
 type scraper struct {
@@ -49,7 +48,7 @@ func newScraper(f *fetch.Client, cache *diskCache, p *parser, now time.Time) *sc
 // scrapeAll fetches every source and returns one result per URL, in input
 // order.
 func (s *scraper) scrapeAll(ctx context.Context, urls []sourceURL) []*sourceResult {
-	results := s.scrapeBatch(ctx, urls)
+	results := parallel(urls, func(u sourceURL) *sourceResult { return s.scrapeOne(ctx, u) })
 	// Results are in input order, so the same URL wins a duplicate every run.
 	resolveDuplicates(results)
 	return results
@@ -61,9 +60,7 @@ func (s *scraper) scrapeAll(ctx context.Context, urls []sourceURL) []*sourceResu
 // never straight into the scrape.
 func linkedSources(results []*sourceResult, scraped []sourceURL, skip map[string]bool) []candidate {
 	known := map[string]bool{}
-	for k := range skip {
-		known[k] = true
-	}
+	maps.Copy(known, skip)
 	for _, u := range scraped {
 		known[normalizeURL(u.URL)] = true
 	}
@@ -75,21 +72,23 @@ func linkedSources(results []*sourceResult, scraped []sourceURL, skip map[string
 		for _, link := range r.Parsed.Links {
 			if k := normalizeURL(link); !known[k] && len(out) < maxLinks {
 				known[k] = true
-				out = append(out, candidate{URL: link, Origin: "link"})
+				out = append(out, candidate{URL: link})
 			}
 		}
 	}
 	return out
 }
 
-func (s *scraper) scrapeBatch(ctx context.Context, urls []sourceURL) []*sourceResult {
-	results := make([]*sourceResult, len(urls))
+// parallel calls f on every item at once and returns the results in input
+// order.
+func parallel[T, R any](items []T, f func(T) R) []R {
+	results := make([]R, len(items))
 	var wg sync.WaitGroup
-	for i, u := range urls {
+	for i, item := range items {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			results[i] = s.scrapeOne(ctx, u)
+			results[i] = f(item)
 		}()
 	}
 	wg.Wait()
@@ -100,53 +99,36 @@ func (s *scraper) scrapeOne(ctx context.Context, u sourceURL) *sourceResult {
 	r := &sourceResult{sourceURL: u}
 	key := normalizeURL(u.URL)
 	entry := s.cache.entry(key)
-	var cond *fetch.Validators
-	if entry.HasBody {
-		cond = &fetch.Validators{ETag: entry.ETag, LastModified: entry.LastModified}
+	old, oldErr := s.cache.body(key)
+	var opt fetch.Options
+	if oldErr == nil {
+		opt.ETag, opt.LastModified = entry.ETag, entry.LastModified
 	}
 
-	start := time.Now()
-	resp, err := s.f.GetUpgrading(ctx, u.URL, fetch.Options{Conditional: cond})
-	r.Latency = time.Since(start)
+	resp, err := s.f.Get(ctx, u.URL, opt)
 
-	var body []byte
 	if err == nil {
+		body := resp.Body
+		r.Status = statusOK
 		if resp.NotModified {
-			body, _ = s.cache.body(key)
+			body = old
 			r.Status = statusCached
-		} else {
-			body = resp.Body
-			r.Status = statusOK
 		}
-	}
-	if body != nil {
-		src, perr := s.p.parseSource(body)
-		if perr == nil {
-			r.Parsed = src
-			var stored []byte
-			if r.Status == statusOK {
-				stored = body
-			}
-			if cerr := s.cache.success(key, stored, resp.ETag, resp.LastModified, s.now); cerr != nil {
+		if r.Parsed, err = s.p.parseSource(body); err == nil {
+			if cerr := s.cache.success(key, resp.Body, resp.ETag, resp.LastModified, s.now); cerr != nil {
 				fmt.Println("cache write failed for", u.URL, cerr)
 			}
-			fmt.Println("GOT SOURCE:", src.Name, "APPS:", len(src.Apps))
+			fmt.Println("GOT SOURCE:", r.Parsed.Name, "APPS:", len(r.Parsed.Apps))
 			return r
 		}
-		err = perr
-	} else if err == nil {
-		err = fmt.Errorf("server sent 304 but no cached copy exists")
 	}
 
-	r.Error = err.Error()
 	r.Failures = s.cache.failure(key)
 	r.Status = statusFailed
-	if entry.HasBody && s.now.Sub(entry.LastOK) < staleLimit {
-		if old, ok := s.cache.body(key); ok {
-			if src, perr := s.p.parseSource(old); perr == nil {
-				r.Parsed = src
-				r.Status = statusStale
-			}
+	if oldErr == nil && s.now.Sub(entry.LastOK) < staleLimit {
+		if src, perr := s.p.parseSource(old); perr == nil {
+			r.Parsed = src
+			r.Status = statusStale
 		}
 	}
 	fmt.Println("Error processing", u.URL, err, "->", r.Status)
@@ -154,21 +136,20 @@ func (s *scraper) scrapeOne(ctx context.Context, u sourceURL) *sourceResult {
 }
 
 // resolveDuplicates marks a result as a duplicate when an earlier result
-// parsed to the same apps. Comparing parsed output catches the
-// same file served from two URLs or behind a redirect.
+// parsed to the same name and app versions. Comparing parsed output catches
+// the same file served from two URLs or behind a redirect.
 func resolveDuplicates(results []*sourceResult) {
-	seen := map[string]string{}
+	seen := map[string]bool{}
 	for _, r := range results {
 		if !r.usable() {
 			continue
 		}
 		fp := fingerprint(r.Parsed)
-		if first, ok := seen[fp]; ok {
+		if seen[fp] {
 			r.Status = statusDuplicate
-			r.Error = "same content as " + first
 			continue
 		}
-		seen[fp] = r.URL
+		seen[fp] = true
 	}
 }
 

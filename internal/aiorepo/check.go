@@ -8,7 +8,6 @@ import (
 	"os"
 	"sort"
 	"strings"
-	"sync"
 	"time"
 
 	"github.com/RagingEnby/AioRepo/internal/fetch"
@@ -22,14 +21,13 @@ const rejectedFile = "rejected.txt"
 // It holds facts only; the audit decides.
 type checkReport struct {
 	URL   string `json:"url"`
-	Known string `json:"known,omitempty"` // list that already has it
+	Known bool   `json:"known,omitempty"` // already in urls.txt, dead.txt, or rejected.txt
 	OK    bool   `json:"ok"`
 	Error string `json:"error,omitempty"`
 
 	Name        string `json:"name,omitempty"`
 	FinalURL    string `json:"finalURL,omitempty"`
 	HTTPS       bool   `json:"https"`
-	Apps        int    `json:"apps"`
 	Installable int    `json:"installable"` // has a version and is not PAL-only
 	PALOnly     int    `json:"palOnly"`
 
@@ -64,26 +62,18 @@ func runCheck(ctx context.Context, args []string) error {
 		return fmt.Errorf("usage: aiorepo check URL... | aiorepo check -f FILE")
 	}
 
-	known := map[string]string{}
-	for _, path := range []string{manualFile, deadFile, rejectedFile} {
-		list, err := readURLFileOptional(path)
-		if err != nil {
-			return err
-		}
-		for _, u := range list {
-			if _, ok := known[normalizeURL(u)]; !ok {
-				known[normalizeURL(u)] = path
-			}
-		}
+	known, err := knownSources()
+	if err != nil {
+		return err
 	}
 	have := map[string]bool{}
 	for _, path := range []string{kindMain.file, kindSpam.file} {
-		ids, err := bundleIDs(path)
+		src, err := readSource(path)
 		if err != nil {
 			return err
 		}
-		for _, id := range ids {
-			have[id] = true
+		for _, a := range src.Apps {
+			have[a.BundleIdentifier] = true
 		}
 	}
 	spamRules, err := loadRules(spamFile)
@@ -93,16 +83,9 @@ func runCheck(ctx context.Context, args []string) error {
 
 	f := fetch.New()
 	p := newParser(time.Now(), nil)
-	reports := make([]checkReport, len(urls))
-	var wg sync.WaitGroup
-	for i, u := range urls {
-		wg.Add(1)
-		go func() {
-			defer wg.Done()
-			reports[i] = checkOne(ctx, f, p, u, known[normalizeURL(u)], have, spamRules)
-		}()
-	}
-	wg.Wait()
+	reports := parallel(urls, func(u string) checkReport {
+		return checkOne(ctx, f, p, u, known[normalizeURL(u)], have, spamRules)
+	})
 
 	enc := json.NewEncoder(os.Stdout)
 	enc.SetIndent("", "  ")
@@ -110,9 +93,9 @@ func runCheck(ctx context.Context, args []string) error {
 	return enc.Encode(reports)
 }
 
-func checkOne(ctx context.Context, f *fetch.Client, p *parser, u, known string, have map[string]bool, spam ruleSet) checkReport {
+func checkOne(ctx context.Context, f *fetch.Client, p *parser, u string, known bool, have map[string]bool, spam ruleSet) checkReport {
 	r := checkReport{URL: u, Known: known}
-	resp, err := f.Get(ctx, u, fetch.Options{Attempts: 2})
+	resp, err := f.Get(ctx, u, fetch.Options{})
 	if err != nil {
 		r.Error = err.Error()
 		return r
@@ -126,7 +109,6 @@ func checkOne(ctx context.Context, f *fetch.Client, p *parser, u, known string, 
 	}
 	r.OK = true
 	r.Name = src.Name
-	r.Apps = len(src.Apps)
 	r.Links = src.Links
 	r.Developers = map[string]int{}
 	r.DownloadHosts = map[string]int{}
@@ -161,27 +143,4 @@ func checkOne(ctx context.Context, f *fetch.Client, p *parser, u, known string, 
 	r.NewApps = len(fresh)
 	r.NewAppSamples = fresh[:min(len(fresh), 15)]
 	return r
-}
-
-func bundleIDs(path string) ([]string, error) {
-	data, err := os.ReadFile(path)
-	if err != nil {
-		if os.IsNotExist(err) {
-			return nil, nil
-		}
-		return nil, err
-	}
-	var src struct {
-		Apps []struct {
-			BundleIdentifier string `json:"bundleIdentifier"`
-		} `json:"apps"`
-	}
-	if err := json.Unmarshal(data, &src); err != nil {
-		return nil, fmt.Errorf("%s: %w", path, err)
-	}
-	ids := make([]string, len(src.Apps))
-	for i, a := range src.Apps {
-		ids[i] = a.BundleIdentifier
-	}
-	return ids, nil
 }

@@ -37,30 +37,10 @@ const codeSearchPause = 7 * time.Second
 type githubClient struct {
 	token string
 	http  *http.Client
-	base  string
-
-	mu    sync.Mutex
-	pause time.Duration
-	last  time.Time
-}
-
-func (g *githubClient) wait(ctx context.Context) error {
-	g.mu.Lock()
-	defer g.mu.Unlock()
-	if wait := g.pause - time.Since(g.last); wait > 0 {
-		if err := fetch.Wait(ctx, wait); err != nil {
-			return err
-		}
-	}
-	g.last = time.Now()
-	return nil
 }
 
 func (g *githubClient) get(ctx context.Context, path string, params url.Values, out any) error {
-	if err := g.wait(ctx); err != nil {
-		return err
-	}
-	u := g.base + path
+	u := "https://api.github.com" + path
 	if len(params) > 0 {
 		u += "?" + params.Encode()
 	}
@@ -85,13 +65,11 @@ func (g *githubClient) get(ctx context.Context, path string, params url.Values, 
 // rawURL is the raw.githubusercontent.com address of a file on the default
 // branch.
 func rawURL(repo, path string) string {
-	parts := strings.Split(path, "/")
-	for i, p := range parts {
-		parts[i] = url.PathEscape(p)
-	}
-	return "https://raw.githubusercontent.com/" + repo + "/HEAD/" + strings.Join(parts, "/")
+	u := url.URL{Scheme: "https", Host: "raw.githubusercontent.com", Path: "/" + repo + "/HEAD/" + path}
+	return u.String()
 }
 
+// searchCode returns the files read so far along with any error.
 func (g *githubClient) searchCode(ctx context.Context, query string) ([]candidate, error) {
 	var out []candidate
 	for page := 1; page <= 10; page++ {
@@ -104,15 +82,14 @@ func (g *githubClient) searchCode(ctx context.Context, query string) ([]candidat
 			} `json:"items"`
 		}
 		params := url.Values{"q": {query}, "per_page": {"100"}, "page": {fmt.Sprint(page)}}
+		if err := fetch.Wait(ctx, codeSearchPause); err != nil {
+			return out, err
+		}
 		if err := g.get(ctx, "/search/code", params, &res); err != nil {
-			// Search past the 1000th result answers 422. Keep what we have.
-			if len(out) > 0 {
-				return out, nil
-			}
-			return nil, err
+			return out, err
 		}
 		for _, it := range res.Items {
-			out = append(out, candidate{URL: rawURL(it.Repository.FullName, it.Path), Origin: "github-search", Repo: it.Repository.FullName})
+			out = append(out, candidate{URL: rawURL(it.Repository.FullName, it.Path), Repo: it.Repository.FullName})
 		}
 		if len(res.Items) < 100 {
 			break
@@ -139,11 +116,12 @@ func (g *githubClient) topicFiles(ctx context.Context) ([]candidate, error) {
 			Type string `json:"type"`
 		}
 		if err := g.get(ctx, "/repos/"+repo.FullName+"/contents/", nil, &files); err != nil {
+			fmt.Fprintf(os.Stderr, "warning: files of %s: %v\n", repo.FullName, err)
 			continue
 		}
 		for _, f := range files {
 			if f.Type == "file" && strings.HasSuffix(strings.ToLower(f.Name), ".json") {
-				out = append(out, candidate{URL: rawURL(repo.FullName, f.Name), Origin: "github-topic", Repo: repo.FullName})
+				out = append(out, candidate{URL: rawURL(repo.FullName, f.Name), Repo: repo.FullName})
 			}
 		}
 	}
@@ -157,20 +135,16 @@ type repoInfo struct {
 	PushedAt string `json:"pushed_at"`
 }
 
-// repoFacts fills in stars and activity for each candidate's repo. The core
-// API allows 5000 requests an hour, so a few hundred repos are fine.
-func repoFacts(ctx context.Context, token string, cs []candidate) {
-	g := &githubClient{token: token, http: &http.Client{Timeout: 30 * time.Second}, base: "https://api.github.com"}
-	repos := map[string]*repoInfo{}
-	for _, c := range cs {
-		if c.Repo != "" {
-			repos[c.Repo] = nil
-		}
+// repoFacts fills in stars and activity for each candidate's repo, with one
+// request per repo. The Actions GITHUB_TOKEN allows 1000 an hour.
+func repoFacts(ctx context.Context, g *githubClient, cs []candidate) {
+	byRepo := map[string][]int{}
+	for i, c := range cs {
+		byRepo[c.Repo] = append(byRepo[c.Repo], i)
 	}
-	var mu sync.Mutex
 	var wg sync.WaitGroup
 	sem := make(chan struct{}, 8)
-	for repo := range repos {
+	for repo, idx := range byRepo {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
@@ -178,19 +152,15 @@ func repoFacts(ctx context.Context, token string, cs []candidate) {
 			defer func() { <-sem }()
 			var info repoInfo
 			if err := g.get(ctx, "/repos/"+repo, nil, &info); err != nil {
+				fmt.Fprintf(os.Stderr, "warning: repo %s: %v\n", repo, err)
 				return
 			}
-			mu.Lock()
-			repos[repo] = &info
-			mu.Unlock()
+			for _, i := range idx {
+				cs[i].Stars, cs[i].Fork, cs[i].Archived, cs[i].PushedAt = info.Stars, info.Fork, info.Archived, info.PushedAt
+			}
 		}()
 	}
 	wg.Wait()
-	for i := range cs {
-		if info := repos[cs[i].Repo]; info != nil {
-			cs[i].Stars, cs[i].Fork, cs[i].Archived, cs[i].PushedAt = info.Stars, info.Fork, info.Archived, info.PushedAt
-		}
-	}
 }
 
 func runDiscover(ctx context.Context) error {
@@ -198,7 +168,7 @@ func runDiscover(ctx context.Context) error {
 	if token == "" {
 		return fmt.Errorf("GITHUB_TOKEN is not set")
 	}
-	g := &githubClient{token: token, http: &http.Client{Timeout: 30 * time.Second}, base: "https://api.github.com", pause: codeSearchPause}
+	g := &githubClient{token: token, http: &http.Client{Timeout: 30 * time.Second}}
 
 	known, err := knownSources()
 	if err != nil {
@@ -227,7 +197,6 @@ func runDiscover(ctx context.Context) error {
 		cs, err := g.searchCode(ctx, q)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "warning: search %q: %v\n", q, err)
-			continue
 		}
 		fmt.Printf("search %q: %d files\n", q, len(cs))
 		add(cs)
@@ -252,7 +221,7 @@ func runDiscover(ctx context.Context) error {
 	valid := validateSources(ctx, fetch.New(), fresh)
 	fmt.Println("NEW AND VALID:", len(valid))
 	all := append(valid, again...)
-	repoFacts(ctx, token, all)
+	repoFacts(ctx, g, all)
 	added, err := mergeCandidates(candidatesFile, all, known, time.Now())
 	if err != nil {
 		return err
@@ -271,20 +240,7 @@ func validateSources(ctx context.Context, f *fetch.Client, cs []candidate) []can
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			resp, err := f.Get(ctx, c.URL, fetch.Options{Attempts: 2})
-			if err != nil {
-				return
-			}
-			src, err := p.parseSource(resp.Body)
-			if err != nil {
-				return
-			}
-			for _, a := range src.Apps {
-				if len(a.Versions) > 0 && !a.isPAL {
-					ok[i] = true
-					return
-				}
-			}
+			ok[i] = checkOne(ctx, f, p, c.URL, false, nil, nil).Installable > 0
 		}()
 	}
 	wg.Wait()

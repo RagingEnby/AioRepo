@@ -1,0 +1,63 @@
+{
+  "name": "RagingEnby's AIO Source",
+  "identifier": "dev.ragingenby.aiorepo",
+  "subtitle": "[1/1/27 12:00] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 1 AltSources and combines them into one, beautiful, united repository.",
+  "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
+  "website": "https://ragingenby.dev/",
+  "patreonURL": "https://patreon.com/RagingEnby",
+  "apps": [
+    {
+      "name": "Demo",
+      "bundleIdentifier": "com.example.demo",
+      "developerName": "Unknown",
+      "localizedDescription": "Demo\n\nSource: Fields",
+      "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://a.com/1.png",
+            "width": 1170,
+            "height": 2532
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "marketingVersion": "1.0 (5)",
+          "date": "2023-12-31T19:00:00-05:00",
+          "downloadURL": "https://a.com/demo.ipa",
+          "size": 20,
+          "sha256": "abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.a",
+          "com.apple.b"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Take photos"
+        }
+      },
+      "patreon": {
+        "pledge": 3,
+        "currency": "USD",
+        "benefit": "123",
+        "tiers": [
+          "456",
+          "789"
+        ],
+        "hidden": true
+      },
+      "beta": true,
+      "version": "1.0",
+      "versionDate": "2023-12-31T19:00:00-05:00",
+      "downloadURL": "https://a.com/demo.ipa",
+      "size": 20
+    }
+  ],
+  "news": []
+}

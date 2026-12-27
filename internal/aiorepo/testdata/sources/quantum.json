@@ -20,6 +20,7 @@
       "name": "emuThreeDS",
       "bundleIdentifier": "com.antique.emuThreeDS",
       "developerName": "Antique",
+      "beta": false,
       "subtitle": "Nintendo 3DS emulator for iOS.",
       "localizedDescription": "emuThreeDS is a Nintendo 3DS emulator for Apple TV, iPad and iPhone based on Citra.",
       "iconURL": "https://i.imgur.com/XUAH0bL.png",
@@ -34,6 +35,7 @@
           "version": "1.0.7.1",
           "buildVersion": "2",
           "date": "2024-03-01T03:47:43Z",
+          "minOSVersion": "15.0",
           "localizedDescription": "# v1.0.7.1.2\n\n",
           "downloadURL": "https://github.com/emuPlace/emuThreeDS/releases/download/v1.0.7.1.2/emuThreeDS_v1.0.7.1.2.ipa",
           "size": 35010897,
@@ -318,201 +320,6 @@
           "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.6.0/VCMI-iOS.ipa",
           "size": 20639756,
           "sha256": "27d5f8ea135e8d7b7d154eead58eb6436c943611014afb7a03d3f7116104f0fc"
-        },
-        {
-          "absoluteVersion": "1.5.7",
-          "version": "1.5.7",
-          "buildVersion": "2024-08-25-a3e3321",
-          "date": "2024-08-26T13:38:22Z",
-          "localizedDescription": "# VCMI 1.5.7\n\n<!--Warning: saved games from 1.3 release are not supported-->\r\nNote: saved games from 1.4 release can be loaded in 1.5\r\n\r\n### Changelog\r\n- Player Changelog: [1.5.6 -> 1.5.7](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#156---157)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.5.6..1.5.7\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- - Linux release will be available on Flathub shortly -->\r\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- - Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\r\n\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n- Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI)\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.5.7/VCMI-iOS.ipa",
-          "size": 25094551,
-          "sha256": "af5a26894ea7c1552e02f862589501394edaf77826087ac2958c0d8b311802a7"
-        },
-        {
-          "absoluteVersion": "1.5.6",
-          "version": "1.5.6",
-          "buildVersion": "2024-08-04-5313b5c",
-          "date": "2024-08-05T10:00:11Z",
-          "localizedDescription": "# VCMI 1.5.6\n\n<!--Warning: saved games from 1.3 release are not supported-->\r\nNote: saved games from 1.4 release can be loaded in 1.5\r\n\r\n### Changelog\r\n- Player Changelog: [1.5.5 -> 1.5.6](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#155---156)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.5.5..1.5.6\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- - Linux release will be available on Flathub shortly -->\r\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- - Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\r\n\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n- Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI)\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.5.6/VCMI-iOS.ipa",
-          "size": 25092792,
-          "sha256": "9bdc417fbaebbcb5d1f140d10468d6262bfb59d134a67f965e4a76341bd855b9"
-        },
-        {
-          "absoluteVersion": "1.5.5",
-          "version": "1.5.5",
-          "buildVersion": "2024-07-16-c9fb2d6",
-          "date": "2024-07-17T13:39:37Z",
-          "localizedDescription": "# VCMI 1.5.5\n\n<!--Warning: saved games from 1.3 release are not supported-->\r\nNote: saved games from 1.4 release can be loaded in 1.5\r\n\r\n### Changelog\r\n- Player Changelog: [1.5.4 -> 1.5.5](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#153---154)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.5.4..1.5.5\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- - Linux release will be available on Flathub shortly -->\r\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- - Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\r\n\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n- Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI)\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.5.5/VCMI-iOS.ipa",
-          "size": 25087512,
-          "sha256": "7d0b5579598558ef461a17bc52e7c72c16eeff587b229dcb0ed8adb35481c1af"
-        },
-        {
-          "absoluteVersion": "1.5.4",
-          "version": "1.5.4",
-          "buildVersion": "2024-07-11-286a70c",
-          "date": "2024-07-11T15:12:39Z",
-          "localizedDescription": "# VCMI 1.5.4\n\n<!--Warning: saved games from 1.3 release are not supported-->\r\nNote: saved games from 1.4 release can be loaded in 1.5\r\n\r\n### Changelog\r\n- Player Changelog: [1.5.3 -> 1.5.4](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#153---154)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.5.3..1.5.4\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- - Linux release will be available on Flathub shortly -->\r\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- - Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\r\n\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n- Linux release will be available on Flathub shortly\r\n- Ubuntu release will be available on VCMI PPA shortly",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.5.4/VCMI-iOS.ipa",
-          "size": 25083368,
-          "sha256": "48c75d7e4d160de6748243b0945a9c5c1f731c99f166c7fd7c4d6df06c428fc4"
-        },
-        {
-          "absoluteVersion": "1.5.3",
-          "version": "1.5.3",
-          "buildVersion": "2024-06-20-099a491",
-          "date": "2024-06-21T11:46:48Z",
-          "localizedDescription": "# VCMI 1.5.3\n\n<!--Warning: saved games from 1.3 release are not supported-->\r\nNote: saved games from 1.4 release can be loaded in 1.5\r\n\r\n### Changelog\r\n- Player Changelog: [1.5.2 -> 1.5.3](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#152---153)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.5.2..1.5.3\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- Linux release will be available on Flathub shortly -->\r\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- Ubuntu release will be available on VCMI PPA shortly -->\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n- Linux release will be available on Flathub shortly\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)\r\n",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.5.3/VCMI-iOS.ipa",
-          "size": 25074651,
-          "sha256": "a7be5b2449ec1c190a5ef3a9f1dd00a241e8aeec3441d7757e2ce8b09a6e219f"
-        },
-        {
-          "absoluteVersion": "1.5.2",
-          "version": "1.5.2",
-          "buildVersion": "2024-05-30-9121fcd",
-          "date": "2024-05-31T08:53:43Z",
-          "localizedDescription": "# VCMI 1.5.2\n\n<!--Warning: saved games from 1.3 release are not supported-->\r\nNote: saved games from 1.4 release can be loaded in 1.5\r\n\r\n### Changelog\r\n- Player Changelog: [1.5.1 -> 1.5.2](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#151---152)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.5.1..1.5.2\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- Linux release is available on [Flatpak](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n- Linux release will be available on Flatpak shortly\r\n- Ubuntu release will be available on VCMI PPA shortly",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.5.2/VCMI-iOS.ipa",
-          "size": 25079455,
-          "sha256": "9d3a897fd5f7f9605263e9deed1af2460a4447c00caa8349aa50771b9b59926b"
-        },
-        {
-          "absoluteVersion": "1.5.1",
-          "version": "1.5.1",
-          "buildVersion": "2024-05-16-194b338",
-          "date": "2024-05-17T08:04:33Z",
-          "localizedDescription": "# VCMI 1.5.1\n\n<!--Warning: saved games from 1.3 release are not supported-->\r\nNote: saved games from 1.4 release can be loaded in 1.5\r\n\r\n### Changelog\r\n- Player Changelog: [1.5.0 -> 1.5.1](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#150---151)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.5.0...1.5.1\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Linux release is available on [Flatpak](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n- Linux release will be available on Flatpak shortly\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.5.1/VCMI-iOS.ipa",
-          "size": 25055382,
-          "sha256": "58499fd576b3d51731ad16ccd4ecff19ad8eebc2fa9c800b19a91fce68209593"
-        },
-        {
-          "absoluteVersion": "1.5.0",
-          "version": "1.5",
-          "buildVersion": "2024-05-09-d72afb1",
-          "date": "2024-05-09T12:36:01Z",
-          "localizedDescription": "# VCMI 1.5.0\n\n<!--Warning: saved games from 1.3 release are not supported-->\r\nNote: saved games from 1.4 release can be loaded in 1.5\r\n\r\n### Changelog\r\n- Player Changelog: [1.4.5 -> 1.5.0](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#145---150)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.4.5...1.5.0\r\n\r\n### Additional builds\r\n<!-- ### Android release will be available on Google Play shortly -->\r\n<!-- ### Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Linux release is available on [Flatpak](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.5.0/VCMI-iOS.ipa",
-          "size": 25048690,
-          "sha256": "fdc0baac54c91bd11fa16cc0bcc42f651d96b7c4d08344ee5d8df0306f2a4574"
-        },
-        {
-          "absoluteVersion": "1.4.5",
-          "version": "1.4.5",
-          "buildVersion": "2024-01-24-3d2f691",
-          "date": "2024-01-24T17:52:56Z",
-          "localizedDescription": "# VCMI 1.4.5\n\nWarning: saved games from 1.3 release are not supported\r\n\r\n### Changelog\r\n* Fixed crash on creature spellcasting\r\n* Fixed crash on unit entering magical obstacles such as quicksands\r\n* Fixed freeze on map loading on some systems\r\n* Fixed crash on attempt to start campaign with unsupported map\r\n* Fixed crash on opening creature information window with invalid SPELL_IMMUNITY bonus\r\n* Fixed placement of guards sometimes resulting into open connection into third zone\r\n* Fixed rare crash on multithreaded access during placement of artifacts or wandering monsters\r\n* Fixed inspector using wrong editor for some values\r\n* Fixed bug leading to AI not attacking wandering monsters in some cases\r\n* Fixed crash on using StupidAI for autocombat or for enemy players \r\n\r\n<!-- ### Android release will be available on Google Play shortly -->\r\n### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n<!-- ### Ubuntu release will be available on VCMI PPA shortly -->\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.4.5/VCMI-iOS.ipa",
-          "size": 27227187,
-          "sha256": "16135e899edb4515a025e4914076a738c0d336c12ed3876a4967a6b083569acf"
-        },
-        {
-          "absoluteVersion": "1.4.4",
-          "version": "1.4.4",
-          "buildVersion": "2024-01-19-b8f3de3",
-          "date": "2024-01-19T19:02:38Z",
-          "localizedDescription": "# VCMI 1.4.4\n\nWarning: saved games from 1.3 release are not supported\r\n\r\n### Changelog\r\n- Fixed crash random map generation\r\n\r\n### Android release will be available on Google Play shortly\r\n<!-- ### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n### Ubuntu release will be available on VCMI PPA shortly\r\n<!-- ### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.4.4/VCMI-iOS.ipa",
-          "size": 27223271,
-          "sha256": "f921d6cbb20f7b7274eaaac18ac9049bfe04aa3939139dbc18125734489d89df"
-        },
-        {
-          "absoluteVersion": "1.4.3",
-          "version": "1.4.3",
-          "buildVersion": "2024-01-18-dceae73",
-          "date": "2024-01-19T10:17:45Z",
-          "localizedDescription": "# VCMI 1.4.3\n\nWarning: saved games from 1.3 release are not supported\r\n\r\n### Player Changelog: [1.4.2 -> 1.4.3](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#142---143)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.4.2...1.4.3\r\n\r\n<!-- ### Android release will be available on Google Play shortly -->\r\n### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n<!-- ### Ubuntu release will be available on VCMI PPA shortly -->\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.4.3/VCMI-iOS.ipa",
-          "size": 27223378,
-          "sha256": "470ec5b7368e690e9e992c3ebfbb0bc22c7e460584a2d61e650663ebe0ee6ffd"
-        },
-        {
-          "absoluteVersion": "1.4.2",
-          "version": "1.4.2",
-          "buildVersion": "2023-12-24-a577a74",
-          "date": "2023-12-25T10:29:14Z",
-          "localizedDescription": "# VCMI 1.4.2\n\nWarning: saved games from 1.3 release are not supported\r\n\r\n### Player Changelog: [1.4.1 -> 1.4.2](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#141---142)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.4.1...1.4.2\r\n\r\n<!-- ### Android release will be available on Google Play shortly -->\r\n### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n### Ubuntu release will be available on VCMI PPA shortly\r\n<!-- ### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.4.2/VCMI-iOS.ipa",
-          "size": 27168719,
-          "sha256": "3f4fcf79a665ffee78c461b6b0d627191415d45bff092a50705b94dd48be4960"
-        },
-        {
-          "absoluteVersion": "1.4.1",
-          "version": "1.4.1",
-          "buildVersion": "2023-12-11-17b2ce2",
-          "date": "2023-12-12T10:11:34Z",
-          "localizedDescription": "# VCMI 1.4.1\n\nWarning: saved games from 1.3 release are not supported\r\n\r\n### Player Changelog: [1.4.0 -> 1.4.1](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#140---141)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.4.0...1.4.1\r\n\r\n<!-- ### Android release will be available on Google Play shortly -->\r\n<!-- ### Ubuntu release will be available on VCMI PPA shortly -->\r\n### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.4.1/VCMI-iOS.ipa",
-          "size": 27156010,
-          "sha256": "f7a437912af060f28efe8fdb984b63ef79a26cb8be61b6379fd60c51a6fdf045"
-        },
-        {
-          "absoluteVersion": "1.4.0",
-          "version": "1.4",
-          "buildVersion": "2023-12-08-7fc60a0",
-          "date": "2023-12-08T13:13:49Z",
-          "localizedDescription": "# VCMI 1.4.0\n\nWarning: saved games from 1.3 release are not supported\r\n\r\n### Player Changelog: [1.3.2 -> 1.4.0](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#132---140)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.3.2...1.4.0\r\n\r\n### Android release will be available on Google Play shortly\r\n<!-- ### Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- ### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.4.0/VCMI-iOS.ipa",
-          "size": 27153560,
-          "sha256": "8d9cd0768da7866d72e4f96f8e17185f3221891b36c4b4e8de41cc579b9b00b9"
-        },
-        {
-          "absoluteVersion": "1.3.2",
-          "version": "1.3.2",
-          "buildVersion": "2023-09-14-09d9099",
-          "date": "2023-09-14T14:32:26Z",
-          "localizedDescription": "# VCMI 1.3.2\n\nWarning: saved games from 1.2 release are not supported\r\n\r\n### Player Changelog: [1.3.1 -> 1.3.2](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#131---132)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.3.1...1.3.2\r\n\r\n<!-- ### Android release will be available on Google Play shortly -->\r\n<!-- ### Ubuntu release will be available on VCMI PPA shortly -->\r\n### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.3.2/VCMI-1.3.2-iOS.ipa",
-          "size": 27910340,
-          "sha256": "0966c7ad34a53d72e4b393bf18e2db48717a7cb5f9f49c25e60295b00de4d442"
-        },
-        {
-          "absoluteVersion": "1.3.1",
-          "version": "1.3.1",
-          "buildVersion": "2023-08-17-daa8a49",
-          "date": "2023-08-17T19:11:01Z",
-          "localizedDescription": "# VCMI 1.3.1\n\nWarning: saved games from 1.2 release are not supported\r\n\r\n### Player Changelog: [1.3.0 -> 1.3.1](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#130---131)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.3.0...1.3.1\r\n\r\n<!-- ### Android release will be available on Google Play shortly -->\r\n<!-- ### Ubuntu release will be available on VCMI PPA shortly -->\r\n### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.3.1/VCMI-1.3.1-iOS.ipa",
-          "size": 27943336,
-          "sha256": "242b2e8b4ba341f1b7020475548f8decfaa9f9d333716b617d5e88dc91b08fa1"
-        },
-        {
-          "absoluteVersion": "1.3.0",
-          "version": "1.3",
-          "buildVersion": "2023-08-04-b972924",
-          "date": "2023-08-04T10:23:06Z",
-          "localizedDescription": "# VCMI 1.3.0\n\n### Player Changelog: [1.2.1 -> 1.3.0](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#121---130)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.2.1...1.3.0\r\n\r\n<!-- ### Android release will be available on Google Play shortly --<\r\n<!-- ### Ubuntu release will be available on VCMI PPA shortly -->\r\n### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi)\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.3.0/VCMI-1.3.0-iOS.ipa",
-          "size": 27919866,
-          "sha256": "ef45fd129da7ddacd2508e5779f726c7980a839a83afcd30cd0445218c26f0d8"
-        },
-        {
-          "absoluteVersion": "1.2.1",
-          "version": "1.2.1",
-          "date": "2023-04-28T18:40:12Z",
-          "localizedDescription": "# VCMI 1.2.1\n\n### Player Changelog: [1.2.0 -> 1.2.1](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#120---121)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.2.0...1.2.1\r\n\r\n<!-- ### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.2.1/VCMI-1.2.1-iOS.ipa",
-          "size": 26347869,
-          "sha256": "7556bb42ca0afebad75be8ccf8a00a3121313178392f6ccb5a86059f060c3b00"
-        },
-        {
-          "absoluteVersion": "1.2.0",
-          "version": "1.2",
-          "date": "2023-04-14T14:08:18Z",
-          "localizedDescription": "# VCMI 1.2.0\n\n### Player Changelog: [1.1.1 -> 1.2](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#111---120)\r\n\r\n### Full Changelog: https://github.com/vcmi/vcmi/compare/1.1.1...1.2.0\r\n\r\n<!-- ### Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) --->\r\n### Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)\n\nNOTE: BundleIdentifier changed in this version and automatic updates have been disabled until manual install occurs.",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.2.0/VCMI-1.2.0-iOS.ipa",
-          "size": 26346303,
-          "sha256": "8f1ea600a8156eae17de80f9f72a3cb38b4be9b087b276324192f797a3516511"
-        },
-        {
-          "version": "1.1.1",
-          "date": "2023-02-03T12:00:00+04:00",
-          "localizedDescription": "Fixes for issues found in 1.1 release",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.1.1/VCMI-1.1.1-iOS.ipa",
-          "size": 25570455
         }
       ],
       "appPermissions": {

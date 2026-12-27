@@ -1,0 +1,23 @@
+{
+  "name": "Fields",
+  "apps": [
+    {
+      "name": "Demo", "bundleIdentifier": "com.example.demo", "category": "Social", "beta": true,
+      "appPermissions": {
+        "entitlements": {"com.apple.b": true, "com.apple.a": true},
+        "privacy": {"NSCameraUsageDescription": "Take photos"}
+      },
+      "patreon": {"pledge": 3, "currency": "USD", "benefit": "123", "tiers": ["456", 789], "hidden": true},
+      "screenshots": {"iphone": [{"imageURL": "https://a.com/1.png", "width": 1170, "height": 2532}]},
+      "versions": [{
+        "version": "1.0", "marketingVersion": "1.0 (5)", "date": "2024-01-01T00:00:00Z", "size": 20.0,
+        "downloadURL": "https://a.com/demo.ipa",
+        "sha256": "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789"
+      }]
+    },
+    {
+      "name": "PAL only", "bundleIdentifier": "com.example.pal", "marketplaceID": 1234567890,
+      "version": "1.0", "versionDate": "2024-01-01", "downloadURL": "https://a.com/pal.ipa"
+    }
+  ]
+}

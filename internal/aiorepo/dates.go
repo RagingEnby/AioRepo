@@ -1,7 +1,6 @@
 package aiorepo
 
 import (
-	"encoding/json"
 	"fmt"
 	"regexp"
 	"strconv"
@@ -22,29 +21,28 @@ func mustLoadLocation(name string) *time.Location {
 }
 
 var (
-	zonedLayouts = []string{
-		time.RFC3339Nano,
-		"2006-01-02T15:04:05.999999999Z0700",
-		"2006-01-02T15:04Z07:00",
-		"2006-01-02 15:04:05.999999999Z07:00",
-		"2006-01-02 15:04:05.999999999Z0700",
-		"2006-01-02 15:04:05.999999999 -0700",
-		"2006-01-02 15:04:05.999999999 -0700 MST",
+	// "1" and "2" also accept padded months and days. Fractional seconds are
+	// accepted without being named, and Z07:00 and Z0700 also accept "Z".
+	dateLayouts = []string{
+		"2006-1-2T15:04:05Z07:00",
+		"2006-1-2T15:04:05Z0700",
+		"2006-1-2T15:04Z07:00",
+		"2006-1-2T15:04Z0700",
+		"2006-1-2 15:04:05Z07:00",
+		"2006-1-2 15:04:05Z0700",
+		"2006-1-2 15:04:05 -0700",
+		"2006-1-2 15:04:05 -0700 MST",
 		time.RFC1123Z,
 		time.RFC1123,
-	}
-	naiveLayouts = []string{
-		"2006-01-02T15:04:05.999999999",
-		"2006-01-02T15:04",
-		"2006-01-02 15:04:05.999999999",
-		"2006-01-02 15:04",
-		"2006-01-02",
+		"2006-1-2T15:04:05",
+		"2006-1-2T15:04",
+		"2006-1-2 15:04:05",
+		"2006-1-2 15:04",
+		"2006-1-2",
 	}
 	// Day-first and month-first fallbacks, tried on the date part only.
 	dateOnlyLayouts = []string{"2006-01-02", "2006-02-01", "02-01-2006", "01-02-2006"}
 
-	shortDatePart = regexp.MustCompile(`^(\d{4})-(\d{1,2})-(\d{1,2})`)
-	compactOffset = regexp.MustCompile(`([+-]\d{2})(\d{2})$`)
 	// Unix seconds or milliseconds. Nine or more digits, so a bare year such
 	// as "2023" is not read as a time in 1970.
 	unixTime = regexp.MustCompile(`^\d{9,}(\.\d+)?$`)
@@ -53,18 +51,7 @@ var (
 // parseDate reads the many date styles found in sources: ISO 8601 with or
 // without zone, unpadded months and days, day-first dates, and unix times.
 func parseDate(v any) (time.Time, error) {
-	var s string
-	switch t := v.(type) {
-	case string:
-		s = strings.TrimSpace(t)
-	case json.Number:
-		s = t.String()
-	default:
-		return time.Time{}, fmt.Errorf("date is %T", v)
-	}
-	if s == "" {
-		return time.Time{}, fmt.Errorf("empty date")
-	}
+	s := str(v)
 	if unixTime.MatchString(s) {
 		n, err := strconv.ParseFloat(s, 64)
 		if err != nil {
@@ -76,27 +63,9 @@ func parseDate(v any) (time.Time, error) {
 		return time.Unix(int64(n), 0).In(localTZ), nil
 	}
 
-	candidates := []string{s}
-	norm := strings.Replace(s, "Z", "+00:00", 1)
-	norm = shortDatePart.ReplaceAllStringFunc(norm, func(m string) string {
-		p := shortDatePart.FindStringSubmatch(m)
-		return fmt.Sprintf("%s-%s-%s", p[1], pad2(p[2]), pad2(p[3]))
-	})
-	norm = compactOffset.ReplaceAllString(norm, "$1:$2")
-	if norm != s {
-		candidates = append(candidates, norm)
-	}
-
-	for _, c := range candidates {
-		for _, layout := range zonedLayouts {
-			if t, err := time.Parse(layout, c); err == nil {
-				return t.In(localTZ), nil
-			}
-		}
-		for _, layout := range naiveLayouts {
-			if t, err := time.ParseInLocation(layout, c, localTZ); err == nil {
-				return t, nil
-			}
+	for _, layout := range dateLayouts {
+		if t, err := time.ParseInLocation(layout, s, localTZ); err == nil {
+			return t.In(localTZ), nil
 		}
 	}
 
@@ -110,11 +79,4 @@ func parseDate(v any) (time.Time, error) {
 		}
 	}
 	return time.Time{}, fmt.Errorf("unsupported date format: %q", s)
-}
-
-func pad2(s string) string {
-	if len(s) == 1 {
-		return "0" + s
-	}
-	return s
 }

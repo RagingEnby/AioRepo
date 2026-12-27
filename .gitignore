@@ -1,8 +1,6 @@
 # Go build output
 /AioRepo
-/aiorepo
-*.tmp
 
 # Run outputs that are not committed
+*.tmp
 /.cache/
-/_site/

@@ -8,7 +8,6 @@ import (
 	"io"
 	"net"
 	"net/http"
-	"net/url"
 	"strings"
 	"sync"
 	"syscall"
@@ -25,9 +24,9 @@ const (
 )
 
 // Client makes GET requests with a global and a per-host concurrency limit
-// and retries network errors, 429s, and 5xx responses.
+// and retries timeouts, dropped or refused connections, 429s, and 5xx
+// responses.
 type Client struct {
-	client *http.Client
 	global chan struct{}
 
 	mu    sync.Mutex
@@ -40,7 +39,6 @@ type Client struct {
 // New returns a client with the default concurrency limits.
 func New() *Client {
 	return &Client{
-		client: &http.Client{},
 		global: make(chan struct{}, globalLimit),
 		hosts:  map[string]chan struct{}{},
 		sleep:  Wait,
@@ -57,12 +55,6 @@ func Wait(ctx context.Context, d time.Duration) error {
 	case <-t.C:
 		return nil
 	}
-}
-
-// Validators are the cache headers for a conditional GET.
-type Validators struct {
-	ETag         string
-	LastModified string
 }
 
 // Response contains the body, final URL, and cache headers from a GET.
@@ -91,40 +83,26 @@ func retryable(err error) bool {
 		return true
 	}
 	return errors.Is(err, syscall.ECONNRESET) || errors.Is(err, syscall.ECONNREFUSED) ||
-		errors.Is(err, io.ErrUnexpectedEOF) || errors.Is(err, io.EOF) ||
-		errors.Is(err, context.DeadlineExceeded)
+		errors.Is(err, io.ErrUnexpectedEOF) || errors.Is(err, io.EOF)
 }
 
-// Options overrides the request timeout, retry count, and cache validators.
+// Options makes a GET conditional when ETag or LastModified is set.
 type Options struct {
-	Timeout     time.Duration
-	Attempts    int
-	Conditional *Validators
+	ETag         string
+	LastModified string
 }
 
 // Get fetches rawURL. It retries transient failures with a short backoff.
 func (f *Client) Get(ctx context.Context, rawURL string, opt Options) (*Response, error) {
-	if opt.Timeout == 0 {
-		opt.Timeout = requestTimeout
-	}
-	if opt.Attempts == 0 {
-		opt.Attempts = maxAttempts
-	}
-	var err error
-	for attempt := 1; attempt <= opt.Attempts; attempt++ {
-		var resp *Response
-		resp, err = f.once(ctx, rawURL, opt)
-		if err == nil {
-			return resp, nil
+	for attempt := 1; ; attempt++ {
+		resp, err := f.once(ctx, rawURL, opt)
+		if err == nil || attempt >= maxAttempts || !retryable(err) {
+			return resp, err
 		}
-		if attempt == opt.Attempts || !retryable(err) || ctx.Err() != nil {
-			break
-		}
-		if serr := f.sleep(ctx, time.Duration(attempt)*2*time.Second); serr != nil {
-			return nil, serr
+		if err := f.sleep(ctx, time.Duration(attempt)*2*time.Second); err != nil {
+			return nil, err
 		}
 	}
-	return nil, err
 }
 
 func (f *Client) hostSem(host string) chan struct{} {
@@ -148,7 +126,7 @@ func acquire(ctx context.Context, sem chan struct{}) error {
 }
 
 func (f *Client) once(ctx context.Context, rawURL string, opt Options) (*Response, error) {
-	u, err := url.Parse(rawURL)
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, rawURL, nil)
 	if err != nil {
 		return nil, err
 	}
@@ -156,30 +134,24 @@ func (f *Client) once(ctx context.Context, rawURL string, opt Options) (*Respons
 		return nil, err
 	}
 	defer func() { <-f.global }()
-	hs := f.hostSem(strings.ToLower(u.Host))
+	hs := f.hostSem(strings.ToLower(req.URL.Host))
 	if err := acquire(ctx, hs); err != nil {
 		return nil, err
 	}
 	defer func() { <-hs }()
 
-	ctx, cancel := context.WithTimeout(ctx, opt.Timeout)
+	ctx, cancel := context.WithTimeout(ctx, requestTimeout)
 	defer cancel()
-	req, err := http.NewRequestWithContext(ctx, http.MethodGet, rawURL, nil)
-	if err != nil {
-		return nil, err
-	}
 	req.Header.Set("User-Agent", userAgent)
 	req.Header.Set("Accept", "application/json,text/html;q=0.9,*/*;q=0.8")
 	req.Header.Set("Accept-Language", "en-US,en;q=0.9")
-	if opt.Conditional != nil {
-		if opt.Conditional.ETag != "" {
-			req.Header.Set("If-None-Match", opt.Conditional.ETag)
-		}
-		if opt.Conditional.LastModified != "" {
-			req.Header.Set("If-Modified-Since", opt.Conditional.LastModified)
-		}
+	if opt.ETag != "" {
+		req.Header.Set("If-None-Match", opt.ETag)
 	}
-	resp, err := f.client.Do(req)
+	if opt.LastModified != "" {
+		req.Header.Set("If-Modified-Since", opt.LastModified)
+	}
+	resp, err := http.DefaultClient.Do(req.WithContext(ctx))
 	if err != nil {
 		return nil, err
 	}
@@ -189,7 +161,7 @@ func (f *Client) once(ctx context.Context, rawURL string, opt Options) (*Respons
 		ETag:         resp.Header.Get("ETag"),
 		LastModified: resp.Header.Get("Last-Modified"),
 	}
-	if resp.StatusCode == http.StatusNotModified && opt.Conditional != nil {
+	if resp.StatusCode == http.StatusNotModified {
 		out.NotModified = true
 		return out, nil
 	}
@@ -205,17 +177,4 @@ func (f *Client) once(ctx context.Context, rawURL string, opt Options) (*Respons
 	}
 	out.Body = body
 	return out, nil
-}
-
-// GetUpgrading tries an http:// URL over https first, then falls back to the
-// URL as given.
-func (f *Client) GetUpgrading(ctx context.Context, rawURL string, opt Options) (*Response, error) {
-	if rest, ok := strings.CutPrefix(rawURL, "http://"); ok {
-		once := opt
-		once.Attempts = 1
-		if resp, err := f.Get(ctx, "https://"+rest, once); err == nil {
-			return resp, nil
-		}
-	}
-	return f.Get(ctx, rawURL, opt)
 }

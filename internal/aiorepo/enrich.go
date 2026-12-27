@@ -78,17 +78,18 @@ const (
 )
 
 // buildNews makes one item per day in the last week that added apps.
-func buildNews(apps []*App, seen *seenState, now time.Time) []any {
+func buildNews(apps []*App, seen *seenState, now time.Time) []NewsItem {
 	byDay := map[string][]string{}
 	for _, a := range apps {
 		if day := seen.Apps[a.BundleIdentifier]; day != "" {
 			byDay[day] = append(byDay[day], a.Name)
 		}
 	}
-	today := now.In(localTZ)
-	var news []any
+	midnight := time.Date(now.Year(), now.Month(), now.Day(), 0, 0, 0, 0, localTZ)
+	var news []NewsItem
 	for i := 0; i < newsDays; i++ {
-		day := today.AddDate(0, 0, -i).Format(time.DateOnly)
+		date := midnight.AddDate(0, 0, -i)
+		day := date.Format(time.DateOnly)
 		names := byDay[day]
 		if len(names) == 0 {
 			continue
@@ -102,12 +103,11 @@ func buildNews(apps []*App, seen *seenState, now time.Time) []any {
 		if len(names) == 1 {
 			title = "1 new app"
 		}
-		d, _ := time.ParseInLocation(time.DateOnly, day, localTZ)
 		news = append(news, NewsItem{
 			Identifier: "new-apps-" + day,
 			Title:      title,
 			Caption:    caption,
-			Date:       d.Format(time.RFC3339),
+			Date:       date.Format(time.RFC3339),
 			TintColor:  newsTint,
 		})
 	}

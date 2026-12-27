@@ -2,6 +2,7 @@ package aiorepo
 
 import (
 	"encoding/json"
+	"fmt"
 	"reflect"
 	"strings"
 	"testing"
@@ -10,15 +11,26 @@ import (
 
 func TestParseDate(t *testing.T) {
 	cases := map[string]string{
-		"2023-02-17":                "2023-02-17T00:00:00-05:00",
-		"2023-2-7":                  "2023-02-07T00:00:00-05:00",
-		"2023-02-17T12:00:00-06:00": "2023-02-17T13:00:00-05:00",
-		"2023-02-17T12:00:00Z":      "2023-02-17T07:00:00-05:00",
-		"2023-02-17T12:00:00.123Z":  "2023-02-17T07:00:00-05:00",
-		"2023-02-17T12:00:00+0000":  "2023-02-17T07:00:00-05:00",
-		"2023-07-17 12:00:00":       "2023-07-17T12:00:00-04:00",
-		"17-02-2023":                "2023-02-17T00:00:00-05:00",
-		"2023-17-02":                "2023-02-17T00:00:00-05:00",
+		"2023-02-17":                      "2023-02-17T00:00:00-05:00",
+		"2023-2-7":                        "2023-02-07T00:00:00-05:00",
+		"2023-02-17T12:00:00-06:00":       "2023-02-17T13:00:00-05:00",
+		"2023-02-17T12:00:00Z":            "2023-02-17T07:00:00-05:00",
+		"2023-02-17T12:00:00.123Z":        "2023-02-17T07:00:00-05:00",
+		"2023-02-17T12:00:00+0000":        "2023-02-17T07:00:00-05:00",
+		"2023-07-17 12:00:00":             "2023-07-17T12:00:00-04:00",
+		"17-02-2023":                      "2023-02-17T00:00:00-05:00",
+		"2023-17-02":                      "2023-02-17T00:00:00-05:00",
+		"2023-02-17T12:00Z":               "2023-02-17T07:00:00-05:00",
+		"2023-02-17 12:00:00Z":            "2023-02-17T07:00:00-05:00",
+		"2023-02-17 12:00:00 -0500":       "2023-02-17T12:00:00-05:00",
+		"2023-02-17 12:00:00 +0000 UTC":   "2023-02-17T07:00:00-05:00",
+		"Fri, 17 Feb 2023 12:00:00 -0500": "2023-02-17T12:00:00-05:00",
+		"Fri, 17 Feb 2023 12:00:00 GMT":   "2023-02-17T07:00:00-05:00",
+		"2023-02-17T12:00:00":             "2023-02-17T12:00:00-05:00",
+		"2023-02-17T12:00":                "2023-02-17T12:00:00-05:00",
+		"2023-02-17 12:00":                "2023-02-17T12:00:00-05:00",
+		"02-17-2023":                      "2023-02-17T00:00:00-05:00",
+		"03-02-2023":                      "2023-02-03T00:00:00-05:00",
 	}
 	for in, want := range cases {
 		got, err := parseDate(in)
@@ -99,7 +111,7 @@ func decode(t *testing.T, s string) object {
 
 func TestParseAppLegacyLayout(t *testing.T) {
 	app := testParser.parseApp(decode(t, `{
-		"name": "Old", "bundleIdentifier": "com.old", "iconURL": "",
+		"name": "Old", "bundleIdentifier": "com.old", "iconURL": "", "versions": null,
 		"version": 1.5, "versionDate": "2020-1-2", "downloadURL": "https://a.com/old.ipa",
 		"size": "1234", "versionDescription": "notes",
 		"screenshotURLs": ["https://a.com/1.png", 5]
@@ -140,9 +152,9 @@ func TestParseAppVersions(t *testing.T) {
 	}
 	var got []string
 	for _, v := range app.Versions {
-		got = append(got, v.Version+" "+v.DownloadURL)
+		got = append(got, fmt.Sprint(v.Version, " ", v.DownloadURL, " ", v.Size))
 	}
-	want := []string{"2.0 https://a.com/2.ipa", "1.0 https://a.com/1.ipa"}
+	want := []string{"2.0 https://a.com/2.ipa 20", "1.0 https://a.com/1.ipa 10"}
 	if !reflect.DeepEqual(got, want) {
 		t.Errorf("versions = %v, want %v", got, want)
 	}

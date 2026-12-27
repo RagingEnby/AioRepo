@@ -5,7 +5,7 @@
 //
 //	aiorepo            build the sources
 //	aiorepo discover   search GitHub for new sources and queue them in candidates.json
-//	aiorepo candidates [-n N]
+//	aiorepo candidates [-n N] [-min-stars N]
 //	                   print the top N queued sources that are not audited yet
 //	aiorepo check URL... | -f FILE
 //	                   print facts about candidate sources as JSON, for an audit

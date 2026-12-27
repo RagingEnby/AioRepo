@@ -2,12 +2,15 @@ package aiorepo
 
 import (
 	"bytes"
+	"cmp"
 	"encoding/json"
 	"errors"
 	"fmt"
+	"maps"
 	"math"
 	"net/url"
 	"regexp"
+	"slices"
 	"sort"
 	"strconv"
 	"strings"
@@ -27,8 +30,7 @@ var (
 type object = map[string]any
 
 // parser converts third-party sources. Version dates later than now are
-// clamped to now, so a source cannot sort its apps above everything else or
-// win a bundle ID collision with a date in the future.
+// clamped to now, so no date in the output is in the future.
 type parser struct {
 	now time.Time
 	// firstSeen gives a date for formats that have none (Scarlet). It may
@@ -49,7 +51,7 @@ type ParsedSource struct {
 }
 
 func (p *parser) parseSource(data []byte) (*ParsedSource, error) {
-	data = trimBOM(data)
+	data = bytes.TrimPrefix(data, []byte("\xEF\xBB\xBF"))
 	dec := json.NewDecoder(bytes.NewReader(data))
 	dec.UseNumber()
 	var raw any
@@ -111,15 +113,8 @@ func (p *parser) parseScarlet(obj, meta object) (*ParsedSource, error) {
 	if name == "" {
 		return nil, errNoName
 	}
-	keys := make([]string, 0, len(obj))
-	for k := range obj {
-		if k != "META" {
-			keys = append(keys, k)
-		}
-	}
-	sort.Strings(keys)
 	src := &ParsedSource{Name: name}
-	for _, k := range keys {
+	for _, k := range slices.Sorted(maps.Keys(obj)) {
 		list, _ := obj[k].([]any)
 		for _, item := range list {
 			if o, ok := item.(object); ok {
@@ -145,9 +140,6 @@ func (p *parser) parseScarletApp(o object) *App {
 	if p.firstSeen != nil {
 		date = p.firstSeen(bundleID, version)
 	}
-	if date.After(p.now) {
-		date = p.now
-	}
 	app := &App{
 		undated:              true,
 		Name:                 name,
@@ -164,17 +156,7 @@ func (p *parser) parseScarletApp(o object) *App {
 			DownloadURL:          dl,
 		}},
 	}
-	if app.DeveloperName == "" {
-		app.DeveloperName = "Unknown"
-	}
-	if app.LocalizedDescription == "" {
-		app.LocalizedDescription = name
-	}
-	if icon, ok := cleanURL(str(o["icon"])); ok {
-		app.IconURL = icon
-	} else {
-		app.IconURL = iconURL
-	}
+	app.applyDefaults(o["icon"])
 	app.Screenshots = parseScreenshots(o["screenshots"])
 	app.syncLegacy()
 	return app
@@ -204,14 +186,8 @@ func sourceLinks(obj object, data []byte) []string {
 	return out
 }
 
-func trimBOM(b []byte) []byte {
-	if len(b) >= 3 && b[0] == 0xEF && b[1] == 0xBB && b[2] == 0xBF {
-		return b[3:]
-	}
-	return b
-}
-
-// parseApp returns nil when the app cannot be made valid for AltStore.
+// parseApp returns nil when the name or bundle ID is missing. The app may have
+// no versions, so callers must skip those.
 func (p *parser) parseApp(o object) *App {
 	name := str(o["name"])
 	bundleID := str(o["bundleIdentifier"])
@@ -229,17 +205,7 @@ func (p *parser) parseApp(o object) *App {
 		Beta:                 o["beta"] == true,
 		isPAL:                str(o["marketplaceID"]) != "",
 	}
-	if app.DeveloperName == "" {
-		app.DeveloperName = "Unknown"
-	}
-	if app.LocalizedDescription == "" {
-		app.LocalizedDescription = name
-	}
-	if icon, ok := cleanURL(str(o["iconURL"])); ok {
-		app.IconURL = icon
-	} else {
-		app.IconURL = iconURL
-	}
+	app.applyDefaults(o["iconURL"])
 
 	app.Screenshots = parseScreenshots(o["screenshots"])
 	if app.Screenshots == nil {
@@ -270,6 +236,13 @@ func (p *parser) parseApp(o object) *App {
 	return app
 }
 
+func (a *App) applyDefaults(icon any) {
+	a.DeveloperName = cmp.Or(a.DeveloperName, "Unknown")
+	a.LocalizedDescription = cmp.Or(a.LocalizedDescription, a.Name)
+	u, _ := cleanURL(str(icon))
+	a.IconURL = cmp.Or(u, iconURL)
+}
+
 func (p *parser) parseVersion(o object, dateKey string) *Version {
 	version := str(o["version"])
 	if version == "" {
@@ -287,9 +260,6 @@ func (p *parser) parseVersion(o object, dateKey string) *Version {
 		return nil
 	}
 	size, _ := toInt64(o["size"])
-	if size < 0 {
-		size = 0
-	}
 	v := &Version{
 		Version:              version,
 		BuildVersion:         str(o["buildVersion"]),
@@ -297,7 +267,7 @@ func (p *parser) parseVersion(o object, dateKey string) *Version {
 		Date:                 date.Format(time.RFC3339),
 		LocalizedDescription: str(o["localizedDescription"]),
 		DownloadURL:          dl,
-		Size:                 size,
+		Size:                 max(size, 0),
 		MinOSVersion:         str(o["minOSVersion"]),
 		MaxOSVersion:         str(o["maxOSVersion"]),
 	}
@@ -328,11 +298,8 @@ func versionTime(v *Version) time.Time {
 	return t
 }
 
-// lastUpdated is the date of the newest version, or the zero time.
+// lastUpdated is the date of the newest version. The app must have one.
 func (a *App) lastUpdated() time.Time {
-	if len(a.Versions) == 0 {
-		return time.Time{}
-	}
 	return versionTime(a.Versions[0])
 }
 
@@ -342,12 +309,8 @@ func parseScreenshots(v any) *Screenshots {
 	case []any:
 		s.IPhone = screenshotList(t)
 	case object:
-		if l, ok := t["iphone"].([]any); ok {
-			s.IPhone = screenshotList(l)
-		}
-		if l, ok := t["ipad"].([]any); ok {
-			s.IPad = screenshotList(l)
-		}
+		s.IPhone = screenshotList(t["iphone"])
+		s.IPad = screenshotList(t["ipad"])
 	}
 	if len(s.IPhone) == 0 && len(s.IPad) == 0 {
 		return nil
@@ -355,31 +318,24 @@ func parseScreenshots(v any) *Screenshots {
 	return &s
 }
 
-func screenshotList(list []any) []Screenshot {
+func screenshotList(v any) []Screenshot {
+	list, _ := v.([]any)
 	var out []Screenshot
 	for _, item := range list {
-		var shot Screenshot
-		switch t := item.(type) {
-		case string:
-			u, ok := cleanURL(t)
-			if !ok {
-				continue
-			}
-			shot.ImageURL = u
-		case object:
-			u, ok := cleanURL(str(t["imageURL"]))
-			if !ok {
-				continue
-			}
-			shot.ImageURL = u
-			w, okW := toInt64(t["width"])
-			h, okH := toInt64(t["height"])
-			// AltStore stores dimensions as Int16. Keep them only as a valid pair.
-			if okW && okH && w > 0 && h > 0 && w <= math.MaxInt16 && h <= math.MaxInt16 {
-				shot.Width, shot.Height = int(w), int(h)
-			}
-		default:
+		o, ok := item.(object)
+		if !ok {
+			o = object{"imageURL": item} // a bare URL string
+		}
+		u, ok := cleanURL(str(o["imageURL"]))
+		if !ok {
 			continue
+		}
+		shot := Screenshot{ImageURL: u}
+		w, okW := toInt64(o["width"])
+		h, okH := toInt64(o["height"])
+		// AltStore stores dimensions as Int16. Keep them only as a valid pair.
+		if okW && okH && w > 0 && h > 0 && w <= math.MaxInt16 && h <= math.MaxInt16 {
+			shot.Width, shot.Height = int(w), int(h)
 		}
 		out = append(out, shot)
 	}
@@ -410,12 +366,7 @@ func parsePermissions(v any) *AppPermissions {
 			}
 		}
 	case object:
-		keys := make([]string, 0, len(ents))
-		for k := range ents {
-			keys = append(keys, k)
-		}
-		sort.Strings(keys)
-		for _, k := range keys {
+		for _, k := range slices.Sorted(maps.Keys(ents)) {
 			addEnt(strings.TrimSpace(k))
 		}
 	}
@@ -456,17 +407,11 @@ func parsePatreon(v any) *Patreon {
 		Benefit:  str(o["benefit"]),
 		Hidden:   o["hidden"] == true,
 	}
-	switch pl := o["pledge"].(type) {
-	case json.Number:
-		if f, err := pl.Float64(); err == nil {
-			p.Pledge = f
-		}
-	case string:
-		if strings.EqualFold(strings.TrimSpace(pl), "custom") {
-			p.Pledge = "custom"
-		} else if f, err := strconv.ParseFloat(strings.TrimSpace(pl), 64); err == nil {
-			p.Pledge = f
-		}
+	pledge := str(o["pledge"])
+	if strings.EqualFold(pledge, "custom") {
+		p.Pledge = "custom"
+	} else if f, err := strconv.ParseFloat(pledge, 64); err == nil {
+		p.Pledge = f
 	}
 	if tiers, ok := o["tiers"].([]any); ok {
 		for _, t := range tiers {
@@ -490,19 +435,11 @@ func str(v any) string {
 }
 
 func toInt64(v any) (int64, bool) {
-	var s string
-	switch t := v.(type) {
-	case json.Number:
-		s = t.String()
-	case string:
-		s = strings.TrimSpace(t)
-	default:
-		return 0, false
-	}
+	s := str(v)
 	if n, err := strconv.ParseInt(s, 10, 64); err == nil {
 		return n, true
 	}
-	if f, err := strconv.ParseFloat(s, 64); err == nil && !math.IsNaN(f) && !math.IsInf(f, 0) && math.Abs(f) < math.MaxInt64 {
+	if f, err := strconv.ParseFloat(s, 64); err == nil && math.Abs(f) < math.MaxInt64 {
 		return int64(f), true
 	}
 	return 0, false
@@ -520,7 +457,7 @@ func isHex(s string) bool {
 // tintColor returns a hex color that AltStore's UIColor(hexString:) accepts,
 // or "" so the field is left out. A bad tint color fails the whole source.
 func tintColor(s string) string {
-	s = strings.TrimLeft(strings.TrimSpace(s), "#")
+	s = strings.TrimLeft(s, "#")
 	if !isHex(s) {
 		return ""
 	}
@@ -538,9 +475,6 @@ func tintColor(s string) string {
 // URL(string:) rejects percent-encoded. ok is false when s is not usable.
 func cleanURL(s string) (string, bool) {
 	s = strings.TrimSpace(s)
-	if s == "" {
-		return "", false
-	}
 	u, err := url.Parse(s)
 	if err != nil {
 		u, err = url.Parse(escapeLoose(s))
@@ -551,7 +485,7 @@ func cleanURL(s string) (string, bool) {
 	if u.Scheme != "http" && u.Scheme != "https" {
 		return "", false
 	}
-	if u.Host == "" || !isASCII(u.Host) || strings.ContainsAny(u.Host, " \t") {
+	if u.Host == "" || !isASCII(u.Host) {
 		return "", false
 	}
 	u.RawQuery = escapeLoose(u.RawQuery)

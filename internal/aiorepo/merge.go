@@ -11,10 +11,10 @@ const maxVersions = 10
 //
 // Sources are visited in result order (tier, then URL), and a later copy
 // replaces the current pick when:
-//   - its source has a lower tier, or
 //   - its tier is the same and it has real dates where the pick has only
 //     first-seen dates (Scarlet), or
-//   - its tier is the same and its newest version is newer, or
+//   - its tier is the same, both or neither have real dates, and its newest
+//     version is newer, or
 //   - its tier is higher, its newest version is newer, and the developer
 //     name matches, so a low-trust source can update an app but not take it
 //     over.
@@ -30,7 +30,7 @@ func mergeApps(results []*sourceResult, block ruleSet) []*App {
 	groups := map[string]*group{}
 	var order []string
 	for _, r := range results {
-		if !r.usable() || r.Status == statusDuplicate {
+		if !r.usable() {
 			continue
 		}
 		for _, app := range r.Parsed.Apps {
@@ -59,13 +59,12 @@ func mergeApps(results []*sourceResult, block ruleSet) []*App {
 	for _, id := range order {
 		g := groups[id]
 		app := g.pick
-		versions := append([]*Version{}, app.Versions...)
 		for _, c := range g.copies {
 			if c != app && sameDeveloper(c, app) {
-				versions = append(versions, c.Versions...)
+				app.Versions = append(app.Versions, c.Versions...)
 			}
 		}
-		app.Versions = dedupeVersions(versions)
+		app.Versions = dedupeVersions(app.Versions)
 		if len(app.Versions) > maxVersions {
 			app.Versions = app.Versions[:maxVersions]
 		}
@@ -77,8 +76,6 @@ func mergeApps(results []*sourceResult, block ruleSet) []*App {
 
 func replaces(c, cur *App) bool {
 	switch {
-	case c.tier < cur.tier:
-		return true
 	case c.tier == cur.tier && c.undated != cur.undated:
 		// A real date beats a first-seen date at the same tier.
 		return !c.undated
@@ -90,8 +87,7 @@ func replaces(c, cur *App) bool {
 }
 
 func sameDeveloper(a, b *App) bool {
-	da, db := strings.TrimSpace(a.DeveloperName), strings.TrimSpace(b.DeveloperName)
-	return da != "" && !strings.EqualFold(da, "unknown") && strings.EqualFold(da, db)
+	return !strings.EqualFold(a.DeveloperName, "unknown") && strings.EqualFold(a.DeveloperName, b.DeveloperName)
 }
 
 // syncLegacy copies the newest version into the legacy app-level fields.
@@ -110,8 +106,5 @@ func (a *App) syncLegacy() {
 // attribute appends the source name to the description, so users can see
 // where an app came from before they install it.
 func (a *App) attribute() {
-	if a.sourceName == "" {
-		return
-	}
-	a.LocalizedDescription = strings.TrimRight(a.LocalizedDescription, " \n") + "\n\nSource: " + a.sourceName
+	a.LocalizedDescription += "\n\nSource: " + a.sourceName
 }

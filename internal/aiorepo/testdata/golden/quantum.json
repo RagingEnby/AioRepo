@@ -176,7 +176,8 @@
           "localizedDescription": "# v1.0.7.1.2",
           "downloadURL": "https://github.com/emuPlace/emuThreeDS/releases/download/v1.0.7.1.2/emuThreeDS_v1.0.7.1.2.ipa",
           "size": 35010897,
-          "sha256": "e27a76af0128c1af81f51bfffe8983a461bb76861cf0c93a0388f9c16339bdcf"
+          "sha256": "e27a76af0128c1af81f51bfffe8983a461bb76861cf0c93a0388f9c16339bdcf",
+          "minOSVersion": "15.0"
         },
         {
           "version": "1.0.6.5",
@@ -368,11 +369,5 @@
       "size": 48342198
     }
   ],
-  "news": []
-}
-{
-  "name": "links",
-  "identifier": "",
-  "apps": [],
   "news": []
 }

@@ -169,6 +169,9 @@ func TestScarlet(t *testing.T) {
 	if z.Screenshots == nil || len(z.Screenshots.IPhone) != 1 {
 		t.Errorf("screenshots = %+v", z.Screenshots)
 	}
+	if z.DeveloperName != "Unknown" || z.LocalizedDescription != "Z" || z.IconURL != iconURL {
+		t.Errorf("defaults not applied: %+v", z)
+	}
 }
 
 func TestHybridSourceUsesAltStoreHalf(t *testing.T) {
@@ -200,7 +203,7 @@ func TestSourceLinks(t *testing.T) {
 	src, err := testParser.parseSource([]byte(`{
 		"name": "S", "sourceURL": "https://s.com/self.json",
 		"apps": [{"name": "A", "bundleIdentifier": "com.a",
-			"localizedDescription": "Add altstore://source?url=https%3A%2F%2Fo.com%2Fother.json or sidestore://source?url=https://t.com/x.json)"}]
+			"localizedDescription": "Add altstore://source?url=https%3A%2F%2Fo.com%2Fother.json or sidestore://source?url=https://t.com/x.json) or altstore://source?url=nope"}]
 	}`))
 	if err != nil {
 		t.Fatal(err)
@@ -216,6 +219,7 @@ func TestInferCategory(t *testing.T) {
 		{"Delta", "Nintendo emulator for iOS", "games"},
 		{"uYouPlus", "YouTube with no ads", "photo-video"},
 		{"Discord++", "A tweaked chat client", "social"},
+		{"iTerm", "A terminal for remote servers", "developer"},
 		{"Blank", "Nothing here", ""},
 	}
 	for _, c := range cases {
@@ -239,15 +243,9 @@ func TestNews(t *testing.T) {
 	if len(news) != 1 {
 		t.Fatalf("news = %+v", news)
 	}
-	item := news[0].(NewsItem)
+	item := news[0]
 	if item.Identifier != "new-apps-2026-06-10" || item.Title != "1 new app" || item.Caption != "New" || item.TintColor == "" {
 		t.Errorf("item = %+v", item)
-	}
-
-	seeded := &seenState{Apps: map[string]string{}, Versions: map[string]string{}, seeded: true}
-	seeded.markApps(apps, now)
-	if n := buildNews(apps, seeded, now); len(n) != 0 {
-		t.Errorf("first run announced the whole catalog: %+v", n)
 	}
 }
 
@@ -266,8 +264,8 @@ func TestWriteIfChanged(t *testing.T) {
 	if wrote, err := writeIfChanged(path, buildSource(kindMain, apps, buildOptions{now: t2})); err != nil || !wrote {
 		t.Errorf("real change not written: %v %v", wrote, err)
 	}
-	if n := previousAppCount(path); n != 2 {
-		t.Errorf("previousAppCount = %d", n)
+	if src, err := readSource(path); err != nil || len(src.Apps) != 2 {
+		t.Errorf("readSource = %+v, %v", src, err)
 	}
 }
 
@@ -297,7 +295,7 @@ func TestScraperCacheAndStaleFallback(t *testing.T) {
 	}
 	f := fetch.New()
 	s := newScraper(f, cache, testParser, testNow)
-	u := sourceURL{URL: srv.URL + "/s.json", Origin: "test"}
+	u := sourceURL{URL: srv.URL + "/s.json"}
 
 	run := func() *sourceResult { return s.scrapeAll(context.Background(), []sourceURL{u})[0] }
 	if r := run(); r.Status != statusOK || len(r.Parsed.Apps) != 1 {
@@ -335,16 +333,6 @@ func TestDuplicates(t *testing.T) {
 	}
 }
 
-func TestParseChocoPage(t *testing.T) {
-	urls, err := parseChocoPage([]byte(`<script>const defaultRepos = ["https://a.com/x.json", "https://b.com/y.json"];</script>`))
-	if err != nil || len(urls) != 2 {
-		t.Errorf("urls = %v, %v", urls, err)
-	}
-	if _, err := parseChocoPage([]byte("<html></html>")); err == nil {
-		t.Error("missing list was not an error")
-	}
-}
-
 func TestCandidateQueue(t *testing.T) {
 	path := filepath.Join(t.TempDir(), "candidates.json")
 	recent := testNow.Add(-24 * time.Hour).Format(time.RFC3339)
@@ -353,7 +341,7 @@ func TestCandidateQueue(t *testing.T) {
 		{URL: "https://raw.githubusercontent.com/a/popular/HEAD/s.json", Repo: "a/popular", Stars: 500, PushedAt: recent},
 		{URL: "https://raw.githubusercontent.com/b/fork/HEAD/s.json", Repo: "b/fork", Stars: 500, Fork: true, PushedAt: recent},
 		{URL: "https://raw.githubusercontent.com/c/old/HEAD/s.json", Repo: "c/old", Stars: 500, PushedAt: stale},
-		{URL: "https://example.com/source.json", Origin: "link"},
+		{URL: "https://example.com/source.json"},
 		{URL: "https://done.example/source.json"},
 	}
 	known := map[string]bool{normalizeURL("https://done.example/source.json"): true}
@@ -384,7 +372,7 @@ func TestLinkedSourcesSkipScraped(t *testing.T) {
 	r := result(0, "s")
 	r.Parsed.Links = []string{"https://s/", "https://other.com/x.json"}
 	got := linkedSources([]*sourceResult{r}, []sourceURL{{URL: "https://s"}}, nil)
-	if len(got) != 1 || got[0].URL != "https://other.com/x.json" || got[0].Origin != "link" {
+	if len(got) != 1 || got[0].URL != "https://other.com/x.json" {
 		t.Errorf("links = %+v", got)
 	}
 }
@@ -409,11 +397,11 @@ func TestAppendURLFile(t *testing.T) {
 	if err := os.WriteFile(path, []byte("https://a.com/x.json\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
-	if err := appendURLFile(path, "c", []string{"https://A.com/x.json/", "https://b.com/y.json"}); err != nil {
+	if err := appendURLFile(path, "c", []string{"https://b.com/y.json", "https://c.com/z.json"}); err != nil {
 		t.Fatal(err)
 	}
-	urls, _ := readURLFile(path)
-	if !reflect.DeepEqual(urls, []string{"https://a.com/x.json", "https://b.com/y.json"}) {
-		t.Errorf("urls = %v", urls)
+	got, _ := os.ReadFile(path)
+	if want := "https://a.com/x.json\n\n# c\nhttps://b.com/y.json\nhttps://c.com/z.json\n"; string(got) != want {
+		t.Errorf("file = %q, want %q", got, want)
 	}
 }

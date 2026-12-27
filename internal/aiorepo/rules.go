@@ -2,10 +2,10 @@ package aiorepo
 
 import (
 	"bufio"
-	"errors"
 	"fmt"
 	"os"
 	"regexp"
+	"slices"
 	"strings"
 )
 
@@ -26,7 +26,6 @@ const (
 type rule struct {
 	field, op, value string
 	re               *regexp.Regexp
-	line             int
 }
 
 type ruleSet []rule
@@ -61,7 +60,7 @@ func parseRules(text string) (ruleSet, error) {
 		if _, ok := ruleFields[field]; !ok {
 			return nil, fmt.Errorf("line %d: unknown field %q", n, field)
 		}
-		r := rule{field: field, op: op, value: strings.ToLower(value), line: n}
+		r := rule{field: field, op: op, value: strings.ToLower(value)}
 		switch op {
 		case "is", "contains", "prefix", "suffix":
 		case "regex":
@@ -80,9 +79,6 @@ func parseRules(text string) (ruleSet, error) {
 
 func loadRules(path string) (ruleSet, error) {
 	data, err := os.ReadFile(path)
-	if errors.Is(err, os.ErrNotExist) {
-		return nil, nil
-	}
 	if err != nil {
 		return nil, err
 	}
@@ -113,10 +109,5 @@ func (r rule) match(a *App) bool {
 }
 
 func (rs ruleSet) match(a *App) bool {
-	for _, r := range rs {
-		if r.match(a) {
-			return true
-		}
-	}
-	return false
+	return slices.ContainsFunc(rs, func(r rule) bool { return r.match(a) })
 }

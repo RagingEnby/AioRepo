@@ -26,24 +26,21 @@ func TestGolden(t *testing.T) {
 			if err != nil {
 				t.Fatal(err)
 			}
-			seen := &seenState{Apps: map[string]string{}, Versions: map[string]string{}}
-			src, err := newParser(testNow, seen.versionDate(testNow)).parseSource(data)
+			src, err := testParser.parseSource(data)
 			if err != nil {
 				t.Fatal(err)
 			}
-			r := &sourceResult{sourceURL: sourceURL{URL: name}, Status: statusOK, Parsed: src}
+			r := &sourceResult{Status: statusOK, Parsed: src}
 			apps := mergeApps([]*sourceResult{r}, nil)
 			for _, a := range apps {
 				fixCategory(a)
 				a.attribute()
 			}
 			out := buildSource(kindMain, apps, buildOptions{now: testNow, sources: 1})
-			got, err := encodeSource(out, true)
+			got, err := encodeSource(out)
 			if err != nil {
 				t.Fatal(err)
 			}
-			links, _ := encodeSource(&Source{Name: "links", Apps: []*App{}, News: toAny(src.Links)}, true)
-			got = append(got, links...)
 
 			path := filepath.Join("testdata", "golden", name)
 			if *update {
@@ -61,12 +58,4 @@ func TestGolden(t *testing.T) {
 			}
 		})
 	}
-}
-
-func toAny(s []string) []any {
-	out := make([]any, len(s))
-	for i, v := range s {
-		out[i] = v
-	}
-	return out
 }

@@ -2,7 +2,6 @@ package aiorepo
 
 import (
 	"encoding/json"
-	"errors"
 	"os"
 	"sync"
 	"time"
@@ -21,17 +20,11 @@ type seenState struct {
 	// Versions maps "bundleID@version" to an RFC 3339 time, for formats
 	// without version dates.
 	Versions map[string]string `json:"versions"`
-
-	seeded bool // the file did not exist before this run
 }
 
 func loadSeen(path string) (*seenState, error) {
 	s := &seenState{Apps: map[string]string{}, Versions: map[string]string{}}
 	data, err := os.ReadFile(path)
-	if errors.Is(err, os.ErrNotExist) {
-		s.seeded = true
-		return s, nil
-	}
 	if err != nil {
 		return nil, err
 	}
@@ -54,33 +47,18 @@ func (s *seenState) versionDate(now time.Time) func(bundleID, version string) ti
 		key := bundleID + "@" + version
 		s.mu.Lock()
 		defer s.mu.Unlock()
-		if v, ok := s.Versions[key]; ok {
-			if t, err := time.Parse(time.RFC3339, v); err == nil {
-				return t.In(localTZ)
-			}
+		if t, err := time.Parse(time.RFC3339, s.Versions[key]); err == nil {
+			return t.In(localTZ)
 		}
-		// On the first run the real age is unknown. An old date keeps the
-		// whole Scarlet catalog from jumping to the top of the list.
 		t := now.In(localTZ)
-		if s.seeded {
-			t = unknownDate
-		}
 		s.Versions[key] = t.Format(time.RFC3339)
 		return t
 	}
 }
 
-// unknownDate stands in for versions whose age is unknown.
-var unknownDate = time.Date(2020, 1, 1, 0, 0, 0, 0, localTZ)
-
-// markApps records today's date for every app not seen before. On the
-// first run every app is recorded with an empty date, so the whole catalog
-// is not announced as new.
+// markApps records today's date for every app not seen before.
 func (s *seenState) markApps(apps []*App, now time.Time) {
-	day := now.In(localTZ).Format(time.DateOnly)
-	if s.seeded {
-		day = ""
-	}
+	day := now.Format(time.DateOnly)
 	for _, a := range apps {
 		if _, ok := s.Apps[a.BundleIdentifier]; !ok {
 			s.Apps[a.BundleIdentifier] = day
@@ -91,9 +69,5 @@ func (s *seenState) markApps(apps []*App, now time.Time) {
 func (s *seenState) save(path string) error {
 	s.mu.Lock()
 	defer s.mu.Unlock()
-	data, err := json.MarshalIndent(s, "", " ")
-	if err != nil {
-		return err
-	}
-	return writeFileAtomic(path, append(data, '\n'))
+	return writeJSON(path, s)
 }

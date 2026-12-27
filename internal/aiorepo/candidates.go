@@ -3,36 +3,34 @@ package aiorepo
 import (
 	"encoding/json"
 	"errors"
+	"flag"
 	"fmt"
 	"math"
 	"os"
 	"sort"
-	"strconv"
 	"strings"
 	"time"
 )
 
 // candidatesFile is the queue of sources waiting for a security audit.
-// Discovery and link crawling only ever write here. A source is scraped only
-// after a security audit moves it to urls.txt.
+// Discovery and link crawling only ever write here. The audit moves good ones
+// to urls.txt.
 const candidatesFile = "candidates.json"
 
 type candidate struct {
-	URL       string  `json:"url"`
-	Origin    string  `json:"origin"` // github-search, github-topic, or link
-	Repo      string  `json:"repo,omitempty"`
-	Stars     int     `json:"stars"`
-	Fork      bool    `json:"fork,omitempty"`
-	Archived  bool    `json:"archived,omitempty"`
-	PushedAt  string  `json:"pushedAt,omitempty"`
-	Score     float64 `json:"score"`
-	FirstSeen string  `json:"firstSeen"`
+	URL      string  `json:"url"`
+	Repo     string  `json:"repo,omitempty"`
+	Stars    int     `json:"stars"`
+	Fork     bool    `json:"fork,omitempty"`
+	Archived bool    `json:"archived,omitempty"`
+	PushedAt string  `json:"pushedAt,omitempty"`
+	Score    float64 `json:"score"`
 }
 
 // scoreCandidate ranks how likely a source is to be trustworthy, from what
 // GitHub says about the repo that hosts it. Stars count most. Forks,
-// archived repos, and repos untouched for a year rank lower. Sources outside
-// GitHub score 0 and wait behind every ranked one.
+// archived repos, and repos untouched for a year rank lower. Candidates with no
+// Repo, which includes every one found through a link, score 0 and come last.
 func scoreCandidate(c candidate, now time.Time) float64 {
 	if c.Repo == "" {
 		return 0
@@ -75,7 +73,7 @@ func mergeCandidates(path string, add []candidate, known map[string]bool, now ti
 		return 0, err
 	}
 	byKey := map[string]*candidate{}
-	var out []*candidate
+	out := []*candidate{} // not nil, so an empty queue is written as []
 	for i := range cur {
 		c := &cur[i]
 		k := normalizeURL(c.URL)
@@ -92,15 +90,11 @@ func mergeCandidates(path string, add []candidate, known map[string]bool, now ti
 			continue
 		}
 		if prev := byKey[k]; prev != nil {
-			if c.Repo != "" {
-				prev.Repo, prev.Stars, prev.Fork, prev.Archived, prev.PushedAt = c.Repo, c.Stars, c.Fork, c.Archived, c.PushedAt
-			}
+			prev.Repo, prev.Stars, prev.Fork, prev.Archived, prev.PushedAt = c.Repo, c.Stars, c.Fork, c.Archived, c.PushedAt
 			continue
 		}
-		c.FirstSeen = now.In(localTZ).Format(time.DateOnly)
-		cp := c
-		byKey[k] = &cp
-		out = append(out, &cp)
+		byKey[k] = &c
+		out = append(out, &c)
 		added++
 	}
 	for _, c := range out {
@@ -112,15 +106,7 @@ func mergeCandidates(path string, add []candidate, known map[string]bool, now ti
 		}
 		return out[i].URL < out[j].URL
 	})
-	list := make([]candidate, len(out))
-	for i, c := range out {
-		list[i] = *c
-	}
-	data, err := json.MarshalIndent(list, "", " ")
-	if err != nil {
-		return 0, err
-	}
-	return added, writeFileAtomic(path, append(data, '\n'))
+	return added, writeJSON(path, out)
 }
 
 // knownSources returns the normalized URLs of every source that is already
@@ -142,27 +128,10 @@ func knownSources() (map[string]bool, error) {
 // runCandidates prints the top N queued URLs, one per line, for the audit.
 // -min-stars skips candidates whose GitHub repo has fewer stars.
 func runCandidates(args []string) error {
-	n, minStars := 25, 0
-	for i := 0; i < len(args); i++ {
-		if i+1 >= len(args) {
-			break
-		}
-		v, err := strconv.Atoi(args[i+1])
-		switch args[i] {
-		case "-n":
-			if err != nil || v <= 0 {
-				return fmt.Errorf("-n wants a positive number")
-			}
-			n = v
-			i++
-		case "-min-stars":
-			if err != nil || v < 0 {
-				return fmt.Errorf("-min-stars wants a number")
-			}
-			minStars = v
-			i++
-		}
-	}
+	fs := flag.NewFlagSet("candidates", flag.ExitOnError)
+	n := fs.Int("n", 25, "how many URLs to print")
+	minStars := fs.Int("min-stars", 0, "skip repos with fewer stars")
+	fs.Parse(args)
 	cs, err := loadCandidates(candidatesFile)
 	if err != nil {
 		return err
@@ -173,14 +142,14 @@ func runCandidates(args []string) error {
 	}
 	var b strings.Builder
 	for _, c := range cs {
-		if n == 0 {
+		if *n <= 0 {
 			break
 		}
-		if known[normalizeURL(c.URL)] || c.Stars < minStars {
+		if known[normalizeURL(c.URL)] || c.Stars < *minStars {
 			continue
 		}
 		b.WriteString(c.URL + "\n")
-		n--
+		*n--
 	}
 	_, err = os.Stdout.WriteString(b.String())
 	return err

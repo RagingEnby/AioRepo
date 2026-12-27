@@ -3,6 +3,7 @@ package aiorepo
 import (
 	"context"
 	"fmt"
+	"maps"
 	"os"
 	"time"
 
@@ -50,7 +51,7 @@ func runUpdate(ctx context.Context) error {
 	usable := 0
 	var dead []string
 	for _, r := range results {
-		if r.usable() && r.Status != statusDuplicate {
+		if r.usable() {
 			usable++
 		}
 		if r.Status == statusFailed && r.Failures >= deadAfter {
@@ -73,8 +74,14 @@ func runUpdate(ctx context.Context) error {
 		}
 	}
 
-	if prev := previousAppCount(kindMain.file); prev > 0 && float64(len(mainApps)) < minKeepRatio*float64(prev) && os.Getenv("AIOREPO_FORCE") != "1" {
-		return fmt.Errorf("repo.json would drop from %d to %d apps; set AIOREPO_FORCE=1 to write it anyway", prev, len(mainApps))
+	if os.Getenv("AIOREPO_FORCE") != "1" {
+		prev, err := readSource(kindMain.file)
+		if err != nil {
+			return err
+		}
+		if float64(len(mainApps)) < minKeepRatio*float64(len(prev.Apps)) {
+			return fmt.Errorf("repo.json would drop from %d to %d apps; set AIOREPO_FORCE=1 to write it anyway", len(prev.Apps), len(mainApps))
+		}
 	}
 
 	seen.markApps(mainApps, now)
@@ -90,7 +97,7 @@ func runUpdate(ctx context.Context) error {
 		opt  buildOptions
 	}{
 		{kindMain, mainApps, opt},
-		{kindSpam, spam, buildOptions{now: now, sources: usable}},
+		{kindSpam, spam, buildOptions{now: now}},
 	} {
 		wrote, err := writeIfChanged(w.kind.file, buildSource(w.kind, w.apps, w.opt))
 		if err != nil {
@@ -109,29 +116,28 @@ func runUpdate(ctx context.Context) error {
 	if err := appendURLFile(deadFile, fmt.Sprintf("failed %d runs in a row as of %s", deadAfter, now.Format(time.DateOnly)), dead); err != nil {
 		return err
 	}
-	// Links to other sources wait in the audit queue. They are not scraped
-	// until the audit moves them to urls.txt.
-	known, err := knownSources()
-	if err != nil {
-		return err
-	}
-	queue, err := loadCandidates(candidatesFile)
-	if err != nil {
-		return err
-	}
-	skip := map[string]bool{}
-	for k := range known {
-		skip[k] = true
-	}
-	for _, c := range queue {
-		skip[normalizeURL(c.URL)] = true
-	}
-	queued, err := mergeCandidates(candidatesFile, linkedSources(results, urls, skip), known, now)
+	queued, err := queueLinked(results, urls, now)
 	if err != nil {
 		return err
 	}
 	fmt.Printf("QUEUED %d linked sources for audit, DEAD %d\n", queued, len(dead))
+	return nil
+}
 
-	status := buildStatus(results, len(mainApps), len(spam), now)
-	return writeSite(mainApps, spam, opt, status)
+// queueLinked adds links to other sources to the audit queue and returns how
+// many are new. They are not scraped until the audit moves them to urls.txt.
+func queueLinked(results []*sourceResult, urls []sourceURL, now time.Time) (int, error) {
+	known, err := knownSources()
+	if err != nil {
+		return 0, err
+	}
+	queue, err := loadCandidates(candidatesFile)
+	if err != nil {
+		return 0, err
+	}
+	skip := maps.Clone(known)
+	for _, c := range queue {
+		skip[normalizeURL(c.URL)] = true
+	}
+	return mergeCandidates(candidatesFile, linkedSources(results, urls, skip), known, now)
 }

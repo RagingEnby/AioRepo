@@ -193,9 +193,11 @@ func runDiscover(ctx context.Context) error {
 			}
 		}
 	}
+	failed := 0
 	for _, q := range discoverQueries {
 		cs, err := g.searchCode(ctx, q)
 		if err != nil {
+			failed++
 			fmt.Fprintf(os.Stderr, "warning: search %q: %v\n", q, err)
 		}
 		fmt.Printf("search %q: %d files\n", q, len(cs))
@@ -227,6 +229,10 @@ func runDiscover(ctx context.Context) error {
 		return err
 	}
 	fmt.Printf("QUEUED %d new candidates in %s\n", added, candidatesFile)
+	// Fail last, so the workflow can still commit what the topic search found.
+	if failed == len(discoverQueries) {
+		return fmt.Errorf("all %d code searches failed or stopped early", failed)
+	}
 	return nil
 }
 

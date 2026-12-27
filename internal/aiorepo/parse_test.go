@@ -47,7 +47,7 @@ func TestParseDate(t *testing.T) {
 	if got, err := parseDate(json.Number("1676635200")); err != nil || !got.Equal(time.Unix(1676635200, 0)) {
 		t.Errorf("unix seconds: %v %v", got, err)
 	}
-	for _, bad := range []string{"not a date", "2023", "20230217", "NaN", "Inf", "1e9"} {
+	for _, bad := range []string{"not a date", "2023", "20230217", "NaN", "Inf", "1e9", "9999999999999999999999"} {
 		if got, err := parseDate(bad); err == nil {
 			t.Errorf("parseDate(%q) = %v, want error", bad, got)
 		}
@@ -180,8 +180,6 @@ func TestParseAppVersions(t *testing.T) {
 	}
 	shots := []Screenshot{
 		{ImageURL: "https://a.com/1.png", Width: 32767, Height: 10},
-		{ImageURL: "https://a.com/2.png"},
-		{ImageURL: "https://a.com/3.png"},
 	}
 	if !reflect.DeepEqual(app.Screenshots.IPad, shots) {
 		t.Errorf("screenshots = %+v, want %+v", app.Screenshots.IPad, shots)
@@ -204,6 +202,24 @@ func TestParseAppObjectPermissionsAndPatreon(t *testing.T) {
 	patreon := &Patreon{Pledge: "custom", Currency: "USD", Tiers: []string{"1", "2"}, Hidden: true}
 	if !reflect.DeepEqual(app.Patreon, patreon) {
 		t.Errorf("patreon = %+v, want %+v", app.Patreon, patreon)
+	}
+}
+
+func TestParseLegacyReleaseNotes(t *testing.T) {
+	app := testParser.parseApp(decode(t, `{
+		"name": "A", "bundleIdentifier": "com.a", "version": "1", "versionDate": "2024-01-01",
+		"downloadURL": "https://a.com/a.ipa", "localizedDescription": "About the app", "versionDescription": "Fixed a crash"
+	}`))
+	if app.VersionDescription != "Fixed a crash" || app.LocalizedDescription != "About the app" {
+		t.Errorf("notes = %q, description = %q", app.VersionDescription, app.LocalizedDescription)
+	}
+}
+
+func TestPledgeIsValidJSON(t *testing.T) {
+	for in, want := range map[string]any{"NaN": nil, "inf": nil, "-Inf": nil, "5": 5.0} {
+		if p := parsePatreon(object{"pledge": in}); p.Pledge != want {
+			t.Errorf("pledge %q = %v, want %v", in, p.Pledge, want)
+		}
 	}
 }
 

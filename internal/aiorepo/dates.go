@@ -57,6 +57,9 @@ func parseDate(v any) (time.Time, error) {
 		if err != nil {
 			return time.Time{}, err
 		}
+		if n >= 1e15 { // past the year 33000, and larger values overflow int64
+			return time.Time{}, fmt.Errorf("date out of range: %q", s)
+		}
 		if n > 1e11 { // milliseconds
 			n /= 1000
 		}

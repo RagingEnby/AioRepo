@@ -225,10 +225,9 @@ func (p *parser) parseApp(o object) *App {
 			}
 		}
 	} else if v := p.parseVersion(o, "versionDate"); v != nil {
-		// Legacy single-version layout with fields on the app itself.
-		if v.LocalizedDescription == "" {
-			v.LocalizedDescription = str(o["versionDescription"])
-		}
+		// Legacy single-version layout with fields on the app itself, where
+		// localizedDescription describes the app and not the version.
+		v.LocalizedDescription = cmp.Or(str(o["versionDescription"]), v.LocalizedDescription)
 		versions = append(versions, v)
 	}
 	app.Versions = dedupeVersions(versions)
@@ -310,7 +309,9 @@ func parseScreenshots(v any) *Screenshots {
 		s.IPhone = screenshotList(t)
 	case object:
 		s.IPhone = screenshotList(t["iphone"])
-		s.IPad = screenshotList(t["ipad"])
+		// AltStore and SideStore reject the whole source when an iPad
+		// screenshot has no size.
+		s.IPad = slices.DeleteFunc(screenshotList(t["ipad"]), func(s Screenshot) bool { return s.Width == 0 })
 	}
 	if len(s.IPhone) == 0 && len(s.IPad) == 0 {
 		return nil
@@ -410,7 +411,8 @@ func parsePatreon(v any) *Patreon {
 	pledge := str(o["pledge"])
 	if strings.EqualFold(pledge, "custom") {
 		p.Pledge = "custom"
-	} else if f, err := strconv.ParseFloat(pledge, 64); err == nil {
+	} else if f, err := strconv.ParseFloat(pledge, 64); err == nil && !math.IsNaN(f) && !math.IsInf(f, 0) {
+		// JSON has no NaN or Inf, so one would fail the whole update.
 		p.Pledge = f
 	}
 	if tiers, ok := o["tiers"].([]any); ok {

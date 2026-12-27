@@ -1,12 +1,111 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/27/26 07:44] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/27/26 16:55] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "TwitchAdBlock (v0.1.41 - gunnerkidBT)",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "TubeVault",
+      "subtitle": "Mod by gunnerkidBT.",
+      "localizedDescription": "This is a modded version of Twitch with TwitchAdBlock.\nIn the app, this shows up as 'TwitchMods' open it from the row in your account menu, where every feature below has its own on/off switch.\n\nSource: TubeVault",
+      "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
+      "tintColor": "#848EF9",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "32.5",
+          "date": "2026-12-27T16:55:38-05:00",
+          "localizedDescription": "This uses 32.5 version of Twitch.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/tv.twitch-32.5-TwitchAdBlock-0.1.41-no-plugins.ipa",
+          "size": 200842336
+        },
+        {
+          "version": "32.2",
+          "date": "2026-11-23T19:00:00-05:00",
+          "localizedDescription": "This uses 32.2 version of Twitch.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.2%20(TwitchControl%200.0.7)%20%5B%40ipavault%5D.ipa",
+          "size": 197873497
+        },
+        {
+          "version": "32.0",
+          "date": "2026-11-13T19:00:00-05:00",
+          "localizedDescription": "This uses 32.0 version of Twitch.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch_v32.0_TwitchControl_v0.0.7.ipa",
+          "size": 196045468
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "32.5",
+      "versionDate": "2026-12-27T16:55:38-05:00",
+      "versionDescription": "This uses 32.5 version of Twitch.",
+      "downloadURL": "https://repo.ballermc.com/tubevault/tv.twitch-32.5-TwitchAdBlock-0.1.41-no-plugins.ipa",
+      "size": 200842336
+    },
+    {
+      "name": "WHAT THE CAR? (Apple Arcade)",
+      "bundleIdentifier": "net.triband.what-the-speed",
+      "developerName": "Triband ApS",
+      "subtitle": "Apple Arcade is a subscription service: Apple's page says it offers unlimited access to its games, and cancell",
+      "localizedDescription": "Apple Arcade is a subscription service: Apple's page says it offers unlimited access to its games, and cancelling a subscription removes access. AltStore, SideStore and signing certificates cannot install this game: they need an IPA, and Sidelix has none for it. Description from the App Store: \"Absurdly silly adventure full of racing, laughs, and surprises. Roll, jump, fly and sneeze your way to victory!\"\n\nNOT YOUR TYPICAL RACING GAME\n\r\nYou’re a car, but instead of wheels you have legs! Race through hundreds of unique levels by jumping, flying with jetpacks, climbing buildings, delivering packages, and pretty much everything you would NOT expect a car to do.\n\r\nHint: Look for hidden shortcuts and avoid explosives \n\r\n\n\r\nA WORLD TO EXPLORE\n\r\nIt’s not all racing. Explore the many islands to meet new friends, find hidden treasures or try your best at the quirky puzzles. \n\r\nHint: Look behind the waterfalls!\n\r\n\n\r\nCREATE YOUR OWN LEVELS\n\r\nMake your own wacky levels, share them with friends and family, or climb the leaderboards of quirky levels made by other players.\n\r\nHint: Adding cute bears and speed pads that go vroom works every time!\n\r\n\n\r\nOKAY, IT GETS REALLY SILLY\n\r\nYou’ll be flipping burgers, fishing, swimming, and singing CAR-aoke!\n\r\nHint: Don’t try to talk to the laser cow\n\r\n\n\r\nDISCLAIMER: \n\r\nThis game is for entertainment purposes only and will absolutely not improve your driving skills in any way. Actually, no one on the development team even owns a car.\n\r\n\n\r\nSPOILER: \n\r\nA spoiler is apparently a thing you can attach to the back of a car to make it look cool… Who knew?!\n\r\n\n\r\nAnyways, we hope you enjoy the game! We really enjoyed making it!\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.sidelix.vip/images/1798388034_8912.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17983880344650226.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17983880357314566.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17983880356809896.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17983880352859508.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17983880352358032.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17983880357119018.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17983880356285561.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.0.1",
+          "buildVersion": "20230420.11147",
+          "date": "2026-12-27T11:13:54-05:00",
+          "localizedDescription": "WHAT THE CAR? (Apple Arcade) v2.0.1 (382.20 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/309/app_301_nabzclan_sidelix.ipa",
+          "size": 400770054,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "2.0.1",
+      "versionDate": "2026-12-27T11:13:54-05:00",
+      "versionDescription": "WHAT THE CAR? (Apple Arcade) v2.0.1 (382.20 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/309/app_301_nabzclan_sidelix.ipa",
+      "size": 400770054
+    },
     {
       "name": "Bazaart",
       "bundleIdentifier": "co.bazaart.app",
@@ -184,6 +283,94 @@
       "size": 62470773
     },
     {
+      "name": "Lyfta",
+      "bundleIdentifier": "com.lyftaios",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+      "versions": [
+        {
+          "version": "1.179",
+          "date": "2026-12-27T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Lyfta_1.179_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 90730623
+        },
+        {
+          "version": "1.178",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 90496603
+        },
+        {
+          "version": "1.177",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Lyfta_1.177_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 90131788
+        },
+        {
+          "version": "1.176",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Lyfta_1.176_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 90098001
+        },
+        {
+          "version": "1.175",
+          "date": "2026-12-14T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Lyfta_1.175_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 68290516
+        },
+        {
+          "version": "1.174",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Lyfta_1.174_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 68292912
+        },
+        {
+          "version": "1.173",
+          "date": "2026-12-10T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Lyfta_1.173_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 67963189
+        },
+        {
+          "version": "1.171",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Lyfta_1.171_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 65884913
+        },
+        {
+          "version": "1.170",
+          "date": "2026-11-25T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/Lyfta_1.170_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 65756776
+        },
+        {
+          "version": "1.169",
+          "date": "2026-11-18T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Lyfta_1.169_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 65264225
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.179",
+      "versionDate": "2026-12-27T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Lyfta_1.179_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 90730623
+    },
+    {
       "name": "JSCodePad",
       "bundleIdentifier": "com.markodevcic.js-code-pad",
       "developerName": "Unknown",
@@ -270,6 +457,270 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/JSCodePad_1.12.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 64776240
+    },
+    {
+      "name": "fGet",
+      "bundleIdentifier": "com.penguinbit.fastdownload",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+      "versions": [
+        {
+          "version": "1.8.4",
+          "date": "2026-12-27T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/fGet_1.8.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 20061285
+        },
+        {
+          "version": "1.8.3",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/fGet_1.8.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 20006544
+        },
+        {
+          "version": "1.8.2",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/fGet_1.8.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19984510
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-12-14T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/fGet_1.8.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19906231
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/fGet_1.8.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19885371
+        },
+        {
+          "version": "1.7.4",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/fGet_1.7.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19842502
+        },
+        {
+          "version": "1.7.3",
+          "date": "2026-11-03T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-11-2026/fGet_1.7.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19838264
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-10-26T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-10-2026/fGet_1.7.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19703121
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-10-25T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-10-2026/fGet_1.7.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19692098
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-10-21T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/fGet_1.7.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 19248933
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.8.4",
+      "versionDate": "2026-12-27T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/fGet_1.8.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 20061285
+    },
+    {
+      "name": "LUTStudio",
+      "bundleIdentifier": "com.solveit.lut-studio",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.solveit.lut-studio.png",
+      "versions": [
+        {
+          "version": "4.1.8",
+          "date": "2026-12-27T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/LUTStudio_4.1.8_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 194685808
+        },
+        {
+          "version": "4.1.7",
+          "date": "2026-12-26T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/LUTStudio_4.1.7_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 195178560
+        },
+        {
+          "version": "4.1.6",
+          "date": "2026-12-14T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/LUTStudio_4.1.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 195176675
+        },
+        {
+          "version": "4.1.5",
+          "date": "2026-11-30T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/LUTStudio_4.1.5_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 155062700
+        },
+        {
+          "version": "4.1.4",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/LUTStudio_4.1.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 152412566
+        },
+        {
+          "version": "4.1.3",
+          "date": "2026-11-04T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-11-2026/LUTStudio_4.1.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 142602213
+        },
+        {
+          "version": "4.1.2",
+          "date": "2026-10-27T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/LUTStudio_4.1.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 141221128
+        },
+        {
+          "version": "4.1.1",
+          "date": "2026-10-23T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/LUTStudio_4.1.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 157851256
+        },
+        {
+          "version": "4.1.0",
+          "date": "2026-10-21T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/LUTStudio_4.1.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 157716701
+        },
+        {
+          "version": "4.0.8",
+          "date": "2026-09-30T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-09-2026/LUTStudio_4.0.8_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 157183882
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.1.8",
+      "versionDate": "2026-12-27T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/LUTStudio_4.1.8_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 194685808
+    },
+    {
+      "name": "Moovit",
+      "bundleIdentifier": "com.tranzmate.tranzmate1",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
+      "versions": [
+        {
+          "version": "5.208.0",
+          "date": "2026-12-27T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Moovit_5.208.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125329605
+        },
+        {
+          "version": "5.207.0",
+          "date": "2026-12-13T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Moovit_5.207.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125484910
+        },
+        {
+          "version": "5.206.1",
+          "date": "2026-12-06T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Moovit_5.206.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125479094
+        },
+        {
+          "version": "5.206.0",
+          "date": "2026-11-29T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Moovit_5.206.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 152113359
+        },
+        {
+          "version": "5.205.1",
+          "date": "2026-11-18T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Moovit_5.205.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 150875586
+        },
+        {
+          "version": "5.205.0",
+          "date": "2026-11-15T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Moovit_5.205.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 150895293
+        },
+        {
+          "version": "5.204.0",
+          "date": "2026-11-08T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-11-2026/Moovit_5.204.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 150848297
+        },
+        {
+          "version": "5.202.3",
+          "date": "2026-11-02T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-11-2026/Moovit_5.202.3_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 151085458
+        },
+        {
+          "version": "5.202.2",
+          "date": "2026-10-28T00:00:00-04:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/Moovit_5.202.2_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 151079226
+        },
+        {
+          "version": "5.202.1",
+          "date": "2026-10-25T00:00:00-04:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-10-2026/Moovit_5.202.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 151088300
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.208.0",
+      "versionDate": "2026-12-27T00:00:00-05:00",
+      "versionDescription": "Injected with Premium",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Moovit_5.208.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "size": 125329605
     },
     {
       "name": "LookUp",
@@ -393,48 +844,6 @@
       "versionDescription": "This uses version 1.8.1 of BitChord.",
       "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.8.1.ipa",
       "size": 63550725
-    },
-    {
-      "name": "TwitchAdBlock (v0.1.40 - gunnerkidBT)",
-      "bundleIdentifier": "tv.twitch",
-      "developerName": "TubeVault",
-      "subtitle": "Mod by gunnerkidBT.",
-      "localizedDescription": "This is a modded version of Twitch with TwitchAdBlock.\nIn the app, this shows up as 'TwitchMods' open it from the row in your account menu, where every feature below has its own on/off switch.\n\nSource: TubeVault",
-      "iconURL": "https://repo.ballermc.com/tubevault/Twitch-Icon.png",
-      "tintColor": "#848EF9",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "32.5",
-          "date": "2026-12-26T19:00:00-05:00",
-          "localizedDescription": "This uses 32.5 version of Twitch.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/tv.twitch-32.5-TwitchAdBlock-0.1.40-no-plugins.ipa",
-          "size": 189408435
-        },
-        {
-          "version": "32.2",
-          "date": "2026-11-23T19:00:00-05:00",
-          "localizedDescription": "This uses 32.2 version of Twitch.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.2%20(TwitchControl%200.0.7)%20%5B%40ipavault%5D.ipa",
-          "size": 197873497
-        },
-        {
-          "version": "32.0",
-          "date": "2026-11-13T19:00:00-05:00",
-          "localizedDescription": "This uses 32.0 version of Twitch.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Twitch_v32.0_TwitchControl_v0.0.7.ipa",
-          "size": 196045468
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "32.5",
-      "versionDate": "2026-12-26T19:00:00-05:00",
-      "versionDescription": "This uses 32.5 version of Twitch.",
-      "downloadURL": "https://repo.ballermc.com/tubevault/tv.twitch-32.5-TwitchAdBlock-0.1.40-no-plugins.ipa",
-      "size": 189408435
     },
     {
       "name": "Money Pro: Personal Finance AR",
@@ -1578,94 +1987,6 @@
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/SnapEdit_6.35_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 109935299
-    },
-    {
-      "name": "LUTStudio",
-      "bundleIdentifier": "com.solveit.lut-studio",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.solveit.lut-studio.png",
-      "versions": [
-        {
-          "version": "4.1.7",
-          "date": "2026-12-26T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/LUTStudio_4.1.7_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 195178560
-        },
-        {
-          "version": "4.1.6",
-          "date": "2026-12-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/LUTStudio_4.1.6_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 195176675
-        },
-        {
-          "version": "4.1.5",
-          "date": "2026-11-30T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/LUTStudio_4.1.5_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 155062700
-        },
-        {
-          "version": "4.1.4",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/LUTStudio_4.1.4_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 152412566
-        },
-        {
-          "version": "4.1.3",
-          "date": "2026-11-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-11-2026/LUTStudio_4.1.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 142602213
-        },
-        {
-          "version": "4.1.2",
-          "date": "2026-10-27T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/LUTStudio_4.1.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 141221128
-        },
-        {
-          "version": "4.1.1",
-          "date": "2026-10-23T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/LUTStudio_4.1.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 157851256
-        },
-        {
-          "version": "4.1.0",
-          "date": "2026-10-21T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/LUTStudio_4.1.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 157716701
-        },
-        {
-          "version": "4.0.8",
-          "date": "2026-09-30T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-09-2026/LUTStudio_4.0.8_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 157183882
-        },
-        {
-          "version": "4.0.7",
-          "date": "2026-09-30T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-09-2026/LUTStudio_4.0.7_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 157179612
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.1.7",
-      "versionDate": "2026-12-26T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/LUTStudio_4.1.7_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 195178560
     },
     {
       "name": "Overdrop",
@@ -4419,94 +4740,6 @@
       "size": 374885255
     },
     {
-      "name": "fGet",
-      "bundleIdentifier": "com.penguinbit.fastdownload",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
-      "versions": [
-        {
-          "version": "1.8.3",
-          "date": "2026-12-23T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/fGet_1.8.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 20006544
-        },
-        {
-          "version": "1.8.2",
-          "date": "2026-12-21T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/fGet_1.8.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19984510
-        },
-        {
-          "version": "1.8.1",
-          "date": "2026-12-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/fGet_1.8.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19906231
-        },
-        {
-          "version": "1.8.0",
-          "date": "2026-12-13T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/fGet_1.8.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19885371
-        },
-        {
-          "version": "1.7.4",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/fGet_1.7.4_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19842502
-        },
-        {
-          "version": "1.7.3",
-          "date": "2026-11-03T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-11-2026/fGet_1.7.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19838264
-        },
-        {
-          "version": "1.7.2",
-          "date": "2026-10-26T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-10-2026/fGet_1.7.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19703121
-        },
-        {
-          "version": "1.7.1",
-          "date": "2026-10-25T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-10-2026/fGet_1.7.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19692098
-        },
-        {
-          "version": "1.7.0",
-          "date": "2026-10-21T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/fGet_1.7.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 19248933
-        },
-        {
-          "version": "1.6.1",
-          "date": "2026-09-24T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-09-2026/fGet_1.6.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 17626218
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.8.3",
-      "versionDate": "2026-12-23T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/fGet_1.8.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 20006544
-    },
-    {
       "name": "PDFExpert",
       "bundleIdentifier": "com.readdle.PDFExpert5",
       "developerName": "Unknown",
@@ -5597,94 +5830,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/FitnessAI_26.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 107920183
-    },
-    {
-      "name": "Lyfta",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
-      "versions": [
-        {
-          "version": "1.178",
-          "date": "2026-12-22T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 90496603
-        },
-        {
-          "version": "1.177",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Lyfta_1.177_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 90131788
-        },
-        {
-          "version": "1.176",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Lyfta_1.176_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 90098001
-        },
-        {
-          "version": "1.175",
-          "date": "2026-12-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Lyfta_1.175_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 68290516
-        },
-        {
-          "version": "1.174",
-          "date": "2026-12-13T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Lyfta_1.174_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 68292912
-        },
-        {
-          "version": "1.173",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Lyfta_1.173_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 67963189
-        },
-        {
-          "version": "1.171",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Lyfta_1.171_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 65884913
-        },
-        {
-          "version": "1.170",
-          "date": "2026-11-25T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/Lyfta_1.170_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 65756776
-        },
-        {
-          "version": "1.169",
-          "date": "2026-11-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Lyfta_1.169_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 65264225
-        },
-        {
-          "version": "1.168",
-          "date": "2026-11-13T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-11-2026/Lyfta_1.168_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 65046552
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.178",
-      "versionDate": "2026-12-22T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 90496603
     },
     {
       "name": "ProFit",
@@ -18840,94 +18985,6 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Shapr3D_26.230.0_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 1458986688
-    },
-    {
-      "name": "Moovit",
-      "bundleIdentifier": "com.tranzmate.tranzmate1",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Premium\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
-      "versions": [
-        {
-          "version": "5.207.0",
-          "date": "2026-12-13T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Moovit_5.207.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 125484910
-        },
-        {
-          "version": "5.206.1",
-          "date": "2026-12-06T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Moovit_5.206.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 125479094
-        },
-        {
-          "version": "5.206.0",
-          "date": "2026-11-29T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Moovit_5.206.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 152113359
-        },
-        {
-          "version": "5.205.1",
-          "date": "2026-11-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Moovit_5.205.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 150875586
-        },
-        {
-          "version": "5.205.0",
-          "date": "2026-11-15T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Moovit_5.205.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 150895293
-        },
-        {
-          "version": "5.204.0",
-          "date": "2026-11-08T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-11-2026/Moovit_5.204.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 150848297
-        },
-        {
-          "version": "5.202.3",
-          "date": "2026-11-02T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-11-2026/Moovit_5.202.3_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 151085458
-        },
-        {
-          "version": "5.202.2",
-          "date": "2026-10-28T00:00:00-04:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/Moovit_5.202.2_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 151079226
-        },
-        {
-          "version": "5.202.1",
-          "date": "2026-10-25T00:00:00-04:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-10-2026/Moovit_5.202.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 151088300
-        },
-        {
-          "version": "5.202.0",
-          "date": "2026-10-05T00:00:00-04:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-10-2026/Moovit_5.202.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 146338894
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.207.0",
-      "versionDate": "2026-12-13T00:00:00-05:00",
-      "versionDescription": "Injected with Premium",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Moovit_5.207.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "size": 125484910
     },
     {
       "name": "Swiftgram",

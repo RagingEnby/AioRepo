@@ -2,6 +2,7 @@ package fetch
 
 import (
 	"context"
+	"errors"
 	"net/http"
 	"net/http/httptest"
 	"sync/atomic"
@@ -31,14 +32,31 @@ func TestFetcherRetries(t *testing.T) {
 	if calls.Load() != 3 {
 		t.Errorf("calls = %d, want 3", calls.Load())
 	}
+}
 
-	calls.Store(0)
-	notFound := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		calls.Add(1)
-		http.NotFound(w, r)
-	}))
-	defer notFound.Close()
-	if _, err := f.Get(context.Background(), notFound.URL, Options{}); err == nil || calls.Load() != 1 {
-		t.Errorf("404 retried or accepted: calls=%d err=%v", calls.Load(), err)
+func TestFetcherGivesUp(t *testing.T) {
+	for _, c := range []struct {
+		status int // 0 drops the connection
+		calls  int32
+	}{{400, 1}, {404, 1}, {429, 3}, {500, 3}, {0, 3}} {
+		var calls atomic.Int32
+		srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			calls.Add(1)
+			if c.status == 0 {
+				panic(http.ErrAbortHandler)
+			}
+			w.WriteHeader(c.status)
+		}))
+		f := New()
+		f.sleep = noSleep
+		_, err := f.Get(context.Background(), srv.URL, Options{})
+		srv.Close()
+		var he *HTTPError
+		if err == nil || errors.As(err, &he) != (c.status != 0) || he != nil && he.Status != c.status {
+			t.Errorf("status %d: err = %v", c.status, err)
+		}
+		if n := calls.Load(); n != c.calls {
+			t.Errorf("status %d: %d calls, want %d", c.status, n, c.calls)
+		}
 	}
 }

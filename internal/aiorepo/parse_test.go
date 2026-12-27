@@ -31,6 +31,8 @@ func TestParseDate(t *testing.T) {
 		"2023-02-17 12:00":                "2023-02-17T12:00:00-05:00",
 		"02-17-2023":                      "2023-02-17T00:00:00-05:00",
 		"03-02-2023":                      "2023-02-03T00:00:00-05:00",
+		"17-02-2023 10:00":                "2023-02-17T00:00:00-05:00",
+		"1676635200000":                   "2023-02-17T07:00:00-05:00",
 	}
 	for in, want := range cases {
 		got, err := parseDate(in)
@@ -45,7 +47,7 @@ func TestParseDate(t *testing.T) {
 	if got, err := parseDate(json.Number("1676635200")); err != nil || !got.Equal(time.Unix(1676635200, 0)) {
 		t.Errorf("unix seconds: %v %v", got, err)
 	}
-	for _, bad := range []string{"not a date", "2023", "NaN", "Inf", "1e9"} {
+	for _, bad := range []string{"not a date", "2023", "20230217", "NaN", "Inf", "1e9"} {
 		if got, err := parseDate(bad); err == nil {
 			t.Errorf("parseDate(%q) = %v, want error", bad, got)
 		}
@@ -72,6 +74,7 @@ func TestCleanURL(t *testing.T) {
 		" https://a.com/my app.ipa ":  "https://a.com/my%20app.ipa",
 		"https://a.com/x?n=a b&c=é":   "https://a.com/x?n=a%20b&c=%C3%A9",
 		"https://a.com/%40user/x.ipa": "https://a.com/%40user/x.ipa",
+		"https://a.com/x?n=100%":      "https://a.com/x?n=100%25",
 	}
 	for in, want := range cases {
 		got, ok := cleanURL(in)
@@ -79,7 +82,7 @@ func TestCleanURL(t *testing.T) {
 			t.Errorf("cleanURL(%q) = %q, %v; want %q", in, got, ok, want)
 		}
 	}
-	for _, bad := range []string{"", "ftp://a.com/x", "/relative/path", "itms-services://?x", "https://"} {
+	for _, bad := range []string{"", "ftp://a.com/x", "/relative/path", "itms-services://?x", "https://", "https://exämple.com/x"} {
 		if got, ok := cleanURL(bad); ok {
 			t.Errorf("cleanURL(%q) = %q, want rejection", bad, got)
 		}
@@ -138,14 +141,19 @@ func TestParseAppVersions(t *testing.T) {
 		"name": "A", "bundleIdentifier": "com.a", "developerName": "Dev",
 		"localizedDescription": "d", "iconURL": "https://a.com/i.png", "tintColor": "nope",
 		"versions": [
-			{"version": "1.0", "date": "2024-01-01", "downloadURL": "https://a.com/1.ipa", "size": 10},
+			{"version": "1.0", "date": "2024-01-01", "downloadURL": "https://a.com/1.ipa", "size": -1, "sha256": "abc"},
 			{"version": "2.0", "date": "2024-03-01", "downloadURL": "https://a.com/2.ipa", "size": 20.0},
 			{"version": "2.0", "date": "2024-02-01", "downloadURL": "https://a.com/2old.ipa", "size": 20},
 			{"version": "3.0", "date": "2024-04-01", "downloadURL": "", "size": 30},
 			{"version": "4.0", "date": "garbage", "downloadURL": "https://a.com/4.ipa", "size": 40}
 		],
-		"appPermissions": {"entitlements": [{"name": "com.apple.x"}, "com.apple.y"], "privacy": [{"name": "Camera", "usageDescription": "cam"}]},
-		"screenshots": {"ipad": [{"imageURL": "https://a.com/s.png", "width": 99999, "height": 10}]}
+		"appPermissions": {"entitlements": [{"name": "com.apple.x"}, "com.apple.y", "com.apple.x"],
+			"privacy": [{"name": "Camera", "usageDescription": "cam"}, {"name": "NSMicrophoneUsageDescription", "usageDescription": "mic"}]},
+		"screenshots": {"ipad": [
+			{"imageURL": "https://a.com/1.png", "width": 32767, "height": 10},
+			{"imageURL": "https://a.com/2.png", "width": 32768, "height": 10},
+			{"imageURL": "https://a.com/3.png", "width": 0, "height": 10}
+		]}
 	}`))
 	if app == nil {
 		t.Fatal("app dropped")
@@ -154,9 +162,12 @@ func TestParseAppVersions(t *testing.T) {
 	for _, v := range app.Versions {
 		got = append(got, fmt.Sprint(v.Version, " ", v.DownloadURL, " ", v.Size))
 	}
-	want := []string{"2.0 https://a.com/2.ipa 20", "1.0 https://a.com/1.ipa 10"}
+	want := []string{"2.0 https://a.com/2.ipa 20", "1.0 https://a.com/1.ipa 0"}
 	if !reflect.DeepEqual(got, want) {
 		t.Errorf("versions = %v, want %v", got, want)
+	}
+	if v := app.Versions[1]; v.Size != 0 || v.SHA256 != "" {
+		t.Errorf("bad size or sha256 kept: %+v", v)
 	}
 	if app.TintColor != "" {
 		t.Errorf("bad tint color kept: %q", app.TintColor)
@@ -164,11 +175,35 @@ func TestParseAppVersions(t *testing.T) {
 	if !reflect.DeepEqual(app.AppPermissions.Entitlements, []string{"com.apple.x", "com.apple.y"}) {
 		t.Errorf("entitlements = %v", app.AppPermissions.Entitlements)
 	}
-	if app.AppPermissions.Privacy["NSCameraUsageDescription"] != "cam" {
+	if !reflect.DeepEqual(app.AppPermissions.Privacy, map[string]string{"NSCameraUsageDescription": "cam", "NSMicrophoneUsageDescription": "mic"}) {
 		t.Errorf("privacy = %v", app.AppPermissions.Privacy)
 	}
-	if s := app.Screenshots.IPad[0]; s.Width != 0 || s.Height != 0 {
-		t.Errorf("out-of-range screenshot size kept: %+v", s)
+	shots := []Screenshot{
+		{ImageURL: "https://a.com/1.png", Width: 32767, Height: 10},
+		{ImageURL: "https://a.com/2.png"},
+		{ImageURL: "https://a.com/3.png"},
+	}
+	if !reflect.DeepEqual(app.Screenshots.IPad, shots) {
+		t.Errorf("screenshots = %+v, want %+v", app.Screenshots.IPad, shots)
+	}
+}
+
+func TestParseAppObjectPermissionsAndPatreon(t *testing.T) {
+	app := testParser.parseApp(decode(t, `{
+		"name": "A", "bundleIdentifier": "com.a",
+		"appPermissions": {"entitlements": {"com.apple.y": true, "com.apple.x": true}, "privacy": {"NSCameraUsageDescription": "cam"}},
+		"patreon": {"pledge": "Custom", "currency": "USD", "tiers": ["1", 2], "hidden": true}
+	}`))
+	perms := &AppPermissions{
+		Entitlements: []string{"com.apple.x", "com.apple.y"},
+		Privacy:      map[string]string{"NSCameraUsageDescription": "cam"},
+	}
+	if !reflect.DeepEqual(app.AppPermissions, perms) {
+		t.Errorf("permissions = %+v, want %+v", app.AppPermissions, perms)
+	}
+	patreon := &Patreon{Pledge: "custom", Currency: "USD", Tiers: []string{"1", "2"}, Hidden: true}
+	if !reflect.DeepEqual(app.Patreon, patreon) {
+		t.Errorf("patreon = %+v, want %+v", app.Patreon, patreon)
 	}
 }
 
@@ -176,7 +211,6 @@ func TestParseAppRejects(t *testing.T) {
 	for _, s := range []string{
 		`{"bundleIdentifier": "com.a"}`,
 		`{"name": "A"}`,
-		`{"name": null, "bundleIdentifier": "com.a"}`,
 	} {
 		if app := testParser.parseApp(decode(t, s)); app != nil {
 			t.Errorf("parseApp(%s) kept the app", s)

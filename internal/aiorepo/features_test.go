@@ -38,6 +38,10 @@ subtitle prefix Injected with
 developer is Holloway
 name contains IPAVault
 bundle regex ^com\.happymod\.
+description prefix Injected with
+icon contains nabz
+download contains bad.example
+source is Sidelix
 `)
 	if err != nil {
 		t.Fatal(err)
@@ -47,11 +51,17 @@ bundle regex ^com\.happymod\.
 		want bool
 	}{
 		{App{Subtitle: "injected with Satella"}, true},
+		{App{Subtitle: "not injected with Satella"}, false},
 		{App{DeveloperName: "holloway"}, true},
 		{App{DeveloperName: "Holloway Jr"}, false},
 		{App{Name: "Vitrine IPAVault"}, true},
-		{App{BundleIdentifier: "com.happymod.x"}, true},
+		{App{Name: "IPAVault Pro"}, true},
+		{App{BundleIdentifier: "Com.HappyMod.x"}, true},
 		{App{BundleIdentifier: "com.nothappymod.x"}, false},
+		{App{LocalizedDescription: "Injected with X"}, true},
+		{App{IconURL: "https://nabz.vip/i.png"}, true},
+		{App{DownloadURL: "https://bad.example/a"}, true},
+		{App{sourceName: "sidelix"}, true},
 	}
 	for _, c := range cases {
 		if got := rs.match(&c.app); got != c.want {
@@ -66,12 +76,10 @@ bundle regex ^com\.happymod\.
 }
 
 func testApp(id, dev, version, date string) *App {
-	a := &App{
+	return &App{
 		Name: id, BundleIdentifier: id, DeveloperName: dev,
 		Versions: []*Version{{Version: version, Date: date, DownloadURL: "https://a.com/" + id + version + ".ipa"}},
 	}
-	a.syncLegacy()
-	return a
 }
 
 func result(tier int, name string, apps ...*App) *sourceResult {
@@ -84,10 +92,12 @@ func result(tier int, name string, apps ...*App) *sourceResult {
 
 func TestMergeTiers(t *testing.T) {
 	trusted := testApp("com.x", "Dev", "1.0", "2024-01-01T00:00:00Z")
+	older := testApp("com.x", "Dev", "0.9", "2023-01-01T00:00:00Z")
 	hijack := testApp("com.x", "Someone", "9.0", "2025-01-01T00:00:00Z")
 	update := testApp("com.x", "dev", "1.1", "2024-06-01T00:00:00Z")
 	got := mergeApps([]*sourceResult{
 		result(tierManual, "manual", trusted),
+		result(tierFound, "appdb0", older),
 		result(tierFound, "appdb1", hijack),
 		result(tierFound, "appdb2", update),
 	}, nil)
@@ -102,11 +112,23 @@ func TestMergeTiers(t *testing.T) {
 	for _, v := range app.Versions {
 		versions = append(versions, v.Version)
 	}
-	if !reflect.DeepEqual(versions, []string{"1.1", "1.0"}) {
-		t.Errorf("versions = %v, want [1.1 1.0] without the other developer's 9.0", versions)
+	if !reflect.DeepEqual(versions, []string{"1.1", "1.0", "0.9"}) {
+		t.Errorf("versions = %v, want [1.1 1.0 0.9] without the other developer's 9.0", versions)
 	}
 	if app.sourceName != "appdb2" {
 		t.Errorf("sourceName = %q", app.sourceName)
+	}
+}
+
+func TestMergeSameTier(t *testing.T) {
+	pal := testApp("com.pal", "D", "1", "2024-01-01T00:00:00Z")
+	pal.isPAL = true
+	got := mergeApps([]*sourceResult{
+		result(tierFound, "a", testApp("com.x", "A", "1", "2024-01-01T00:00:00Z")),
+		result(tierFound, "b", testApp("com.x", "B", "2", "2025-01-01T00:00:00Z"), pal, &App{BundleIdentifier: "com.none"}),
+	}, nil)
+	if len(got) != 1 || got[0].Version != "2" {
+		t.Errorf("got %v, want only the newer com.x", got)
 	}
 }
 
@@ -143,7 +165,7 @@ func TestSortAppsTieBreak(t *testing.T) {
 }
 
 func TestScarlet(t *testing.T) {
-	seen := &seenState{Apps: map[string]string{}, Versions: map[string]string{"com.y@2": "2025-01-01T00:00:00Z"}}
+	seen := &seenState{Versions: map[string]string{"com.y@2": "2025-01-01T00:00:00Z"}}
 	p := newParser(testNow, seen.versionDate(testNow))
 	src, err := p.parseSource([]byte(`{
 		"META": {"repoName": "Scarlet Test"},
@@ -160,7 +182,7 @@ func TestScarlet(t *testing.T) {
 		t.Fatalf("source = %s with %d apps", src.Name, len(src.Apps))
 	}
 	z, y := src.Apps[0], src.Apps[1] // keys are read in sorted order
-	if y.VersionDate != "2024-12-31T19:00:00-05:00" || y.VersionDescription != "fixes" || y.DeveloperName != "D" {
+	if y.VersionDate != "2024-12-31T19:00:00-05:00" || y.VersionDescription != "fixes" || y.DeveloperName != "D" || !y.undated {
 		t.Errorf("y = %+v", y)
 	}
 	if !z.lastUpdated().Equal(testNow) || seen.Versions["com.z@1"] == "" {
@@ -193,9 +215,8 @@ func TestDatedCopyBeatsScarletCopy(t *testing.T) {
 	scarlet := testApp("com.x", "D", "2", "2026-06-01T00:00:00Z")
 	scarlet.undated = true
 	dated := testApp("com.x", "D", "1", "2026-01-01T00:00:00Z")
-	got := mergeApps([]*sourceResult{result(tierFound, "scarlet", scarlet), result(tierFound, "alt", dated)}, nil)
-	if got[0].sourceName != "alt" {
-		t.Errorf("pick came from %s, want the dated copy", got[0].sourceName)
+	if !replaces(dated, scarlet) || replaces(scarlet, dated) {
+		t.Error("the dated copy must win in either order")
 	}
 }
 
@@ -220,6 +241,8 @@ func TestInferCategory(t *testing.T) {
 		{"uYouPlus", "YouTube with no ads", "photo-video"},
 		{"Discord++", "A tweaked chat client", "social"},
 		{"iTerm", "A terminal for remote servers", "developer"},
+		{"Discord", "video or photo", "social"}, // a name match counts three times
+		{"Thing", "manga game", "games"},        // categoryOrder breaks the tie
 		{"Blank", "Nothing here", ""},
 	}
 	for _, c := range cases {
@@ -232,20 +255,36 @@ func TestInferCategory(t *testing.T) {
 	if a.Category != "other" {
 		t.Errorf("unknown category became %q, want other", a.Category)
 	}
+	a = &App{Name: "YouTube", Category: "utilities"}
+	fixCategory(a)
+	if a.Category != "utilities" {
+		t.Errorf("valid category became %q, want utilities", a.Category)
+	}
 }
 
 func TestNews(t *testing.T) {
 	now := time.Date(2026, 6, 10, 12, 0, 0, 0, localTZ)
-	seen := &seenState{Apps: map[string]string{"com.old": "", "com.week": "2026-06-02"}, Versions: map[string]string{}}
-	apps := []*App{{Name: "Old", BundleIdentifier: "com.old"}, {Name: "Week", BundleIdentifier: "com.week"}, {Name: "New", BundleIdentifier: "com.new"}}
+	seen := &seenState{Apps: map[string]string{"com.old": "", "com.day7": "2026-06-04", "com.day8": "2026-06-03"}}
+	apps := []*App{{Name: "Old", BundleIdentifier: "com.old"}, {Name: "Day7", BundleIdentifier: "com.day7"}, {Name: "Day8", BundleIdentifier: "com.day8"}, {Name: "New", BundleIdentifier: "com.new"}}
 	seen.markApps(apps, now)
 	news := buildNews(apps, seen, now)
-	if len(news) != 1 {
+	if len(news) != 2 || news[1].Caption != "Day7" {
 		t.Fatalf("news = %+v", news)
 	}
 	item := news[0]
 	if item.Identifier != "new-apps-2026-06-10" || item.Title != "1 new app" || item.Caption != "New" || item.TintColor == "" {
 		t.Errorf("item = %+v", item)
+	}
+
+	var many []*App
+	for i := 9; i > 0; i-- {
+		name := fmt.Sprintf("App %d", i)
+		many = append(many, &App{Name: name, BundleIdentifier: name})
+	}
+	seen.markApps(many, now)
+	item = buildNews(many, seen, now)[0]
+	if item.Title != "9 new apps" || item.Caption != "App 1, App 2, App 3, App 4, App 5, App 6, App 7, App 8, and 1 more" {
+		t.Errorf("busy day item = %+v", item)
 	}
 }
 
@@ -301,22 +340,30 @@ func TestScraperCacheAndStaleFallback(t *testing.T) {
 	if r := run(); r.Status != statusOK || len(r.Parsed.Apps) != 1 {
 		t.Fatalf("first fetch: %+v", r)
 	}
-	if r := run(); r.Status != statusCached || r.Parsed == nil {
-		t.Fatalf("conditional fetch: %+v", r)
-	}
-	mode.Store("down")
-	if r := run(); r.Status != statusStale || r.Parsed == nil || r.Failures != 1 {
-		t.Fatalf("stale fallback: %+v", r)
+	// The first fetch is past the stale limit when the source goes down, so the
+	// fallback works only if each 304 counts as a success.
+	for _, day := range []int{2, 4} {
+		s.now = testNow.AddDate(0, 0, day)
+		mode.Store("ok")
+		if r := run(); r.Status != statusCached || r.Parsed == nil {
+			t.Fatalf("conditional fetch: %+v", r)
+		}
+		s.now = s.now.AddDate(0, 0, 2)
+		mode.Store("down")
+		if r := run(); r.Status != statusStale || r.Parsed == nil || r.Failures != 1 {
+			t.Fatalf("stale fallback: %+v", r)
+		}
 	}
 	if err := cache.save(); err != nil {
 		t.Fatal(err)
 	}
-	if _, err := os.Stat(filepath.Join(dir, "index.json")); err != nil {
-		t.Fatal(err)
+	key := normalizeURL(u.URL)
+	if c, err := loadCache(dir); err != nil || c.entry(key) != cache.entry(key) {
+		t.Fatalf("reloaded cache differs: %v", err)
 	}
 
 	// Past the stale limit the cached copy is no longer used.
-	s.now = testNow.Add(staleLimit + time.Hour)
+	s.now = s.now.Add(staleLimit + time.Hour)
 	if r := run(); r.Status != statusFailed || r.Parsed != nil {
 		t.Errorf("expired cache still used: %+v", r)
 	}
@@ -327,9 +374,10 @@ func TestDuplicates(t *testing.T) {
 	r1 := result(0, "same", a)
 	r2 := result(0, "same", a)
 	r2.URL = "https://other"
-	resolveDuplicates([]*sourceResult{r1, r2})
-	if r1.Status != statusOK || r2.Status != statusDuplicate {
-		t.Errorf("statuses = %s %s", r1.Status, r2.Status)
+	r3 := result(0, "same", testApp("com.a", "D", "2", "2024-01-01T00:00:00Z"))
+	resolveDuplicates([]*sourceResult{r1, r2, r3})
+	if r1.Status != statusOK || r2.Status != statusDuplicate || r3.Status != statusOK {
+		t.Errorf("statuses = %s %s %s", r1.Status, r2.Status, r3.Status)
 	}
 }
 
@@ -339,14 +387,16 @@ func TestCandidateQueue(t *testing.T) {
 	stale := testNow.AddDate(-2, 0, 0).Format(time.RFC3339)
 	add := []candidate{
 		{URL: "https://raw.githubusercontent.com/a/popular/HEAD/s.json", Repo: "a/popular", Stars: 500, PushedAt: recent},
-		{URL: "https://raw.githubusercontent.com/b/fork/HEAD/s.json", Repo: "b/fork", Stars: 500, Fork: true, PushedAt: recent},
-		{URL: "https://raw.githubusercontent.com/c/old/HEAD/s.json", Repo: "c/old", Stars: 500, PushedAt: stale},
+		{URL: "https://raw.githubusercontent.com/b/fork/HEAD/s.json", Repo: "b/fork", Stars: 5, Fork: true, PushedAt: recent},
+		{URL: "https://raw.githubusercontent.com/c/old/HEAD/s.json", Repo: "c/old", Stars: 600, PushedAt: stale},
+		{URL: "https://raw.githubusercontent.com/d/shelved/HEAD/s.json", Repo: "d/shelved", Stars: 500, Archived: true, PushedAt: recent},
+		{URL: "https://raw.githubusercontent.com/e/small/HEAD/s.json", Repo: "e/small", Stars: 5, PushedAt: recent},
 		{URL: "https://example.com/source.json"},
 		{URL: "https://done.example/source.json"},
 	}
 	known := map[string]bool{normalizeURL("https://done.example/source.json"): true}
 	n, err := mergeCandidates(path, add, known, testNow)
-	if err != nil || n != 4 {
+	if err != nil || n != 6 {
 		t.Fatalf("added %d, %v", n, err)
 	}
 	cs, _ := loadCandidates(path)
@@ -354,23 +404,26 @@ func TestCandidateQueue(t *testing.T) {
 	for _, c := range cs {
 		order = append(order, c.Repo)
 	}
-	if !reflect.DeepEqual(order, []string{"a/popular", "c/old", "b/fork", ""}) {
+	if !reflect.DeepEqual(order, []string{"a/popular", "c/old", "d/shelved", "e/small", "b/fork", ""}) {
 		t.Errorf("order = %v", order)
 	}
 
-	// Once audited, a source leaves the queue on the next merge.
+	// Once audited, a source leaves the queue on the next merge. One found
+	// again gets its new star count.
 	known[normalizeURL(add[0].URL)] = true
-	if _, err := mergeCandidates(path, nil, known, testNow); err != nil {
+	starred := add[1]
+	starred.Stars = 1 << 20
+	if _, err := mergeCandidates(path, []candidate{starred}, known, testNow.AddDate(0, 0, 1)); err != nil {
 		t.Fatal(err)
 	}
-	if cs, _ := loadCandidates(path); len(cs) != 3 || cs[0].Repo != "c/old" {
-		t.Errorf("audited source still queued: %+v", cs)
+	if cs, _ := loadCandidates(path); len(cs) != 5 || cs[0].Repo != "b/fork" {
+		t.Errorf("queue after second merge: %+v", cs)
 	}
 }
 
 func TestLinkedSourcesSkipScraped(t *testing.T) {
 	r := result(0, "s")
-	r.Parsed.Links = []string{"https://s/", "https://other.com/x.json"}
+	r.Parsed.Links = []string{"https://s/", "https://other.com/x.json", "https://other.com/x.json/"}
 	got := linkedSources([]*sourceResult{r}, []sourceURL{{URL: "https://s"}}, nil)
 	if len(got) != 1 || got[0].URL != "https://other.com/x.json" {
 		t.Errorf("links = %+v", got)
@@ -385,10 +438,12 @@ func TestLinkedSourcesCapCountsOnlyNewLinks(t *testing.T) {
 		r.Parsed.Links = append(r.Parsed.Links, u)
 		skip[normalizeURL(u)] = true
 	}
-	r.Parsed.Links = append(r.Parsed.Links, "https://zz.com/new.json")
+	for i := 0; i <= maxLinks; i++ {
+		r.Parsed.Links = append(r.Parsed.Links, fmt.Sprintf("https://zz.com/%03d.json", i))
+	}
 	got := linkedSources([]*sourceResult{r}, nil, skip)
-	if len(got) != 1 || got[0].URL != "https://zz.com/new.json" {
-		t.Errorf("links = %+v", got)
+	if len(got) != maxLinks || got[0].URL != "https://zz.com/000.json" {
+		t.Errorf("got %d links: %+v", len(got), got)
 	}
 }
 

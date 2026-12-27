@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/26/26 19:51] Every single repo I could find, united.",
+  "subtitle": "[12/26/26 23:37] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 158 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -28,7 +28,7 @@
         {
           "version": "1.8.67",
           "buildVersion": "106",
-          "date": "2026-12-26T19:51:30-05:00",
+          "date": "2026-12-26T23:37:39-05:00",
           "localizedDescription": "• 漫画和小说的全新书架\n• AI 上色与逐格阅读\n• Bangumi 评分与阅读进度\n• 直播\n• 画质、音效与更新提醒\n• 年度回顾\n• iOS 17 和 18 的悬浮标签栏\n• 修复\n\n• New Bookshelves for Comics and Novels\n• AI Coloring and Panel by Panel\n• Bangumi Scores and Progress\n• Live TV\n• Picture, Sound and Alerts\n• Year in Review\n• Floating Tab Bar on iOS 17 and 18\n• Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.67/Yingxia-1.8.67-ios.ipa",
           "size": 274356564,
@@ -87,7 +87,7 @@
         }
       },
       "version": "1.8.67",
-      "versionDate": "2026-12-26T19:51:30-05:00",
+      "versionDate": "2026-12-26T23:37:39-05:00",
       "versionDescription": "• 漫画和小说的全新书架\n• AI 上色与逐格阅读\n• Bangumi 评分与阅读进度\n• 直播\n• 画质、音效与更新提醒\n• 年度回顾\n• iOS 17 和 18 的悬浮标签栏\n• 修复\n\n• New Bookshelves for Comics and Novels\n• AI Coloring and Panel by Panel\n• Bangumi Scores and Progress\n• Live TV\n• Picture, Sound and Alerts\n• Year in Review\n• Floating Tab Bar on iOS 17 and 18\n• Fixes",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.67/Yingxia-1.8.67-ios.ipa",
       "size": 274356564
@@ -105,7 +105,7 @@
         {
           "version": "1.0.6",
           "buildVersion": "129",
-          "date": "2026-12-26T19:51:30-05:00",
+          "date": "2026-12-26T23:37:39-05:00",
           "localizedDescription": "Show pages: AniList, Simkl, Jellyfin and module pages now offer the same things in the same places. Simkl and Jellyfin gain picking episodes, Select All and downloading a season, and Jellyfin shows and films open a full page.\n\nContinue Watching and Continue Reading are lists now: the last one you used comes first, shows you are caught up with are at the end, and every row has a menu button. They keep a hundred titles instead of twenty, except on Apple TV.\n\nLonger lists: a profile's favorites, the replies to an activity and a Jellyfin library now load to the end as you scroll.\n\nJellyfin: videos play on Jellyfin 12. Closing an episode while it is still loading no longer loses your place, the next episode plays from your downloads when it is there, and you are told when a video can't be played.\n\nStorage: leftover temporary files are cleared by themselves, and the picture cache stays small when your device is nearly full.\n\nFixes: downloading several episodes at once uses the module you picked. On a Simkl page, marking two episodes or seasons quickly no longer loses the first one.",
           "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
           "size": 28285144,
@@ -200,10 +200,219 @@
         "privacy": {}
       },
       "version": "1.0.6",
-      "versionDate": "2026-12-26T19:51:30-05:00",
+      "versionDate": "2026-12-26T23:37:39-05:00",
       "versionDescription": "Show pages: AniList, Simkl, Jellyfin and module pages now offer the same things in the same places. Simkl and Jellyfin gain picking episodes, Select All and downloading a season, and Jellyfin shows and films open a full page.\n\nContinue Watching and Continue Reading are lists now: the last one you used comes first, shows you are caught up with are at the end, and every row has a menu button. They keep a hundred titles instead of twenty, except on Apple TV.\n\nLonger lists: a profile's favorites, the replies to an activity and a Jellyfin library now load to the end as you scroll.\n\nJellyfin: videos play on Jellyfin 12. Closing an episode while it is still loading no longer loses your place, the next episode plays from your downloads when it is there, and you are told when a video can't be played.\n\nStorage: leftover temporary files are cleared by themselves, and the picture cache stays small when your device is nearly full.\n\nFixes: downloading several episodes at once uses the module you picked. On a Simkl page, marking two episodes or seasons quickly no longer loses the first one.",
       "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
       "size": 28285144
+    },
+    {
+      "name": "Venera",
+      "bundleIdentifier": "io.github.kyosee.venera",
+      "developerName": "Kyosee",
+      "subtitle": "A cross-platform manga/comic reader",
+      "localizedDescription": "Venera is a cross-platform manga/comic reader.\n\nSource: Venera",
+      "iconURL": "https://raw.githubusercontent.com/Kyosee/venera/master/assets/app_icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.0.7",
+          "buildVersion": "273",
+          "date": "2026-12-26T23:37:39-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- Under Edit Home, independently turn off thumbnails for History, Read Later, Translation Library, Local, and Collections. Thumbnails are on by default; hiding them keeps the card entry and other content. (#431)\n- Choose Set as cover from the reader's image menu to use the selected comic page's original image as the cover. (#423)\n- Added local crash history, redacted report previews, export, and cleanup under Settings → About & help → Diagnostics & debugging → Crashes & unexpected exits.\n\n### Changed\n- Increased the vertical continuous reader's maximum zoom to 5× and improved double-tap zoom positioning. (#430)\n- Widget previews on HarmonyOS, iOS, and macOS can now show actual reading content when adding a widget. A sample is still shown when app lock is enabled or no records are available. (#428)\n\n### Fixed\n- Fixed some Android AVIF images freezing the app when opening or reading a comic. (#432)\n- Fixed stretched covers in Android, iOS, and HarmonyOS widgets when fewer comics are shown. (#427)\n- Fixed missing haptic feedback when long-pressing a bottom navigation button to show its label on HarmonyOS. (#433)\n- Fixed discrepancies between follow-update counts and visible updates, and added a way to see hidden comics and their matching filter rules. (#422)\n- Fixed extra blank space in the idle pre-translation button on comic details. (#426)\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.6...v3.0.7",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa",
+          "size": 41448398,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.6",
+          "buildVersion": "272",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- On Windows, turn on “Portable mode” in Settings → Downloads & storage → Storage locations to keep your data in the app folder. It’s off by default. Choose “Copy existing data” or “Start fresh” the first time, then fully quit and reopen VeneraX. (#419)\n- Select multiple titles in Local comics and choose More → Add to collection to add them to a new or existing collection. Titles already in the collection are skipped. (#421)\n- Settings → AI Translation → More settings → Advanced translation settings → Local OCR acceleration defaults to “Automatic”. It uses acceleration only when text detection is faster on your device and the results match. You can also choose “CPU only” or another available mode and see which modes were used last time.\n- Under Local OCR acceleration, Windows x64 users can download DirectML or CUDA, and Linux x64 users can download CUDA. Select an available mode after installation.\n- With “Image actions” selected, supported phones and tablets vibrate briefly when you can lift your finger. This is on by default. To turn it off, go to Settings → Reading settings → Gesture settings and disable “Vibrate on image long press”.\n\n### Changed\n- Paste a library URL into “Add comic source” under Settings → Browsing & filters → Comic Source to save it automatically. Libraries with matching names get a number. Open “Source Libraries” to choose which sources to add. (#414)\n- With “Long press action” set to the default “Image actions”, hold an image for about 0.7 seconds and lift your finger to open the menu. You can still swipe to turn the page after the vibration.\n- Multi-select now shows a labeled count. On narrow screens, Local comics, History and Read later move “Deselect” and “Invert Selection” into “More” to keep the count visible.\n\n### Fixed\n- Fixed a problem that prevented the web sign-in window for some comic sources from opening on Windows with a manual proxy. (#418)\n- Fixed a possible crash when switching between pages with sliders on Windows. (#420)\n- Fixed buttons wrapping and shifting the reading history on the comic details page as pre-translation progress changed. (#417)\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.5...v3.0.6",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-ios-3.0.6%2B272.ipa",
+          "size": 41394628,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.5",
+          "buildVersion": "271",
+          "date": "2026-12-12T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- Open Settings → About & help → Version and updates → Changelog to read notes for your installed version offline. Select the version at the top to browse earlier stable releases.\n- With AI translation enabled, long-press Pre-translate on the comic details page, open Glossary and tap the import button at the top to import terms from another comic or a file. Comics can also share a glossary to keep names and terminology consistent. (#405)\n- When creating a favorites folder, Folder position defaults to First at this level. You can choose Last at this level or, in local favorites, place it after the selected folder at the same level. (#407)\n\n### Changed\n- Each glossary can store and search up to 10,000 terms. Each translation uses only terms found in the original text, up to 80 at a time. (#405)\n- Android no longer unpacks an entire large comic archive to internal storage before import. You can follow extraction, copying and library progress, and importing to SD cards is more reliable. (#409)\n- On iPhone and iPad, use Local → Import → Import files to select multiple PDFs or comic archives at once. Successfully imported comics stay in your library even if other files fail. (#410)\n- Clearer messages explain how to retry when a source is temporarily unavailable or a page cannot be displayed. (#402)\n\n### Fixed\n- Fixed resuming from history opening the wrong chapter after chapters were inserted, reordered or regrouped. If the original chapter cannot be found, your progress is preserved and you can choose another chapter. (#408)\n- Fixed a blank, unresponsive screen after signing in to a comic source through its website. (#404)\n- Fixed PDF volumes being skipped when importing a ZIP or folder. Each PDF is added as a separate comic. Folder selection on iPad has also been improved. (#410)\n- Fixed the chapter list sometimes failing to display after chapter groups changed.\n- Fixed repeated loading when continuous reading reached an empty chapter. You can now retry directly.\n- Fixed some local comic covers not appearing in history or on the details page.\n- Fixed excess space below comic titles on phones that left less room for other comic details.\n- Settings → Appearance & layout now shows Layout and navigation directly, so you can find Home Page Layout and related options without searching.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.4...v3.0.5",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.5/VeneraX-ios-3.0.5%2B271.ipa",
+          "size": 41342090,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.4",
+          "buildVersion": "270",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- The reader's new image menu lets you collect or uncollect an image, save it, favorite the comic, or download its chapter. Under Reading settings → Long press action, Image actions is the default; you can also choose Zoom image or Not enable. Desktop users can right-click to open the menu and copy the image. (#395)\n- Retranslate just the current page from the top-bar More menu or by holding the original/translated image toggle. (#396)\n- Choose how each source checks for updates: expand the source on the Comic Source page, then set Update detection method to By update time (the default) or By new chapters. Each source uses only the selected method. Chapter comparison detects newly added chapters and works with complete catalogs and stable chapter IDs even when update dates are unreliable, without changing source scripts. The first check after switching methods records a starting point without reporting existing chapters as new. (#400)\n- When a downloaded chapter cannot be read, download it again directly from the reader. The reader refreshes after a successful download and keeps your reading position. (#402)\n\n### Changed\n- Settings → Sync & data is now organized into WebDAV Sync, Sync preferences, and Data import & export. Sync Local Comic Images has moved to Sync preferences and is off by default; enable Sync Local Comics first to choose whether to sync image files. WebDAV connection status, sync progress, and results are also clearer.\n- Unified dialog and message styles for more consistent feedback when managing favorites, reading, and changing settings.\n- Simplified and Traditional Chinese conversion now runs locally, with improved Traditional-to-Simplified word conversion and better preservation of the original lines and columns. (#401)\n- When a data check fails during import, export, or WebDAV sync, the message identifies the affected data and explains the reason. (#398)\n\n### Fixed\n- Fixed source ID conflicts when importing or syncing some backups across devices, and added checks before import to reduce the risk of invalid data affecting local records. (#398)\n- Fixed backups sometimes missing recently saved records, improving automatic backups while reading. (#398)\n- Fixed the progress indicator remaining on screen after a manual export fails. The reason for the failure is now shown. (#398)\n- Fixed WebDAV uploads failing because custom covers were missing after syncing with older devices, and prevented incomplete covers from replacing existing originals.\n- Fixed favorites lists jumping to a different scroll position after a refresh or when returning to the list. (#394)\n- Improved wrapping of long comic titles and fixed text overflowing some lists and cards. (#397)\n- Fixed home-page covers occasionally losing their rounded corners after refreshing or changing images. (#399)\n- Fixed some vertical text, neighboring speech bubbles, and captions being mixed together or overlapping during translation. Areas with incomplete recognition or translations that do not fit keep their original text. (#401)\n- Fixed some downloads being marked complete despite missing pages, incomplete images, or invalid covers, and improved reliability when resuming paused downloads. (#402)\n- Fixed some completed actions accidentally closing another dialog or page.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.3...v3.0.4",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.4/VeneraX-ios-3.0.4%2B270.ipa",
+          "size": 41036114,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.3",
+          "buildVersion": "267",
+          "date": "2026-11-28T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n\n- Added support for AVIF comic images in online and offline reading, local folders, and CBZ archives. Animated AVIF images display only their first frame on some devices. (#393)\n- AVIF images are also supported in custom covers, reading widgets, and AI translation. (#393)\n- Added a desktop reader shortcut for AI translation. Press F8 by default to turn translation on or off for the current comic, with options to change or clear the binding in Settings. (#389)\n- Added a few little surprises for you to discover.\n\n### Changed\n\n- Improved text recognition performance for AI translation on Android, HarmonyOS, iOS, Windows, macOS, and Linux by reducing image processing time before recognition.\n\n### Fixed\n\n- Fixed Android incorrectly reporting \"Invalid comic\" when importing some local comic folders with similar names. (#387)\n- Fixed the number of comics available in Draw One's \"Local comics · All\" pool not matching the local library count. (#390)\n- Fixed vertical dialogue being laid out horizontally or shifted away from its original columns in cases such as Traditional-to-Simplified Chinese conversion. (#388)\n- Fixed Japanese long vowel marks being drawn in the wrong orientation in vertical dialogue. (#388)\n- Fixed small punctuation marks, such as ellipsis dots, remaining on plain speech bubble backgrounds after AI translation. (#388)\n- Fixed incomplete removal of dialogue near page edges while preserving panel borders. (#388)\n- Fixed Windows being unable to extract app update packages in some system environments.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.2...v3.0.3",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.3/VeneraX-ios-3.0.3%2B267.ipa",
+          "size": 40925901,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.2",
+          "buildVersion": "266",
+          "date": "2026-11-24T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n\n- The AI translation guide lets you compare an original page with its translation and walks you through any setup still needed for a comic.\n- See which blocking rules match a comic on its details page. (#383)\n- Random Comic Draw can now pick from your local library, including comics you haven’t added to favorites. (#384)\n- Choose a custom cover for an individual comic or a collection from its details page, and restore the default cover at any time. (#361)\n- Include custom covers in app backups and exported comic archives, with incremental WebDAV syncing to reduce repeated transfers. (#361)\n- Added a mobile \"Return to Home before exiting\" option, enabled by default. Back from another main tab returns to Home first; this can be turned off in Settings. (#243)\n- AI translation now offers \"All text\" and \"Dialogue only\" scopes, including separate settings for individual comics. (#365)\n- \"Dialogue only\" mode offers an optional dialogue detection model to help distinguish speech inside bubbles from text outside them. (#365)\n- When the current page has a translation and the reader is displaying the translated page, open More → View page translation to read or copy the text. (#365)\n- View model sources and license information offline in the app before downloading translation models. (#365)\n\n### Changed\n\n- Find downloaded models, custom source languages and the model library under Settings → AI Translation → Model Management. The library groups downloads into text detection, text recognition and optional enhancements, with the download source selector above the tabs.\n- All languages share one text detector. PP-OCRv5 mobile is still the default, and PP-OCRv6 small is available as an alternative. To read the detected text, choose the recognition model and dictionary for the source language.\n- \"Update Comics Info\" for a favorites folder can continue after its progress dialog is closed. View progress and results, or cancel the task, from the task center.\n- In-app update downloads now show the amount downloaded and the total package size for clearer progress.\n- Downloads of updates, models, and comic images now slow down when the device takes longer to write the data, reducing memory use.\n- Improved text removal during translation by repairing the original lettering more precisely, reducing damage to bubble outlines, background patterns, and artwork. (#365)\n- Switching between \"All text\" and \"Dialogue only\" reuses matching saved translations where possible to reduce repeated translation requests. (#365)\n\n### Fixed\n\n- Fixed batch comic archive imports sometimes failing after selecting a folder with the Android system file picker. (#386)\n- Fixed saving files to some cloud storage providers through the Android file picker.\n- Fixed comics with the same displayed author being separated when sorting the local library or search results by author. (#385)\n- Fixed single draws showing multiple card backs in Random Comic Draw.\n- Fixed the Recent Reading widget sometimes keeping a blank cover after the app went into the background. (#374)\n- Fixed reopening the app triggering another automatic update check too soon after a comic source failed. (#374)\n- Fixed a late translation service test result appearing after its dialog had been closed.\n- Fixed reinstalling a removed detector overriding the current detector selection.\n- Fixed quick horizontal swipes not reliably saving or unsaving the current image in vertical scrolling mode when swipe collection is enabled. (#349)\n- Fixed a possible crash when canceling network requests. (#349)\n- Fixed a possible Android crash when accessing authorized folders after a background task finishes. (#349)\n- Fixed Search, History, and Downloads continuing to show old comic titles after the source updates them. (#367)\n- Fixed favorites sometimes displaying a numeric ID instead of the correct title after opening a comic by its ID. (#375)\n- Fixed extra blank space at the bottom of the reader settings sidebar that prevented content from extending behind the gesture bar. (#349, #374)\n- Fixed some dense dialogue and vertical text being missed during recognition or translation. (#365)\n- Fixed translations overlapping between neighboring bubbles and long sentences not displaying fully. (#365)\n- Fixed an existing page translation being lost when a retry recognizes no text. (#365)\n- Fixed automatic comic update checks restarting shortly after cancellation. Canceling now defers them until the next check interval, while manual checks remain available. (#374)\n- Fixed scheduled comic update checks on HarmonyOS sometimes waiting until the app was reopened. Actual timing remains subject to the system's background management. (#374)\n- Fixed frequent notification sounds during real-time WebDAV syncing on HarmonyOS. (#349, #374)\n- Fixed pending reading progress not promptly attempting to sync when HarmonyOS moves the app to the background or locks the screen. (#374)\n- Fixed successful responses from some WebDAV servers being treated as failures and preventing sync from continuing. (#361)\n\n### Removed\n\n- Removed the unofficial PP-OCRv4 detector and Chinese / Latin recognition preset from the model library. Previously downloaded files can still be viewed or deleted under My models → Legacy model files.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.1...v3.0.2",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.2/VeneraX-ios-3.0.2%2B266.ipa",
+          "size": 40285175,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.1",
+          "buildVersion": "260",
+          "date": "2026-11-20T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n\n- Android can now schedule update checks in the background without opening the app; timing depends on the system's background restrictions. (#359)\n- Android and Windows now support smaller downloads for future updates when a matching incremental package is available. Updating from 3.0.0 to this version still requires a full package.\n- Re-translate an individual page while reading without re-translating the entire chapter. (#174)\n- Comic exports can now include translation data so saved translations can be used on another device.\n- The Tasks page now shows the download queue, including the current comic, progress and speed, with a shortcut to download management.\n- Manually importing a full app backup can restore WebDAV account details, followed folders and translation performance settings that have not been configured on this device. Sync backups continue to keep these settings separate on each device. (#349)\n- After an abnormal exit, preview, copy, save or share a diagnostic report to help report crashes and freezes. The report automatically masks recognized sensitive information, such as URLs, email addresses, WebDAV account details, passwords, cookies, access tokens, API keys, comic source names and personal details in file paths.\n- Repeated launch failures now open a recovery screen with options to start in safe mode, view a diagnostic report or try a normal launch.\n\n### Changed\n\n- Pre-translation and the translation library now share a chapter management page with search, status filters, progress and batch actions to start, pause, resume, cancel, re-translate or delete translations.\n- Translation chapters show known page totals and let you fetch missing totals. Page counts are retained when the corresponding translations are synced, imported or exported.\n- Local comics on the home page now follow the sort order selected in the local library. (#351)\n- Reading statistics now remember the last selected tab. (#350)\n- Download completion notifications on Android and HarmonyOS now open the local library so finished comics are easier to find.\n- Saved favorite images now show their chapter and can be viewed one chapter at a time. (#349)\n- Smoother local comic reading with two-page layouts, wide-page splitting and rapid page turns, with less stuttering during sync and home-screen widget updates. (#352, #355)\n- WebDAV real-time sync now groups reading progress from consecutive page turns into one upload. It tries to sync after about 15 seconds without further changes, or about 30 seconds after the first unsynced change if page turns continue. Leaving the reader saves the latest progress and attempts to sync it, reducing stuttering and data usage from frequent backup uploads.\n\n### Fixed\n\n- Fixed temporary image stretching, layout jumps and unstable reading positions when rotating the device. (#349)\n- Fixed tapping the page edge failing to open the previous chapter from the first page or the next chapter from the last page. (#349)\n- Fixed per-comic reading settings saved for the same local comic on another device not taking effect. Enabled settings on the current device still take priority. (#353)\n- Fixed unfinished pre-translation tasks losing their paused state or being unavailable to resume after restarting the app. (#189)\n- Fixed pages with incomplete translation replies being treated as finished. Missing translations can now be retried. (#155)\n- Fixed update checks and pre-translation being interrupted too soon after switching HarmonyOS to the background. (#349)\n- Fixed an earlier check causing a scheduled check at the configured daily time to be skipped. (#349)\n- Fixed long stalls when opening or returning to the app, or entering from a home-screen widget, while local comic folders were being read. (#349)\n- Fixed home-screen update widgets confusing unread comic counts with the results of the last check. (#349)\n- Fixed HarmonyOS home-screen widgets failing to show updated page numbers, chapters or covers. (#349)\n- Fixed repeated entries from widgets, launcher shortcuts or notifications stacking duplicate pages, and update-check shortcuts opening an incomplete version of the page. (#349)\n- Fixed image favorites failing after chapters were inserted, reordered or replaced. A prompt lets you view or manage images saved from an older chapter version. (#349)\n- Fixed Windows in-app updates potentially leaving an incomplete installation when files were locked.\n- Fixed card sizes and button positions jumping when switching modes in the random comic draw dialog. (#354)\n- Fixed the HarmonyOS startup icon shrinking unexpectedly and losing its rounded corners. (#349)\n- Fixed iOS home-screen widgets potentially failing to read app data after the app was re-signed. (#349)\n- Fixed network error logs including response cookies, reducing the risk of exposing login information in exported logs.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.0...v3.0.1",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.1/VeneraX-ios-3.0.1%2B260.ipa",
+          "size": 39632748,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "258",
+          "date": "2026-11-15T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- Added a HarmonyOS version with two packages: ARM64 for phones and x64 for the emulator. The packages are unsigned, so you need to sign them yourself before installing (#296).\n- Added Recent reading, Following, New updates and Local comics widgets for Android, HarmonyOS (service cards), iOS and macOS; whether they work on Apple platforms depends on how the app is signed and sideloaded (#338).\n- Long-press the app icon to jump to Favorites, Following, History or Search on Android, iOS and HarmonyOS; on Android and iOS, open the app once after updating for the shortcuts to appear (#346).\n- Added an optional adaptive reading mode that tells vertical-scroll comics from paged comics by their images and picks a suitable reading mode (#333).\n- Added a first-use guide that helps new users set up language, permissions, backup restore and WebDAV; existing users skip it.\n- Added a \"Clear reading progress when deleting a single history entry\" option; when enabled, deleting one history entry also clears its reading progress, while reading time statistics are kept (#341).\n\n### Changed\n- Redesigned reading statistics with recent, monthly, all-time and custom date ranges, a reading calendar and trends, and total reading time per comic (#332, #342).\n- Random picks now offer Single draw and Choose from three, with no duplicate comics in the same round.\n- Local comics can now open to details or start reading on tap, sort by file size, and let you choose separately whether deleting removes the comic files, favorites and history (#321).\n- The favorites dialog now lets you add to or remove from several folders in a row without closing after each change (#345).\n- The Auto Language Filters switch is replaced by choosing which comic sources the search language filter applies to, so sources that do not support the filter are not affected.\n- Importing comics now shows the current step, a progress bar and the comic being processed; if the import fails partway, comics already copied are still added to the library (#347).\n- Downloads now continue past individual unavailable pages, and you can retry the missing pages or keep what was downloaded.\n- Turning back from the first page of a chapter now goes to the previous chapter's comments page first, then its last page (#343).\n- The chapter comments page now supports the tap-to-turn areas.\n- Redesigned the update dialog for clearer release notes and download progress.\n- The Windows update window now uses the app's colors and shows installation progress.\n- The log page now supports search, filtering by level and tag, export, and keeps the previous run's logs to help troubleshoot problems.\n- Covers stay cached longer (90 days after they were last viewed), and pull-to-refresh on a comic's details page updates its cover (#332).\n- Translation model downloads can resume after an interruption when the server allows it, and failed downloads can be retried (#335).\n- Improved the settings layout: the sidebar search box stays visible, groups use a single column on wide screens, and history settings moved to Browsing & filters.\n- On desktop, Esc and the mouse Back button now go back one level at a time instead of jumping to the home page.\n- Improved browsing performance in large libraries, with less lag when opening lists and switching pages.\n- Backups leave out unnecessary content, so they take less space while keeping all personal data.\n- Updated the user agreement and disclaimer.\n\n### Fixed\n- Fixed tapping Previous chapter in continuous reading changing the title but still showing the current chapter (#340).\n- Fixed page turns and the saved reading position getting out of sync in right-to-left continuous reading.\n- Fixed duplicated, misplaced or briefly unsplit images when turning pages quickly with wide page splitting or two images in landscape (#337).\n- Fixed quick repeated right swipes, or a right swipe during the page-turn animation, accidentally going back in right-to-left reading (#344).\n- Fixed downloads getting stuck after request or cache errors.\n- Fixed duplicated chapters in local comics after downloading more chapters.\n- Fixed missing or duplicated chapters and pages after exporting and re-importing comic archives and CBZ files.\n- Fixed comic archive import and export paths when using an external directory on Android.\n- Fixed incorrect task states after a PDF export failed or was canceled.\n- Fixed favorite tags containing commas or quotes being split or altered.\n- Fixed cleared reading progress being written back by refreshes and similar actions.\n- Fixed history entries for local comics read on another device having no cover and failing to open (#348).\n- Fixed updates already read on another device being marked as new again (#336).\n- Fixed saving WebDAV settings running the initial sync twice (#335).\n- Fixed the app lock not staying locked when device authentication is unavailable.\n- Fixed Esc closing the app lock screen on desktop.\n- Fixed titles and covers being squeezed and cut off in Brief mode on phones; the action button next to the title has been removed (#331).\n\n### Removed\n- No features were removed in this release.\n\n**HarmonyOS installation and signing**: https://github.com/Kyosee/VeneraX/blob/v3.0.0/doc/harmonyos-testing.en.md\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.12...v3.0.0",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.0/VeneraX-ios-3.0.0%2B258.ipa",
+          "size": 39423677,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "2.3.12",
+          "buildVersion": "257",
+          "date": "2026-11-08T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- Added a Multi-Select button to the local favorites toolbar for organizing comics in bulk.\n- Added Read and Continue reading actions to comic menus so you can start reading or resume your last position directly.\n- Added an Actions button to detailed comic lists on mobile for opening a comic's menu with a tap.\n\n### Changed\n- Improved compatibility with iOS 27 and iPhone Duo, including full-screen layouts on the unfolded inner display.\n- Organized settings into 10 categories, with category navigation on the left on desktop and a category list on mobile.\n- Settings pages now show common options first, with further options such as page layout and gestures under More settings.\n- Improved settings layouts on large screens, made single options fill their row, and tightened mobile header spacing to reduce empty space and duplicate titles.\n- Settings now switch between one and two panes based on the available width, improving layouts on foldables, split-screen views and smaller desktop windows.\n- Enlarged desktop comic menu text and click targets, and grouped actions such as favorites and collections more clearly.\n- Mobile comic menus now open as bottom sheets that emphasize reading and show shortcuts and current states for favorites, read later and downloads.\n- Updated the English and Chinese guides with the new settings paths, search, reader sidebar and menu controls.\n\n### Fixed\n- Fixed overlapping and overflowing text in the reading settings sidebar on high-resolution windows.\n- Fixed secondary settings opening full screen from the reader sidebar; navigation and Back now stay inside the sidebar.\n- Fixed duplicate spacing along screen edges on some devices and cramped settings content in narrow windows.\n- Fixed keyboard navigation not becoming available immediately after opening a desktop menu.\n- Fixed some guide contents entries failing to jump to their sections.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.11...v2.3.12",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.12/VeneraX-ios-2.3.12%2B257.ipa",
+          "size": 39009856,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "2.3.11",
+          "buildVersion": "254",
+          "date": "2026-11-07T00:00:00-05:00",
+          "localizedDescription": "## What's Changed\n\n### Added\n- The reading settings sidebar now has a search box at the top. Search in your display language or English, then select a result to jump to the setting, including options inside collapsed groups.\n- Long-press the night mode button to adjust its intensity in a compact popup. Changes appear immediately and are saved automatically.\n- Long-press the auto page turning button to choose between turning pages and scrolling. Scrolling is available in continuous reading modes; a short press still starts or stops automatic reading.\n- Linux users can now download AppImage packages for x86_64 and ARM64, alongside the existing installation packages.\n\n### Changed\n- Settings sliders and the reading progress bar now use rounded handles and gradient tracks that follow the app's theme color.\n\n### Fixed\n- Fixed the reading progress slider occasionally jumping to the page before the one selected.\n- Fixed chapter comments not appearing at the end of chapters in continuous reading modes when Show Chapter Comments is enabled.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.10...v2.3.11",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.11/VeneraX-ios-2.3.11%2B254.ipa",
+          "size": 39064421,
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.7",
+      "versionDate": "2026-12-26T23:37:39-05:00",
+      "versionDescription": "## What's Changed\n\n### Added\n- Under Edit Home, independently turn off thumbnails for History, Read Later, Translation Library, Local, and Collections. Thumbnails are on by default; hiding them keeps the card entry and other content. (#431)\n- Choose Set as cover from the reader's image menu to use the selected comic page's original image as the cover. (#423)\n- Added local crash history, redacted report previews, export, and cleanup under Settings → About & help → Diagnostics & debugging → Crashes & unexpected exits.\n\n### Changed\n- Increased the vertical continuous reader's maximum zoom to 5× and improved double-tap zoom positioning. (#430)\n- Widget previews on HarmonyOS, iOS, and macOS can now show actual reading content when adding a widget. A sample is still shown when app lock is enabled or no records are available. (#428)\n\n### Fixed\n- Fixed some Android AVIF images freezing the app when opening or reading a comic. (#432)\n- Fixed stretched covers in Android, iOS, and HarmonyOS widgets when fewer comics are shown. (#427)\n- Fixed missing haptic feedback when long-pressing a bottom navigation button to show its label on HarmonyOS. (#433)\n- Fixed discrepancies between follow-update counts and visible updates, and added a way to see hidden comics and their matching filter rules. (#422)\n- Fixed extra blank space in the idle pre-translation button on comic details. (#426)\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.6...v3.0.7",
+      "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa",
+      "size": 41448398
+    },
+    {
+      "name": "alink-apps-plus",
+      "bundleIdentifier": "com.pcgger.alink.apps.plus",
+      "developerName": "pcgger",
+      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
+      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.4.4-build332",
+          "buildVersion": "332",
+          "date": "2026-12-26T23:33:06-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+          "size": 580236864,
+          "sha256": "b92ee32ad22720bd23775175e5053ef4340296759b63e87fbc0615ac872a9d0a"
+        },
+        {
+          "version": "v1.4.3-build325",
+          "buildVersion": "325",
+          "date": "2026-12-26T15:45:57-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
+          "size": 580167337,
+          "sha256": "5f3b364d37c2227a00305135fb68bebe6e2d6e3640eb8c168300b8e1ac9c5c63"
+        },
+        {
+          "version": "v1.4.2-build324",
+          "buildVersion": "324",
+          "date": "2026-12-26T07:23:40-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.2-build324/ALink-Apps-Plus-1.4.2-build324.ipa",
+          "size": 580172949,
+          "sha256": "c3f98a0c491d4da5cebeaa033efb460c9f1ec53342266139cc4e064f4e9f8400"
+        },
+        {
+          "version": "v1.4.1-build323",
+          "buildVersion": "323",
+          "date": "2026-12-26T06:24:07-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
+          "size": 577802268,
+          "sha256": "eb13475680eca1c40885475955506a8a36c77b620accb6f7b92ddfdbb7029f3e"
+        },
+        {
+          "version": "v1.4.0-build322",
+          "buildVersion": "322",
+          "date": "2026-12-26T04:22:04-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.0-build322/ALink-Apps-Plus-1.4.0-build322.ipa",
+          "size": 580143476,
+          "sha256": "02ae955861b8738b382e62be284281117324244194d0768b4a96ef601c181b66"
+        },
+        {
+          "version": "v1.3.4-build305",
+          "buildVersion": "305",
+          "date": "2026-12-25T00:46:02-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.4-build305/ALink-Apps-Plus-1.3.4-build305.ipa",
+          "size": 579578267,
+          "sha256": "fa5e301677e4fec866ba1151e781141ed44cab3305fd0273e161d41b071545a5"
+        },
+        {
+          "version": "v1.3.3-build296",
+          "buildVersion": "296",
+          "date": "2026-12-23T18:55:05-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.3-build296/ALink-Apps-Plus-1.3.3-build296.ipa",
+          "size": 579383981,
+          "sha256": "7a583bb30311781e7405bc0dbb99f6148f6312a647a88ff8a337f2082e5f9545"
+        },
+        {
+          "version": "v1.3.2-build290",
+          "buildVersion": "290",
+          "date": "2026-12-22T16:58:08-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.2-build290/ALink-Apps-Plus-1.3.2-build290.ipa",
+          "size": 579326560,
+          "sha256": "aaea1af3b2a8f0eba6d947372f0d6753a7988f9df17a887c9df065880852de9a"
+        },
+        {
+          "version": "v1.3.1-build289",
+          "buildVersion": "289",
+          "date": "2026-12-21T16:47:07-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.1-build289/ALink-Apps-Plus-1.3.1-build289.ipa",
+          "size": 579314280,
+          "sha256": "e8bbb7ab9e4e7f45fe9917e4c54a8b45b708e56c1ca5c6f75a9aa412da6bbfea"
+        },
+        {
+          "version": "v1.3.0-build288",
+          "buildVersion": "288",
+          "date": "2026-12-20T16:36:47-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.0-build288/ALink-Apps-Plus-1.3.0-build288.ipa",
+          "size": 579289756,
+          "sha256": "928334052119e88ef41fe6c1620f86de27f8544f2869ffc809f23a5773c65dd3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.4.4-build332",
+      "versionDate": "2026-12-26T23:33:06-05:00",
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+      "size": 580236864
     },
     {
       "name": "DroidDeck-iOS",
@@ -214,94 +423,436 @@
       "category": "other",
       "versions": [
         {
-          "version": "458b2ea483e906dff25fbe3479219fa062d22f27",
-          "buildVersion": "181",
-          "date": "2026-12-26T19:21:52-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-458b2ea483e906dff25fbe3479219fa062d22f27-784caa536e84.ipa",
-          "size": 5465289,
-          "sha256": "784caa536e84e81d6054ef09e99447d5b9bd2cb3f8bdc893a0e1b55084297c9f"
+          "version": "722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b",
+          "buildVersion": "193",
+          "date": "2026-12-26T23:16:16-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b-fc295602a4f3.ipa",
+          "size": 5490482,
+          "sha256": "fc295602a4f3565974e701402583a14f7ec47e89d7f09682c4324fdeb5a85623"
         },
         {
-          "version": "33704e78229666da2bead93d1896b8341ff4dc85",
-          "buildVersion": "180",
-          "date": "2026-12-26T19:07:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-33704e78229666da2bead93d1896b8341ff4dc85-8deb36c96ae2.ipa",
-          "size": 5462161,
-          "sha256": "8deb36c96ae267900e88d375145cdaf9ac7ad118ef8c976c68fb6b190ad801ff"
+          "version": "d5aa0c345404c2f7044b533df7e43259f8982ee3",
+          "buildVersion": "192",
+          "date": "2026-12-26T22:37:36-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d5aa0c345404c2f7044b533df7e43259f8982ee3-fa4d7f7b44fb.ipa",
+          "size": 5486740,
+          "sha256": "fa4d7f7b44fb74496705b44d6b5d6a742570da8b17b0d51a762133761a74d82e"
         },
         {
-          "version": "ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43",
-          "buildVersion": "179",
-          "date": "2026-12-26T18:47:53-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43-e79f1ef0cc4d.ipa",
-          "size": 5457560,
-          "sha256": "e79f1ef0cc4d3bf5b60a5644d368b8b6f9094f1da0eae3537cbecc6de0cfa000"
+          "version": "263891619cb6bef0f505e45a6315ed6b26e64535",
+          "buildVersion": "191",
+          "date": "2026-12-26T22:21:06-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-263891619cb6bef0f505e45a6315ed6b26e64535-dde82c858256.ipa",
+          "size": 5486068,
+          "sha256": "dde82c8582569489b695d96860d5ecdc0f5a1dbd69193adb7854e6a5a80a310a"
         },
         {
-          "version": "8cdb054e8e85baac63ad4e53838f6b2311ef2b37",
-          "buildVersion": "177",
-          "date": "2026-12-26T18:30:07-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8cdb054e8e85baac63ad4e53838f6b2311ef2b37-0a6a496134ca.ipa",
-          "size": 5456346,
-          "sha256": "0a6a496134ca72e8d477190bb878a5bdde645bd586cdb567d73684d02609484a"
+          "version": "e551eea63b250fcba9ddf8618f051c7a573cc516",
+          "buildVersion": "190",
+          "date": "2026-12-26T22:07:37-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e551eea63b250fcba9ddf8618f051c7a573cc516-cd97def25f45.ipa",
+          "size": 5485768,
+          "sha256": "cd97def25f455fa8c31968728ffd0276b32cd3a168eb482e3412247dd7bd558b"
         },
         {
-          "version": "bf0e453a01787711d4c372199215a7b7ce277265",
-          "buildVersion": "175",
-          "date": "2026-12-26T18:07:56-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-bf0e453a01787711d4c372199215a7b7ce277265-c38bc0a02294.ipa",
-          "size": 5455624,
-          "sha256": "c38bc0a022944d6f732e9188baf9caf89cfae86c801e7089b2a2c1b6378ac252"
+          "version": "70508ebe674e17012c377830d0b073eb0fadcce0",
+          "buildVersion": "189",
+          "date": "2026-12-26T21:41:20-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-70508ebe674e17012c377830d0b073eb0fadcce0-0c7cbf764aac.ipa",
+          "size": 5483872,
+          "sha256": "0c7cbf764aace673c2231733e97e94e12e33ffb775a0d225a948e3e8e31e4836"
         },
         {
-          "version": "f64e6e061c32c54dec5fe95517bbbc91ad2740d1",
-          "buildVersion": "174",
-          "date": "2026-12-26T17:40:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f64e6e061c32c54dec5fe95517bbbc91ad2740d1-63a9c336a89c.ipa",
-          "size": 5454905,
-          "sha256": "63a9c336a89c96f284116edadea9a62edbccf37caf91dbe07ec0263652bfdd8e"
+          "version": "8e72770488329bca965b55463637c55353d0fbae",
+          "buildVersion": "188",
+          "date": "2026-12-26T21:27:05-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8e72770488329bca965b55463637c55353d0fbae-677188990a6c.ipa",
+          "size": 5482256,
+          "sha256": "677188990a6ce4458f19c8a1874277fd61e45fbc5abc0742a9ea32d5e7c54046"
         },
         {
-          "version": "e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7",
-          "buildVersion": "173",
-          "date": "2026-12-26T17:22:27-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7-b8cde9dad640.ipa",
-          "size": 5454116,
-          "sha256": "b8cde9dad6406c587b8829eeb214a3789c0b9da378d7bebec23772a794b34c1c"
+          "version": "4f28ce40a761902a017c289ef1648a2eb7ddeaf9",
+          "buildVersion": "187",
+          "date": "2026-12-26T21:21:06-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4f28ce40a761902a017c289ef1648a2eb7ddeaf9-c614ca7bfec3.ipa",
+          "size": 5481759,
+          "sha256": "c614ca7bfec324e144fd400c76f538bdb9ff95dd3b4cafee84132dd008d3b057"
         },
         {
-          "version": "6a32eb0859c26a40c8c9c886bc7013f3359b910c",
-          "buildVersion": "172",
-          "date": "2026-12-26T17:12:42-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6a32eb0859c26a40c8c9c886bc7013f3359b910c-e566274dfcc1.ipa",
-          "size": 5454184,
-          "sha256": "e566274dfcc192a31c504cce92aadb48f5489d5e546868da501c2c9e4c2abc49"
+          "version": "4c9700e67fb5f73d0c08c5692aa31897761f6152",
+          "buildVersion": "186",
+          "date": "2026-12-26T20:56:54-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4c9700e67fb5f73d0c08c5692aa31897761f6152-9d430e2dff54.ipa",
+          "size": 5476868,
+          "sha256": "9d430e2dff54181f71ee162553e9f86f5a0bac70e85f4d3ac6f23f95fb512b9f"
         },
         {
-          "version": "1c714012aa3e3b7a787aff4871f8a197791661df",
-          "buildVersion": "171",
-          "date": "2026-12-26T16:50:55-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-1c714012aa3e3b7a787aff4871f8a197791661df-5e34c7f1839d.ipa",
-          "size": 5453027,
-          "sha256": "5e34c7f1839d70e137b155066022b3c8bd52637cb5c7f335a58c79f52f9dd911"
+          "version": "88aa82a5292c31d3930e85ed7cffc8d10caed908",
+          "buildVersion": "185",
+          "date": "2026-12-26T20:42:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-88aa82a5292c31d3930e85ed7cffc8d10caed908-3cb724bf880a.ipa",
+          "size": 5474723,
+          "sha256": "3cb724bf880a3eab0bb63c8baa221948b0ac407aef3f4e3181a58b286f7b2f3d"
         },
         {
-          "version": "24d475931adc26174fb4356df12c57c154c3bd3f",
-          "buildVersion": "170",
-          "date": "2026-12-26T16:25:27-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-24d475931adc26174fb4356df12c57c154c3bd3f-84184371ad4f.ipa",
-          "size": 5451671,
-          "sha256": "84184371ad4f253f0550707684e08fe32680c678ef720608b58d87d5ff9a4800"
+          "version": "553b572d8c9ccaf666f8b137bfd18aacb280d214",
+          "buildVersion": "184",
+          "date": "2026-12-26T20:06:28-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-553b572d8c9ccaf666f8b137bfd18aacb280d214-ae29a9d00c0c.ipa",
+          "size": 5467679,
+          "sha256": "ae29a9d00c0c4a25317d51ecfbd5b1fda2f8496fba4772b73229b933266bbde4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "458b2ea483e906dff25fbe3479219fa062d22f27",
-      "versionDate": "2026-12-26T19:21:52-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-458b2ea483e906dff25fbe3479219fa062d22f27-784caa536e84.ipa",
-      "size": 5465289
+      "version": "722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b",
+      "versionDate": "2026-12-26T23:16:16-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b-fc295602a4f3.ipa",
+      "size": 5490482
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "GitHub project request: Predidit/Kazumi.",
+      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0c105bc88d569d63aa68a34a1a1da9d03ae358a3",
+          "buildVersion": "20501",
+          "date": "2026-12-26T23:09:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0c105bc88d569d63aa68a34a1a1da9d03ae358a3-6f7462ee3e8c.ipa",
+          "size": 31643514,
+          "sha256": "6f7462ee3e8c51e460274b609a2af22f33051317c3dfcb45c5497d0633dd180c"
+        },
+        {
+          "version": "faa38fd326c3c00b434bf935825316e556b205c5",
+          "buildVersion": "20501",
+          "date": "2026-12-26T07:50:18-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-faa38fd326c3c00b434bf935825316e556b205c5-6123732aeebe.ipa",
+          "size": 31641957,
+          "sha256": "6123732aeebe347830dcc5640c5e5819e66e0fd85622429c0ed54d3bf6cc5b3c"
+        },
+        {
+          "version": "5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb",
+          "buildVersion": "20501",
+          "date": "2026-12-26T07:20:56-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb-9c83321ec49f.ipa",
+          "size": 31639873,
+          "sha256": "9c83321ec49ffe2430fe3606ee4e23805bbce47e3f9bc85c86a345c0692ee0bf"
+        },
+        {
+          "version": "123e6bb324e6e7d3265b222810839fe7d9a3d619",
+          "buildVersion": "20501",
+          "date": "2026-12-26T06:49:23-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-123e6bb324e6e7d3265b222810839fe7d9a3d619-caf95f555ada.ipa",
+          "size": 31635523,
+          "sha256": "caf95f555adab1acfa4e6ca76474e25ff99b44dd93533588c99e037c36a4ef97"
+        },
+        {
+          "version": "14a6e0f8691c8ed1478436128681408536a0a51a",
+          "buildVersion": "20501",
+          "date": "2026-12-25T05:19:45-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-14a6e0f8691c8ed1478436128681408536a0a51a-7fa3a61cea95.ipa",
+          "size": 31603621,
+          "sha256": "7fa3a61cea95f6173d3512a5499bd89e04c915a724f45a6dedb775b5d8ddeea6"
+        },
+        {
+          "version": "2.5.1",
+          "buildVersion": "20501",
+          "date": "2026-12-21T07:39:03-05:00",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479"
+        },
+        {
+          "version": "853831cbaf549a2589ead3ac5c41b281cbee0ac3",
+          "buildVersion": "20500",
+          "date": "2026-12-19T07:24:58-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-853831cbaf549a2589ead3ac5c41b281cbee0ac3-61593342bfd7.ipa",
+          "size": 31581623,
+          "sha256": "61593342bfd77bd3a32df8b74239e7ad5cffd496676c108c9cc682b0c980065a"
+        },
+        {
+          "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
+          "buildVersion": "20500",
+          "date": "2026-12-19T00:17:46-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
+          "size": 31564396,
+          "sha256": "f5a4ba8eb5549a779d75bfbc7338bdbab8c3646070da1e7057543edda43c9302"
+        },
+        {
+          "version": "7a85ff32103d0ab0912addd3f5fabc9223354c57",
+          "buildVersion": "20500",
+          "date": "2026-12-18T23:43:30-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
+          "size": 31564297,
+          "sha256": "ca380ad990a08d5e76e8fca1c1722f5fe304142d8728e4a41e3392361d944ad3"
+        },
+        {
+          "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
+          "buildVersion": "20500",
+          "date": "2026-12-17T23:15:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
+          "size": 30667113,
+          "sha256": "c81fad38cac1df3bdcd03aa15b422c5abdb8fa3dbeaa3f5945db81d27b29feb9"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0c105bc88d569d63aa68a34a1a1da9d03ae358a3",
+      "versionDate": "2026-12-26T23:09:34-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0c105bc88d569d63aa68a34a1a1da9d03ae358a3-6f7462ee3e8c.ipa",
+      "size": 31643514
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "PiliPlus\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.piliplus-6cccd84c5459.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "cca1335579b9b2cec91234ecca589c95ea5db8e6",
+          "buildVersion": "5723",
+          "date": "2026-12-26T23:04:07-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cca1335579b9b2cec91234ecca589c95ea5db8e6-7bd5edb5870f.ipa",
+          "size": 25142048,
+          "sha256": "7bd5edb5870ffd71432901a84eed8fe075ac529b66376d67d3c14698cdeb4639"
+        },
+        {
+          "version": "2.2.2-pre",
+          "buildVersion": "5717",
+          "date": "2026-12-26T05:47:21-05:00",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+          "size": 25152372,
+          "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5"
+        },
+        {
+          "version": "26b27fcbf8aaf44b3b53a837dc6486f7f8b70583",
+          "buildVersion": "5710",
+          "date": "2026-12-25T04:10:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-26b27fcbf8aaf44b3b53a837dc6486f7f8b70583-dea53ed29c8f.ipa",
+          "size": 25138598,
+          "sha256": "dea53ed29c8f450d840cc9569d93046c8a00227d9242da9a37714d4cdc19e1b3"
+        },
+        {
+          "version": "6ebb99e6a42a222546fb8a8cc763b6e533dbc9fe",
+          "buildVersion": "5709",
+          "date": "2026-12-25T03:16:50-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-6ebb99e6a42a222546fb8a8cc763b6e533dbc9fe-6fb415cfbb7f.ipa",
+          "size": 25141699,
+          "sha256": "6fb415cfbb7f73e834d7da55426fb0f007ed1e1c8429593c6f9b9715db8c4f6e"
+        },
+        {
+          "version": "d4417ea6e2abcae562282d33e23f6a5f6ec2f99d",
+          "buildVersion": "5705",
+          "date": "2026-12-24T22:22:58-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d4417ea6e2abcae562282d33e23f6a5f6ec2f99d-b81cb2f1ffe9.ipa",
+          "size": 25133763,
+          "sha256": "b81cb2f1ffe940ec5dd201e4db71249775fc6bb29dd223ce81f35573894be385"
+        },
+        {
+          "version": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
+          "buildVersion": "5702",
+          "date": "2026-12-24T02:27:17-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c9e6c2f78fb11f5ecad8533881e39d192595a312-25994e659c7b.ipa",
+          "size": 25124468,
+          "sha256": "25994e659c7b09c807ec450b474a037b9bf1a3bef9ab33c584515e72954c4656"
+        },
+        {
+          "version": "7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3",
+          "buildVersion": "5700",
+          "date": "2026-12-24T01:57:18-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3-acf3d5ae05cc.ipa",
+          "size": 25121704,
+          "sha256": "acf3d5ae05cc88d04e2198db4c5369653daeb23d371fab44b5155fe4779951dc"
+        },
+        {
+          "version": "72422c23d816e7d0b227f43f8917b04a1e2c2dd2",
+          "buildVersion": "5689",
+          "date": "2026-12-18T02:01:47-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-72422c23d816e7d0b227f43f8917b04a1e2c2dd2-728f985227e4.ipa",
+          "size": 25125360,
+          "sha256": "728f985227e4bfd861275bcde9c2d5ceddc8d3fe22afbe1a6b4b0b24dd266959"
+        },
+        {
+          "version": "7929ad2322678278d5e88df0736b3871af00a8aa",
+          "buildVersion": "5681",
+          "date": "2026-12-14T23:14:11-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7929ad2322678278d5e88df0736b3871af00a8aa-1785f099796a.ipa",
+          "size": 25117101,
+          "sha256": "1785f099796a4dce3639ea90a9f3cc5ffcc99e21c3a27a32661b973463f07ed8"
+        },
+        {
+          "version": "d1fdfa18618360f85386334789d20c58a169647a",
+          "buildVersion": "5680",
+          "date": "2026-12-13T23:42:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
+          "size": 25119556,
+          "sha256": "6e6319ca4f1e22487e1827fb4667679c91b46e3cebeb3b39555f835bab649a47"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "cca1335579b9b2cec91234ecca589c95ea5db8e6",
+      "versionDate": "2026-12-26T23:04:07-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cca1335579b9b2cec91234ecca589c95ea5db8e6-7bd5edb5870f.ipa",
+      "size": 25142048
+    },
+    {
+      "name": "Gester",
+      "bundleIdentifier": "com.kamui.escape",
+      "developerName": "sasobhabha",
+      "subtitle": "GitHub project request: sasobhabha/Gester.",
+      "localizedDescription": "GitHub project request: sasobhabha/Gester.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.kamui.escape-015ebb367cfb.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "5-icon-dock",
+          "buildVersion": "1",
+          "date": "2026-12-26T23:04:00-05:00",
+          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+          "size": 1355601,
+          "sha256": "9f9ea496356089f6036a6b690b10a36c4df85bbde4728263ff9b41651c3083df"
+        },
+        {
+          "version": "v3",
+          "buildVersion": "1",
+          "date": "2026-12-26T01:53:33-05:00",
+          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v3/Gester.ipa",
+          "size": 1340318,
+          "sha256": "57e80e70690b768aee989bfbaba1db93929a540f8c793315574748536198547a"
+        },
+        {
+          "version": "2.4.1",
+          "buildVersion": "241",
+          "date": "2026-11-08T16:48:08-05:00",
+          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
+          "size": 4322369,
+          "sha256": "015ebb367cfbd1fb45e21667212906fbcd77039de6dc81a13a5ae250139a2830"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5-icon-dock",
+      "versionDate": "2026-12-26T23:04:00-05:00",
+      "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+      "size": 1355601
+    },
+    {
+      "name": "Xenios",
+      "bundleIdentifier": "com.xenios.app",
+      "developerName": "Xenios",
+      "localizedDescription": "Xenios XBOX360 emulator port for iOS.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
+      "tintColor": "#FF5733",
+      "category": "games",
+      "versions": [
+        {
+          "version": "release-v2.4.9-build-12718",
+          "buildVersion": "12718",
+          "date": "2026-12-26T22:53:54-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.9-build-12718-e30551593c1e.ipa",
+          "size": 54092252,
+          "sha256": "e30551593c1e367b35c819bd40a95d52604a555d01ca538d3d117974361cbf88"
+        },
+        {
+          "version": "release-v2.4.8-build-12689",
+          "buildVersion": "12689",
+          "date": "2026-12-26T00:52:37-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12689-ee8987c8fd21.ipa",
+          "size": 54802161,
+          "sha256": "ee8987c8fd21218fb4f3a7a979dd747e4472ddd6ca2c43d34396817a7b3b873e"
+        },
+        {
+          "version": "release-v2.4.8-build-12688",
+          "buildVersion": "12688",
+          "date": "2026-12-25T21:56:36-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12688-a7949439b3f7.ipa",
+          "size": 54794778,
+          "sha256": "a7949439b3f7ab0a900eab036e2172db680d814dc9688f112aff6984e305505e"
+        },
+        {
+          "version": "release-v2.4.7-build-12582",
+          "buildVersion": "12582",
+          "date": "2026-12-21T20:27:04-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.7-build-12582-7204609608cb.ipa",
+          "size": 46913203,
+          "sha256": "7204609608cb495a11f509747de499becf08e1b48a4950f18c6fa4e33b0b0f8d"
+        },
+        {
+          "version": "release-v2.4.6-build-12579",
+          "buildVersion": "12579",
+          "date": "2026-12-21T11:38:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.6-build-12579-35da51dfcfe0.ipa",
+          "size": 46913181,
+          "sha256": "35da51dfcfe0ba4e0a0c12b2a985e075466132e389abbe6d3f49a1f752bc84e6"
+        },
+        {
+          "version": "release-v2.4.5-build-12570",
+          "buildVersion": "12570",
+          "date": "2026-12-20T06:23:09-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
+          "size": 46836401,
+          "sha256": "31704d7631d675fa2af674b4fcf2694cd90572112e244f45c36c7e764e1030dd"
+        },
+        {
+          "version": "release-v2.4.4-build-12561",
+          "buildVersion": "12561",
+          "date": "2026-12-20T02:46:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
+          "size": 46424308,
+          "sha256": "e6b9b3782f3a84282a31b44e102a078ccbe4ada181053e06180e92ae60ea5ad1"
+        },
+        {
+          "version": "release-v2.4.3-build-12550",
+          "buildVersion": "12550",
+          "date": "2026-12-19T23:11:11-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.3-build-12550-c95550d240c4.ipa",
+          "size": 46417616,
+          "sha256": "c95550d240c4b0a6005f61dd6853de54593ea7bd9b6f4df537b24030403111cf"
+        },
+        {
+          "version": "release-v2.4.2-build-12542",
+          "buildVersion": "12542",
+          "date": "2026-12-19T11:40:45-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.2-build-12542-0bce818378d0.ipa",
+          "size": 46409091,
+          "sha256": "0bce818378d06359e1c8a756e9885431d81a4c3b846308aad23759bc748baf46"
+        },
+        {
+          "version": "release-v2.4.1-build-12502",
+          "buildVersion": "12502",
+          "date": "2026-12-18T08:12:50-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.1-build-12502-82df54a4e47a.ipa",
+          "size": 46291771,
+          "sha256": "82df54a4e47a8036da7ce8e6dc08f1d83c0305513747a27089de0db5acb596e2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "local.sandboxed-jit"
+        ],
+        "privacy": {}
+      },
+      "version": "release-v2.4.9-build-12718",
+      "versionDate": "2026-12-26T22:53:54-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.9-build-12718-e30551593c1e.ipa",
+      "size": 54092252
     },
     {
       "name": "Madeira",
@@ -311,6 +862,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
       "category": "other",
       "versions": [
+        {
+          "version": "v0.3.23",
+          "buildVersion": "323",
+          "date": "2026-12-26T22:29:03-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+          "size": 446446934,
+          "sha256": "5f00b818f52b98952b84dd5f21f05fa627799818d594160f9695f1e14306364a"
+        },
+        {
+          "version": "6d79c0113d247582daff8f3a59ddba6c0a0f93d9",
+          "buildVersion": "319",
+          "date": "2026-12-26T20:50:50-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-6d79c0113d247582daff8f3a59ddba6c0a0f93d9-6d391d46ca94.ipa",
+          "size": 290502360,
+          "sha256": "6d391d46ca94259d54a857f08b0f4ccd9399584eaa05275c275f45f12cd5f669"
+        },
+        {
+          "version": "e5821c6633a5d930393cf8cbea30749c9e792fa6",
+          "buildVersion": "319",
+          "date": "2026-12-26T20:02:27-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-e5821c6633a5d930393cf8cbea30749c9e792fa6-1b4e408cdb83.ipa",
+          "size": 290502392,
+          "sha256": "1b4e408cdb8383bf32dc782544e284d4926aacd6988b7b98d0c1f1087d2318e9"
+        },
         {
           "version": "d39712f4dd7872293be5f19ad87ce220cf89d846",
           "buildVersion": "319",
@@ -366,40 +941,213 @@
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-dd107d9a75ea021be8e3239ebb0ac71fa79201be-1250670f8395.ipa",
           "size": 288282289,
           "sha256": "1250670f8395acb848d64dc5bafa54e15fe8a9d3c88369449ddbd12ad3afb6df"
-        },
-        {
-          "version": "8d10ecd9ecd9d4fcb03d9385f0b26bae61625e2d",
-          "buildVersion": "313",
-          "date": "2026-12-26T10:08:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-8d10ecd9ecd9d4fcb03d9385f0b26bae61625e2d-41cb4968ab48.ipa",
-          "size": 288282264,
-          "sha256": "41cb4968ab48ae4d21ee5bdfcd1ffd3acf1f9b8a08e93c6d11172f9cc4d73cf4"
-        },
-        {
-          "version": "a8b717a7a80aceef60f6f86160bac1b107f90648",
-          "buildVersion": "313",
-          "date": "2026-12-26T09:19:17-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a8b717a7a80aceef60f6f86160bac1b107f90648-3372ce45f321.ipa",
-          "size": 288282307,
-          "sha256": "3372ce45f321e7470869be7cb320f46cff4e5869e93cde1ca8ecfe35b163d3ca"
-        },
-        {
-          "version": "a0a94fea375fed88535dce200149818344ee1283",
-          "buildVersion": "313",
-          "date": "2026-12-26T03:33:59-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a0a94fea375fed88535dce200149818344ee1283-2a3cfdbd1717.ipa",
-          "size": 288282293,
-          "sha256": "2a3cfdbd1717f08bbdf9c3dd95f7a67b55c266c016e22145294d5da2b64d1670"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "d39712f4dd7872293be5f19ad87ce220cf89d846",
-      "versionDate": "2026-12-26T19:11:27-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d39712f4dd7872293be5f19ad87ce220cf89d846-bf215d2319d1.ipa",
-      "size": 290504946
+      "version": "v0.3.23",
+      "versionDate": "2026-12-26T22:29:03-05:00",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+      "size": 446446934
+    },
+    {
+      "name": "iRAM-Plus",
+      "bundleIdentifier": "novadev.iram-plus",
+      "developerName": "NexSideloading",
+      "localizedDescription": "iRAM-Plus\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/novadev.iram-plus-db09912d8043.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.3.3",
+          "buildVersion": "9",
+          "date": "2026-12-26T20:19:36-05:00",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
+          "size": 4680626,
+          "sha256": "fb10fea96a26e58169a8409e62c6095e0a0f0fd7c4b6c7816733ae6e4847c6f0"
+        },
+        {
+          "version": "v1.3.2",
+          "buildVersion": "8",
+          "date": "2026-12-15T22:06:52-05:00",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+          "size": 4678509,
+          "sha256": "d10535f25e762cf3851818789abe8839d9e6c4c3c57913b8e3cdd907cf2fc6e1"
+        },
+        {
+          "version": "1.3.1",
+          "buildVersion": "7",
+          "date": "2026-10-24T00:25:35-04:00",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
+          "size": 4562979,
+          "sha256": "db09912d80437f977af16e618f0a4fed768d14c790da19e4099e2c344ea46ca2"
+        },
+        {
+          "version": "52b4a7716b52367423aa5b7b8e0b5b23689c274d",
+          "buildVersion": "7",
+          "date": "2026-10-24T00:18:53-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-52b4a7716b52367423aa5b7b8e0b5b23689c274d-db09912d8043.ipa",
+          "size": 4562979,
+          "sha256": "db09912d80437f977af16e618f0a4fed768d14c790da19e4099e2c344ea46ca2"
+        },
+        {
+          "version": "891adbf8dc5c9d8de5a431173ecf7bc4ee7daec3",
+          "buildVersion": "7",
+          "date": "2026-09-18T19:37:02-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-891adbf8dc5c9d8de5a431173ecf7bc4ee7daec3-a705770ebde1.ipa",
+          "size": 4561710,
+          "sha256": "a705770ebde1d788021af37c30be1d976f4e38f11f673825b143efaa6419d8ac"
+        },
+        {
+          "version": "v1.3.2-experimental-2fa-methods",
+          "buildVersion": "7",
+          "date": "2026-09-17T18:30:37-04:00",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2-experimental-2fa-methods/iRAM-Plus.ipa",
+          "size": 4822443,
+          "sha256": "a20210b7b9319fed2eaa9f6222957322faee700bc52aef8a95c138c5d33535dc"
+        },
+        {
+          "version": "3b53619112aee7d1341f50104c61e1d95f47cd9e",
+          "buildVersion": "7",
+          "date": "2026-09-17T18:17:50-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-3b53619112aee7d1341f50104c61e1d95f47cd9e-a20210b7b931.ipa",
+          "size": 4822443,
+          "sha256": "a20210b7b9319fed2eaa9f6222957322faee700bc52aef8a95c138c5d33535dc"
+        },
+        {
+          "version": "v1.3.0",
+          "buildVersion": "6",
+          "date": "2026-09-12T23:52:21-04:00",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.0/iRAM-Plus.ipa",
+          "size": 4556375,
+          "sha256": "f660d6d411aa54619b4a509970c64a0a03cfb5b3623836946a85bb0fa7d1dd63"
+        },
+        {
+          "version": "be183825b986d549daac0eef7fab0c696093f4da",
+          "buildVersion": "6",
+          "date": "2026-09-12T23:46:20-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-be183825b986d549daac0eef7fab0c696093f4da-f660d6d411aa.ipa",
+          "size": 4556375,
+          "sha256": "f660d6d411aa54619b4a509970c64a0a03cfb5b3623836946a85bb0fa7d1dd63"
+        },
+        {
+          "version": "11b1aa5d597c690b5d571f000add9daaec39d1b8",
+          "buildVersion": "6",
+          "date": "2026-09-12T22:50:55-04:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-11b1aa5d597c690b5d571f000add9daaec39d1b8-e8d2775322c3.ipa",
+          "size": 4544510,
+          "sha256": "e8d2775322c3cd37ba1dc74b57c2e424cb25d46420f1bd95c62616ef85efaa72"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.3.3",
+      "versionDate": "2026-12-26T20:19:36-05:00",
+      "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
+      "size": 4680626
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "localizedDescription": "SideInstaller\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
+      "tintColor": "#FF2D55",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v2.7.2",
+          "buildVersion": "1",
+          "date": "2026-12-26T20:17:13-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.2-ba76b41726c6.ipa",
+          "size": 14057392,
+          "sha256": "ba76b41726c66b862b09fb56d750082c5487f6cb3bf7bf1a36ff8cc1fad79c38"
+        },
+        {
+          "version": "v2.7.1",
+          "buildVersion": "1",
+          "date": "2026-12-25T14:20:21-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.1-f4028906f73f.ipa",
+          "size": 13495981,
+          "sha256": "f4028906f73fd996b7d0741d7302df80cd80fd1089fd11036f2953344b3ef366"
+        },
+        {
+          "version": "11c08685a948483420fa97680b9c48b299467f74",
+          "buildVersion": "1",
+          "date": "2026-12-25T13:01:05-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-11c08685a948483420fa97680b9c48b299467f74-cb075bc6135e.ipa",
+          "size": 13495993,
+          "sha256": "cb075bc6135e98443d91c8518fb478ef8197e22bada5a5b48aaf6ee8909735d5"
+        },
+        {
+          "version": "1cc513ac83dfc473cbc6909115b99515a63d3ecd",
+          "buildVersion": "1",
+          "date": "2026-12-25T06:49:46-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-1cc513ac83dfc473cbc6909115b99515a63d3ecd-0f63a7f95ae3.ipa",
+          "size": 13499353,
+          "sha256": "0f63a7f95ae3d49f79662525e77812f4cf88f6ef00b1303404a9ba582243be76"
+        },
+        {
+          "version": "a97019ec554fb980eebc25d2180cab8845ada87b",
+          "buildVersion": "1",
+          "date": "2026-12-24T16:17:49-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-a97019ec554fb980eebc25d2180cab8845ada87b-6ff728b669a0.ipa",
+          "size": 13499342,
+          "sha256": "6ff728b669a0982d8cdbd6f8dacc89c261e9b14dec5348efc62fb6d3b6e18975"
+        },
+        {
+          "version": "70123858bb454eb6b5ed5aeb85e7b2c379ba7e6d",
+          "buildVersion": "1",
+          "date": "2026-12-24T15:41:14-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-70123858bb454eb6b5ed5aeb85e7b2c379ba7e6d-7667dd83ee52.ipa",
+          "size": 13490200,
+          "sha256": "7667dd83ee52ac8acea54ed120462d5a74ae2d8eaad79cfec6d4a7bc8feed003"
+        },
+        {
+          "version": "b473fe78d44ca7e3bbaaa61c78a80a38e92997f6",
+          "buildVersion": "1",
+          "date": "2026-12-24T07:10:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-b473fe78d44ca7e3bbaaa61c78a80a38e92997f6-e79fed2109a8.ipa",
+          "size": 13488634,
+          "sha256": "e79fed2109a8862de9844651614783ba4bebbb2bbd415b43c496609358f6c420"
+        },
+        {
+          "version": "v2.7.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T06:56:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.0-f310c21b55da.ipa",
+          "size": 13479664,
+          "sha256": "f310c21b55da8f83bd71fb035845a1dcdd434678a0d13c120ca3408c7a980b59"
+        },
+        {
+          "version": "6b5a152d753c774048d1c60efda92bf352ddc947",
+          "buildVersion": "1",
+          "date": "2026-12-24T06:20:41-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-6b5a152d753c774048d1c60efda92bf352ddc947-f310c21b55da.ipa",
+          "size": 13479664,
+          "sha256": "f310c21b55da8f83bd71fb035845a1dcdd434678a0d13c120ca3408c7a980b59"
+        },
+        {
+          "version": "v2.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T13:52:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.6.0-25a2f47785e1.ipa",
+          "size": 13030842,
+          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v2.7.2",
+      "versionDate": "2026-12-26T20:17:13-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.2-ba76b41726c6.ipa",
+      "size": 14057392
     },
     {
       "name": "FilzaJailed27",
@@ -639,105 +1387,6 @@
       "versionDescription": "## Full-width video time bar\n\n- **Video time bar** (#74): below a video there's now a bar with the current time and the length. While you drag, it grows to the full width of the screen for more accurate scrubbing, with hundredths of a second. Drag moves from the current position, a tap jumps there. The preview strip and the frame buttons are still there.\n- **Editing**: if you reverted an edit and then made exactly the same edit again, the new version could end up in Recently Deleted. Fixed.",
       "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.38/HomeRoll.ipa",
       "size": 3246958
-    },
-    {
-      "name": "alink-apps-plus",
-      "bundleIdentifier": "com.pcgger.alink.apps.plus",
-      "developerName": "pcgger",
-      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
-      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.4.3-build325",
-          "buildVersion": "325",
-          "date": "2026-12-26T15:45:57-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
-          "size": 580167337,
-          "sha256": "5f3b364d37c2227a00305135fb68bebe6e2d6e3640eb8c168300b8e1ac9c5c63"
-        },
-        {
-          "version": "v1.4.2-build324",
-          "buildVersion": "324",
-          "date": "2026-12-26T07:23:40-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.2-build324/ALink-Apps-Plus-1.4.2-build324.ipa",
-          "size": 580172949,
-          "sha256": "c3f98a0c491d4da5cebeaa033efb460c9f1ec53342266139cc4e064f4e9f8400"
-        },
-        {
-          "version": "v1.4.1-build323",
-          "buildVersion": "323",
-          "date": "2026-12-26T06:24:07-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
-          "size": 577802268,
-          "sha256": "eb13475680eca1c40885475955506a8a36c77b620accb6f7b92ddfdbb7029f3e"
-        },
-        {
-          "version": "v1.4.0-build322",
-          "buildVersion": "322",
-          "date": "2026-12-26T04:22:04-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.0-build322/ALink-Apps-Plus-1.4.0-build322.ipa",
-          "size": 580143476,
-          "sha256": "02ae955861b8738b382e62be284281117324244194d0768b4a96ef601c181b66"
-        },
-        {
-          "version": "v1.3.4-build305",
-          "buildVersion": "305",
-          "date": "2026-12-25T00:46:02-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.4-build305/ALink-Apps-Plus-1.3.4-build305.ipa",
-          "size": 579578267,
-          "sha256": "fa5e301677e4fec866ba1151e781141ed44cab3305fd0273e161d41b071545a5"
-        },
-        {
-          "version": "v1.3.3-build296",
-          "buildVersion": "296",
-          "date": "2026-12-23T18:55:05-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.3-build296/ALink-Apps-Plus-1.3.3-build296.ipa",
-          "size": 579383981,
-          "sha256": "7a583bb30311781e7405bc0dbb99f6148f6312a647a88ff8a337f2082e5f9545"
-        },
-        {
-          "version": "v1.3.2-build290",
-          "buildVersion": "290",
-          "date": "2026-12-22T16:58:08-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.2-build290/ALink-Apps-Plus-1.3.2-build290.ipa",
-          "size": 579326560,
-          "sha256": "aaea1af3b2a8f0eba6d947372f0d6753a7988f9df17a887c9df065880852de9a"
-        },
-        {
-          "version": "v1.3.1-build289",
-          "buildVersion": "289",
-          "date": "2026-12-21T16:47:07-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.1-build289/ALink-Apps-Plus-1.3.1-build289.ipa",
-          "size": 579314280,
-          "sha256": "e8bbb7ab9e4e7f45fe9917e4c54a8b45b708e56c1ca5c6f75a9aa412da6bbfea"
-        },
-        {
-          "version": "v1.3.0-build288",
-          "buildVersion": "288",
-          "date": "2026-12-20T16:36:47-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.0-build288/ALink-Apps-Plus-1.3.0-build288.ipa",
-          "size": 579289756,
-          "sha256": "928334052119e88ef41fe6c1620f86de27f8544f2869ffc809f23a5773c65dd3"
-        },
-        {
-          "version": "v1.2.10-build287",
-          "buildVersion": "287",
-          "date": "2026-12-20T16:08:17-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build287/ALink-Apps-Plus-1.2.10-build287.ipa",
-          "size": 579290330,
-          "sha256": "afbf959d6e94db4954cf9ac525e7798c283c4e3946bd35ec2c35a534620f421f"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.4.3-build325",
-      "versionDate": "2026-12-26T15:45:57-05:00",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
-      "size": 580167337
     },
     {
       "name": "ePhone",
@@ -1416,105 +2065,6 @@
       "size": 7246813
     },
     {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "GitHub project request: Predidit/Kazumi.",
-      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "faa38fd326c3c00b434bf935825316e556b205c5",
-          "buildVersion": "20501",
-          "date": "2026-12-26T07:50:18-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-faa38fd326c3c00b434bf935825316e556b205c5-6123732aeebe.ipa",
-          "size": 31641957,
-          "sha256": "6123732aeebe347830dcc5640c5e5819e66e0fd85622429c0ed54d3bf6cc5b3c"
-        },
-        {
-          "version": "5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb",
-          "buildVersion": "20501",
-          "date": "2026-12-26T07:20:56-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb-9c83321ec49f.ipa",
-          "size": 31639873,
-          "sha256": "9c83321ec49ffe2430fe3606ee4e23805bbce47e3f9bc85c86a345c0692ee0bf"
-        },
-        {
-          "version": "123e6bb324e6e7d3265b222810839fe7d9a3d619",
-          "buildVersion": "20501",
-          "date": "2026-12-26T06:49:23-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-123e6bb324e6e7d3265b222810839fe7d9a3d619-caf95f555ada.ipa",
-          "size": 31635523,
-          "sha256": "caf95f555adab1acfa4e6ca76474e25ff99b44dd93533588c99e037c36a4ef97"
-        },
-        {
-          "version": "14a6e0f8691c8ed1478436128681408536a0a51a",
-          "buildVersion": "20501",
-          "date": "2026-12-25T05:19:45-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-14a6e0f8691c8ed1478436128681408536a0a51a-7fa3a61cea95.ipa",
-          "size": 31603621,
-          "sha256": "7fa3a61cea95f6173d3512a5499bd89e04c915a724f45a6dedb775b5d8ddeea6"
-        },
-        {
-          "version": "2.5.1",
-          "buildVersion": "20501",
-          "date": "2026-12-21T07:39:03-05:00",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-          "size": 31561544,
-          "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479"
-        },
-        {
-          "version": "853831cbaf549a2589ead3ac5c41b281cbee0ac3",
-          "buildVersion": "20500",
-          "date": "2026-12-19T07:24:58-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-853831cbaf549a2589ead3ac5c41b281cbee0ac3-61593342bfd7.ipa",
-          "size": 31581623,
-          "sha256": "61593342bfd77bd3a32df8b74239e7ad5cffd496676c108c9cc682b0c980065a"
-        },
-        {
-          "version": "4d24a87e1f32ee376ca2c73a35ec627f8b319828",
-          "buildVersion": "20500",
-          "date": "2026-12-19T00:17:46-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4d24a87e1f32ee376ca2c73a35ec627f8b319828-f5a4ba8eb554.ipa",
-          "size": 31564396,
-          "sha256": "f5a4ba8eb5549a779d75bfbc7338bdbab8c3646070da1e7057543edda43c9302"
-        },
-        {
-          "version": "7a85ff32103d0ab0912addd3f5fabc9223354c57",
-          "buildVersion": "20500",
-          "date": "2026-12-18T23:43:30-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
-          "size": 31564297,
-          "sha256": "ca380ad990a08d5e76e8fca1c1722f5fe304142d8728e4a41e3392361d944ad3"
-        },
-        {
-          "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
-          "buildVersion": "20500",
-          "date": "2026-12-17T23:15:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-be8dfb38c2cdc202d5b169324c9fc393349ec6d5-c81fad38cac1.ipa",
-          "size": 30667113,
-          "sha256": "c81fad38cac1df3bdcd03aa15b422c5abdb8fa3dbeaa3f5945db81d27b29feb9"
-        },
-        {
-          "version": "d6bd84698b29ce9a4b49909b504427ef5369c68f",
-          "buildVersion": "20500",
-          "date": "2026-12-14T00:08:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
-          "size": 30683296,
-          "sha256": "83969ce446904f81abc39abe51e8ca330c2329486184bad2c81379a961004b02"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "faa38fd326c3c00b434bf935825316e556b205c5",
-      "versionDate": "2026-12-26T07:50:18-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-faa38fd326c3c00b434bf935825316e556b205c5-6123732aeebe.ipa",
-      "size": 31641957
-    },
-    {
       "name": "IPA WATCH",
       "bundleIdentifier": "org.ipawatch.app",
       "developerName": "ahalotaibi",
@@ -1812,104 +2362,6 @@
       "versionDate": "2026-12-26T05:53:20-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2.1-53d166c8c853.ipa",
       "size": 19092560
-    },
-    {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "localizedDescription": "PiliPlus\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.piliplus-6cccd84c5459.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "2.2.2-pre",
-          "buildVersion": "5717",
-          "date": "2026-12-26T05:47:21-05:00",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-          "size": 25152372,
-          "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5"
-        },
-        {
-          "version": "26b27fcbf8aaf44b3b53a837dc6486f7f8b70583",
-          "buildVersion": "5710",
-          "date": "2026-12-25T04:10:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-26b27fcbf8aaf44b3b53a837dc6486f7f8b70583-dea53ed29c8f.ipa",
-          "size": 25138598,
-          "sha256": "dea53ed29c8f450d840cc9569d93046c8a00227d9242da9a37714d4cdc19e1b3"
-        },
-        {
-          "version": "6ebb99e6a42a222546fb8a8cc763b6e533dbc9fe",
-          "buildVersion": "5709",
-          "date": "2026-12-25T03:16:50-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-6ebb99e6a42a222546fb8a8cc763b6e533dbc9fe-6fb415cfbb7f.ipa",
-          "size": 25141699,
-          "sha256": "6fb415cfbb7f73e834d7da55426fb0f007ed1e1c8429593c6f9b9715db8c4f6e"
-        },
-        {
-          "version": "d4417ea6e2abcae562282d33e23f6a5f6ec2f99d",
-          "buildVersion": "5705",
-          "date": "2026-12-24T22:22:58-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d4417ea6e2abcae562282d33e23f6a5f6ec2f99d-b81cb2f1ffe9.ipa",
-          "size": 25133763,
-          "sha256": "b81cb2f1ffe940ec5dd201e4db71249775fc6bb29dd223ce81f35573894be385"
-        },
-        {
-          "version": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
-          "buildVersion": "5702",
-          "date": "2026-12-24T02:27:17-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c9e6c2f78fb11f5ecad8533881e39d192595a312-25994e659c7b.ipa",
-          "size": 25124468,
-          "sha256": "25994e659c7b09c807ec450b474a037b9bf1a3bef9ab33c584515e72954c4656"
-        },
-        {
-          "version": "7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3",
-          "buildVersion": "5700",
-          "date": "2026-12-24T01:57:18-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7c96a0dc5da3b373fa6cdd8f1435a0b9be522fc3-acf3d5ae05cc.ipa",
-          "size": 25121704,
-          "sha256": "acf3d5ae05cc88d04e2198db4c5369653daeb23d371fab44b5155fe4779951dc"
-        },
-        {
-          "version": "72422c23d816e7d0b227f43f8917b04a1e2c2dd2",
-          "buildVersion": "5689",
-          "date": "2026-12-18T02:01:47-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-72422c23d816e7d0b227f43f8917b04a1e2c2dd2-728f985227e4.ipa",
-          "size": 25125360,
-          "sha256": "728f985227e4bfd861275bcde9c2d5ceddc8d3fe22afbe1a6b4b0b24dd266959"
-        },
-        {
-          "version": "7929ad2322678278d5e88df0736b3871af00a8aa",
-          "buildVersion": "5681",
-          "date": "2026-12-14T23:14:11-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7929ad2322678278d5e88df0736b3871af00a8aa-1785f099796a.ipa",
-          "size": 25117101,
-          "sha256": "1785f099796a4dce3639ea90a9f3cc5ffcc99e21c3a27a32661b973463f07ed8"
-        },
-        {
-          "version": "d1fdfa18618360f85386334789d20c58a169647a",
-          "buildVersion": "5680",
-          "date": "2026-12-13T23:42:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
-          "size": 25119556,
-          "sha256": "6e6319ca4f1e22487e1827fb4667679c91b46e3cebeb3b39555f835bab649a47"
-        },
-        {
-          "version": "1002a58fa27e106e74615b6176ef88e10ae37633",
-          "buildVersion": "5679",
-          "date": "2026-12-13T23:30:02-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1002a58fa27e106e74615b6176ef88e10ae37633-58c952c366bf.ipa",
-          "size": 25119422,
-          "sha256": "58c952c366bfc9954a75da015a203bb98197780f376da2306193e7478beae3d3"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.2.2-pre",
-      "versionDate": "2026-12-26T05:47:21-05:00",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-      "size": 25152372
     },
     {
       "name": "APP",
@@ -2290,143 +2742,6 @@
       "versionDate": "2026-12-26T02:20:54-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c523694167b0010464f457798181a20552f8961d-dbcaaa86d4e0.ipa",
       "size": 12567642
-    },
-    {
-      "name": "Gester",
-      "bundleIdentifier": "com.kamui.escape",
-      "developerName": "sasobhabha",
-      "subtitle": "GitHub project request: sasobhabha/Gester.",
-      "localizedDescription": "GitHub project request: sasobhabha/Gester.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.kamui.escape-015ebb367cfb.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v3",
-          "buildVersion": "1",
-          "date": "2026-12-26T01:53:33-05:00",
-          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v3/Gester.ipa",
-          "size": 1340318,
-          "sha256": "57e80e70690b768aee989bfbaba1db93929a540f8c793315574748536198547a"
-        },
-        {
-          "version": "2.4.1",
-          "buildVersion": "241",
-          "date": "2026-11-08T16:48:08-05:00",
-          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
-          "size": 4322369,
-          "sha256": "015ebb367cfbd1fb45e21667212906fbcd77039de6dc81a13a5ae250139a2830"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v3",
-      "versionDate": "2026-12-26T01:53:33-05:00",
-      "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v3/Gester.ipa",
-      "size": 1340318
-    },
-    {
-      "name": "Xenios",
-      "bundleIdentifier": "com.xenios.app",
-      "developerName": "Xenios",
-      "localizedDescription": "Xenios XBOX360 emulator port for iOS.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
-      "tintColor": "#FF5733",
-      "category": "games",
-      "versions": [
-        {
-          "version": "release-v2.4.8-build-12689",
-          "buildVersion": "12689",
-          "date": "2026-12-26T00:52:37-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12689-ee8987c8fd21.ipa",
-          "size": 54802161,
-          "sha256": "ee8987c8fd21218fb4f3a7a979dd747e4472ddd6ca2c43d34396817a7b3b873e"
-        },
-        {
-          "version": "release-v2.4.8-build-12688",
-          "buildVersion": "12688",
-          "date": "2026-12-25T21:56:36-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12688-a7949439b3f7.ipa",
-          "size": 54794778,
-          "sha256": "a7949439b3f7ab0a900eab036e2172db680d814dc9688f112aff6984e305505e"
-        },
-        {
-          "version": "release-v2.4.7-build-12582",
-          "buildVersion": "12582",
-          "date": "2026-12-21T20:27:04-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.7-build-12582-7204609608cb.ipa",
-          "size": 46913203,
-          "sha256": "7204609608cb495a11f509747de499becf08e1b48a4950f18c6fa4e33b0b0f8d"
-        },
-        {
-          "version": "release-v2.4.6-build-12579",
-          "buildVersion": "12579",
-          "date": "2026-12-21T11:38:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.6-build-12579-35da51dfcfe0.ipa",
-          "size": 46913181,
-          "sha256": "35da51dfcfe0ba4e0a0c12b2a985e075466132e389abbe6d3f49a1f752bc84e6"
-        },
-        {
-          "version": "release-v2.4.5-build-12570",
-          "buildVersion": "12570",
-          "date": "2026-12-20T06:23:09-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
-          "size": 46836401,
-          "sha256": "31704d7631d675fa2af674b4fcf2694cd90572112e244f45c36c7e764e1030dd"
-        },
-        {
-          "version": "release-v2.4.4-build-12561",
-          "buildVersion": "12561",
-          "date": "2026-12-20T02:46:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
-          "size": 46424308,
-          "sha256": "e6b9b3782f3a84282a31b44e102a078ccbe4ada181053e06180e92ae60ea5ad1"
-        },
-        {
-          "version": "release-v2.4.3-build-12550",
-          "buildVersion": "12550",
-          "date": "2026-12-19T23:11:11-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.3-build-12550-c95550d240c4.ipa",
-          "size": 46417616,
-          "sha256": "c95550d240c4b0a6005f61dd6853de54593ea7bd9b6f4df537b24030403111cf"
-        },
-        {
-          "version": "release-v2.4.2-build-12542",
-          "buildVersion": "12542",
-          "date": "2026-12-19T11:40:45-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.2-build-12542-0bce818378d0.ipa",
-          "size": 46409091,
-          "sha256": "0bce818378d06359e1c8a756e9885431d81a4c3b846308aad23759bc748baf46"
-        },
-        {
-          "version": "release-v2.4.1-build-12502",
-          "buildVersion": "12502",
-          "date": "2026-12-18T08:12:50-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.1-build-12502-82df54a4e47a.ipa",
-          "size": 46291771,
-          "sha256": "82df54a4e47a8036da7ce8e6dc08f1d83c0305513747a27089de0db5acb596e2"
-        },
-        {
-          "version": "0f5a12441c2c871f7d880044d80bea5fc7cb6931",
-          "buildVersion": "12437",
-          "date": "2026-12-17T08:25:59-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-0f5a12441c2c871f7d880044d80bea5fc7cb6931-ca9705e575f5.ipa",
-          "size": 46116525,
-          "sha256": "ca9705e575f5e11a489801500c0f10c6669cac25bf6bbe144d1f78d6f6914266"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "get-task-allow",
-          "local.sandboxed-jit"
-        ],
-        "privacy": {}
-      },
-      "version": "release-v2.4.8-build-12689",
-      "versionDate": "2026-12-26T00:52:37-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12689-ee8987c8fd21.ipa",
-      "size": 54802161
     },
     {
       "name": "JHenTai",
@@ -4166,105 +4481,6 @@
       "versionDate": "2026-12-25T15:28:42-05:00",
       "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.2/Xenith-Emulators-Only.ipa",
       "size": 402549818
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "localizedDescription": "SideInstaller\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
-      "tintColor": "#FF2D55",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v2.7.1",
-          "buildVersion": "1",
-          "date": "2026-12-25T14:20:21-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.1-f4028906f73f.ipa",
-          "size": 13495981,
-          "sha256": "f4028906f73fd996b7d0741d7302df80cd80fd1089fd11036f2953344b3ef366"
-        },
-        {
-          "version": "11c08685a948483420fa97680b9c48b299467f74",
-          "buildVersion": "1",
-          "date": "2026-12-25T13:01:05-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-11c08685a948483420fa97680b9c48b299467f74-cb075bc6135e.ipa",
-          "size": 13495993,
-          "sha256": "cb075bc6135e98443d91c8518fb478ef8197e22bada5a5b48aaf6ee8909735d5"
-        },
-        {
-          "version": "1cc513ac83dfc473cbc6909115b99515a63d3ecd",
-          "buildVersion": "1",
-          "date": "2026-12-25T06:49:46-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-1cc513ac83dfc473cbc6909115b99515a63d3ecd-0f63a7f95ae3.ipa",
-          "size": 13499353,
-          "sha256": "0f63a7f95ae3d49f79662525e77812f4cf88f6ef00b1303404a9ba582243be76"
-        },
-        {
-          "version": "a97019ec554fb980eebc25d2180cab8845ada87b",
-          "buildVersion": "1",
-          "date": "2026-12-24T16:17:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-a97019ec554fb980eebc25d2180cab8845ada87b-6ff728b669a0.ipa",
-          "size": 13499342,
-          "sha256": "6ff728b669a0982d8cdbd6f8dacc89c261e9b14dec5348efc62fb6d3b6e18975"
-        },
-        {
-          "version": "70123858bb454eb6b5ed5aeb85e7b2c379ba7e6d",
-          "buildVersion": "1",
-          "date": "2026-12-24T15:41:14-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-70123858bb454eb6b5ed5aeb85e7b2c379ba7e6d-7667dd83ee52.ipa",
-          "size": 13490200,
-          "sha256": "7667dd83ee52ac8acea54ed120462d5a74ae2d8eaad79cfec6d4a7bc8feed003"
-        },
-        {
-          "version": "b473fe78d44ca7e3bbaaa61c78a80a38e92997f6",
-          "buildVersion": "1",
-          "date": "2026-12-24T07:10:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-b473fe78d44ca7e3bbaaa61c78a80a38e92997f6-e79fed2109a8.ipa",
-          "size": 13488634,
-          "sha256": "e79fed2109a8862de9844651614783ba4bebbb2bbd415b43c496609358f6c420"
-        },
-        {
-          "version": "v2.7.0",
-          "buildVersion": "1",
-          "date": "2026-12-24T06:56:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.0-f310c21b55da.ipa",
-          "size": 13479664,
-          "sha256": "f310c21b55da8f83bd71fb035845a1dcdd434678a0d13c120ca3408c7a980b59"
-        },
-        {
-          "version": "6b5a152d753c774048d1c60efda92bf352ddc947",
-          "buildVersion": "1",
-          "date": "2026-12-24T06:20:41-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-6b5a152d753c774048d1c60efda92bf352ddc947-f310c21b55da.ipa",
-          "size": 13479664,
-          "sha256": "f310c21b55da8f83bd71fb035845a1dcdd434678a0d13c120ca3408c7a980b59"
-        },
-        {
-          "version": "v2.6.0",
-          "buildVersion": "1",
-          "date": "2026-12-20T13:52:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.6.0-25a2f47785e1.ipa",
-          "size": 13030842,
-          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346"
-        },
-        {
-          "version": "v2.5.0",
-          "buildVersion": "1",
-          "date": "2026-12-10T06:15:15-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
-          "size": 12088921,
-          "sha256": "0f684287ff18635673c1df88bc355944ca88edf0ed62703b099b386f402b24bf"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v2.7.1",
-      "versionDate": "2026-12-25T14:20:21-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.1-f4028906f73f.ipa",
-      "size": 13495981
     },
     {
       "name": "PixAP",
@@ -9358,116 +9574,6 @@
       "size": 74406387
     },
     {
-      "name": "Venera",
-      "bundleIdentifier": "io.github.kyosee.venera",
-      "developerName": "Kyosee",
-      "subtitle": "A cross-platform manga/comic reader",
-      "localizedDescription": "Venera is a cross-platform manga/comic reader.\n\nSource: Venera",
-      "iconURL": "https://raw.githubusercontent.com/Kyosee/venera/master/assets/app_icon.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "3.0.6",
-          "buildVersion": "272",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- On Windows, turn on “Portable mode” in Settings → Downloads & storage → Storage locations to keep your data in the app folder. It’s off by default. Choose “Copy existing data” or “Start fresh” the first time, then fully quit and reopen VeneraX. (#419)\n- Select multiple titles in Local comics and choose More → Add to collection to add them to a new or existing collection. Titles already in the collection are skipped. (#421)\n- Settings → AI Translation → More settings → Advanced translation settings → Local OCR acceleration defaults to “Automatic”. It uses acceleration only when text detection is faster on your device and the results match. You can also choose “CPU only” or another available mode and see which modes were used last time.\n- Under Local OCR acceleration, Windows x64 users can download DirectML or CUDA, and Linux x64 users can download CUDA. Select an available mode after installation.\n- With “Image actions” selected, supported phones and tablets vibrate briefly when you can lift your finger. This is on by default. To turn it off, go to Settings → Reading settings → Gesture settings and disable “Vibrate on image long press”.\n\n### Changed\n- Paste a library URL into “Add comic source” under Settings → Browsing & filters → Comic Source to save it automatically. Libraries with matching names get a number. Open “Source Libraries” to choose which sources to add. (#414)\n- With “Long press action” set to the default “Image actions”, hold an image for about 0.7 seconds and lift your finger to open the menu. You can still swipe to turn the page after the vibration.\n- Multi-select now shows a labeled count. On narrow screens, Local comics, History and Read later move “Deselect” and “Invert Selection” into “More” to keep the count visible.\n\n### Fixed\n- Fixed a problem that prevented the web sign-in window for some comic sources from opening on Windows with a manual proxy. (#418)\n- Fixed a possible crash when switching between pages with sliders on Windows. (#420)\n- Fixed buttons wrapping and shifting the reading history on the comic details page as pre-translation progress changed. (#417)\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.5...v3.0.6",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-ios-3.0.6%2B272.ipa",
-          "size": 41394628,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.5",
-          "buildVersion": "271",
-          "date": "2026-12-12T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- Open Settings → About & help → Version and updates → Changelog to read notes for your installed version offline. Select the version at the top to browse earlier stable releases.\n- With AI translation enabled, long-press Pre-translate on the comic details page, open Glossary and tap the import button at the top to import terms from another comic or a file. Comics can also share a glossary to keep names and terminology consistent. (#405)\n- When creating a favorites folder, Folder position defaults to First at this level. You can choose Last at this level or, in local favorites, place it after the selected folder at the same level. (#407)\n\n### Changed\n- Each glossary can store and search up to 10,000 terms. Each translation uses only terms found in the original text, up to 80 at a time. (#405)\n- Android no longer unpacks an entire large comic archive to internal storage before import. You can follow extraction, copying and library progress, and importing to SD cards is more reliable. (#409)\n- On iPhone and iPad, use Local → Import → Import files to select multiple PDFs or comic archives at once. Successfully imported comics stay in your library even if other files fail. (#410)\n- Clearer messages explain how to retry when a source is temporarily unavailable or a page cannot be displayed. (#402)\n\n### Fixed\n- Fixed resuming from history opening the wrong chapter after chapters were inserted, reordered or regrouped. If the original chapter cannot be found, your progress is preserved and you can choose another chapter. (#408)\n- Fixed a blank, unresponsive screen after signing in to a comic source through its website. (#404)\n- Fixed PDF volumes being skipped when importing a ZIP or folder. Each PDF is added as a separate comic. Folder selection on iPad has also been improved. (#410)\n- Fixed the chapter list sometimes failing to display after chapter groups changed.\n- Fixed repeated loading when continuous reading reached an empty chapter. You can now retry directly.\n- Fixed some local comic covers not appearing in history or on the details page.\n- Fixed excess space below comic titles on phones that left less room for other comic details.\n- Settings → Appearance & layout now shows Layout and navigation directly, so you can find Home Page Layout and related options without searching.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.4...v3.0.5",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.5/VeneraX-ios-3.0.5%2B271.ipa",
-          "size": 41342090,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.4",
-          "buildVersion": "270",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- The reader's new image menu lets you collect or uncollect an image, save it, favorite the comic, or download its chapter. Under Reading settings → Long press action, Image actions is the default; you can also choose Zoom image or Not enable. Desktop users can right-click to open the menu and copy the image. (#395)\n- Retranslate just the current page from the top-bar More menu or by holding the original/translated image toggle. (#396)\n- Choose how each source checks for updates: expand the source on the Comic Source page, then set Update detection method to By update time (the default) or By new chapters. Each source uses only the selected method. Chapter comparison detects newly added chapters and works with complete catalogs and stable chapter IDs even when update dates are unreliable, without changing source scripts. The first check after switching methods records a starting point without reporting existing chapters as new. (#400)\n- When a downloaded chapter cannot be read, download it again directly from the reader. The reader refreshes after a successful download and keeps your reading position. (#402)\n\n### Changed\n- Settings → Sync & data is now organized into WebDAV Sync, Sync preferences, and Data import & export. Sync Local Comic Images has moved to Sync preferences and is off by default; enable Sync Local Comics first to choose whether to sync image files. WebDAV connection status, sync progress, and results are also clearer.\n- Unified dialog and message styles for more consistent feedback when managing favorites, reading, and changing settings.\n- Simplified and Traditional Chinese conversion now runs locally, with improved Traditional-to-Simplified word conversion and better preservation of the original lines and columns. (#401)\n- When a data check fails during import, export, or WebDAV sync, the message identifies the affected data and explains the reason. (#398)\n\n### Fixed\n- Fixed source ID conflicts when importing or syncing some backups across devices, and added checks before import to reduce the risk of invalid data affecting local records. (#398)\n- Fixed backups sometimes missing recently saved records, improving automatic backups while reading. (#398)\n- Fixed the progress indicator remaining on screen after a manual export fails. The reason for the failure is now shown. (#398)\n- Fixed WebDAV uploads failing because custom covers were missing after syncing with older devices, and prevented incomplete covers from replacing existing originals.\n- Fixed favorites lists jumping to a different scroll position after a refresh or when returning to the list. (#394)\n- Improved wrapping of long comic titles and fixed text overflowing some lists and cards. (#397)\n- Fixed home-page covers occasionally losing their rounded corners after refreshing or changing images. (#399)\n- Fixed some vertical text, neighboring speech bubbles, and captions being mixed together or overlapping during translation. Areas with incomplete recognition or translations that do not fit keep their original text. (#401)\n- Fixed some downloads being marked complete despite missing pages, incomplete images, or invalid covers, and improved reliability when resuming paused downloads. (#402)\n- Fixed some completed actions accidentally closing another dialog or page.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.3...v3.0.4",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.4/VeneraX-ios-3.0.4%2B270.ipa",
-          "size": 41036114,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.3",
-          "buildVersion": "267",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n\n- Added support for AVIF comic images in online and offline reading, local folders, and CBZ archives. Animated AVIF images display only their first frame on some devices. (#393)\n- AVIF images are also supported in custom covers, reading widgets, and AI translation. (#393)\n- Added a desktop reader shortcut for AI translation. Press F8 by default to turn translation on or off for the current comic, with options to change or clear the binding in Settings. (#389)\n- Added a few little surprises for you to discover.\n\n### Changed\n\n- Improved text recognition performance for AI translation on Android, HarmonyOS, iOS, Windows, macOS, and Linux by reducing image processing time before recognition.\n\n### Fixed\n\n- Fixed Android incorrectly reporting \"Invalid comic\" when importing some local comic folders with similar names. (#387)\n- Fixed the number of comics available in Draw One's \"Local comics · All\" pool not matching the local library count. (#390)\n- Fixed vertical dialogue being laid out horizontally or shifted away from its original columns in cases such as Traditional-to-Simplified Chinese conversion. (#388)\n- Fixed Japanese long vowel marks being drawn in the wrong orientation in vertical dialogue. (#388)\n- Fixed small punctuation marks, such as ellipsis dots, remaining on plain speech bubble backgrounds after AI translation. (#388)\n- Fixed incomplete removal of dialogue near page edges while preserving panel borders. (#388)\n- Fixed Windows being unable to extract app update packages in some system environments.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.2...v3.0.3",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.3/VeneraX-ios-3.0.3%2B267.ipa",
-          "size": 40925901,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.2",
-          "buildVersion": "266",
-          "date": "2026-11-24T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n\n- The AI translation guide lets you compare an original page with its translation and walks you through any setup still needed for a comic.\n- See which blocking rules match a comic on its details page. (#383)\n- Random Comic Draw can now pick from your local library, including comics you haven’t added to favorites. (#384)\n- Choose a custom cover for an individual comic or a collection from its details page, and restore the default cover at any time. (#361)\n- Include custom covers in app backups and exported comic archives, with incremental WebDAV syncing to reduce repeated transfers. (#361)\n- Added a mobile \"Return to Home before exiting\" option, enabled by default. Back from another main tab returns to Home first; this can be turned off in Settings. (#243)\n- AI translation now offers \"All text\" and \"Dialogue only\" scopes, including separate settings for individual comics. (#365)\n- \"Dialogue only\" mode offers an optional dialogue detection model to help distinguish speech inside bubbles from text outside them. (#365)\n- When the current page has a translation and the reader is displaying the translated page, open More → View page translation to read or copy the text. (#365)\n- View model sources and license information offline in the app before downloading translation models. (#365)\n\n### Changed\n\n- Find downloaded models, custom source languages and the model library under Settings → AI Translation → Model Management. The library groups downloads into text detection, text recognition and optional enhancements, with the download source selector above the tabs.\n- All languages share one text detector. PP-OCRv5 mobile is still the default, and PP-OCRv6 small is available as an alternative. To read the detected text, choose the recognition model and dictionary for the source language.\n- \"Update Comics Info\" for a favorites folder can continue after its progress dialog is closed. View progress and results, or cancel the task, from the task center.\n- In-app update downloads now show the amount downloaded and the total package size for clearer progress.\n- Downloads of updates, models, and comic images now slow down when the device takes longer to write the data, reducing memory use.\n- Improved text removal during translation by repairing the original lettering more precisely, reducing damage to bubble outlines, background patterns, and artwork. (#365)\n- Switching between \"All text\" and \"Dialogue only\" reuses matching saved translations where possible to reduce repeated translation requests. (#365)\n\n### Fixed\n\n- Fixed batch comic archive imports sometimes failing after selecting a folder with the Android system file picker. (#386)\n- Fixed saving files to some cloud storage providers through the Android file picker.\n- Fixed comics with the same displayed author being separated when sorting the local library or search results by author. (#385)\n- Fixed single draws showing multiple card backs in Random Comic Draw.\n- Fixed the Recent Reading widget sometimes keeping a blank cover after the app went into the background. (#374)\n- Fixed reopening the app triggering another automatic update check too soon after a comic source failed. (#374)\n- Fixed a late translation service test result appearing after its dialog had been closed.\n- Fixed reinstalling a removed detector overriding the current detector selection.\n- Fixed quick horizontal swipes not reliably saving or unsaving the current image in vertical scrolling mode when swipe collection is enabled. (#349)\n- Fixed a possible crash when canceling network requests. (#349)\n- Fixed a possible Android crash when accessing authorized folders after a background task finishes. (#349)\n- Fixed Search, History, and Downloads continuing to show old comic titles after the source updates them. (#367)\n- Fixed favorites sometimes displaying a numeric ID instead of the correct title after opening a comic by its ID. (#375)\n- Fixed extra blank space at the bottom of the reader settings sidebar that prevented content from extending behind the gesture bar. (#349, #374)\n- Fixed some dense dialogue and vertical text being missed during recognition or translation. (#365)\n- Fixed translations overlapping between neighboring bubbles and long sentences not displaying fully. (#365)\n- Fixed an existing page translation being lost when a retry recognizes no text. (#365)\n- Fixed automatic comic update checks restarting shortly after cancellation. Canceling now defers them until the next check interval, while manual checks remain available. (#374)\n- Fixed scheduled comic update checks on HarmonyOS sometimes waiting until the app was reopened. Actual timing remains subject to the system's background management. (#374)\n- Fixed frequent notification sounds during real-time WebDAV syncing on HarmonyOS. (#349, #374)\n- Fixed pending reading progress not promptly attempting to sync when HarmonyOS moves the app to the background or locks the screen. (#374)\n- Fixed successful responses from some WebDAV servers being treated as failures and preventing sync from continuing. (#361)\n\n### Removed\n\n- Removed the unofficial PP-OCRv4 detector and Chinese / Latin recognition preset from the model library. Previously downloaded files can still be viewed or deleted under My models → Legacy model files.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.1...v3.0.2",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.2/VeneraX-ios-3.0.2%2B266.ipa",
-          "size": 40285175,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.1",
-          "buildVersion": "260",
-          "date": "2026-11-20T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n\n- Android can now schedule update checks in the background without opening the app; timing depends on the system's background restrictions. (#359)\n- Android and Windows now support smaller downloads for future updates when a matching incremental package is available. Updating from 3.0.0 to this version still requires a full package.\n- Re-translate an individual page while reading without re-translating the entire chapter. (#174)\n- Comic exports can now include translation data so saved translations can be used on another device.\n- The Tasks page now shows the download queue, including the current comic, progress and speed, with a shortcut to download management.\n- Manually importing a full app backup can restore WebDAV account details, followed folders and translation performance settings that have not been configured on this device. Sync backups continue to keep these settings separate on each device. (#349)\n- After an abnormal exit, preview, copy, save or share a diagnostic report to help report crashes and freezes. The report automatically masks recognized sensitive information, such as URLs, email addresses, WebDAV account details, passwords, cookies, access tokens, API keys, comic source names and personal details in file paths.\n- Repeated launch failures now open a recovery screen with options to start in safe mode, view a diagnostic report or try a normal launch.\n\n### Changed\n\n- Pre-translation and the translation library now share a chapter management page with search, status filters, progress and batch actions to start, pause, resume, cancel, re-translate or delete translations.\n- Translation chapters show known page totals and let you fetch missing totals. Page counts are retained when the corresponding translations are synced, imported or exported.\n- Local comics on the home page now follow the sort order selected in the local library. (#351)\n- Reading statistics now remember the last selected tab. (#350)\n- Download completion notifications on Android and HarmonyOS now open the local library so finished comics are easier to find.\n- Saved favorite images now show their chapter and can be viewed one chapter at a time. (#349)\n- Smoother local comic reading with two-page layouts, wide-page splitting and rapid page turns, with less stuttering during sync and home-screen widget updates. (#352, #355)\n- WebDAV real-time sync now groups reading progress from consecutive page turns into one upload. It tries to sync after about 15 seconds without further changes, or about 30 seconds after the first unsynced change if page turns continue. Leaving the reader saves the latest progress and attempts to sync it, reducing stuttering and data usage from frequent backup uploads.\n\n### Fixed\n\n- Fixed temporary image stretching, layout jumps and unstable reading positions when rotating the device. (#349)\n- Fixed tapping the page edge failing to open the previous chapter from the first page or the next chapter from the last page. (#349)\n- Fixed per-comic reading settings saved for the same local comic on another device not taking effect. Enabled settings on the current device still take priority. (#353)\n- Fixed unfinished pre-translation tasks losing their paused state or being unavailable to resume after restarting the app. (#189)\n- Fixed pages with incomplete translation replies being treated as finished. Missing translations can now be retried. (#155)\n- Fixed update checks and pre-translation being interrupted too soon after switching HarmonyOS to the background. (#349)\n- Fixed an earlier check causing a scheduled check at the configured daily time to be skipped. (#349)\n- Fixed long stalls when opening or returning to the app, or entering from a home-screen widget, while local comic folders were being read. (#349)\n- Fixed home-screen update widgets confusing unread comic counts with the results of the last check. (#349)\n- Fixed HarmonyOS home-screen widgets failing to show updated page numbers, chapters or covers. (#349)\n- Fixed repeated entries from widgets, launcher shortcuts or notifications stacking duplicate pages, and update-check shortcuts opening an incomplete version of the page. (#349)\n- Fixed image favorites failing after chapters were inserted, reordered or replaced. A prompt lets you view or manage images saved from an older chapter version. (#349)\n- Fixed Windows in-app updates potentially leaving an incomplete installation when files were locked.\n- Fixed card sizes and button positions jumping when switching modes in the random comic draw dialog. (#354)\n- Fixed the HarmonyOS startup icon shrinking unexpectedly and losing its rounded corners. (#349)\n- Fixed iOS home-screen widgets potentially failing to read app data after the app was re-signed. (#349)\n- Fixed network error logs including response cookies, reducing the risk of exposing login information in exported logs.\n\n### Removed\n\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.0...v3.0.1",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.1/VeneraX-ios-3.0.1%2B260.ipa",
-          "size": 39632748,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.0",
-          "buildVersion": "258",
-          "date": "2026-11-15T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- Added a HarmonyOS version with two packages: ARM64 for phones and x64 for the emulator. The packages are unsigned, so you need to sign them yourself before installing (#296).\n- Added Recent reading, Following, New updates and Local comics widgets for Android, HarmonyOS (service cards), iOS and macOS; whether they work on Apple platforms depends on how the app is signed and sideloaded (#338).\n- Long-press the app icon to jump to Favorites, Following, History or Search on Android, iOS and HarmonyOS; on Android and iOS, open the app once after updating for the shortcuts to appear (#346).\n- Added an optional adaptive reading mode that tells vertical-scroll comics from paged comics by their images and picks a suitable reading mode (#333).\n- Added a first-use guide that helps new users set up language, permissions, backup restore and WebDAV; existing users skip it.\n- Added a \"Clear reading progress when deleting a single history entry\" option; when enabled, deleting one history entry also clears its reading progress, while reading time statistics are kept (#341).\n\n### Changed\n- Redesigned reading statistics with recent, monthly, all-time and custom date ranges, a reading calendar and trends, and total reading time per comic (#332, #342).\n- Random picks now offer Single draw and Choose from three, with no duplicate comics in the same round.\n- Local comics can now open to details or start reading on tap, sort by file size, and let you choose separately whether deleting removes the comic files, favorites and history (#321).\n- The favorites dialog now lets you add to or remove from several folders in a row without closing after each change (#345).\n- The Auto Language Filters switch is replaced by choosing which comic sources the search language filter applies to, so sources that do not support the filter are not affected.\n- Importing comics now shows the current step, a progress bar and the comic being processed; if the import fails partway, comics already copied are still added to the library (#347).\n- Downloads now continue past individual unavailable pages, and you can retry the missing pages or keep what was downloaded.\n- Turning back from the first page of a chapter now goes to the previous chapter's comments page first, then its last page (#343).\n- The chapter comments page now supports the tap-to-turn areas.\n- Redesigned the update dialog for clearer release notes and download progress.\n- The Windows update window now uses the app's colors and shows installation progress.\n- The log page now supports search, filtering by level and tag, export, and keeps the previous run's logs to help troubleshoot problems.\n- Covers stay cached longer (90 days after they were last viewed), and pull-to-refresh on a comic's details page updates its cover (#332).\n- Translation model downloads can resume after an interruption when the server allows it, and failed downloads can be retried (#335).\n- Improved the settings layout: the sidebar search box stays visible, groups use a single column on wide screens, and history settings moved to Browsing & filters.\n- On desktop, Esc and the mouse Back button now go back one level at a time instead of jumping to the home page.\n- Improved browsing performance in large libraries, with less lag when opening lists and switching pages.\n- Backups leave out unnecessary content, so they take less space while keeping all personal data.\n- Updated the user agreement and disclaimer.\n\n### Fixed\n- Fixed tapping Previous chapter in continuous reading changing the title but still showing the current chapter (#340).\n- Fixed page turns and the saved reading position getting out of sync in right-to-left continuous reading.\n- Fixed duplicated, misplaced or briefly unsplit images when turning pages quickly with wide page splitting or two images in landscape (#337).\n- Fixed quick repeated right swipes, or a right swipe during the page-turn animation, accidentally going back in right-to-left reading (#344).\n- Fixed downloads getting stuck after request or cache errors.\n- Fixed duplicated chapters in local comics after downloading more chapters.\n- Fixed missing or duplicated chapters and pages after exporting and re-importing comic archives and CBZ files.\n- Fixed comic archive import and export paths when using an external directory on Android.\n- Fixed incorrect task states after a PDF export failed or was canceled.\n- Fixed favorite tags containing commas or quotes being split or altered.\n- Fixed cleared reading progress being written back by refreshes and similar actions.\n- Fixed history entries for local comics read on another device having no cover and failing to open (#348).\n- Fixed updates already read on another device being marked as new again (#336).\n- Fixed saving WebDAV settings running the initial sync twice (#335).\n- Fixed the app lock not staying locked when device authentication is unavailable.\n- Fixed Esc closing the app lock screen on desktop.\n- Fixed titles and covers being squeezed and cut off in Brief mode on phones; the action button next to the title has been removed (#331).\n\n### Removed\n- No features were removed in this release.\n\n**HarmonyOS installation and signing**: https://github.com/Kyosee/VeneraX/blob/v3.0.0/doc/harmonyos-testing.en.md\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.12...v3.0.0",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.0/VeneraX-ios-3.0.0%2B258.ipa",
-          "size": 39423677,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.12",
-          "buildVersion": "257",
-          "date": "2026-11-08T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- Added a Multi-Select button to the local favorites toolbar for organizing comics in bulk.\n- Added Read and Continue reading actions to comic menus so you can start reading or resume your last position directly.\n- Added an Actions button to detailed comic lists on mobile for opening a comic's menu with a tap.\n\n### Changed\n- Improved compatibility with iOS 27 and iPhone Duo, including full-screen layouts on the unfolded inner display.\n- Organized settings into 10 categories, with category navigation on the left on desktop and a category list on mobile.\n- Settings pages now show common options first, with further options such as page layout and gestures under More settings.\n- Improved settings layouts on large screens, made single options fill their row, and tightened mobile header spacing to reduce empty space and duplicate titles.\n- Settings now switch between one and two panes based on the available width, improving layouts on foldables, split-screen views and smaller desktop windows.\n- Enlarged desktop comic menu text and click targets, and grouped actions such as favorites and collections more clearly.\n- Mobile comic menus now open as bottom sheets that emphasize reading and show shortcuts and current states for favorites, read later and downloads.\n- Updated the English and Chinese guides with the new settings paths, search, reader sidebar and menu controls.\n\n### Fixed\n- Fixed overlapping and overflowing text in the reading settings sidebar on high-resolution windows.\n- Fixed secondary settings opening full screen from the reader sidebar; navigation and Back now stay inside the sidebar.\n- Fixed duplicate spacing along screen edges on some devices and cramped settings content in narrow windows.\n- Fixed keyboard navigation not becoming available immediately after opening a desktop menu.\n- Fixed some guide contents entries failing to jump to their sections.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.11...v2.3.12",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.12/VeneraX-ios-2.3.12%2B257.ipa",
-          "size": 39009856,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.11",
-          "buildVersion": "254",
-          "date": "2026-11-07T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- The reading settings sidebar now has a search box at the top. Search in your display language or English, then select a result to jump to the setting, including options inside collapsed groups.\n- Long-press the night mode button to adjust its intensity in a compact popup. Changes appear immediately and are saved automatically.\n- Long-press the auto page turning button to choose between turning pages and scrolling. Scrolling is available in continuous reading modes; a short press still starts or stops automatic reading.\n- Linux users can now download AppImage packages for x86_64 and ARM64, alongside the existing installation packages.\n\n### Changed\n- Settings sliders and the reading progress bar now use rounded handles and gradient tracks that follow the app's theme color.\n\n### Fixed\n- Fixed the reading progress slider occasionally jumping to the page before the one selected.\n- Fixed chapter comments not appearing at the end of chapters in continuous reading modes when Show Chapter Comments is enabled.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.10...v2.3.11",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.11/VeneraX-ios-2.3.11%2B254.ipa",
-          "size": 39064421,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "2.3.10",
-          "buildVersion": "253",
-          "date": "2026-11-06T00:00:00-05:00",
-          "localizedDescription": "## What's Changed\n\n### Added\n- \"Split wide pages\" now works in gallery modes too: a landscape page (usually two pages scanned as one) is cut down the middle and each half gets a screen of its own. Choose \"Right half first\" or \"Left half first\"; pick \"Right half first\" for comics read right to left. It applies only with one image per screen.\n- With two or more images per screen in gallery modes, a new \"Shift pages by one\" button in the reader's bottom bar helps when an extra single page in a chapter, such as a color page or an ad, throws every later two-page spread out of line. Tap it and the current screen shows only its first image, and the pages after it are paired again from the next screen. Tap \"Undo page shift\" on the same screen to undo it. Shifts are saved per chapter and synced with your other reading settings.\n- Added \"Export Translation Results\" under Data & Sync. The file holds only translated pages; open it with \"Import App Data\" on another device to add them without changing anything else there.\n- \"Skip Sync Items\" has a new \"Translation Results\" entry that keeps translations on this device only, out of WebDAV sync.\n\n### Changed\n- When translations sync over WebDAV, translations you delete on one device (a chapter's, a whole comic's, or all of them with \"Clear translation results\") are now deleted on your other devices too, instead of being synced back.\n- With WebDAV sync on, translations are uploaded automatically when a pre-translation finishes.\n\n### Fixed\n- Fixed re-translated pages not reaching other devices over WebDAV sync. When two devices both have a page's translation, the newer one is now kept.\n- Fixed some pages failing AI translation over and over while still spending API tokens: replies that took a long time were cut off midway.\n- Fixed image enhancement not applying in gallery modes with one image per screen, and \"Copy Image\" and \"Save Image\" in the right-click menu reporting \"No Image\" there.\n- Fixed comics matching a block rule missing from the Local and Translation Library pages (while still showing on the home page), so they couldn't be opened or deleted.\n- Fixed tapping a follow-updates, sync, import/export or download notification on Android sometimes only bringing the app forward without opening the matching page. Tapping one while reading now closes the reader first, keeping your progress.\n- Fixed the Linux deb and Arch packages failing to start because of missing libraries.\n\n### Removed\n- No features were removed in this release.\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v2.3.9...v2.3.10",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v2.3.10/VeneraX-ios-2.3.10%2B253.ipa",
-          "size": 39013148,
-          "minOSVersion": "15.1"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.6",
-      "versionDate": "2026-12-18T00:00:00-05:00",
-      "versionDescription": "## What's Changed\n\n### Added\n- On Windows, turn on “Portable mode” in Settings → Downloads & storage → Storage locations to keep your data in the app folder. It’s off by default. Choose “Copy existing data” or “Start fresh” the first time, then fully quit and reopen VeneraX. (#419)\n- Select multiple titles in Local comics and choose More → Add to collection to add them to a new or existing collection. Titles already in the collection are skipped. (#421)\n- Settings → AI Translation → More settings → Advanced translation settings → Local OCR acceleration defaults to “Automatic”. It uses acceleration only when text detection is faster on your device and the results match. You can also choose “CPU only” or another available mode and see which modes were used last time.\n- Under Local OCR acceleration, Windows x64 users can download DirectML or CUDA, and Linux x64 users can download CUDA. Select an available mode after installation.\n- With “Image actions” selected, supported phones and tablets vibrate briefly when you can lift your finger. This is on by default. To turn it off, go to Settings → Reading settings → Gesture settings and disable “Vibrate on image long press”.\n\n### Changed\n- Paste a library URL into “Add comic source” under Settings → Browsing & filters → Comic Source to save it automatically. Libraries with matching names get a number. Open “Source Libraries” to choose which sources to add. (#414)\n- With “Long press action” set to the default “Image actions”, hold an image for about 0.7 seconds and lift your finger to open the menu. You can still swipe to turn the page after the vibration.\n- Multi-select now shows a labeled count. On narrow screens, Local comics, History and Read later move “Deselect” and “Invert Selection” into “More” to keep the count visible.\n\n### Fixed\n- Fixed a problem that prevented the web sign-in window for some comic sources from opening on Windows with a manual proxy. (#418)\n- Fixed a possible crash when switching between pages with sliders on Windows. (#420)\n- Fixed buttons wrapping and shifting the reading history on the comic details page as pre-translation progress changed. (#417)\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.5...v3.0.6",
-      "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-ios-3.0.6%2B272.ipa",
-      "size": 41394628
-    },
-    {
       "name": "Reticulum",
       "bundleIdentifier": "io.github.thatsfguy.reticulum.ios",
       "developerName": "thatSFguy",
@@ -10518,104 +10624,6 @@
       "versionDescription": "• Twitch updated to v32.5\n• TwitchAdBlock updated to v0.1.35",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.5.+.TwitchAdBlock.v0.1.35.ipa",
       "size": 199795441
-    },
-    {
-      "name": "iRAM-Plus",
-      "bundleIdentifier": "novadev.iram-plus",
-      "developerName": "NexSideloading",
-      "localizedDescription": "iRAM-Plus\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/novadev.iram-plus-db09912d8043.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.3.2",
-          "buildVersion": "8",
-          "date": "2026-12-15T22:06:52-05:00",
-          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
-          "size": 4678509,
-          "sha256": "d10535f25e762cf3851818789abe8839d9e6c4c3c57913b8e3cdd907cf2fc6e1"
-        },
-        {
-          "version": "1.3.1",
-          "buildVersion": "7",
-          "date": "2026-10-24T00:25:35-04:00",
-          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
-          "size": 4562979,
-          "sha256": "db09912d80437f977af16e618f0a4fed768d14c790da19e4099e2c344ea46ca2"
-        },
-        {
-          "version": "52b4a7716b52367423aa5b7b8e0b5b23689c274d",
-          "buildVersion": "7",
-          "date": "2026-10-24T00:18:53-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-52b4a7716b52367423aa5b7b8e0b5b23689c274d-db09912d8043.ipa",
-          "size": 4562979,
-          "sha256": "db09912d80437f977af16e618f0a4fed768d14c790da19e4099e2c344ea46ca2"
-        },
-        {
-          "version": "891adbf8dc5c9d8de5a431173ecf7bc4ee7daec3",
-          "buildVersion": "7",
-          "date": "2026-09-18T19:37:02-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-891adbf8dc5c9d8de5a431173ecf7bc4ee7daec3-a705770ebde1.ipa",
-          "size": 4561710,
-          "sha256": "a705770ebde1d788021af37c30be1d976f4e38f11f673825b143efaa6419d8ac"
-        },
-        {
-          "version": "v1.3.2-experimental-2fa-methods",
-          "buildVersion": "7",
-          "date": "2026-09-17T18:30:37-04:00",
-          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2-experimental-2fa-methods/iRAM-Plus.ipa",
-          "size": 4822443,
-          "sha256": "a20210b7b9319fed2eaa9f6222957322faee700bc52aef8a95c138c5d33535dc"
-        },
-        {
-          "version": "3b53619112aee7d1341f50104c61e1d95f47cd9e",
-          "buildVersion": "7",
-          "date": "2026-09-17T18:17:50-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-3b53619112aee7d1341f50104c61e1d95f47cd9e-a20210b7b931.ipa",
-          "size": 4822443,
-          "sha256": "a20210b7b9319fed2eaa9f6222957322faee700bc52aef8a95c138c5d33535dc"
-        },
-        {
-          "version": "v1.3.0",
-          "buildVersion": "6",
-          "date": "2026-09-12T23:52:21-04:00",
-          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.0/iRAM-Plus.ipa",
-          "size": 4556375,
-          "sha256": "f660d6d411aa54619b4a509970c64a0a03cfb5b3623836946a85bb0fa7d1dd63"
-        },
-        {
-          "version": "be183825b986d549daac0eef7fab0c696093f4da",
-          "buildVersion": "6",
-          "date": "2026-09-12T23:46:20-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-be183825b986d549daac0eef7fab0c696093f4da-f660d6d411aa.ipa",
-          "size": 4556375,
-          "sha256": "f660d6d411aa54619b4a509970c64a0a03cfb5b3623836946a85bb0fa7d1dd63"
-        },
-        {
-          "version": "11b1aa5d597c690b5d571f000add9daaec39d1b8",
-          "buildVersion": "6",
-          "date": "2026-09-12T22:50:55-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-11b1aa5d597c690b5d571f000add9daaec39d1b8-e8d2775322c3.ipa",
-          "size": 4544510,
-          "sha256": "e8d2775322c3cd37ba1dc74b57c2e424cb25d46420f1bd95c62616ef85efaa72"
-        },
-        {
-          "version": "d02c3fc84bd622e7431b699d839a88b957fa5976",
-          "buildVersion": "6",
-          "date": "2026-09-12T02:30:41-04:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-8ed085db26c2e1c1543e4527b0f8ee1a-d02c3fc84bd622e7431b699d839a88b957fa5976-f5cac8c36995.ipa",
-          "size": 2877216,
-          "sha256": "f5cac8c36995a492e58b6941053aa57713d56b52bca963806431638654fcf620"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.3.2",
-      "versionDate": "2026-12-15T22:06:52-05:00",
-      "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
-      "size": 4678509
     },
     {
       "name": "StikDebug",

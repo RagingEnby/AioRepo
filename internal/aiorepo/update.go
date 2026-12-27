@@ -37,7 +37,7 @@ func runUpdate(ctx context.Context) error {
 	}
 
 	f := fetch.New()
-	urls, err := repoURLs(ctx, f)
+	urls, err := repoURLs(ctx, f, cache, now)
 	if err != nil {
 		return err
 	}

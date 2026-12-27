@@ -10,6 +10,7 @@ import (
 	"os"
 	"sort"
 	"strings"
+	"time"
 
 	"github.com/RagingEnby/AioRepo/internal/fetch"
 )
@@ -30,22 +31,39 @@ type sourceURL struct {
 	Tier int
 }
 
-// repoURLs gathers source URLs from urls.txt and appdb, drops dead ones, and
-// removes duplicates. A URL in both lists keeps its urls.txt tier.
-// The result is sorted by tier and then URL so runs are reproducible.
-func repoURLs(ctx context.Context, f *fetch.Client) ([]sourceURL, error) {
+// repoURLs gathers the source URLs to scrape from urls.txt and appdb.
+func repoURLs(ctx context.Context, f *fetch.Client, cache *diskCache, now time.Time) ([]sourceURL, error) {
 	dead, err := readURLFileOptional(deadFile)
 	if err != nil {
 		return nil, err
 	}
+	rejected, err := readURLFileOptional(rejectedFile)
+	if err != nil {
+		return nil, err
+	}
+	manual, err := readURLFile(manualFile)
+	if err != nil {
+		return nil, err
+	}
+	found, err := appdbRepos(ctx, f, cache, appdbURL, now)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "warning: appdb: %v (%d cached urls used)\n", err, len(found))
+	}
+	fmt.Printf("%s: %d urls\nappdb: %d urls\n", manualFile, len(manual), len(found))
+	return combineURLs(manual, found, dead, rejected), nil
+}
+
+// combineURLs drops dead URLs and duplicates. A URL in both lists keeps its
+// urls.txt tier. Rejected URLs are dropped from found only, so one can still be
+// added to urls.txt by hand. The result is sorted by tier and then URL so runs
+// are reproducible.
+func combineURLs(manual, found, dead, rejected []string) []sourceURL {
 	skip := map[string]bool{}
 	for _, u := range dead {
 		skip[normalizeURL(u)] = true
 	}
-
 	var out []sourceURL
-	add := func(origin string, tier int, urls []string) {
-		fmt.Printf("%s: %d urls\n", origin, len(urls))
+	add := func(tier int, urls []string) {
 		for _, u := range urls {
 			u = strings.TrimSpace(u)
 			if key := normalizeURL(u); u != "" && !skip[key] {
@@ -54,16 +72,11 @@ func repoURLs(ctx context.Context, f *fetch.Client) ([]sourceURL, error) {
 			}
 		}
 	}
-	manual, err := readURLFile(manualFile)
-	if err != nil {
-		return nil, err
+	add(tierManual, manual)
+	for _, u := range rejected {
+		skip[normalizeURL(u)] = true
 	}
-	add(manualFile, tierManual, manual)
-	if found, err := appdbRepos(ctx, f); err != nil {
-		fmt.Fprintf(os.Stderr, "warning: appdb: %v\n", err)
-	} else {
-		add("appdb", tierFound, found)
-	}
+	add(tierFound, found)
 
 	sort.Slice(out, func(i, j int) bool {
 		if out[i].Tier != out[j].Tier {
@@ -71,21 +84,45 @@ func repoURLs(ctx context.Context, f *fetch.Client) ([]sourceURL, error) {
 		}
 		return out[i].URL < out[j].URL
 	})
-	return out, nil
+	return out
 }
 
-func appdbRepos(ctx context.Context, f *fetch.Client) ([]string, error) {
-	resp, err := f.Get(ctx, "https://api.dbservices.to/v1.7/get_repos/?lang=en&lt=&st=&is_public=1&brand=appdb", fetch.Options{})
-	if err != nil {
+const appdbURL = "https://api.dbservices.to/v1.7/get_repos/?lang=en&lt=&st=&is_public=1&brand=appdb"
+
+// appdbRepos returns appdb's list of sources. Most apps in repo.json come from
+// it, so when it cannot be loaded the last good list is returned with the
+// error.
+func appdbRepos(ctx context.Context, f *fetch.Client, cache *diskCache, listURL string, now time.Time) ([]string, error) {
+	key := normalizeURL(listURL)
+	resp, err := f.Get(ctx, listURL, fetch.Options{})
+	if err == nil {
+		var urls []string
+		if urls, err = parseAppdb(resp.Body); err == nil {
+			if cerr := cache.success(key, resp.Body, "", "", now); cerr != nil {
+				fmt.Println("cache write failed for appdb", cerr)
+			}
+			return urls, nil
+		}
+	}
+	old, cerr := cache.body(key)
+	if cerr != nil {
 		return nil, err
 	}
+	urls, _ := parseAppdb(old)
+	return urls, err
+}
+
+func parseAppdb(body []byte) ([]string, error) {
 	var data struct {
 		Data []struct {
 			URL string `json:"url"`
 		} `json:"data"`
 	}
-	if err := json.Unmarshal(resp.Body, &data); err != nil {
+	if err := json.Unmarshal(body, &data); err != nil {
 		return nil, err
+	}
+	if len(data.Data) == 0 {
+		return nil, errors.New("the list is empty")
 	}
 	urls := make([]string, 0, len(data.Data))
 	for _, d := range data.Data {

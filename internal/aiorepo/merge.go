@@ -20,9 +20,10 @@ const maxVersions = 10
 //     version is newer, or
 //   - its tier is higher, its newest version is newer, and the developer
 //     name matches, so a low-trust source can update an app but not take it
-//     over.
+//     over. The app keeps its first tier, so the next copy is held to the same
+//     rule.
 //
-// The pick then gains the versions of every other copy by the same
+// The pick then gains the versions it lacks from every other copy by the same
 // developer, so users can roll back to builds that only one mirror still
 // lists. Apps matching block are dropped.
 func mergeApps(results []*sourceResult, block, spam ruleSet) (mainApps, spamApps []*App) {
@@ -31,6 +32,7 @@ func mergeApps(results []*sourceResult, block, spam ruleSet) (mainApps, spamApps
 		spam     bool
 	}
 	type group struct {
+		tier   int // the lowest tier that has the app
 		pick   *App
 		copies []*App
 	}
@@ -45,19 +47,19 @@ func mergeApps(results []*sourceResult, block, spam ruleSet) (mainApps, spamApps
 				continue
 			}
 			app.sourceName = r.Parsed.Name
-			app.tier = r.Tier
+			app.sourceURL = r.URL
 			if block.match(app) {
 				continue
 			}
 			k := key{app.BundleIdentifier, spam.match(app)}
 			g, ok := groups[k]
 			if !ok {
-				groups[k] = &group{pick: app, copies: []*App{app}}
+				groups[k] = &group{tier: r.Tier, pick: app, copies: []*App{app}}
 				order = append(order, k)
 				continue
 			}
 			g.copies = append(g.copies, app)
-			if replaces(app, g.pick) {
+			if replaces(app, g.pick, r.Tier == g.tier) {
 				g.pick = app
 			}
 		}
@@ -66,9 +68,20 @@ func mergeApps(results []*sourceResult, block, spam ruleSet) (mainApps, spamApps
 	for _, k := range order {
 		g := groups[k]
 		app := g.pick
+		have := map[string]bool{}
+		for _, v := range app.Versions {
+			have[v.Version] = true
+		}
+		// Copies are in tier order, so the most trusted one supplies a version.
 		for _, c := range g.copies {
-			if c != app && sameDeveloper(c, app) {
-				app.Versions = append(app.Versions, c.Versions...)
+			if c == app || !sameDeveloper(c, app) && !sameListing(c, app) {
+				continue
+			}
+			for _, v := range c.Versions {
+				if !have[v.Version] {
+					have[v.Version] = true
+					app.Versions = append(app.Versions, v)
+				}
 			}
 		}
 		app.Versions = dedupeVersions(app.Versions)
@@ -85,12 +98,12 @@ func mergeApps(results []*sourceResult, block, spam ruleSet) (mainApps, spamApps
 	return mainApps, spamApps
 }
 
-func replaces(c, cur *App) bool {
+func replaces(c, cur *App, sameTier bool) bool {
 	switch {
-	case c.tier == cur.tier && c.undated != cur.undated:
+	case sameTier && c.undated != cur.undated:
 		// A real date beats a first-seen date at the same tier.
 		return !c.undated
-	case c.tier == cur.tier:
+	case sameTier:
 		return c.lastUpdated().After(cur.lastUpdated())
 	default:
 		return c.lastUpdated().After(cur.lastUpdated()) && sameDeveloper(c, cur)
@@ -99,6 +112,12 @@ func replaces(c, cur *App) bool {
 
 func sameDeveloper(a, b *App) bool {
 	return !strings.EqualFold(a.DeveloperName, "unknown") && strings.EqualFold(a.DeveloperName, b.DeveloperName)
+}
+
+// sameListing reports whether one source lists the same app twice. Some
+// (AppTesters) list each version as its own app and name no developer.
+func sameListing(a, b *App) bool {
+	return a.sourceURL == b.sourceURL && a.Name == b.Name && strings.EqualFold(a.DeveloperName, b.DeveloperName)
 }
 
 // syncLegacy copies the newest version into the legacy app-level fields.

@@ -1,6 +1,6 @@
 # Sources turned down during security audits. Each line is a URL
 # with a "# reason" comment above it. They are never added to urls.txt, and
-# later searches and the audit queue skip them. appdb may still list some.
+# later searches and the audit queue skip them, even when appdb lists them.
 
 # duplicate of the JHenTai manifest already in urls.txt.
 https://raw.githubusercontent.com/jiangtian616/JHenTai/HEAD/altsource/AltSource.json

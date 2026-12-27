@@ -148,6 +148,74 @@ func TestMergeBlockAndCap(t *testing.T) {
 	}
 }
 
+func TestMergeNoTakeoverAfterUpdate(t *testing.T) {
+	got, _ := mergeApps([]*sourceResult{
+		result(tierManual, "manual", testApp("com.x", "Dev", "1.0", "2024-01-01T00:00:00Z")),
+		result(tierFound, "a", testApp("com.x", "Dev", "1.1", "2024-06-01T00:00:00Z")),
+		result(tierFound, "b", testApp("com.x", "Someone", "9.0", "2025-01-01T00:00:00Z")),
+	}, nil, nil)
+	if len(got) != 1 || got[0].DeveloperName != "Dev" || got[0].Version != "1.1" || len(got[0].Versions) != 2 {
+		t.Errorf("got %+v, want Dev 1.1 with 2 versions", got[0])
+	}
+}
+
+func TestMergeKeepsPickedDownload(t *testing.T) {
+	official := testApp("com.x", "Dev", "2", "2024-03-01T00:00:00Z")
+	own := &Version{Version: "1", Date: "2024-01-01T00:00:00Z", DownloadURL: "https://official/1.ipa"}
+	official.Versions = append(official.Versions, own)
+	mirror := testApp("com.x", "Dev", "1", "2024-02-01T00:00:00Z")
+	got, _ := mergeApps([]*sourceResult{result(tierManual, "m", official), result(tierFound, "f", mirror)}, nil, nil)
+	if len(got) != 1 || len(got[0].Versions) != 2 || got[0].Versions[1] != own {
+		t.Errorf("the mirror replaced the official download: %+v", got[0].Versions)
+	}
+}
+
+func TestMergeRepeatedListing(t *testing.T) {
+	v := func(name, version string) *App {
+		a := testApp("com.x", "Unknown", version, "2024-0"+version+"-01T00:00:00Z")
+		a.Name = name
+		return a
+	}
+	got, _ := mergeApps([]*sourceResult{
+		result(tierFound, "a", v("X", "1"), v("X", "3"), v("X Mod", "2")),
+		result(tierFound, "b", v("X", "2")),
+	}, nil, nil)
+	var versions []string
+	for _, v := range got[0].Versions {
+		versions = append(versions, v.Version)
+	}
+	if !reflect.DeepEqual(versions, []string{"3", "1"}) {
+		t.Errorf("versions = %v, want only source a's own X entries", versions)
+	}
+}
+
+func TestCombineURLs(t *testing.T) {
+	got := combineURLs(
+		[]string{"https://b.com/", "https://byhand.com", "https://dead.com"},
+		[]string{"https://b.com", "https://a.com", "https://bad.com", "https://byhand.com", "https://dead.com"},
+		[]string{"https://dead.com"}, []string{"https://bad.com", "https://byhand.com"})
+	want := []sourceURL{{"https://b.com/", tierManual}, {"https://byhand.com", tierManual}, {"https://a.com", tierFound}}
+	if !reflect.DeepEqual(got, want) {
+		t.Errorf("got %v, want %v", got, want)
+	}
+}
+
+func TestAppdbFallsBackToLastList(t *testing.T) {
+	body := `{"data": [{"url": "https://a.com"}]}`
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) { w.Write([]byte(body)) }))
+	defer srv.Close()
+	cache, err := loadCache(t.TempDir())
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, body = range []string{body, `{"data": []}`, "not json"} {
+		got, err := appdbRepos(context.Background(), fetch.New(), cache, srv.URL, testNow)
+		if !reflect.DeepEqual(got, []string{"https://a.com"}) || (err == nil) != strings.Contains(body, "a.com") {
+			t.Errorf("reply %s: got %v, %v", body, got, err)
+		}
+	}
+}
+
 func TestMergeKeepsCleanAppBesideSpamCopy(t *testing.T) {
 	spam, err := parseRules("subtitle prefix Injected with")
 	if err != nil {
@@ -238,7 +306,7 @@ func TestDatedCopyBeatsScarletCopy(t *testing.T) {
 	scarlet := testApp("com.x", "D", "2", "2026-06-01T00:00:00Z")
 	scarlet.undated = true
 	dated := testApp("com.x", "D", "1", "2026-01-01T00:00:00Z")
-	if !replaces(dated, scarlet) || replaces(scarlet, dated) {
+	if !replaces(dated, scarlet, true) || replaces(scarlet, dated, true) {
 		t.Error("the dated copy must win in either order")
 	}
 }

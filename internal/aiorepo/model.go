@@ -44,7 +44,7 @@ type App struct {
 	// Not written. Used for filtering and deduplication.
 	isPAL      bool
 	sourceName string
-	tier       int
+	sourceURL  string
 	undated    bool // dates come from first sighting, not the source
 }
 

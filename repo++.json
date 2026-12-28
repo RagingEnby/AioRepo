@@ -1,12 +1,608 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/27/26 23:59] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/28/26 10:43] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Terminus",
+      "bundleIdentifier": "com.0xjohnny.Terminus",
+      "developerName": "Revealer-team",
+      "subtitle": "Terminus uses the Apple Neural Engine (ANE) to establish kernel access on iOS 27.0 through 27.2.1. It derives",
+      "localizedDescription": "Terminus uses the Apple Neural Engine (ANE) to establish kernel access on iOS 27.0 through 27.2.1. It derives addresses from the exact kernelcache and selects a carrier from the live ANE architecture. Compatible targets create one persistent socket, so later reads and writes load no ANE models. Terminus has no runtime device-profile table or dependency on another kernel-access project. iOS 26.x and iOS 18.x are not susceptible to this bug.\n\nDevice support\n\nTerminus checks support from the exact kernelcache and the live ANE hardware description at runtime. The following device/build pairs have completed separate hardware validation:\n\nDeviceiOS versionBuildiPad mini (A17 Pro, iPad16,1)27.2.124B156iPhone 11 (iPhone12,1)27.2.124B156iPhone 11 Pro (iPhone12,3)27.2.124B156iPhone 11 Pro Max (iPhone12,5)27.2.124B156iPhone SE (2nd generation, iPhone12,8)27.0.124A446iPhone SE (2nd generation, iPhone12,8)27.2.124B156iPhone 18 Pro (iPhone19,2)27.0.124A446iPhone Duo (iPhone19,4)27.124A94425\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.sidelix.vip/images/1798465175_7810.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T08:39:35-05:00",
+          "localizedDescription": "Terminus v1.0 (5.58 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/367/app_354_nabzclan_sidelix.ipa",
+          "size": 5855623,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0",
+      "versionDate": "2026-12-28T08:39:35-05:00",
+      "versionDescription": "Terminus v1.0 (5.58 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/367/app_354_nabzclan_sidelix.ipa",
+      "size": 5855623
+    },
+    {
+      "name": "FilzaJailed27",
+      "bundleIdentifier": "com.34306.filza5",
+      "developerName": "Huy Nguye",
+      "subtitle": "FilzaJailed27 - iOS 27 - iOS 27.2.1",
+      "localizedDescription": "FilzaJailed27 - iOS 27 - iOS 27.2.1\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.sidelix.vip/images/1798464791_1031.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "5.0.1",
+          "buildVersion": "8",
+          "date": "2026-12-28T08:33:11-05:00",
+          "localizedDescription": "FilzaJailed27 v5.0.1 (23.33 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/366/app_353_nabzclan_sidelix.ipa",
+          "size": 24463334,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Filza uses Face ID to authenticate",
+          "NSLocalNetworkUsageDescription": "Filza connects to file servers on your local network (SMB, SFTP, FTP, WebDAV) and finds Windows file shares by name.",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryAddUsageDescription": "To save photos and videos to photo library.",
+          "NSPhotoLibraryUsageDescription": "To save photos and videos to photo library."
+        }
+      },
+      "version": "5.0.1",
+      "versionDate": "2026-12-28T08:33:11-05:00",
+      "versionDescription": "FilzaJailed27 v5.0.1 (23.33 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/366/app_353_nabzclan_sidelix.ipa",
+      "size": 24463334
+    },
+    {
+      "name": "LEGO® Jurassic World™",
+      "bundleIdentifier": "com.wb.LEGOJurassicWorld",
+      "developerName": "Warner Bros.",
+      "subtitle": "Following the epic storylines of Jurassic Park, The Lost World: Jurassic Park and Jurassic Park III, as well a",
+      "localizedDescription": "Following the epic storylines of Jurassic Park, The Lost World: Jurassic Park and Jurassic Park III, as well as the global smash hit Jurassic World, LEGO Jurassic World™ is the first videogame where you can relive and experience all four colossal films. Reimagined in LEGO form and told in TT Games’ signature classic LEGO humor, this thrilling adventure recreates unforgettable scenes and action sequences from the films, allowing fans worldwide to play through key moments and giving them the opportunity to fully explore the expansive grounds of Isla Nublar and Isla Sorna.\n\nFEATURES\n\r\n-Relive key moments from all four Jurassic films: An adventure 65 million years in the making - now in classic LEGO brick fun!\n\r\n-Wreak havoc as LEGO dinosaurs: Choose from 16 dinosaurs, including the friendly Triceratops, deadly Raptor, vicious Compy and even the mighty T. rex.\n\r\n-Customize your own dinosaur collection: Collect LEGO amber and experiment with DNA to create completely original dinosaurs, like the Dilophosaurus rex.\n\r\n-Populate and explore Isla Nublar and Isla Sorna: Put your unique dinosaur creations in to paddocks as you complete special Free Play missions.\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.sidelix.vip/images/1798464646_9496.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646467888260.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646469320199.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646461912863.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646461186774.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.2.3",
+          "buildVersion": "2.2.12",
+          "date": "2026-12-28T08:30:46-05:00",
+          "localizedDescription": "LEGO® Jurassic World™ v2.2.3 (900.07 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/364/app_351_nabzclan_sidelix.ipa",
+          "size": 943786677,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "2.2.3",
+      "versionDate": "2026-12-28T08:30:46-05:00",
+      "versionDescription": "LEGO® Jurassic World™ v2.2.3 (900.07 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/364/app_351_nabzclan_sidelix.ipa",
+      "size": 943786677
+    },
+    {
+      "name": "Bring You Home",
+      "bundleIdentifier": "com.alikestudio.BYHgame",
+      "developerName": "Alike Studio",
+      "subtitle": "From the creators of Love You to Bits, Alike Studio presents BRING YOU HOME",
+      "localizedDescription": "From the creators of Love You to Bits, Alike Studio presents BRING YOU HOME\n\nBRING YOU HOME unravels the story of Polo, a humble alien hero who will traverse all kinds of worlds in a frenzied chase to rescue his kidnapped alien pet.\n\r\n\n\r\nBRING YOU HOME is a cute and accessible, purely visual, family-friendly puzzle adventure… with a twist in the gameplay. You don’t control the hero, you control the level ITSELF! How? Change and rearrange the pieces of every level to unveil the right path for Polo!\n\r\n\n\r\nWith this innovative mechanic, even failing can be fun! If poor Polo finds a deadly but hilarious fate, just go back in time and rewind the level.\n\r\n\n\r\nVenture into oodles of worlds stuffed with magical characters, bizarre surprises, and many treacherous dangers – all to catch the captors of your missing pet. Will you get to the bottom of this mystery?\n\r\n\n\r\nINVENTIVE\n\r\nExplore a mind-boggling game mechanic that allows you to control the environment around you!\n\r\n\n\r\nUNEXPECTED\n\r\nJump from world to world in dozens of levels all around the universe. You never know what’s gonna happen next!\n\r\n\n\r\nSILLY\n\r\nDiscover all the wacky pitfalls in every level – you don’t want to miss them!\n\r\n\n\r\nADORABLE\n\r\nFind and collect nostalgic pictures you took with your lovely pet! Oh, sweet memories…\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.sidelix.vip/images/1798464636_1096.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646365579581.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646363162705.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646363706922.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646369403161.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984646367192670.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "0.0.1",
+          "date": "2026-12-28T08:30:36-05:00",
+          "localizedDescription": "Bring You Home v1.0.1 (386.44 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/365/app_352_nabzclan_sidelix.ipa",
+          "size": 405215874,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Required by Apple",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryUsageDescription": "Required by Apple"
+        }
+      },
+      "version": "1.0.1",
+      "versionDate": "2026-12-28T08:30:36-05:00",
+      "versionDescription": "Bring You Home v1.0.1 (386.44 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/365/app_352_nabzclan_sidelix.ipa",
+      "size": 405215874
+    },
+    {
+      "name": "Sneaky Sasquatch (Apple Arcade)",
+      "bundleIdentifier": "com.rac7.SneakySasquatch",
+      "developerName": "RAC7 Games",
+      "subtitle": "** Apple Arcade Game of the Year Winner! ** Live the life of a Sasquatch and do regular everyday Sasquatch stu",
+      "localizedDescription": "** Apple Arcade Game of the Year Winner! ** Live the life of a Sasquatch and do regular everyday Sasquatch stuff like: - Sneak around campsites - Disguise yourself in human clothing - Eat food from unguarded coolers and picnic baskets - Play a quick 9 holes at the golf course - Adopt a lost dog and take care of it - Go fishing at the lake - Cook sausages on an engine block - Crush cars with a monster truck - Get chased around by the park ranger - Dig up buried treasure - Take a driving test and get your driver’s license - Shred some powder at the ski hill - Work as a doctor and diagnose patients with laboratory tests, X-rays, and an electrocardiogram - Buy, upgrade, and race vehicles at the...\n\n** Apple Arcade Game of the Year Winner! **\n\r\nLive the life of a Sasquatch and do regular everyday Sasquatch stuff like: \n\r\n- Sneak around campsites\n\r\n- Disguise yourself in human clothing\n\r\n- Eat food from unguarded coolers and picnic baskets \n\r\n- Play a quick 9 holes at the golf course\n\r\n- Adopt a lost dog and take care of it\n\r\n- Go fishing at the lake\n\r\n- Cook sausages on an engine block\n\r\n- Crush cars with a monster truck\n\r\n- Get chased around by the park ranger\n\r\n- Dig up buried treasure\n\r\n- Take a driving test and get your driver’s license\n\r\n- Shred some powder at the ski hill\n\r\n- Work as a doctor and diagnose patients with laboratory tests, X-rays, and an electrocardiogram\n\r\n- Buy, upgrade, and race vehicles at the racetrack\n\r\n- Get a team of ducks to build upgrades for your house\n\r\n- Rent an apartment in the nearby town\n\r\n- Get certified to operate a forklift and unload cargo ships\n\r\n- Work as an executive at a major corporation\n\r\n- Get a camera and fill up a photo album with memories\n\r\n- Work as a photographer at the local newspaper\n\r\n- Watch television from the comfort of your own home\n\r\n- Apply for a taxi license and drive people around\n\r\n- Work as a security guard at the local port and file paperwork\n\r\n- Have your disguises customized by a fashionable duck\n\r\n- Play virtual arcade games like 'Parking Master' and 'Arcade Simulator' to win big prizes\n\r\n- Take a ferry over to an island\n\r\n- Get a surfboard and shred some waves to impress the locals\n\r\n- Shop for furniture and have it shipped to your house via express delivery\n\r\n- Buy a boat and catch some saltwater fish in the ocean\n\r\n- Invest in a spaghetti-based business venture and revolutionize the industry\n\r\n- Go waterskiing, or take someone else waterskiing\n\r\n- Ride the bus, or drive people around as a bus driver for fun and profit\n\r\n- Carve pumpkins, go trick-or-treating, and celebrate Halloween\n\r\n- Compete in battle royale snowball fight events\n\r\n- Obtain highly accredited diplomas from late night television infomercials\n\r\n- Dig up dinosaur bones and make a T-Rex skeleton\n\r\n- Go scuba diving with your dog and explore sunken ships and pirate treasure\n\r\n- Accidentally irradiate patients while working at the hospital\n\r\n- Work as a police officer and write speeding tickets and other traffic violations\n\r\n- Explore the sewers and smell terrible afterwards\n\r\n- Modify your vehicles with rims, tires, and customizable parts\n\r\n- Race in motocross events and do 360 spins\n\r\n- Tend to a virtual camp fire and try not to burn the forest down\n\r\n- Buy a cell phone and take your calls on the road\n\r\n- Work as a delivery driver for a shipping company\n\r\n- Forage mushrooms in exchange for dynamite\n\r\n- Run a private campground on an island\n\r\n- Be a substitute ferry captain\n\r\n- Work as a crane operator while wearing night-vision goggles\n\r\n- Advertise on local billboards to make your business ventures more profitable\n\r\n- Play solitaire on your home computer\n\r\n- Play an arcade game about playing arcade games inside the arcade and discover its secrets\n\r\n- Take advantage of your computer's extended warranty and break it on purpose for a free replacement\n\r\n- Dance the day away by watching the music channel on your TV\n\r\n- Run an election campaign for mayor\n\r\n- Stock up on cellular phone minutes and call your human friends to hang out\n\r\n- Operate an exciting cargo elevator\n\r\n- Customize the nearby town to your liking\n\r\n- Pick out cool new outfits for all your human friends\n\r\n- Smooth the flow of traffic by raising speed limits and removing stop signs and traffic lights\n\r\n- Strap on some VR goggles and experience an alternate reality\n\r\n- Get a portable cassette tape player and rock out to your favorite in-game tunes\n\r\n- Work as a paramedic and save lives with your ambulance and gurney\n\r\n- Put out fires and save the town as a firefighter\n\r\n- And more!\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.sidelix.vip/images/1798464482_4302.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984644827858633.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984644824071540.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984644826626946.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984644823259197.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984644829945767.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984644831993915.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984644839269441.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.1.9",
+          "buildVersion": "1225",
+          "date": "2026-12-28T08:28:02-05:00",
+          "localizedDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.9 (324.05 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/363/app_300_nabzclan_sidelix.ipa",
+          "size": 339788904,
+          "minOSVersion": "10.0"
+        },
+        {
+          "version": "2.1.6",
+          "buildVersion": "1",
+          "date": "2026-12-19T21:08:35-05:00",
+          "localizedDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.6 (322.00 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/308/app_300_nabzclan_sidelix.ipa",
+          "size": 339788904,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryAddUsageDescription": "Save media to Photos",
+          "NSPhotoLibraryUsageDescription": "Save media to Photos"
+        }
+      },
+      "version": "2.1.9",
+      "versionDate": "2026-12-28T08:28:02-05:00",
+      "versionDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.9 (324.05 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/363/app_300_nabzclan_sidelix.ipa",
+      "size": 339788904
+    },
+    {
+      "name": "Geometry Dash",
+      "bundleIdentifier": "com.robtop.geometryjump",
+      "developerName": "RobTop Games AB",
+      "subtitle": "Jump and fly your way through danger in this rhythm-based action platformer!",
+      "localizedDescription": "Jump and fly your way through danger in this rhythm-based action platformer!\n\n\"Frustratingly wonderful\" - Kotaku\n\r\n\n\r\n\"Geometry Dash provides all of the challenge expected from an “impossible” game while also making it more accessible to newcomers.\"\n\r\n- 148Apps\n\r\n\n\r\n\"Geometry Dash is a fast-paced platformer that will leave you screaming in frustration, but you’ll keep coming back for more.\"\n\r\n- AppAdvice\n\r\n\n\r\nPrepare for a near impossible challenge in the world of Geometry Dash. Push your skills to the limit as you jump, fly and flip your way through dangerous passages and spiky obstacles. \n\r\n\n\r\nSimple one touch game play with lots of levels that will keep you entertained for hours! \n\r\n\n\r\nGame Features \n\r\n• Rhythm-based Action Platforming! \n\r\n• Lots of levels with unique soundtracks! \n\r\n• Build and share your own levels using the level editor! \n\r\n• Unlock new icons and colors to customize your character! \n\r\n• Fly rockets, flip gravity and much more! \n\r\n• Use practice mode to sharpen your skills! \n\r\n• Game Center achievements with rewards!\n\r\n• Challenge yourself with the near impossible!\n\r\n\n\r\nFor more info visit GeometryDash.com\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.sidelix.vip/images/1798464387_1110.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643875028938.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643873039889.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643885845953.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643886617230.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.208",
+          "buildVersion": "2.2.0.8.0",
+          "date": "2026-12-28T08:26:27-05:00",
+          "localizedDescription": "Geometry Dash v2.208 (141.75 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/362/app_350_nabzclan_sidelix.ipa",
+          "size": 148637042,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "2.208",
+      "versionDate": "2026-12-28T08:26:27-05:00",
+      "versionDescription": "Geometry Dash v2.208 (141.75 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/362/app_350_nabzclan_sidelix.ipa",
+      "size": 148637042
+    },
+    {
+      "name": "Japanese Rural Life Adventure (Apple Arcade)",
+      "bundleIdentifier": "jp.gamestart.japaneserural",
+      "developerName": "GAME START LLC",
+      "subtitle": "\"Live in the Japanese countryside surrounded by nature.",
+      "localizedDescription": "\"Live in the Japanese countryside surrounded by nature.\n\nFix up an old house, make the yard nice, grow your own crops, and become self-sufficient. \n\r\n\n\r\nView the cherry blossoms in the spring;\n\r\nattend the festival in the summer;\n\r\neat roasted sweet potatoes in the fall; \n\r\nhear the temple bell ring in winter, and then it's time for the first shrine visit of the New Year.\n\r\n\n\r\n- Build a pond and raise varicolored carp.\n\r\n- Catch wild fish and bugs and take photos of other wildlife.\n\r\n- Observe various Japanese customs throughout the year.\n\r\n- Help the village head revive the community. \n\r\n- Buy a mountain and explore your new backyard.\"\n\nSource: Sidelix App Store",
+      "iconURL": "https://appstore.sidelix.vip/images/1798464326_9970.webp",
+      "tintColor": "#2ECC71",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643267745710.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643265363836.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643263516311.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643263624246.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643264842026.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643277008496.webp"
+          },
+          {
+            "imageURL": "https://appstore.sidelix.vip/screenshots/17984643277311931.webp"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.20.0",
+          "buildVersion": "2200",
+          "date": "2026-12-28T08:25:26-05:00",
+          "localizedDescription": "Japanese Rural Life Adventure (Apple Arcade) v1.20.0 (62.91 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/361/app_349_nabzclan_sidelix.ipa",
+          "size": 65961528,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothPeripheralUsageDescription": "This is required by third-party api.",
+          "NSCalendarsUsageDescription": "This is necessary in order to get the current time within the app.",
+          "NSCameraUsageDescription": "This is required for screen shot.",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryAddUsageDescription": "Save photos taken."
+        }
+      },
+      "version": "1.20.0",
+      "versionDate": "2026-12-28T08:25:26-05:00",
+      "versionDescription": "Japanese Rural Life Adventure (Apple Arcade) v1.20.0 (62.91 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/361/app_349_nabzclan_sidelix.ipa",
+      "size": 65961528
+    },
+    {
+      "name": "Analogue",
+      "bundleIdentifier": "Cristian-Teichner.Analogue",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/Cristian-Teichner.Analogue.png",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-28T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/Analogue_1.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 76108921
+        },
+        {
+          "version": "1.7",
+          "date": "2026-11-28T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Analogue_1.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 76072084
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-09-20T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-09-2026/Analogue_1.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 591313878
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-07-28T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-07-2026/Analogue_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 603895861
+        },
+        {
+          "version": "1.4.2",
+          "date": "2026-06-06T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-06-2026/Analogue_1.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 602895651
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-05-14T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-05-2026/Analogue_1.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 602484949
+        },
+        {
+          "version": "1.4",
+          "date": "2026-05-01T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-05-2026/Analogue_1.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 411014572
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-03-27T00:00:00-04:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-03-2026/Analogue_1.3.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 403573400
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.1",
+      "versionDate": "2026-12-28T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/Analogue_1.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 76108921
+    },
+    {
+      "name": "FindAir",
+      "bundleIdentifier": "co.airapps.finderbot",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.finderbot.png",
+      "versions": [
+        {
+          "version": "2026.12.3",
+          "date": "2026-12-28T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/FindAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 73048423
+        },
+        {
+          "version": "2026.11.12",
+          "date": "2026-12-16T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/FindAir_2026.11.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 69183526
+        },
+        {
+          "version": "2026.11.11",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/FindAir_2026.11.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 68285321
+        },
+        {
+          "version": "2026.11.9",
+          "date": "2026-11-22T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-11-2026/FindAir_2026.11.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 67854168
+        },
+        {
+          "version": "2026.11.4",
+          "date": "2026-11-17T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/FindAir_2026.11.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 66534704
+        },
+        {
+          "version": "2026.11.2",
+          "date": "2026-11-08T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-11-2026/FindAir_2026.11.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 65995162
+        },
+        {
+          "version": "2026.11.1",
+          "date": "2026-11-03T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-11-2026/FindAir_2026.11.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 65375886
+        },
+        {
+          "version": "2026.10.7",
+          "date": "2026-10-28T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/FindAir_2026.10.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 64979328
+        },
+        {
+          "version": "2026.10.5",
+          "date": "2026-10-23T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/FindAir_2026.10.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 67199445
+        },
+        {
+          "version": "2026.1.4",
+          "date": "2026-02-09T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-02-2026/FindAir_2026.1.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 78359164
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2026.12.3",
+      "versionDate": "2026-12-28T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/FindAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 73048423
+    },
+    {
+      "name": "CalculatorAir",
+      "bundleIdentifier": "com.CalculatorForiPad.InternetRocks",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
+      "versions": [
+        {
+          "version": "2026.12.3",
+          "date": "2026-12-28T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/CalculatorAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 72233285
+        },
+        {
+          "version": "2026.12.1",
+          "date": "2026-12-16T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/CalculatorAir_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 69493476
+        },
+        {
+          "version": "2026.11.11",
+          "date": "2026-12-10T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/CalculatorAir_2026.11.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 68916467
+        },
+        {
+          "version": "2026.11.10",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/CalculatorAir_2026.11.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 68321130
+        },
+        {
+          "version": "2026.11.8",
+          "date": "2026-11-22T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-11-2026/CalculatorAir_2026.11.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 68037403
+        },
+        {
+          "version": "2026.11.4",
+          "date": "2026-11-17T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/CalculatorAir_2026.11.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 67275671
+        },
+        {
+          "version": "2026.11.2",
+          "date": "2026-11-08T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-11-2026/CalculatorAir_2026.11.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 66888112
+        },
+        {
+          "version": "2026.10.14",
+          "date": "2026-11-03T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-11-2026/CalculatorAir_2026.10.14_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 66554225
+        },
+        {
+          "version": "2026.10.13",
+          "date": "2026-10-28T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/CalculatorAir_2026.10.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 66348306
+        },
+        {
+          "version": "2026.10.11",
+          "date": "2026-10-24T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/CalculatorAir_2026.10.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 66517245
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2026.12.3",
+      "versionDate": "2026-12-28T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/CalculatorAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 72233285
+    },
     {
       "name": "UnifiedDictionary",
       "bundleIdentifier": "com.bravolol.bravoLang.chineseDictionary",
@@ -16,7 +612,7 @@
       "versions": [
         {
           "version": "36.9",
-          "date": "2026-12-27T23:59:40-05:00",
+          "date": "2026-12-28T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/UnifiedDictionary_36.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 15077702
@@ -90,7 +686,7 @@
         "privacy": {}
       },
       "version": "36.9",
-      "versionDate": "2026-12-27T23:59:40-05:00",
+      "versionDate": "2026-12-28T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/UnifiedDictionary_36.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 15077702
@@ -104,7 +700,7 @@
       "versions": [
         {
           "version": "4.53.0",
-          "date": "2026-12-27T23:59:40-05:00",
+          "date": "2026-12-28T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/Action_4.53.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 119958163
@@ -178,7 +774,7 @@
         "privacy": {}
       },
       "version": "4.53.0",
-      "versionDate": "2026-12-27T23:59:40-05:00",
+      "versionDate": "2026-12-28T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/Action_4.53.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 119958163
@@ -192,7 +788,7 @@
       "versions": [
         {
           "version": "2.30.0",
-          "date": "2026-12-27T23:59:40-05:00",
+          "date": "2026-12-28T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/MobileScanner_2.30.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 136053478
@@ -266,7 +862,7 @@
         "privacy": {}
       },
       "version": "2.30.0",
-      "versionDate": "2026-12-27T23:59:40-05:00",
+      "versionDate": "2026-12-28T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/MobileScanner_2.30.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 136053478
@@ -280,7 +876,7 @@
       "versions": [
         {
           "version": "3.4.14",
-          "date": "2026-12-27T23:59:40-05:00",
+          "date": "2026-12-28T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/StressWatch_3.4.14_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 376212036
@@ -354,7 +950,7 @@
         "privacy": {}
       },
       "version": "3.4.14",
-      "versionDate": "2026-12-27T23:59:40-05:00",
+      "versionDate": "2026-12-28T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/StressWatch_3.4.14_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 376212036
@@ -10983,65 +11579,6 @@
       "size": 63477603
     },
     {
-      "name": "Sneaky Sasquatch (Apple Arcade)",
-      "bundleIdentifier": "com.rac7.SneakySasquatch",
-      "developerName": "RAC7 Games",
-      "subtitle": "** Apple Arcade Game of the Year Winner! ** Live the life of a Sasquatch and do regular everyday Sasquatch stu",
-      "localizedDescription": "** Apple Arcade Game of the Year Winner! ** Live the life of a Sasquatch and do regular everyday Sasquatch stuff like: - Sneak around campsites - Disguise yourself in human clothing - Eat food from unguarded coolers and picnic baskets - Play a quick 9 holes at the golf course - Adopt a lost dog and take care of it - Go fishing at the lake - Cook sausages on an engine block - Crush cars with a monster truck - Get chased around by the park ranger - Dig up buried treasure - Take a driving test and get your driver’s license - Shred some powder at the ski hill - Work as a doctor and diagnose patients with laboratory tests, X-rays, and an electrocardiogram - Buy, upgrade, and race vehicles at the...\n\n** Apple Arcade Game of the Year Winner! **\n\r\nLive the life of a Sasquatch and do regular everyday Sasquatch stuff like: \n\r\n- Sneak around campsites\n\r\n- Disguise yourself in human clothing\n\r\n- Eat food from unguarded coolers and picnic baskets \n\r\n- Play a quick 9 holes at the golf course\n\r\n- Adopt a lost dog and take care of it\n\r\n- Go fishing at the lake\n\r\n- Cook sausages on an engine block\n\r\n- Crush cars with a monster truck\n\r\n- Get chased around by the park ranger\n\r\n- Dig up buried treasure\n\r\n- Take a driving test and get your driver’s license\n\r\n- Shred some powder at the ski hill\n\r\n- Work as a doctor and diagnose patients with laboratory tests, X-rays, and an electrocardiogram\n\r\n- Buy, upgrade, and race vehicles at the racetrack\n\r\n- Get a team of ducks to build upgrades for your house\n\r\n- Rent an apartment in the nearby town\n\r\n- Get certified to operate a forklift and unload cargo ships\n\r\n- Work as an executive at a major corporation\n\r\n- Get a camera and fill up a photo album with memories\n\r\n- Work as a photographer at the local newspaper\n\r\n- Watch television from the comfort of your own home\n\r\n- Apply for a taxi license and drive people around\n\r\n- Work as a security guard at the local port and file paperwork\n\r\n- Have your disguises customized by a fashionable duck\n\r\n- Play virtual arcade games like 'Parking Master' and 'Arcade Simulator' to win big prizes\n\r\n- Take a ferry over to an island\n\r\n- Get a surfboard and shred some waves to impress the locals\n\r\n- Shop for furniture and have it shipped to your house via express delivery\n\r\n- Buy a boat and catch some saltwater fish in the ocean\n\r\n- Invest in a spaghetti-based business venture and revolutionize the industry\n\r\n- Go waterskiing, or take someone else waterskiing\n\r\n- Ride the bus, or drive people around as a bus driver for fun and profit\n\r\n- Carve pumpkins, go trick-or-treating, and celebrate Halloween\n\r\n- Compete in battle royale snowball fight events\n\r\n- Obtain highly accredited diplomas from late night television infomercials\n\r\n- Dig up dinosaur bones and make a T-Rex skeleton\n\r\n- Go scuba diving with your dog and explore sunken ships and pirate treasure\n\r\n- Accidentally irradiate patients while working at the hospital\n\r\n- Work as a police officer and write speeding tickets and other traffic violations\n\r\n- Explore the sewers and smell terrible afterwards\n\r\n- Modify your vehicles with rims, tires, and customizable parts\n\r\n- Race in motocross events and do 360 spins\n\r\n- Tend to a virtual camp fire and try not to burn the forest down\n\r\n- Buy a cell phone and take your calls on the road\n\r\n- Work as a delivery driver for a shipping company\n\r\n- Forage mushrooms in exchange for dynamite\n\r\n- Run a private campground on an island\n\r\n- Be a substitute ferry captain\n\r\n- Work as a crane operator while wearing night-vision goggles\n\r\n- Advertise on local billboards to make your business ventures more profitable\n\r\n- Play solitaire on your home computer\n\r\n- Play an arcade game about playing arcade games inside the arcade and discover its secrets\n\r\n- Take advantage of your computer's extended warranty and break it on purpose for a free replacement\n\r\n- Dance the day away by watching the music channel on your TV\n\r\n- Run an election campaign for mayor\n\r\n- Stock up on cellular phone minutes and call your human friends to hang out\n\r\n- Operate an exciting cargo elevator\n\r\n- Customize the nearby town to your liking\n\r\n- Pick out cool new outfits for all your human friends\n\r\n- Smooth the flow of traffic by raising speed limits and removing stop signs and traffic lights\n\r\n- Strap on some VR goggles and experience an alternate reality\n\r\n- Get a portable cassette tape player and rock out to your favorite in-game tunes\n\r\n- Work as a paramedic and save lives with your ambulance and gurney\n\r\n- Put out fires and save the town as a firefighter\n\r\n- And more!\n\nSource: Sidelix App Store",
-      "iconURL": "https://appstore.sidelix.vip/images/1797732515_8695.webp",
-      "tintColor": "#2ECC71",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://appstore.sidelix.vip/screenshots/17977325154532477.webp"
-          },
-          {
-            "imageURL": "https://appstore.sidelix.vip/screenshots/17977325156590633.webp"
-          },
-          {
-            "imageURL": "https://appstore.sidelix.vip/screenshots/17977325153134570.webp"
-          },
-          {
-            "imageURL": "https://appstore.sidelix.vip/screenshots/17977325157453230.webp"
-          },
-          {
-            "imageURL": "https://appstore.sidelix.vip/screenshots/17977325165439711.webp"
-          },
-          {
-            "imageURL": "https://appstore.sidelix.vip/screenshots/17977325164684093.webp"
-          },
-          {
-            "imageURL": "https://appstore.sidelix.vip/screenshots/17977325169589582.webp"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.1.6",
-          "buildVersion": "1031",
-          "date": "2026-12-19T21:08:35-05:00",
-          "localizedDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.6 (322.00 MB) — Sidelix App Store release.",
-          "downloadURL": "https://appstore.sidelix.vip/repos/download/308/app_300_nabzclan_sidelix.ipa",
-          "size": 337674664,
-          "minOSVersion": "10.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
-          "NSPhotoLibraryAddUsageDescription": "Save media to Photos",
-          "NSPhotoLibraryUsageDescription": "Save media to Photos"
-        }
-      },
-      "version": "2.1.6",
-      "versionDate": "2026-12-19T21:08:35-05:00",
-      "versionDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.6 (322.00 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/308/app_300_nabzclan_sidelix.ipa",
-      "size": 337674664
-    },
-    {
       "name": "Magicka",
       "bundleIdentifier": "com.hhimhira.magicka",
       "developerName": "NabzClan",
@@ -15932,94 +16469,6 @@
       "size": 204239717
     },
     {
-      "name": "FindAir",
-      "bundleIdentifier": "co.airapps.finderbot",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.finderbot.png",
-      "versions": [
-        {
-          "version": "2026.11.12",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/FindAir_2026.11.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 69183526
-        },
-        {
-          "version": "2026.11.11",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/FindAir_2026.11.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 68285321
-        },
-        {
-          "version": "2026.11.9",
-          "date": "2026-11-22T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-11-2026/FindAir_2026.11.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 67854168
-        },
-        {
-          "version": "2026.11.4",
-          "date": "2026-11-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/FindAir_2026.11.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 66534704
-        },
-        {
-          "version": "2026.11.2",
-          "date": "2026-11-08T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-11-2026/FindAir_2026.11.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 65995162
-        },
-        {
-          "version": "2026.11.1",
-          "date": "2026-11-03T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-11-2026/FindAir_2026.11.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 65375886
-        },
-        {
-          "version": "2026.10.7",
-          "date": "2026-10-28T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/FindAir_2026.10.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 64979328
-        },
-        {
-          "version": "2026.10.5",
-          "date": "2026-10-23T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/FindAir_2026.10.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 67199445
-        },
-        {
-          "version": "2026.1.4",
-          "date": "2026-02-09T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-02-2026/FindAir_2026.1.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 78359164
-        },
-        {
-          "version": "2025.11.10",
-          "date": "2025-12-09T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2025/FindAir_2025.11.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 79437337
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2026.11.12",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/FindAir_2026.11.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 69183526
-    },
-    {
       "name": "ScannerAir",
       "bundleIdentifier": "co.airapps.scannerapp",
       "developerName": "Unknown",
@@ -16106,94 +16555,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/ScannerAir_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 148254063
-    },
-    {
-      "name": "CalculatorAir",
-      "bundleIdentifier": "com.CalculatorForiPad.InternetRocks",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
-      "versions": [
-        {
-          "version": "2026.12.1",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/CalculatorAir_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 69493476
-        },
-        {
-          "version": "2026.11.11",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/CalculatorAir_2026.11.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 68916467
-        },
-        {
-          "version": "2026.11.10",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/CalculatorAir_2026.11.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 68321130
-        },
-        {
-          "version": "2026.11.8",
-          "date": "2026-11-22T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-11-2026/CalculatorAir_2026.11.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 68037403
-        },
-        {
-          "version": "2026.11.4",
-          "date": "2026-11-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/CalculatorAir_2026.11.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 67275671
-        },
-        {
-          "version": "2026.11.2",
-          "date": "2026-11-08T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-11-2026/CalculatorAir_2026.11.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 66888112
-        },
-        {
-          "version": "2026.10.14",
-          "date": "2026-11-03T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-11-2026/CalculatorAir_2026.10.14_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 66554225
-        },
-        {
-          "version": "2026.10.13",
-          "date": "2026-10-28T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/CalculatorAir_2026.10.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 66348306
-        },
-        {
-          "version": "2026.10.11",
-          "date": "2026-10-24T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/CalculatorAir_2026.10.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 66517245
-        },
-        {
-          "version": "2026.10.7",
-          "date": "2026-10-21T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/CalculatorAir_2026.10.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 67040229
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2026.12.1",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/CalculatorAir_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 69493476
     },
     {
       "name": "AIChatbot",
@@ -27683,73 +28044,6 @@
       "versionDescription": "Subscription unlocked.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/182/app_187_nabzclan_sidelix.ipa",
       "size": 97315656
-    },
-    {
-      "name": "Analogue",
-      "bundleIdentifier": "Cristian-Teichner.Analogue",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/Cristian-Teichner.Analogue.png",
-      "versions": [
-        {
-          "version": "1.7",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Analogue_1.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 76072084
-        },
-        {
-          "version": "1.6.0",
-          "date": "2026-09-20T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-09-2026/Analogue_1.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 591313878
-        },
-        {
-          "version": "1.5.0",
-          "date": "2026-07-28T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-07-2026/Analogue_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 603895861
-        },
-        {
-          "version": "1.4.2",
-          "date": "2026-06-06T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-06-2026/Analogue_1.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 602895651
-        },
-        {
-          "version": "1.4.1",
-          "date": "2026-05-14T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-05-2026/Analogue_1.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 602484949
-        },
-        {
-          "version": "1.4",
-          "date": "2026-05-01T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-05-2026/Analogue_1.4_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 411014572
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-03-27T00:00:00-04:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-03-2026/Analogue_1.3.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 403573400
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7",
-      "versionDate": "2026-11-28T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Analogue_1.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 76072084
     },
     {
       "name": "Dehancer",

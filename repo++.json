@@ -1,12 +1,181 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/28/26 10:43] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/28/26 20:31] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Habits",
+      "bundleIdentifier": "com.dreamer.Habits",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
+      "versions": [
+        {
+          "version": "3.40",
+          "date": "2026-12-28T20:31:49-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Habits_3.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 252767392
+        },
+        {
+          "version": "3.39",
+          "date": "2026-12-10T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Habits_3.39_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 252328867
+        },
+        {
+          "version": "3.38",
+          "date": "2026-10-31T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-10-2026/Habits_3.38_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 248826313
+        },
+        {
+          "version": "3.37",
+          "date": "2026-10-22T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Habits_3.37_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 248825395
+        },
+        {
+          "version": "3.36",
+          "date": "2026-09-12T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-09-2026/Habits_3.36_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 248763625
+        },
+        {
+          "version": "3.35",
+          "date": "2026-07-20T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-07-2026/Habits_3.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 237895246
+        },
+        {
+          "version": "3.34",
+          "date": "2026-04-27T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-04-2026/Habits_3.34_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 218385900
+        },
+        {
+          "version": "3.33",
+          "date": "2026-03-23T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-03-2026/Habits_3.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 210605967
+        },
+        {
+          "version": "3.28",
+          "date": "2026-02-14T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-02-2026/Habits_3.28_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 208605642
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.40",
+      "versionDate": "2026-12-28T20:31:49-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Habits_3.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 252767392
+    },
+    {
+      "name": "MyFitnessPal",
+      "bundleIdentifier": "com.myfitnesspal.mfp",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
+      "versions": [
+        {
+          "version": "26.51.0",
+          "date": "2026-12-28T20:31:49-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/MyFitnessPal_26.51.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 224572568
+        },
+        {
+          "version": "26.50.0",
+          "date": "2026-12-16T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/MyFitnessPal_26.50.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 224563593
+        },
+        {
+          "version": "26.49.0",
+          "date": "2026-12-09T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 224110081
+        },
+        {
+          "version": "26.47.0",
+          "date": "2026-12-01T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/MyFitnessPal_26.47.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 220410203
+        },
+        {
+          "version": "26.46.0",
+          "date": "2026-11-18T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/MyFitnessPal_26.46.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 219813653
+        },
+        {
+          "version": "26.45.0",
+          "date": "2026-11-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-11-2026/MyFitnessPal_26.45.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 217742068
+        },
+        {
+          "version": "26.44.0",
+          "date": "2026-11-04T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-11-2026/MyFitnessPal_26.44.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 217646939
+        },
+        {
+          "version": "26.43.0",
+          "date": "2026-10-28T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/MyFitnessPal_26.43.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 216362629
+        },
+        {
+          "version": "26.42.0",
+          "date": "2026-10-21T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/MyFitnessPal_26.42.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 214558435
+        },
+        {
+          "version": "26.40.0",
+          "date": "2026-10-07T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-10-2026/MyFitnessPal_26.40.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 213437434
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "26.51.0",
+      "versionDate": "2026-12-28T20:31:49-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/MyFitnessPal_26.51.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 224572568
+    },
     {
       "name": "Terminus",
       "bundleIdentifier": "com.0xjohnny.Terminus",
@@ -17177,94 +17346,6 @@
       "size": 194687131
     },
     {
-      "name": "MyFitnessPal",
-      "bundleIdentifier": "com.myfitnesspal.mfp",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
-      "versions": [
-        {
-          "version": "26.50.0",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/MyFitnessPal_26.50.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 224563593
-        },
-        {
-          "version": "26.49.0",
-          "date": "2026-12-09T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/MyFitnessPal_26.49.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 224110081
-        },
-        {
-          "version": "26.47.0",
-          "date": "2026-12-01T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/MyFitnessPal_26.47.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 220410203
-        },
-        {
-          "version": "26.46.0",
-          "date": "2026-11-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/MyFitnessPal_26.46.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 219813653
-        },
-        {
-          "version": "26.45.0",
-          "date": "2026-11-11T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-11-2026/MyFitnessPal_26.45.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 217742068
-        },
-        {
-          "version": "26.44.0",
-          "date": "2026-11-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-11-2026/MyFitnessPal_26.44.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 217646939
-        },
-        {
-          "version": "26.43.0",
-          "date": "2026-10-28T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/MyFitnessPal_26.43.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 216362629
-        },
-        {
-          "version": "26.42.0",
-          "date": "2026-10-21T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/MyFitnessPal_26.42.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 214558435
-        },
-        {
-          "version": "26.40.0",
-          "date": "2026-10-07T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-10-2026/MyFitnessPal_26.40.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 213437434
-        },
-        {
-          "version": "26.39.0",
-          "date": "2026-09-30T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-09-2026/MyFitnessPal_26.39.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 212633415
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "26.50.0",
-      "versionDate": "2026-12-16T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/MyFitnessPal_26.50.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 224563593
-    },
-    {
       "name": "Calendars",
       "bundleIdentifier": "com.readdle.CalendarsLite",
       "developerName": "Unknown",
@@ -20223,80 +20304,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Vibes_1.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 275129986
-    },
-    {
-      "name": "Habits",
-      "bundleIdentifier": "com.dreamer.Habits",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
-      "versions": [
-        {
-          "version": "3.39",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Habits_3.39_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 252328867
-        },
-        {
-          "version": "3.38",
-          "date": "2026-10-31T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-10-2026/Habits_3.38_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 248826313
-        },
-        {
-          "version": "3.37",
-          "date": "2026-10-22T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Habits_3.37_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 248825395
-        },
-        {
-          "version": "3.36",
-          "date": "2026-09-12T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-09-2026/Habits_3.36_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 248763625
-        },
-        {
-          "version": "3.35",
-          "date": "2026-07-20T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-07-2026/Habits_3.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 237895246
-        },
-        {
-          "version": "3.34",
-          "date": "2026-04-27T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-04-2026/Habits_3.34_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 218385900
-        },
-        {
-          "version": "3.33",
-          "date": "2026-03-23T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-03-2026/Habits_3.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 210605967
-        },
-        {
-          "version": "3.28",
-          "date": "2026-02-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-02-2026/Habits_3.28_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 208605642
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.39",
-      "versionDate": "2026-12-10T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Habits_3.39_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 252328867
     },
     {
       "name": "Rest",
@@ -61894,6 +61901,32 @@
       "versionDescription": "This is not working. I'm uploading this version for archival purposes. Note: Initially this will work upon the first login after installation with TrollStore. However after restarting, it will start checking the App ID used for the purchase and close itself. I believe there's no way to bypass this..\nLast updated: 01-06-2024\nStatus: ❌",
       "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-17-2023/SpringForTwitter-4.3.1.ipa",
       "size": 39469083
+    },
+    {
+      "name": "TikWipe",
+      "bundleIdentifier": "com.tikwipe.tikwipe",
+      "developerName": "DPixel",
+      "localizedDescription": "Injected with Satella. TikTok video downloader (not photos). Click purchase at the end of the slideshow\nLast updated: 12-29-2022\nStatus: ⚠️\n\nSource: swaggyP36000 IPA Library",
+      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.tikwipe.tikwipe.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2022-12-29T00:00:00-05:00",
+          "localizedDescription": "Injected with Satella. TikTok video downloader (not photos). Click purchase at the end of the slideshow\nLast updated: 12-29-2022\nStatus: ⚠️",
+          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-29-2022/TikWipe-1.1.0.ipa",
+          "size": 7987560
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.0",
+      "versionDate": "2022-12-29T00:00:00-05:00",
+      "versionDescription": "Injected with Satella. TikTok video downloader (not photos). Click purchase at the end of the slideshow\nLast updated: 12-29-2022\nStatus: ⚠️",
+      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-29-2022/TikWipe-1.1.0.ipa",
+      "size": 7987560
     },
     {
       "name": "Violyn",

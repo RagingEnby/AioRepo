@@ -1,12 +1,100 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[12/30/26 00:12] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[12/30/26 08:45] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "Cleanup",
+      "bundleIdentifier": "com.codeway.cleanerplus",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+      "versions": [
+        {
+          "version": "6.32.0",
+          "date": "2026-12-30T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Cleanup_6.32.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 78104937
+        },
+        {
+          "version": "6.31.0",
+          "date": "2026-12-22T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 77121648
+        },
+        {
+          "version": "6.30.0",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Cleanup_6.30.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 77531491
+        },
+        {
+          "version": "6.29.0",
+          "date": "2026-12-16T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Cleanup_6.29.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 77384688
+        },
+        {
+          "version": "6.28.0",
+          "date": "2026-11-26T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Cleanup_6.28.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 87429279
+        },
+        {
+          "version": "6.27.0",
+          "date": "2026-11-16T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Cleanup_6.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 84123677
+        },
+        {
+          "version": "6.26.0",
+          "date": "2026-11-09T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Cleanup_6.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 84032360
+        },
+        {
+          "version": "6.25.1",
+          "date": "2026-10-27T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/Cleanup_6.25.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 85004770
+        },
+        {
+          "version": "6.25.0",
+          "date": "2026-10-23T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 84998604
+        },
+        {
+          "version": "6.24.0",
+          "date": "2026-10-21T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 84790626
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.32.0",
+      "versionDate": "2026-12-30T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Cleanup_6.32.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 78104937
+    },
     {
       "name": "Habits",
       "bundleIdentifier": "com.dreamer.Habits",
@@ -96,6 +184,94 @@
       "size": 252767449
     },
     {
+      "name": "Crsel",
+      "bundleIdentifier": "com.frameoneapps.Crsel",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+      "versions": [
+        {
+          "version": "1.7.8",
+          "date": "2026-12-30T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Crsel_1.7.8_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 133506116
+        },
+        {
+          "version": "1.7.7",
+          "date": "2026-12-26T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 132250481
+        },
+        {
+          "version": "1.7.6",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Crsel_1.7.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 132242337
+        },
+        {
+          "version": "1.7.5",
+          "date": "2026-12-23T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Crsel_1.7.5_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 132195948
+        },
+        {
+          "version": "1.7.4",
+          "date": "2026-12-19T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Crsel_1.7.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 149710886
+        },
+        {
+          "version": "1.7.3",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Crsel_1.7.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 148144448
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-12-16T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Crsel_1.7.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 158382456
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-12-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Crsel_1.7.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 132947449
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-12-10T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Crsel_1.7.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125972564
+        },
+        {
+          "version": "1.6.9",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "Injected with Pro",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Crsel_1.6.9_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125903404
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.8",
+      "versionDate": "2026-12-30T00:00:00-05:00",
+      "versionDescription": "Injected with Pro",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Crsel_1.7.8_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "size": 133506116
+    },
+    {
       "name": "ShutEye",
       "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
       "developerName": "Unknown",
@@ -182,6 +358,59 @@
       "versionDescription": "Injected with Premium",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_%40thisismanpreets_apptesters.org.ipa",
       "size": 685165884
+    },
+    {
+      "name": "Koloro",
+      "bundleIdentifier": "org.skydomain.foodcamera",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+      "versions": [
+        {
+          "version": "4.6.2",
+          "date": "2026-12-30T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Koloro_4.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 105059484
+        },
+        {
+          "version": "4.6.1",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 104826105
+        },
+        {
+          "version": "4.6.0",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 104722944
+        },
+        {
+          "version": "4.5.0",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Koloro_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 99630111
+        },
+        {
+          "version": "4.4.9",
+          "date": "2026-04-23T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-04-2026/Koloro_4.4.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 97454405
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.6.2",
+      "versionDate": "2026-12-30T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Koloro_4.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 105059484
     },
     {
       "name": "BitChord (1.3.1 Build 11) Not Patched - Maanya145",
@@ -5165,94 +5394,6 @@
       "size": 215050231
     },
     {
-      "name": "Crsel",
-      "bundleIdentifier": "com.frameoneapps.Crsel",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Pro\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
-      "versions": [
-        {
-          "version": "1.7.7",
-          "date": "2026-12-26T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 132250481
-        },
-        {
-          "version": "1.7.6",
-          "date": "2026-12-24T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Crsel_1.7.6_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 132242337
-        },
-        {
-          "version": "1.7.5",
-          "date": "2026-12-23T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Crsel_1.7.5_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 132195948
-        },
-        {
-          "version": "1.7.4",
-          "date": "2026-12-19T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Crsel_1.7.4_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 149710886
-        },
-        {
-          "version": "1.7.3",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Crsel_1.7.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 148144448
-        },
-        {
-          "version": "1.7.2",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Crsel_1.7.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 158382456
-        },
-        {
-          "version": "1.7.1",
-          "date": "2026-12-11T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Crsel_1.7.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 132947449
-        },
-        {
-          "version": "1.7.0",
-          "date": "2026-12-10T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Crsel_1.7.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 125972564
-        },
-        {
-          "version": "1.6.9",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Crsel_1.6.9_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 125903404
-        },
-        {
-          "version": "1.6.8",
-          "date": "2026-11-24T00:00:00-05:00",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Crsel_1.6.8_Pro_%40thisismanpreets_apptesters.org.ipa",
-          "size": 116749802
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.7",
-      "versionDate": "2026-12-26T00:00:00-05:00",
-      "versionDescription": "Injected with Pro",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "size": 132250481
-    },
-    {
       "name": "ScannerPro",
       "bundleIdentifier": "com.readdle.Scanner",
       "developerName": "Unknown",
@@ -6862,52 +7003,6 @@
       "size": 89053971
     },
     {
-      "name": "Koloro",
-      "bundleIdentifier": "org.skydomain.foodcamera",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
-      "versions": [
-        {
-          "version": "4.6.1",
-          "date": "2026-12-24T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 104826105
-        },
-        {
-          "version": "4.6.0",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 104722944
-        },
-        {
-          "version": "4.5.0",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Koloro_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 99630111
-        },
-        {
-          "version": "4.4.9",
-          "date": "2026-04-23T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-04-2026/Koloro_4.4.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 97454405
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.6.1",
-      "versionDate": "2026-12-24T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 104826105
-    },
-    {
       "name": "Ally AI",
       "bundleIdentifier": "vip.nabzclan.ally",
       "developerName": "NabzClan",
@@ -8073,94 +8168,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/VSCO_464.0.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 159185415
-    },
-    {
-      "name": "Cleanup",
-      "bundleIdentifier": "com.codeway.cleanerplus",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
-      "versions": [
-        {
-          "version": "6.31.0",
-          "date": "2026-12-22T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 77121648
-        },
-        {
-          "version": "6.30.0",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Cleanup_6.30.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 77531491
-        },
-        {
-          "version": "6.29.0",
-          "date": "2026-12-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Cleanup_6.29.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 77384688
-        },
-        {
-          "version": "6.28.0",
-          "date": "2026-11-26T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Cleanup_6.28.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 87429279
-        },
-        {
-          "version": "6.27.0",
-          "date": "2026-11-16T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Cleanup_6.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 84123677
-        },
-        {
-          "version": "6.26.0",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Cleanup_6.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 84032360
-        },
-        {
-          "version": "6.25.1",
-          "date": "2026-10-27T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/Cleanup_6.25.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 85004770
-        },
-        {
-          "version": "6.25.0",
-          "date": "2026-10-23T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 84998604
-        },
-        {
-          "version": "6.24.0",
-          "date": "2026-10-21T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 84790626
-        },
-        {
-          "version": "6.23.0",
-          "date": "2026-10-05T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-10-2026/Cleanup_6.23.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 84687132
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.31.0",
-      "versionDate": "2026-12-22T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 77121648
     },
     {
       "name": "Elevate",

@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/29/26 18:10] Every single repo I could find, united.",
+  "subtitle": "[12/30/26 00:12] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 155 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -28,7 +28,7 @@
         {
           "version": "1.8.70",
           "buildVersion": "109",
-          "date": "2026-12-29T18:10:54-05:00",
+          "date": "2026-12-30T00:00:00-05:00",
           "localizedDescription": "• 一起看\n• 自定义播放器布局\n• 参与哔哩哔哩评论\n• 连接 AI 助手无需账号\n• 接着上次继续\n• 小说与音乐\n• 修复\n\n• Watch Together\n• Arrange the Player Your Way\n• Join In on Bilibili\n• Connect Agents Without an Account\n• Pick Up Where You Were\n• Books and Music\n• Fixes",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.70/Yingxia-1.8.70-ios.ipa",
           "size": 277993485,
@@ -87,10 +87,503 @@
         }
       },
       "version": "1.8.70",
-      "versionDate": "2026-12-29T18:10:54-05:00",
+      "versionDate": "2026-12-30T00:00:00-05:00",
       "versionDescription": "• 一起看\n• 自定义播放器布局\n• 参与哔哩哔哩评论\n• 连接 AI 助手无需账号\n• 接着上次继续\n• 小说与音乐\n• 修复\n\n• Watch Together\n• Arrange the Player Your Way\n• Join In on Bilibili\n• Connect Agents Without an Account\n• Pick Up Where You Were\n• Books and Music\n• Fixes",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.70/Yingxia-1.8.70-ios.ipa",
       "size": 277993485
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-EMU",
+      "subtitle": "Latest dev builds - test new features early",
+      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "#FF6B35",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11879",
+          "marketingVersion": "3.4.0-alpha.20261230.ad50498",
+          "date": "2026-12-30T00:00:00-05:00",
+          "localizedDescription": "Alpha build ad50498 · 2026-12-30\n\nChanges in this build:\n• fix: adopt PVUI Plus restore and console palette fixes (#4215)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 828091710,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.icloud-container-identifiers"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
+        }
+      },
+      "version": "3.4.0",
+      "versionDate": "2026-12-30T00:00:00-05:00",
+      "versionDescription": "Alpha build ad50498 · 2026-12-30\n\nChanges in this build:\n• fix: adopt PVUI Plus restore and console palette fixes (#4215)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 828091710
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1783",
+          "date": "2026-12-29T23:32:36-05:00",
+          "localizedDescription": "iCube nightly #1783 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1783.ipa",
+          "size": 146062981,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-29T23:32:36-05:00",
+      "versionDescription": "iCube nightly #1783 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1783.ipa",
+      "size": 146062981
+    },
+    {
+      "name": "FilzaJailed27",
+      "bundleIdentifier": "com.34306.filza5",
+      "developerName": "34306",
+      "subtitle": "GitHub project request: 34306/FilzaJailed27.",
+      "localizedDescription": "GitHub project request: 34306/FilzaJailed27.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.filza5-bf3fb815bd7a.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "3.9.1",
+          "buildVersion": "8",
+          "date": "2026-12-29T22:04:22-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+          "size": 21291580,
+          "sha256": "b49085a86fa41e5c7429614f07e69bbb1511806ce0868d34d953393263b4d377"
+        },
+        {
+          "version": "3.9",
+          "buildVersion": "8",
+          "date": "2026-12-29T19:54:10-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
+          "size": 21287835,
+          "sha256": "34269b5ce9d19f33904e435c4fd1e5390f29275e99b51b236b9f6fd69e843f85"
+        },
+        {
+          "version": "3.8",
+          "buildVersion": "8",
+          "date": "2026-12-28T07:06:57-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
+          "size": 21285184,
+          "sha256": "712a5aad3a2bfee36efd0b733aca19486aefacb045d21c8d9f274d0e6df1fea5"
+        },
+        {
+          "version": "3.7.3",
+          "buildVersion": "8",
+          "date": "2026-12-27T22:53:50-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
+          "size": 21333602,
+          "sha256": "15cb087666dd9bf4b52a386b275031a27fbc4038d28c7b3f1d9497a90560c484"
+        },
+        {
+          "version": "3.7.2",
+          "buildVersion": "8",
+          "date": "2026-12-27T22:30:45-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.2/FilzaJailed27.ipa",
+          "size": 21333504,
+          "sha256": "f6d4f5a1300540f7b2b96e8cee24f163920b2a054ac53952511894d0c567fcb4"
+        },
+        {
+          "version": "3.7.1",
+          "buildVersion": "8",
+          "date": "2026-12-27T22:19:44-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.1/FilzaJailed27.ipa",
+          "size": 21333003,
+          "sha256": "b8d1ee2d0669f8c5566773a18c499b9187e4dc7eaabf631c5ef625a24d1b8a00"
+        },
+        {
+          "version": "3.7",
+          "buildVersion": "8",
+          "date": "2026-12-27T21:57:19-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7/FilzaJailed27.ipa",
+          "size": 21325678,
+          "sha256": "59614d19354bac1143ad854502349ed316329fbc1c8bef5987bbc4f6044c9632"
+        },
+        {
+          "version": "3.6",
+          "buildVersion": "8",
+          "date": "2026-12-27T09:01:13-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
+          "size": 21304979,
+          "sha256": "6f8d8c7cee9fcfc6f9b6f1ee1625dbfdc6135415ea0ccd0e565a117b516a18c7"
+        },
+        {
+          "version": "3.5",
+          "buildVersion": "8",
+          "date": "2026-12-27T05:24:13-05:00",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
+          "size": 21303642,
+          "sha256": "4d306bbb89607d5403ff7d98f69dbccaf1dd83a778b59183cb4e4e3167569fba"
+        },
+        {
+          "version": "5.0.1",
+          "buildVersion": "8",
+          "date": "2026-12-26T18:03:26-05:00",
+          "localizedDescription": "hopefully fixed:",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
+          "size": 21282612,
+          "sha256": "bf3fb815bd7a6d4b7f21827b4deed002e36a9fd22f20f2270bc17ef48b87d243"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.9.1",
+      "versionDate": "2026-12-29T22:04:22-05:00",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+      "size": 21291580
+    },
+    {
+      "name": "TiebaPure-iOS",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
+      "localizedDescription": "GitHub project request: infinityf4p/TiebaPure-iOS.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.infinityf4p.tiebapure-28fbe31e673b.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "873cdde89c616c0ac72e5f912a8611223eb6203a",
+          "buildVersion": "64",
+          "date": "2026-12-29T21:58:23-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-873cdde89c616c0ac72e5f912a8611223eb6203a-481536ac54c8.ipa",
+          "size": 9583018,
+          "sha256": "481536ac54c8fb844574d05c694cdedaed0172b01ed90001859f7c1188af8f04"
+        },
+        {
+          "version": "3ad64e8f513630d932f034f509750faa8e3a4b6f",
+          "buildVersion": "61",
+          "date": "2026-12-29T02:52:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-3ad64e8f513630d932f034f509750faa8e3a4b6f-3f3f2640bb59.ipa",
+          "size": 9555946,
+          "sha256": "3f3f2640bb5920a356b2576b887273bd62e608c865a61516eb24c71d6642f5ac"
+        },
+        {
+          "version": "v1.5.0",
+          "buildVersion": "60",
+          "date": "2026-12-28T17:01:14-05:00",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+          "size": 9640960,
+          "sha256": "0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba"
+        },
+        {
+          "version": "v1.4.15",
+          "buildVersion": "59",
+          "date": "2026-10-10T02:07:37-04:00",
+          "localizedDescription": "## What's included - Stabilizes Home tab reselection and refresh behavior after scrolling. - Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed. - A Home tap during an in-flight refresh returns to the top without creating a duplicate request. - Bumps the app and Open In extension to version `1.4.15` (build `59`). ## Download `TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing. - Minimum iOS: `16.4` - Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7` - SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123` CI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
+        },
+        {
+          "version": "1.4.15",
+          "buildVersion": "59",
+          "date": "2026-10-10T02:07:37-04:00",
+          "localizedDescription": "## What's included - Stabilizes Home tab reselection and refresh behavior after scrolling. - Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed. - A Home tap during an in-flight refresh returns to the top without creating a duplicate request. - Bumps the app and Open In extension to version `1.4.15` (build `59`). ## Download `TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing. - Minimum iOS: `16.4` - Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7` - SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123` CI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
+        },
+        {
+          "version": "v1.4.14",
+          "buildVersion": "58",
+          "date": "2026-08-23T21:40:29-04:00",
+          "localizedDescription": "## 修改内容 - 新增帖子本地保存：支持完整楼层和楼中楼离线阅读、媒体下载、搜索、回复更新、存储管理及备份导入导出。 - 新增内置与自定义阅读字体，并完善首页重复点击刷新。 - 自动检测账号登录失效，提示后清理当前登录态，同时避免旧请求或网络中断误触发退出。 - 修复 iOS 16 嵌套搜索布局递归卡死、文字选择与导航手势冲突，并将媒体、字体、语音和存储文件 I/O 移出主线程。 - 加固本地帖子并发写入、媒体事务崩溃恢复、备份校验与字体目录一致性。 ## 验证 - GitHub Actions ci-ok 全部通过，包含单元测试、iOS 16 兼容检查、iPhone/iPad UI 测试和 Release 构建。 - App 与扩展均为 1.4.14 (58)、arm64、最低 iOS 16.4；IPA 压缩结构正常且未签名。 - 发帖和回帖夹具 UI 测试通过；本次未改动认证写入路径，因此未重复进行真实账号写入测试。",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.14/TiebaPure-v1.4.14-unsigned.ipa",
+          "size": 3787516,
+          "sha256": "04f5f0356c3cc5b493a1e31110f9cc49fc4e1267ba8e4d0299567e9478c1ca7a"
+        },
+        {
+          "version": "v1.4.13",
+          "buildVersion": "57",
+          "date": "2026-08-20T11:32:45-04:00",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.13/TiebaPure-v1.4.13-unsigned.ipa",
+          "size": 3509096,
+          "sha256": "682c1b8d8dac401e198f35372b9fe8d5456315c24494150baed49903bedb7d48"
+        },
+        {
+          "version": "v1.4.12",
+          "buildVersion": "56",
+          "date": "2026-08-12T01:55:08-04:00",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.12/TiebaPure-v1.4.12-unsigned.ipa",
+          "size": 3490394,
+          "sha256": "87407be9636a16db89f5de76d7615bde79662444abcf9177ad4a5fe55a201179"
+        },
+        {
+          "version": "v1.4.8",
+          "buildVersion": "52",
+          "date": "2026-08-10T00:59:06-04:00",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.8/TiebaPure-v1.4.8-unsigned.ipa",
+          "size": 3335977,
+          "sha256": "99bb2a1d85b86f84624f483c782fd4acdef5733edf5cd8aee930a2862bb3220a"
+        },
+        {
+          "version": "v1.4.4",
+          "buildVersion": "48",
+          "date": "2026-08-08T12:29:51-04:00",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.4/TiebaPure-v1.4.4-unsigned.ipa",
+          "size": 3101882,
+          "sha256": "2f08f46923b2a9bf4fba65ca5527533b228abb0a5f6bca5998fd1910df87010c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "873cdde89c616c0ac72e5f912a8611223eb6203a",
+      "versionDate": "2026-12-29T21:58:23-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-873cdde89c616c0ac72e5f912a8611223eb6203a-481536ac54c8.ipa",
+      "size": 9583018
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
+      "localizedDescription": "GitHub project request: ResistanceTo/MiniWatts.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.zhaohe.MiniWatts-bc13785763ec.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.9.0",
+          "buildVersion": "32",
+          "date": "2026-12-29T21:11:25-05:00",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+          "size": 5053770,
+          "sha256": "4edf564415e54e2aae61c900ea1920fc473101b5a563182c0b66147512d184f6"
+        },
+        {
+          "version": "ac9dd9d272a7e24bca55ca4e7e56a639259d685e",
+          "buildVersion": "37",
+          "date": "2026-12-29T09:52:35-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-ac9dd9d272a7e24bca55ca4e7e56a639259d685e-ce1ed98bc6f9.ipa",
+          "size": 5053766,
+          "sha256": "ce1ed98bc6f93066fd1bdfd54f36f3eb88604f156c8717dbdba15d1008f5a231"
+        },
+        {
+          "version": "b1b83e3183e3886b94015686c37570c7eea03332",
+          "buildVersion": "35",
+          "date": "2026-12-29T05:53:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-b1b83e3183e3886b94015686c37570c7eea03332-18f2ed847c51.ipa",
+          "size": 5049146,
+          "sha256": "18f2ed847c51dca315f81e7b539bd48159a8bda2a2e60903d28108be6db5f949"
+        },
+        {
+          "version": "v1.8.0",
+          "buildVersion": "30",
+          "date": "2026-12-24T22:29:55-05:00",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319,
+          "sha256": "c76bd0c4edb6bda2fc60618c57a413b0ae74f37826804bed22b2e7d7b0c42fcb"
+        },
+        {
+          "version": "53183884698e28ad568bb051c5da21680b188e8c",
+          "buildVersion": "30",
+          "date": "2026-12-24T22:03:31-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-53183884698e28ad568bb051c5da21680b188e8c-21cc08103ed1.ipa",
+          "size": 3533308,
+          "sha256": "21cc08103ed10942abe27767e702e817a83a10e74aeb64a4b314dffb7883c2c5"
+        },
+        {
+          "version": "c4b997ef4c9095ff28bc748da7c107dae42edf2c",
+          "buildVersion": "31",
+          "date": "2026-12-24T21:35:58-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-c4b997ef4c9095ff28bc748da7c107dae42edf2c-509812d62158.ipa",
+          "size": 3529541,
+          "sha256": "509812d62158046dd85c5c8d4f991b0db8ef162a0d291cd67ecacc8c08895798"
+        },
+        {
+          "version": "50621aa24cfabcdb11a6941548af89f968a3fed9",
+          "buildVersion": "27",
+          "date": "2026-12-21T02:53:42-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-50621aa24cfabcdb11a6941548af89f968a3fed9-612d625d1196.ipa",
+          "size": 3383904,
+          "sha256": "612d625d11965058ff10eb9c3fc72ef8a78eb3fc5f39723fcf04bd93e9b9282d"
+        },
+        {
+          "version": "43773f8df8cf6b4774c45b437cdeb81168cdf91a",
+          "buildVersion": "25",
+          "date": "2026-12-17T00:51:52-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-43773f8df8cf6b4774c45b437cdeb81168cdf91a-98d756d8b51a.ipa",
+          "size": 3517705,
+          "sha256": "98d756d8b51ac3a748475148fbc0cf99fedb1a6bc3153a87b9dfa98cb60e6776"
+        },
+        {
+          "version": "v1.7.1",
+          "buildVersion": "23",
+          "date": "2026-12-06T00:02:49-05:00",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
+          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32"
+        },
+        {
+          "version": "v1.7.0",
+          "date": "2026-11-07T03:08:32-05:00",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
+          "size": 3374224
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.9.0",
+      "versionDate": "2026-12-29T21:11:25-05:00",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+      "size": 5053770
+    },
+    {
+      "name": "Regitela",
+      "bundleIdentifier": "com.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "localizedDescription": "Regitela\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ichitaso.regitela-581577627113.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-29T20:15:35-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
+          "size": 4153776,
+          "sha256": "4e488833a9112b06a2ae6e0360063aa1e72090c635debc3e0b18eb6d5ce3909c"
+        },
+        {
+          "version": "v1.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-19T09:19:51-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+          "size": 4147230,
+          "sha256": "408b1470b88ed93fd90c3a8a8f05bd6f538519e60d376601635c8159d39043c9"
+        },
+        {
+          "version": "v1.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-13T16:39:13-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
+          "size": 4098466,
+          "sha256": "316e0a2344a75d7b63cc61ff5373bfb00745934bee302485d848ee1724bab60e"
+        },
+        {
+          "version": "v1.0.9",
+          "buildVersion": "1",
+          "date": "2026-12-06T15:19:06-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
+          "size": 3863425,
+          "sha256": "4a32d52025732024cfe92b3e701a816359c1a9c93da2b293c7c11565c3b850bd"
+        },
+        {
+          "version": "v1.0.8",
+          "buildVersion": "1",
+          "date": "2026-12-06T14:29:16-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.8/Regitela_1.0.8.ipa",
+          "size": 3859106,
+          "sha256": "665a0565a9ad481a0784ceb462e78bea714fdf1fea2b364837f1854d061f1b17"
+        },
+        {
+          "version": "v1.0.7",
+          "buildVersion": "1",
+          "date": "2026-11-22T08:13:43-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.7/Regitela_1.0.7.ipa",
+          "size": 3785530,
+          "sha256": "d295bac8b985ba0c97b8f8aebe6d4d4c54e8e4919a4fa03fc97e73622926d73a"
+        },
+        {
+          "version": "v1.0.6",
+          "buildVersion": "1",
+          "date": "2026-11-20T15:33:32-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.6/Regitela_1.0.6.ipa",
+          "size": 3784869,
+          "sha256": "004bd1b1f63648d1b868987a908d156c6c43a256e9a6731e147177319299c70a"
+        },
+        {
+          "version": "v1.0.5",
+          "buildVersion": "1",
+          "date": "2026-11-17T18:07:30-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.5/Regitela_1.0.5.ipa",
+          "size": 3782806,
+          "sha256": "40c25dca5f6d12c61450a2d01ccdf9b18ac38d8232349874502a6210c74e841a"
+        },
+        {
+          "version": "v1.0.4",
+          "buildVersion": "1",
+          "date": "2026-11-17T02:11:54-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.4/Regitela_1.0.4.ipa",
+          "size": 3782768,
+          "sha256": "af3421b88ee2699cc07aa58d2b687655b15a033d595832967937a55ed607646a"
+        },
+        {
+          "version": "v1.0.3",
+          "buildVersion": "1",
+          "date": "2026-11-14T11:29:35-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.3/Regitela_1.0.3.ipa",
+          "size": 3777792,
+          "sha256": "6a6c1c53a607978e818a64f32c1c87520dc22d1ed5fdb500fe9c5abd5594c2b9"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.2.0",
+      "versionDate": "2026-12-29T20:15:35-05:00",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
+      "size": 4153776
     },
     {
       "name": "ePhone",
@@ -416,64 +909,6 @@
       "versionDate": "2026-12-29T16:31:05-05:00",
       "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
       "size": 580351931
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1770",
-          "date": "2026-12-29T15:33:54-05:00",
-          "localizedDescription": "iCube nightly #1770 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1770.ipa",
-          "size": 146054768,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-29T15:33:54-05:00",
-      "versionDescription": "iCube nightly #1770 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1770.ipa",
-      "size": 146054768
     },
     {
       "name": "AltLoad",
@@ -1168,103 +1603,6 @@
       "size": 31536856
     },
     {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "ResistanceTo",
-      "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
-      "localizedDescription": "GitHub project request: ResistanceTo/MiniWatts.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.zhaohe.MiniWatts-bc13785763ec.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "ac9dd9d272a7e24bca55ca4e7e56a639259d685e",
-          "buildVersion": "37",
-          "date": "2026-12-29T09:52:35-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-ac9dd9d272a7e24bca55ca4e7e56a639259d685e-ce1ed98bc6f9.ipa",
-          "size": 5053766,
-          "sha256": "ce1ed98bc6f93066fd1bdfd54f36f3eb88604f156c8717dbdba15d1008f5a231"
-        },
-        {
-          "version": "b1b83e3183e3886b94015686c37570c7eea03332",
-          "buildVersion": "35",
-          "date": "2026-12-29T05:53:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-b1b83e3183e3886b94015686c37570c7eea03332-18f2ed847c51.ipa",
-          "size": 5049146,
-          "sha256": "18f2ed847c51dca315f81e7b539bd48159a8bda2a2e60903d28108be6db5f949"
-        },
-        {
-          "version": "v1.8.0",
-          "buildVersion": "30",
-          "date": "2026-12-24T22:29:55-05:00",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
-          "size": 3533319,
-          "sha256": "c76bd0c4edb6bda2fc60618c57a413b0ae74f37826804bed22b2e7d7b0c42fcb"
-        },
-        {
-          "version": "53183884698e28ad568bb051c5da21680b188e8c",
-          "buildVersion": "30",
-          "date": "2026-12-24T22:03:31-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-53183884698e28ad568bb051c5da21680b188e8c-21cc08103ed1.ipa",
-          "size": 3533308,
-          "sha256": "21cc08103ed10942abe27767e702e817a83a10e74aeb64a4b314dffb7883c2c5"
-        },
-        {
-          "version": "c4b997ef4c9095ff28bc748da7c107dae42edf2c",
-          "buildVersion": "31",
-          "date": "2026-12-24T21:35:58-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-c4b997ef4c9095ff28bc748da7c107dae42edf2c-509812d62158.ipa",
-          "size": 3529541,
-          "sha256": "509812d62158046dd85c5c8d4f991b0db8ef162a0d291cd67ecacc8c08895798"
-        },
-        {
-          "version": "50621aa24cfabcdb11a6941548af89f968a3fed9",
-          "buildVersion": "27",
-          "date": "2026-12-21T02:53:42-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-50621aa24cfabcdb11a6941548af89f968a3fed9-612d625d1196.ipa",
-          "size": 3383904,
-          "sha256": "612d625d11965058ff10eb9c3fc72ef8a78eb3fc5f39723fcf04bd93e9b9282d"
-        },
-        {
-          "version": "43773f8df8cf6b4774c45b437cdeb81168cdf91a",
-          "buildVersion": "25",
-          "date": "2026-12-17T00:51:52-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-43773f8df8cf6b4774c45b437cdeb81168cdf91a-98d756d8b51a.ipa",
-          "size": 3517705,
-          "sha256": "98d756d8b51ac3a748475148fbc0cf99fedb1a6bc3153a87b9dfa98cb60e6776"
-        },
-        {
-          "version": "v1.7.1",
-          "buildVersion": "23",
-          "date": "2026-12-06T00:02:49-05:00",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-          "size": 3381818,
-          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32"
-        },
-        {
-          "version": "v1.7.0",
-          "date": "2026-11-07T03:08:32-05:00",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-          "size": 3374224
-        },
-        {
-          "version": "0b519fda61dfd7b766d4be05fdaa2114f295d5e4",
-          "buildVersion": "22",
-          "date": "2026-11-07T02:50:35-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-zhaohe-miniwatts-c828cf18-0b519fda61dfd7b766d4be05fdaa2114f295d5e4-81d7ff1afaea.ipa",
-          "size": 3374229,
-          "sha256": "81d7ff1afaea8ef0d7b71f02d834709b327cc8a758f954091bf6bb89f8e23885"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "ac9dd9d272a7e24bca55ca4e7e56a639259d685e",
-      "versionDate": "2026-12-29T09:52:35-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-ac9dd9d272a7e24bca55ca4e7e56a639259d685e-ce1ed98bc6f9.ipa",
-      "size": 5053766
-    },
-    {
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "developerName": "soci-art",
@@ -1594,108 +1932,6 @@
       "versionDate": "2026-12-29T06:12:37-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1a302c67fd2736f481d11221e48e7f70f73df37b-0270ce80ec7d.ipa",
       "size": 25437792
-    },
-    {
-      "name": "TiebaPure-iOS",
-      "bundleIdentifier": "dev.infinityf4p.tiebapure",
-      "developerName": "infinityf4p",
-      "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
-      "localizedDescription": "GitHub project request: infinityf4p/TiebaPure-iOS.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.infinityf4p.tiebapure-28fbe31e673b.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "3ad64e8f513630d932f034f509750faa8e3a4b6f",
-          "buildVersion": "61",
-          "date": "2026-12-29T02:52:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-3ad64e8f513630d932f034f509750faa8e3a4b6f-3f3f2640bb59.ipa",
-          "size": 9555946,
-          "sha256": "3f3f2640bb5920a356b2576b887273bd62e608c865a61516eb24c71d6642f5ac"
-        },
-        {
-          "version": "v1.5.0",
-          "buildVersion": "60",
-          "date": "2026-12-28T17:01:14-05:00",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-          "size": 9640960,
-          "sha256": "0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba"
-        },
-        {
-          "version": "v1.4.15",
-          "buildVersion": "59",
-          "date": "2026-10-10T02:07:37-04:00",
-          "localizedDescription": "## What's included - Stabilizes Home tab reselection and refresh behavior after scrolling. - Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed. - A Home tap during an in-flight refresh returns to the top without creating a duplicate request. - Bumps the app and Open In extension to version `1.4.15` (build `59`). ## Download `TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing. - Minimum iOS: `16.4` - Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7` - SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123` CI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-          "size": 9347637,
-          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
-        },
-        {
-          "version": "1.4.15",
-          "buildVersion": "59",
-          "date": "2026-10-10T02:07:37-04:00",
-          "localizedDescription": "## What's included - Stabilizes Home tab reselection and refresh behavior after scrolling. - Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed. - A Home tap during an in-flight refresh returns to the top without creating a duplicate request. - Bumps the app and Open In extension to version `1.4.15` (build `59`). ## Download `TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing. - Minimum iOS: `16.4` - Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7` - SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123` CI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-          "size": 9347637,
-          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
-        },
-        {
-          "version": "v1.4.14",
-          "buildVersion": "58",
-          "date": "2026-08-23T21:40:29-04:00",
-          "localizedDescription": "## 修改内容 - 新增帖子本地保存：支持完整楼层和楼中楼离线阅读、媒体下载、搜索、回复更新、存储管理及备份导入导出。 - 新增内置与自定义阅读字体，并完善首页重复点击刷新。 - 自动检测账号登录失效，提示后清理当前登录态，同时避免旧请求或网络中断误触发退出。 - 修复 iOS 16 嵌套搜索布局递归卡死、文字选择与导航手势冲突，并将媒体、字体、语音和存储文件 I/O 移出主线程。 - 加固本地帖子并发写入、媒体事务崩溃恢复、备份校验与字体目录一致性。 ## 验证 - GitHub Actions ci-ok 全部通过，包含单元测试、iOS 16 兼容检查、iPhone/iPad UI 测试和 Release 构建。 - App 与扩展均为 1.4.14 (58)、arm64、最低 iOS 16.4；IPA 压缩结构正常且未签名。 - 发帖和回帖夹具 UI 测试通过；本次未改动认证写入路径，因此未重复进行真实账号写入测试。",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.14/TiebaPure-v1.4.14-unsigned.ipa",
-          "size": 3787516,
-          "sha256": "04f5f0356c3cc5b493a1e31110f9cc49fc4e1267ba8e4d0299567e9478c1ca7a"
-        },
-        {
-          "version": "v1.4.13",
-          "buildVersion": "57",
-          "date": "2026-08-20T11:32:45-04:00",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.13/TiebaPure-v1.4.13-unsigned.ipa",
-          "size": 3509096,
-          "sha256": "682c1b8d8dac401e198f35372b9fe8d5456315c24494150baed49903bedb7d48"
-        },
-        {
-          "version": "v1.4.12",
-          "buildVersion": "56",
-          "date": "2026-08-12T01:55:08-04:00",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.12/TiebaPure-v1.4.12-unsigned.ipa",
-          "size": 3490394,
-          "sha256": "87407be9636a16db89f5de76d7615bde79662444abcf9177ad4a5fe55a201179"
-        },
-        {
-          "version": "v1.4.8",
-          "buildVersion": "52",
-          "date": "2026-08-10T00:59:06-04:00",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.8/TiebaPure-v1.4.8-unsigned.ipa",
-          "size": 3335977,
-          "sha256": "99bb2a1d85b86f84624f483c782fd4acdef5733edf5cd8aee930a2862bb3220a"
-        },
-        {
-          "version": "v1.4.4",
-          "buildVersion": "48",
-          "date": "2026-08-08T12:29:51-04:00",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.4/TiebaPure-v1.4.4-unsigned.ipa",
-          "size": 3101882,
-          "sha256": "2f08f46923b2a9bf4fba65ca5527533b228abb0a5f6bca5998fd1910df87010c"
-        },
-        {
-          "version": "v1.4.2",
-          "buildVersion": "46",
-          "date": "2026-08-07T23:18:35-04:00",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.2/TiebaPure-v1.4.2-unsigned.ipa",
-          "size": 3006440,
-          "sha256": "c95b0933c229c6876526b4e61d40b4c6b7b74cdddc20a00a73223a5c8b7cf76f"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3ad64e8f513630d932f034f509750faa8e3a4b6f",
-      "versionDate": "2026-12-29T02:52:51-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-3ad64e8f513630d932f034f509750faa8e3a4b6f-3f3f2640bb59.ipa",
-      "size": 9555946
     },
     {
       "name": "Nuvio",
@@ -2057,12 +2293,12 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1798549284",
-          "marketingVersion": "1.0.0+1798549284",
+          "buildVersion": "1798570127",
+          "marketingVersion": "1.0.0+1798570127",
           "date": "2026-12-29T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1798549284) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798549284/iFly-1.0.0-1798549284.ipa",
-          "size": 111803744,
+          "localizedDescription": "iFly 1.0.0 (build 1798570127) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798570127/iFly-1.0.0-1798570127.ipa",
+          "size": 111769600,
           "minOSVersion": "17.4"
         }
       ],
@@ -2072,9 +2308,9 @@
       },
       "version": "1.0.0",
       "versionDate": "2026-12-29T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1798549284) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798549284/iFly-1.0.0-1798549284.ipa",
-      "size": 111803744
+      "versionDescription": "iFly 1.0.0 (build 1798570127) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798570127/iFly-1.0.0-1798570127.ipa",
+      "size": 111769600
     },
     {
       "name": "Shirox",
@@ -2331,44 +2567,6 @@
       "versionDescription": "Unlock the computer from Home, the Remote and its screen with a button. A new logo and icons, and Korean. Home changes smoothly as a computer connects or goes, and as the app opens. Disconnect lasts until someone connects again.",
       "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
       "size": 7656922
-    },
-    {
-      "name": "Provenance Alpha",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
-      "subtitle": "Latest dev builds - test new features early",
-      "localizedDescription": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install.\n\nSupports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.\n\nSource: Provenance Emulator",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
-      "tintColor": "#FF6B35",
-      "category": "games",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "11878",
-          "marketingVersion": "3.4.0-alpha.20261229.19db01d",
-          "date": "2026-12-29T00:00:00-05:00",
-          "localizedDescription": "Alpha build 19db01d · 2026-12-29\n\nChanges in this build:\n• build(cores): PVUI: e2ca3009 -> 8109b24a\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828001059,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.icloud-container-identifiers"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Used to scan QR codes for importing game data.",
-          "NSLocalNetworkUsageDescription": "Used to discover and connect to local network game servers for netplay."
-        }
-      },
-      "version": "3.4.0",
-      "versionDate": "2026-12-29T00:00:00-05:00",
-      "versionDescription": "Alpha build 19db01d · 2026-12-29\n\nChanges in this build:\n• build(cores): PVUI: e2ca3009 -> 8109b24a\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 828001059
     },
     {
       "name": "iRAM-Plus",
@@ -3470,90 +3668,6 @@
       "versionDate": "2026-12-28T13:09:00-05:00",
       "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9957/LSX4-JIT-128.9957.ipa",
       "size": 85055990
-    },
-    {
-      "name": "FilzaJailed27",
-      "bundleIdentifier": "com.34306.filza5",
-      "developerName": "34306",
-      "subtitle": "GitHub project request: 34306/FilzaJailed27.",
-      "localizedDescription": "GitHub project request: 34306/FilzaJailed27.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.filza5-bf3fb815bd7a.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "3.8",
-          "buildVersion": "8",
-          "date": "2026-12-28T07:06:57-05:00",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
-          "size": 21285184,
-          "sha256": "712a5aad3a2bfee36efd0b733aca19486aefacb045d21c8d9f274d0e6df1fea5"
-        },
-        {
-          "version": "3.7.3",
-          "buildVersion": "8",
-          "date": "2026-12-27T22:53:50-05:00",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
-          "size": 21333602,
-          "sha256": "15cb087666dd9bf4b52a386b275031a27fbc4038d28c7b3f1d9497a90560c484"
-        },
-        {
-          "version": "3.7.2",
-          "buildVersion": "8",
-          "date": "2026-12-27T22:30:45-05:00",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.2/FilzaJailed27.ipa",
-          "size": 21333504,
-          "sha256": "f6d4f5a1300540f7b2b96e8cee24f163920b2a054ac53952511894d0c567fcb4"
-        },
-        {
-          "version": "3.7.1",
-          "buildVersion": "8",
-          "date": "2026-12-27T22:19:44-05:00",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.1/FilzaJailed27.ipa",
-          "size": 21333003,
-          "sha256": "b8d1ee2d0669f8c5566773a18c499b9187e4dc7eaabf631c5ef625a24d1b8a00"
-        },
-        {
-          "version": "3.7",
-          "buildVersion": "8",
-          "date": "2026-12-27T21:57:19-05:00",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7/FilzaJailed27.ipa",
-          "size": 21325678,
-          "sha256": "59614d19354bac1143ad854502349ed316329fbc1c8bef5987bbc4f6044c9632"
-        },
-        {
-          "version": "3.6",
-          "buildVersion": "8",
-          "date": "2026-12-27T09:01:13-05:00",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
-          "size": 21304979,
-          "sha256": "6f8d8c7cee9fcfc6f9b6f1ee1625dbfdc6135415ea0ccd0e565a117b516a18c7"
-        },
-        {
-          "version": "3.5",
-          "buildVersion": "8",
-          "date": "2026-12-27T05:24:13-05:00",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
-          "size": 21303642,
-          "sha256": "4d306bbb89607d5403ff7d98f69dbccaf1dd83a778b59183cb4e4e3167569fba"
-        },
-        {
-          "version": "5.0.1",
-          "buildVersion": "8",
-          "date": "2026-12-26T18:03:26-05:00",
-          "localizedDescription": "hopefully fixed:",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
-          "size": 21282612,
-          "sha256": "bf3fb815bd7a6d4b7f21827b4deed002e36a9fd22f20f2270bc17ef48b87d243"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.8",
-      "versionDate": "2026-12-28T07:06:57-05:00",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
-      "size": 21285184
     },
     {
       "name": "PT Mate",
@@ -10370,104 +10484,6 @@
       "versionDate": "2026-12-20T01:20:23-05:00",
       "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
       "size": 890438
-    },
-    {
-      "name": "Regitela",
-      "bundleIdentifier": "com.ichitaso.regitela",
-      "developerName": "ichitaso",
-      "localizedDescription": "Regitela\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ichitaso.regitela-581577627113.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.1.1",
-          "buildVersion": "1",
-          "date": "2026-12-19T09:19:51-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
-          "size": 4147230,
-          "sha256": "408b1470b88ed93fd90c3a8a8f05bd6f538519e60d376601635c8159d39043c9"
-        },
-        {
-          "version": "v1.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-13T16:39:13-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
-          "size": 4098466,
-          "sha256": "316e0a2344a75d7b63cc61ff5373bfb00745934bee302485d848ee1724bab60e"
-        },
-        {
-          "version": "v1.0.9",
-          "buildVersion": "1",
-          "date": "2026-12-06T15:19:06-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
-          "size": 3863425,
-          "sha256": "4a32d52025732024cfe92b3e701a816359c1a9c93da2b293c7c11565c3b850bd"
-        },
-        {
-          "version": "v1.0.8",
-          "buildVersion": "1",
-          "date": "2026-12-06T14:29:16-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.8/Regitela_1.0.8.ipa",
-          "size": 3859106,
-          "sha256": "665a0565a9ad481a0784ceb462e78bea714fdf1fea2b364837f1854d061f1b17"
-        },
-        {
-          "version": "v1.0.7",
-          "buildVersion": "1",
-          "date": "2026-11-22T08:13:43-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.7/Regitela_1.0.7.ipa",
-          "size": 3785530,
-          "sha256": "d295bac8b985ba0c97b8f8aebe6d4d4c54e8e4919a4fa03fc97e73622926d73a"
-        },
-        {
-          "version": "v1.0.6",
-          "buildVersion": "1",
-          "date": "2026-11-20T15:33:32-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.6/Regitela_1.0.6.ipa",
-          "size": 3784869,
-          "sha256": "004bd1b1f63648d1b868987a908d156c6c43a256e9a6731e147177319299c70a"
-        },
-        {
-          "version": "v1.0.5",
-          "buildVersion": "1",
-          "date": "2026-11-17T18:07:30-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.5/Regitela_1.0.5.ipa",
-          "size": 3782806,
-          "sha256": "40c25dca5f6d12c61450a2d01ccdf9b18ac38d8232349874502a6210c74e841a"
-        },
-        {
-          "version": "v1.0.4",
-          "buildVersion": "1",
-          "date": "2026-11-17T02:11:54-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.4/Regitela_1.0.4.ipa",
-          "size": 3782768,
-          "sha256": "af3421b88ee2699cc07aa58d2b687655b15a033d595832967937a55ed607646a"
-        },
-        {
-          "version": "v1.0.3",
-          "buildVersion": "1",
-          "date": "2026-11-14T11:29:35-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.3/Regitela_1.0.3.ipa",
-          "size": 3777792,
-          "sha256": "6a6c1c53a607978e818a64f32c1c87520dc22d1ed5fdb500fe9c5abd5594c2b9"
-        },
-        {
-          "version": "v1.0.2",
-          "buildVersion": "1",
-          "date": "2026-11-13T07:09:20-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.2/Regitela_1.0.2.ipa",
-          "size": 3584428,
-          "sha256": "ea4a486cd5bb620b4263b3bf13c4140d2425179011c790ca91836ff18ec7c1a5"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.1.1",
-      "versionDate": "2026-12-19T09:19:51-05:00",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
-      "size": 4147230
     },
     {
       "name": "BCD",
@@ -137955,14 +137971,6 @@
       "title": "20 new apps",
       "caption": "APEX Racer, Altos Odyssey, Cash App, Crossy Road, ESign, Egg, Inc., Horizon, ImageSearch, and 12 more",
       "date": "2026-12-24T00:00:00-05:00",
-      "tintColor": "#8A5CF5",
-      "notify": false
-    },
-    {
-      "identifier": "new-apps-2026-12-23",
-      "title": "5 new apps",
-      "caption": "DRIV3R-for-iOS, OSS Document Scanner and OSS Wallet, OSS Weather, Spotube, iFly",
-      "date": "2026-12-23T00:00:00-05:00",
       "tintColor": "#8A5CF5",
       "notify": false
     }

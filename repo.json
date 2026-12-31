@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[12/30/26 18:19] Every single repo I could find, united.",
+  "subtitle": "[12/31/26 00:15] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 156 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -17,6 +17,41 @@
   ],
   "apps": [
     {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-Emu",
+      "localizedDescription": "Provenance\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "alpha",
+          "buildVersion": "11885",
+          "date": "2026-12-31T00:00:31-05:00",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 828006391,
+          "sha256": "bc51176fb5f50ec63cdad90a27c0ea5edcb674818954c58118f1be8a48801614"
+        },
+        {
+          "version": "3.4.0",
+          "buildVersion": "11879",
+          "date": "2026-12-29T23:10:25-05:00",
+          "localizedDescription": "## Alpha Build `ad50498`",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 828091710,
+          "sha256": "3ae60bccb29604b14d3086914a558308f3d06e8f2c856939337ed628be467be9"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "alpha",
+      "versionDate": "2026-12-31T00:00:31-05:00",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 828006391
+    },
+    {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "jo32",
@@ -28,7 +63,7 @@
         {
           "version": "1.8.71",
           "buildVersion": "110",
-          "date": "2026-12-30T18:19:14-05:00",
+          "date": "2026-12-31T00:00:00-05:00",
           "localizedDescription": "• 自己设计页面\n• 一起看更好用\n• 更快、更小\n• 网盘顺序由你定\n• 找片更方便\n• 音乐与漫画\n• 更多改进\n\n• Design Your Own Pages\n• Better Watch Together\n• Faster and Smaller\n• Your Order for Cloud Drives\n• Easier to Find Things\n• Music and Comics\n• More Improvements",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.71/Yingxia-1.8.71-ios.ipa",
           "size": 210099193,
@@ -87,10 +122,940 @@
         }
       },
       "version": "1.8.71",
-      "versionDate": "2026-12-30T18:19:14-05:00",
+      "versionDate": "2026-12-31T00:00:00-05:00",
       "versionDescription": "• 自己设计页面\n• 一起看更好用\n• 更快、更小\n• 网盘顺序由你定\n• 找片更方便\n• 音乐与漫画\n• 更多改进\n\n• Design Your Own Pages\n• Better Watch Together\n• Faster and Smaller\n• Your Order for Cloud Drives\n• Easier to Find Things\n• Music and Comics\n• More Improvements",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.71/Yingxia-1.8.71-ios.ipa",
       "size": 210099193
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "GitHub project request: Predidit/Kazumi.",
+      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "07920864ce87aee3f60b664c7c83d6c0437cc3d9",
+          "buildVersion": "20502",
+          "date": "2026-12-30T23:49:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-07920864ce87aee3f60b664c7c83d6c0437cc3d9-4e6f7efea8f6.ipa",
+          "size": 31517773,
+          "sha256": "4e6f7efea8f69aa6fc8c68605e9aa577b8d286ae58712d19992ade0b9c836179"
+        },
+        {
+          "version": "57b0b779b03b466465f511045f78bedb9ae21cc5",
+          "buildVersion": "20502",
+          "date": "2026-12-29T11:25:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57b0b779b03b466465f511045f78bedb9ae21cc5-fb2de777db96.ipa",
+          "size": 31536856,
+          "sha256": "fb2de777db964198130ef12d02b92516f288b566d5febd79c7bec255cfaf7e77"
+        },
+        {
+          "version": "2bb744efdd74352178f9c4ddb1123a67c07e73dc",
+          "buildVersion": "20502",
+          "date": "2026-12-29T05:07:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-2bb744efdd74352178f9c4ddb1123a67c07e73dc-b16b59dc5056.ipa",
+          "size": 31529719,
+          "sha256": "b16b59dc50568b5ed79b9921b9ed4b1bdace80b2a1777c576e5c994c73fc02d5"
+        },
+        {
+          "version": "a97a3692d507243a79c0661b6eebb94f69f8175e",
+          "buildVersion": "20502",
+          "date": "2026-12-29T01:14:03-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-a97a3692d507243a79c0661b6eebb94f69f8175e-5dc04ee774ce.ipa",
+          "size": 31529732,
+          "sha256": "5dc04ee774ce9fc7b5fc87113b483eb65c25d239e95c66757f85131679001543"
+        },
+        {
+          "version": "f7bfa28e31f6449d7d0a1512db1f13014a18a2a4",
+          "buildVersion": "20502",
+          "date": "2026-12-28T10:30:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f7bfa28e31f6449d7d0a1512db1f13014a18a2a4-bff4edf621ea.ipa",
+          "size": 31528530,
+          "sha256": "bff4edf621ea00c4b6e25e09011f34d993c9b3cb8fcf39b46f3b6bdfee59832f"
+        },
+        {
+          "version": "2.5.2",
+          "buildVersion": "20502",
+          "date": "2026-12-28T07:51:57-05:00",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308,
+          "sha256": "9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6"
+        },
+        {
+          "version": "7274d9f5921a4a067a387ddcc3958fa1024ac2e3",
+          "buildVersion": "20501",
+          "date": "2026-12-26T23:47:42-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7274d9f5921a4a067a387ddcc3958fa1024ac2e3-81cdf68ae17f.ipa",
+          "size": 31643448,
+          "sha256": "81cdf68ae17f69a6933846ebc77451ef9f19d52389f7776003265cb74305f15f"
+        },
+        {
+          "version": "0c105bc88d569d63aa68a34a1a1da9d03ae358a3",
+          "buildVersion": "20501",
+          "date": "2026-12-26T23:09:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0c105bc88d569d63aa68a34a1a1da9d03ae358a3-6f7462ee3e8c.ipa",
+          "size": 31643514,
+          "sha256": "6f7462ee3e8c51e460274b609a2af22f33051317c3dfcb45c5497d0633dd180c"
+        },
+        {
+          "version": "faa38fd326c3c00b434bf935825316e556b205c5",
+          "buildVersion": "20501",
+          "date": "2026-12-26T07:50:18-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-faa38fd326c3c00b434bf935825316e556b205c5-6123732aeebe.ipa",
+          "size": 31641957,
+          "sha256": "6123732aeebe347830dcc5640c5e5819e66e0fd85622429c0ed54d3bf6cc5b3c"
+        },
+        {
+          "version": "5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb",
+          "buildVersion": "20501",
+          "date": "2026-12-26T07:20:56-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb-9c83321ec49f.ipa",
+          "size": 31639873,
+          "sha256": "9c83321ec49ffe2430fe3606ee4e23805bbce47e3f9bc85c86a345c0692ee0bf"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "07920864ce87aee3f60b664c7c83d6c0437cc3d9",
+      "versionDate": "2026-12-30T23:49:48-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-07920864ce87aee3f60b664c7c83d6c0437cc3d9-4e6f7efea8f6.ipa",
+      "size": 31517773
+    },
+    {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "localizedDescription": "3uFPSync-iOS\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.1.0-build9",
+          "buildVersion": "9",
+          "date": "2026-12-30T22:53:30-05:00",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build9/3uFPSync-iOS-1.1.0-build9-unsigned.ipa",
+          "size": 9890598,
+          "sha256": "9cd401c91e7087f2c143495a3dc2340b1545618c92880139ade994f950f116f8"
+        },
+        {
+          "version": "v1.1.0-build8",
+          "buildVersion": "8",
+          "date": "2026-12-30T10:48:22-05:00",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
+          "size": 9883945,
+          "sha256": "ccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24"
+        },
+        {
+          "version": "5270732268839aac562a6b95a6d829a9c72e3487",
+          "buildVersion": "8",
+          "date": "2026-12-30T10:37:00-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-5270732268839aac562a6b95a6d829a9c72e3487-ccb62a90323d.ipa",
+          "size": 9883945,
+          "sha256": "ccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24"
+        },
+        {
+          "version": "v1.1.0-build7",
+          "buildVersion": "7",
+          "date": "2026-12-30T07:33:41-05:00",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build7/3uFPSync-iOS-1.1.0-build7-unsigned.ipa",
+          "size": 9893886,
+          "sha256": "cc6d747f14c9c632e9925f069a4f8a4acbd5b6de764c8b888732ab0b3d4f6b71"
+        },
+        {
+          "version": "e5cca74875ca8ed0587b68ab621064c6c2fe82b1",
+          "buildVersion": "7",
+          "date": "2026-12-30T07:25:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e5cca74875ca8ed0587b68ab621064c6c2fe82b1-cc6d747f14c9.ipa",
+          "size": 9893886,
+          "sha256": "cc6d747f14c9c632e9925f069a4f8a4acbd5b6de764c8b888732ab0b3d4f6b71"
+        },
+        {
+          "version": "v1.1.0-build6",
+          "buildVersion": "6",
+          "date": "2026-12-30T05:59:48-05:00",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build6/3uFPSync-iOS-1.1.0-build6-unsigned.ipa",
+          "size": 9891722,
+          "sha256": "5322b618906df84488a5a054a22b6883225a1ef64935129fe74069cf4572f469"
+        },
+        {
+          "version": "baf6823dcc466b4d8389f5698c633396fc244674",
+          "buildVersion": "6",
+          "date": "2026-12-30T05:47:53-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-baf6823dcc466b4d8389f5698c633396fc244674-5322b618906d.ipa",
+          "size": 9891722,
+          "sha256": "5322b618906df84488a5a054a22b6883225a1ef64935129fe74069cf4572f469"
+        },
+        {
+          "version": "v1.1.0-build5",
+          "buildVersion": "5",
+          "date": "2026-12-30T03:56:48-05:00",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build5/3uFPSync-iOS-1.1.0-build5-unsigned.ipa",
+          "size": 9889964,
+          "sha256": "5ef0d525c07eb4df624ef479f8b9c3691a9a2e4dcec4ccca02fe211d9e8dca69"
+        },
+        {
+          "version": "89cb1ff7a2f19e1589bb7f14d44643b170d334ac",
+          "buildVersion": "5",
+          "date": "2026-12-30T03:42:00-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-89cb1ff7a2f19e1589bb7f14d44643b170d334ac-5ef0d525c07e.ipa",
+          "size": 9889964,
+          "sha256": "5ef0d525c07eb4df624ef479f8b9c3691a9a2e4dcec4ccca02fe211d9e8dca69"
+        },
+        {
+          "version": "v1.1.0-build4",
+          "buildVersion": "4",
+          "date": "2026-12-30T01:43:18-05:00",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
+          "size": 9889961,
+          "sha256": "3e5d1d91fe4172f37a2d1b29e512149287b605e4c5c8f50785342f4dcd7131c5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.1.0-build9",
+      "versionDate": "2026-12-30T22:53:30-05:00",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build9/3uFPSync-iOS-1.1.0-build9-unsigned.ipa",
+      "size": 9890598
+    },
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "subtitle": "GitHub project request: 34306/jinsb.",
+      "localizedDescription": "GitHub project request: 34306/jinsb.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T22:48:21-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+          "size": 3742502,
+          "sha256": "e7025eb7e0104cc9da1f2d173c39743c279ac0d4f61834a9a34c7053fdbad624"
+        },
+        {
+          "version": "1.0.14",
+          "buildVersion": "1",
+          "date": "2026-12-30T22:10:45-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
+          "size": 2936892,
+          "sha256": "627118116672b6e4f80bde21e882b469266c4fbcba0e3d6d62977e99c7bd6288"
+        },
+        {
+          "version": "1.0.13",
+          "buildVersion": "1",
+          "date": "2026-12-30T21:29:30-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.13/jinsb.ipa",
+          "size": 2936117,
+          "sha256": "f3b7a516d8deb72d7d8cdd31b09b05b45bb688aa021d97f1410fa971da0e76c0"
+        },
+        {
+          "version": "1.0.12",
+          "buildVersion": "1",
+          "date": "2026-12-30T21:14:20-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.12/jinsb.ipa",
+          "size": 2936067,
+          "sha256": "c13f0d46855c6205fc4f5e1430283c537241d41afb9e0cd997302999729420a0"
+        },
+        {
+          "version": "1.0.11",
+          "buildVersion": "1",
+          "date": "2026-12-30T18:26:52-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.11/jinsb.ipa",
+          "size": 2933478,
+          "sha256": "607b61c626d7ac241c941bd821b77de7d156c86658215f7966cf39104c0ac73c"
+        },
+        {
+          "version": "1.0.10",
+          "buildVersion": "1",
+          "date": "2026-12-30T17:46:39-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.10/jinsb.ipa",
+          "size": 2931514,
+          "sha256": "b6495044f626282d2954f897c14da583822e04c916fe6de5714af68510dafe8e"
+        },
+        {
+          "version": "1.0.9",
+          "buildVersion": "1",
+          "date": "2026-12-30T17:04:41-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.9/jinsb.ipa",
+          "size": 2930505,
+          "sha256": "ff45aff6e12818eb73bc2416ee1cbc1ad3adf46a266c863b9f3cb39f1de3fd4b"
+        },
+        {
+          "version": "1.0.8",
+          "buildVersion": "1",
+          "date": "2026-12-30T12:18:37-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
+          "size": 2924640,
+          "sha256": "8a10221bc08f9b3a1e476ceed64825b9156fc3e4afff60a99b6543bcf9bf76ad"
+        },
+        {
+          "version": "1.0.7",
+          "buildVersion": "1",
+          "date": "2026-12-30T12:01:28-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
+          "size": 2805268,
+          "sha256": "06e4275ddbc30ef8f08568eb411bca3dbff0f7ae2e39bd4509842e5d272039fb"
+        },
+        {
+          "version": "1.0.6",
+          "buildVersion": "1",
+          "date": "2026-12-30T11:48:05-05:00",
+          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
+          "size": 2792905,
+          "sha256": "e8a5990e3a3f4efce59bec40a7c564ddb0106754a3e45d076ce4f2f0f7cead48"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0",
+      "versionDate": "2026-12-30T22:48:21-05:00",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+      "size": 3742502
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1866",
+          "date": "2026-12-30T22:43:44-05:00",
+          "localizedDescription": "iCube nightly #1866 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1866.ipa",
+          "size": 146123349,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-30T22:43:44-05:00",
+      "versionDescription": "iCube nightly #1866 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1866.ipa",
+      "size": 146123349
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "Facet\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.huami.facet-990cd00f708f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.4.9",
+          "buildVersion": "10",
+          "date": "2026-12-30T22:08:20-05:00",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "size": 4244297,
+          "sha256": "21efd5f5faff677c9e3d1ba31b1dda2123b5348b7e2d891ce482cde9b1b77dcd"
+        },
+        {
+          "version": "v0.4.8",
+          "buildVersion": "9",
+          "date": "2026-12-30T15:09:16-05:00",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344,
+          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6"
+        },
+        {
+          "version": "071955d49ad189a3feb319103d82c09dcfba5960",
+          "buildVersion": "8",
+          "date": "2026-12-30T13:55:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-071955d49ad189a3feb319103d82c09dcfba5960-75612ea683b6.ipa",
+          "size": 4244542,
+          "sha256": "75612ea683b60517d73624c6ab7254d7fdecef3fe07375b223286a7ffcfb14fd"
+        },
+        {
+          "version": "69870cf36aa47859604168299a65df0c45af43b3",
+          "buildVersion": "8",
+          "date": "2026-12-30T12:17:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-69870cf36aa47859604168299a65df0c45af43b3-b5b191023785.ipa",
+          "size": 4242849,
+          "sha256": "b5b191023785d9f276e9d6f2a80dc32a67ed25e9977f61819081776d4d351f86"
+        },
+        {
+          "version": "v0.4.7",
+          "buildVersion": "8",
+          "date": "2026-12-30T12:15:01-05:00",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.7/Facet_0.4.7.ipa",
+          "size": 4241554,
+          "sha256": "a1daa8d3f3ad21ef616b5f6bb95d174b7f68d0fcd7177ddc823b8dee21ed0b9a"
+        },
+        {
+          "version": "v0.4.6",
+          "buildVersion": "7",
+          "date": "2026-12-30T11:40:36-05:00",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+          "size": 4238354,
+          "sha256": "bb1f15d12b57d6da326847e17ba10e2d650beeaa438c3cdafaa648110d327afe"
+        },
+        {
+          "version": "v0.4.5",
+          "buildVersion": "7",
+          "date": "2026-12-29T13:09:42-05:00",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "size": 4176267,
+          "sha256": "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0"
+        },
+        {
+          "version": "42892d5375cc3f95a30aa609907bcca48cf8b5eb",
+          "buildVersion": "7",
+          "date": "2026-12-29T12:57:52-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-42892d5375cc3f95a30aa609907bcca48cf8b5eb-f9dd80bfe00a.tipa",
+          "size": 4386899,
+          "sha256": "f9dd80bfe00a430a1afd8816081c106fbf0353dac83f115cc486c10299ca414d"
+        },
+        {
+          "version": "1f5ba6c6a6d7f22d98a1dad83b78422d55625deb",
+          "buildVersion": "7",
+          "date": "2026-12-29T12:47:57-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-1f5ba6c6a6d7f22d98a1dad83b78422d55625deb-ad2ab471725d.tipa",
+          "size": 4386905,
+          "sha256": "ad2ab471725d79ad0f5dcfb692166228bd7901450d484cbe38a5a932805ed1e4"
+        },
+        {
+          "version": "996e0653c964e6ea6cedc1efd2ec4a1466c76b23",
+          "buildVersion": "6",
+          "date": "2026-12-29T10:46:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-996e0653c964e6ea6cedc1efd2ec4a1466c76b23-7b8c9db4715d.tipa",
+          "size": 4377875,
+          "sha256": "7b8c9db4715ddf1e1852026afff1ceeec3163c0cb996f39af33fff37ff5c3992"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.4.9",
+      "versionDate": "2026-12-30T22:08:20-05:00",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+      "size": 4244297
+    },
+    {
+      "name": "alink-apps-plus",
+      "bundleIdentifier": "com.pcgger.alink.apps.plus",
+      "developerName": "pcgger",
+      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
+      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.4.8-build366",
+          "buildVersion": "366",
+          "date": "2026-12-30T20:17:45-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
+          "size": 580419455,
+          "sha256": "340a8f0920eb4435fe237756491d7a8a5e6a14f1092712c8ac9b2ec328e60cf4"
+        },
+        {
+          "version": "v1.4.7-build358",
+          "buildVersion": "358",
+          "date": "2026-12-29T16:31:05-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
+          "size": 580351931,
+          "sha256": "e2c3f6950f2dcab5af3af5a54b75210e5d8e34a4075c025af226b43afc045645"
+        },
+        {
+          "version": "v1.4.6-build348",
+          "buildVersion": "348",
+          "date": "2026-12-28T20:10:35-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.6-build348/ALink-Apps-Plus-1.4.6-build348.ipa",
+          "size": 580293844,
+          "sha256": "a92ff4a1bff4b380fde881519df6bf1d3e97ea51284c54b8d1e802ff7ad0ad90"
+        },
+        {
+          "version": "v1.4.5-build338",
+          "buildVersion": "338",
+          "date": "2026-12-27T17:37:28-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build338/ALink-Apps-Plus-1.4.5-build338.ipa",
+          "size": 580246319,
+          "sha256": "82234fc7cbd9818a2b63fe6bd1b1774ec72cd67b020e4672a42c9caa9cdb71ce"
+        },
+        {
+          "version": "v1.4.5-build333",
+          "buildVersion": "333",
+          "date": "2026-12-27T02:30:29-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
+          "size": 580241076,
+          "sha256": "088ae3abe1498ad80e011cdcf79e7c54861726c289cb968ec0b52475605d3bd6"
+        },
+        {
+          "version": "v1.4.4-build332",
+          "buildVersion": "332",
+          "date": "2026-12-26T23:33:06-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+          "size": 580236864,
+          "sha256": "b92ee32ad22720bd23775175e5053ef4340296759b63e87fbc0615ac872a9d0a"
+        },
+        {
+          "version": "v1.4.3-build325",
+          "buildVersion": "325",
+          "date": "2026-12-26T15:45:57-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
+          "size": 580167337,
+          "sha256": "5f3b364d37c2227a00305135fb68bebe6e2d6e3640eb8c168300b8e1ac9c5c63"
+        },
+        {
+          "version": "v1.4.2-build324",
+          "buildVersion": "324",
+          "date": "2026-12-26T07:23:40-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.2-build324/ALink-Apps-Plus-1.4.2-build324.ipa",
+          "size": 580172949,
+          "sha256": "c3f98a0c491d4da5cebeaa033efb460c9f1ec53342266139cc4e064f4e9f8400"
+        },
+        {
+          "version": "v1.4.1-build323",
+          "buildVersion": "323",
+          "date": "2026-12-26T06:24:07-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
+          "size": 577802268,
+          "sha256": "eb13475680eca1c40885475955506a8a36c77b620accb6f7b92ddfdbb7029f3e"
+        },
+        {
+          "version": "v1.4.0-build322",
+          "buildVersion": "322",
+          "date": "2026-12-26T04:22:04-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.0-build322/ALink-Apps-Plus-1.4.0-build322.ipa",
+          "size": 580143476,
+          "sha256": "02ae955861b8738b382e62be284281117324244194d0768b4a96ef601c181b66"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.4.8-build366",
+      "versionDate": "2026-12-30T20:17:45-05:00",
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
+      "size": 580419455
+    },
+    {
+      "name": "Slay the Spire 2 Launcher",
+      "bundleIdentifier": "io.github.mikemikerson.sts2mobile",
+      "developerName": "MikeMikerson",
+      "subtitle": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.",
+      "localizedDescription": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.mikemikerson.sts2mobile-6fc44d97c183.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.7.0",
+          "buildVersion": "11",
+          "date": "2026-12-30T19:47:28-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.7.0/STS2Mobile-1.7.0.ipa",
+          "size": 130726403,
+          "sha256": "61d8fefe9889d0f820c63f846037f3649e5a74525527506434800d6c03169494"
+        },
+        {
+          "version": "v1.6.1",
+          "buildVersion": "10",
+          "date": "2026-12-24T13:04:05-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.6.1/STS2Mobile-1.6.1.ipa",
+          "size": 130722397,
+          "sha256": "bb97a597dfbc1e9dbc8a06950779931d881b045f793fb8ea16a4699e60ea238f"
+        },
+        {
+          "version": "v1.6.0",
+          "buildVersion": "9",
+          "date": "2026-12-20T16:09:20-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.6.0/STS2Mobile-1.6.0.ipa",
+          "size": 130717452,
+          "sha256": "a6c4f093e88d38f170f6f4849e534812f3545dda3efafac1d659e99534dd6ad8"
+        },
+        {
+          "version": "v1.5.0",
+          "buildVersion": "8",
+          "date": "2026-12-11T12:28:33-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.5.0/STS2Mobile-1.5.0.ipa",
+          "size": 130571364,
+          "sha256": "2825a9fd564d39c670d7f313ca98a37ead46df3144dfb3f9e464cee221ca0496"
+        },
+        {
+          "version": "v1.4.0",
+          "buildVersion": "7",
+          "date": "2026-11-29T18:31:22-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.4.0/STS2Mobile-1.4.0.ipa",
+          "size": 129737677,
+          "sha256": "2913cc366d72e11330e9c54fad6c04179118f0d2a82f2031cceed56f4190d315"
+        },
+        {
+          "version": "v1.3.0",
+          "buildVersion": "6",
+          "date": "2026-11-23T04:34:07-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.3.0/STS2Mobile-1.3.0.ipa",
+          "size": 127464459,
+          "sha256": "71ff98ae836c99f0a35eaf1480b28cc416de08b7e77e2206b0ac1719e0811b4a"
+        },
+        {
+          "version": "1.2.0",
+          "buildVersion": "5",
+          "date": "2026-11-15T23:02:41-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.2.0/STS2Mobile-1.2.0.ipa",
+          "size": 127243069,
+          "sha256": "6fc44d97c18336fdd04654f88b45713f7dfa63d72645c1a8d974ecf66f908447"
+        },
+        {
+          "version": "v1.1.1",
+          "buildVersion": "4",
+          "date": "2026-11-13T08:16:45-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.1.1/STS2Mobile-1.1.1.ipa",
+          "size": 127007620,
+          "sha256": "4aa3cd06cf3907058ed42653a5da67f818fd789da35e933b99271a048529e0d8"
+        },
+        {
+          "version": "v1.1.0",
+          "buildVersion": "3",
+          "date": "2026-11-12T16:58:04-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.1.0/STS2Mobile-1.1.0.ipa",
+          "size": 126990348,
+          "sha256": "9556946fa9d5f71b33a08c55482e273dc4a0978a23a25fcd3da7ae0ae3152985"
+        },
+        {
+          "version": "v1.0.0",
+          "buildVersion": "2",
+          "date": "2026-11-07T00:35:27-05:00",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.0.0/STS2Mobile-1.0.0.ipa",
+          "size": 126562848,
+          "sha256": "a39c7a1b388188894a6f7dea5c889e85dddd3a4e2e62a3c0651dd237ec834417"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.7.0",
+      "versionDate": "2026-12-30T19:47:28-05:00",
+      "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.7.0/STS2Mobile-1.7.0.ipa",
+      "size": 130726403
+    },
+    {
+      "name": "iPoGo",
+      "bundleIdentifier": "com.nianticlabs.pokemongo",
+      "developerName": "iPoGo",
+      "subtitle": "iPoGo is Pokémon GO with a full set of extra tools built in. Teleport anywhere in the world, walk routes on their own or with an on-screen joystick, browse nearby and global lists of Pokémon, raids, and quests, preview IVs right on the encounter screen, and land excellent curveballs every time. VIP adds Auto Catch and Spin, Release on Catch, a one-tap bag cleaner, and blocking every Pokémon that isn't shiny. This is iPoGo 4.4.2, built on Pokémon GO 0.433.0.",
+      "localizedDescription": "iPoGo is Pokémon GO with a full set of extra tools built in. Teleport anywhere in the world, walk routes on their own or with an on-screen joystick, browse nearby and global lists of Pokémon, raids, and quests, preview IVs right on the encounter screen, and land excellent curveballs every time. VIP adds Auto Catch and Spin, Release on Catch, a one-tap bag cleaner, and blocking every Pokémon that isn't shiny. This is iPoGo 4.4.2, built on Pokémon GO 0.433.0.\n\nSource: ryP0",
+      "iconURL": "https://repo.getzeus.app/assets/apps/ipogo/icon.jpg",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.441.2",
+          "date": "2026-12-30T19:00:00-05:00",
+          "downloadURL": "https://ipogo.app/download/ipogo-4.8.6.ipa",
+          "size": 148747658
+        },
+        {
+          "version": "0.441.1",
+          "date": "2026-12-11T19:00:00-05:00",
+          "downloadURL": "https://ipogo.app/download/ipogo-4.8.1.ipa",
+          "size": 148742791
+        },
+        {
+          "version": "0.441.0",
+          "date": "2026-12-08T19:00:00-05:00",
+          "downloadURL": "https://ipogo.app/download/ipogo-4.8.0.ipa",
+          "size": 148645407
+        },
+        {
+          "version": "0.439.0",
+          "date": "2026-12-03T19:00:00-05:00",
+          "downloadURL": "https://ipogo.app/download/ipogo-4.7.9.ipa",
+          "size": 144419589
+        },
+        {
+          "version": "0.437.0",
+          "date": "2026-11-23T19:00:00-05:00",
+          "downloadURL": "https://ipogo.app/download/ipogo-4.7.5.ipa",
+          "size": 142882408
+        },
+        {
+          "version": "0.435.2",
+          "date": "2026-11-16T19:00:00-05:00",
+          "downloadURL": "https://ipogo.app/download/ipogo-4.7.1.ipa",
+          "size": 143172299
+        },
+        {
+          "version": "0.435.1",
+          "date": "2026-11-08T19:00:00-05:00",
+          "downloadURL": "https://ipogo.app/download/ipogo-4.6.1.ipa",
+          "size": 147193773
+        },
+        {
+          "version": "3.6.0",
+          "date": "2024-11-14T00:00:00-05:00",
+          "localizedDescription": "Pokemon GO with a bunch of cheats, including joystick-to-walk, increased catch accuracy, sniping, teleporting, etc. USE RESPONSIBLY, OVERUSE CAN GET YOU BANNED.\nLast updated: 08-15-2024\nStatus: ✅",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-14-2024/ipogo-3.6.0.ipa",
+          "size": 149124005
+        },
+        {
+          "version": "2.7.5",
+          "date": "2024-10-17T00:00:00-04:00",
+          "localizedDescription": "Pokemon GO with a bunch of cheats, including joystick-to-walk, increased catch accuracy, sniping, teleporting, etc. USE RESPONSIBLY, OVERUSE CAN GET YOU BANNED.\nLast updated: 08-15-2024\nStatus: ✅",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/iPoGo/iPoGo-2.7.5.ipa",
+          "size": 115862609
+        },
+        {
+          "version": "2.8.1",
+          "date": "2024-10-17T00:00:00-04:00",
+          "localizedDescription": "Pokemon GO with a bunch of cheats, including joystick-to-walk, increased catch accuracy, sniping, teleporting, etc. USE RESPONSIBLY, OVERUSE CAN GET YOU BANNED.\nLast updated: 08-15-2024\nStatus: ✅",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/iPoGo/iPoGo-2.8.1.ipa",
+          "size": 123001961
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.441.2",
+      "versionDate": "2026-12-30T19:00:00-05:00",
+      "downloadURL": "https://ipogo.app/download/ipogo-4.8.6.ipa",
+      "size": 148747658
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "c0d292e8647b84f90c37fa789c409867c01e571f",
+          "buildVersion": "331",
+          "date": "2026-12-30T18:33:18-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c0d292e8647b84f90c37fa789c409867c01e571f-a59abd0ad736.ipa",
+          "size": 291345294,
+          "sha256": "a59abd0ad73617c5aef1d6f995b52f34371a352ff2f832e26320961bee80f82f"
+        },
+        {
+          "version": "81dce2976d40795f5e258cd4b4a9daebcf82106f",
+          "buildVersion": "331",
+          "date": "2026-12-30T12:07:00-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-81dce2976d40795f5e258cd4b4a9daebcf82106f-bca4e118bb9a.ipa",
+          "size": 291284526,
+          "sha256": "bca4e118bb9a111e4f81e1d4aea134e48fe230c0737c93fa3df99c562f2335a7"
+        },
+        {
+          "version": "d42ab7638ff039cb47f7b8339458b72a71019571",
+          "buildVersion": "331",
+          "date": "2026-12-30T10:28:54-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d42ab7638ff039cb47f7b8339458b72a71019571-9ca8a95c66df.ipa",
+          "size": 291284577,
+          "sha256": "9ca8a95c66df4316d5e91b96bf1f27b326a49597315cd70c6fa0aeeb07ba3d43"
+        },
+        {
+          "version": "29119976c110bbbc16020665408e7b72c34dc23c",
+          "buildVersion": "331",
+          "date": "2026-12-30T09:36:28-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-29119976c110bbbc16020665408e7b72c34dc23c-afc1870387db.ipa",
+          "size": 291285586,
+          "sha256": "afc1870387db76223a036416c4d098693e4b3feae3bb5c5bc637b57fb5a45948"
+        },
+        {
+          "version": "589b5040829679b6cac872b08be500f2008e4fde",
+          "buildVersion": "331",
+          "date": "2026-12-30T05:31:18-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-589b5040829679b6cac872b08be500f2008e4fde-289ecb147344.ipa",
+          "size": 291285565,
+          "sha256": "289ecb147344982cf8fa693247333adb3802d947dba8c5dce0f8f5772d4ac242"
+        },
+        {
+          "version": "993cc61e9f6b03c3414150ee5c6645714b905f97",
+          "buildVersion": "331",
+          "date": "2026-12-30T04:10:43-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-993cc61e9f6b03c3414150ee5c6645714b905f97-120d0b38c86d.ipa",
+          "size": 291285576,
+          "sha256": "120d0b38c86d066732e984415a277b300067452917c6dc99876ce0282edb6292"
+        },
+        {
+          "version": "eaf34f98b3374ddefc0e55cf2e39e5dec2e974b8",
+          "buildVersion": "331",
+          "date": "2026-12-29T11:45:19-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-eaf34f98b3374ddefc0e55cf2e39e5dec2e974b8-3a804feab6df.ipa",
+          "size": 291284561,
+          "sha256": "3a804feab6df70a6cdaae6ca9e12028812c5793d88ff9cf9362b5ea1558f797b"
+        },
+        {
+          "version": "bbe835dea74c158cd93e5fa5f418316b9aedee0a",
+          "buildVersion": "331",
+          "date": "2026-12-29T02:24:28-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-bbe835dea74c158cd93e5fa5f418316b9aedee0a-278c3a978624.ipa",
+          "size": 291283718,
+          "sha256": "278c3a978624df7d314ee2b67ac05361d3dc9e941957081f1ae10e25ad16c8f9"
+        },
+        {
+          "version": "v0.3.31",
+          "buildVersion": "331",
+          "date": "2026-12-29T01:30:48-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "size": 447796869,
+          "sha256": "ef0e22d08af3a2d11727ac6c492fc15bf927467ee806b36224d6d8c3c3e1c1bc"
+        },
+        {
+          "version": "1efdeba99d1d9f5feae588431569ef6ce1481e8d",
+          "buildVersion": "330",
+          "date": "2026-12-28T20:46:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-1efdeba99d1d9f5feae588431569ef6ce1481e8d-571223c2897a.ipa",
+          "size": 291267889,
+          "sha256": "571223c2897a94e51329f025f5f12cc1847b126405f15bd69006707b4d6c6b4e"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "c0d292e8647b84f90c37fa789c409867c01e571f",
+      "versionDate": "2026-12-30T18:33:18-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c0d292e8647b84f90c37fa789c409867c01e571f-a59abd0ad736.ipa",
+      "size": 291345294
+    },
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "subtitle": "GitHub project request: kolbicz/Cyanide.",
+      "localizedDescription": "GitHub project request: kolbicz/Cyanide.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/cyanide/main/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.43.0-test1",
+          "buildVersion": "1043001",
+          "date": "2026-12-30T18:28:22-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.43.0-test1/Cyanide-1.43.0.ipa",
+          "size": 9020091,
+          "sha256": "ddf19b95148fb489d68d945eb9b39a5549ffdd78d4711859687e3ec9723a8415"
+        },
+        {
+          "version": "beta-9",
+          "buildVersion": "2000011",
+          "date": "2026-12-30T18:16:41-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "size": 8383492,
+          "sha256": "320dc04f837a709c392e209ca34414747cd0d71515db9d01f7d26e733c5201c5"
+        },
+        {
+          "version": "beta-8",
+          "buildVersion": "2000010",
+          "date": "2026-12-30T08:50:10-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-8/Cyanide-2.0.10-beta8.ipa",
+          "size": 8261975,
+          "sha256": "d0446eec2e405275acec6bb74d1f1897791532d84b553d82afed886988ca628f"
+        },
+        {
+          "version": "beta-7",
+          "buildVersion": "2000009",
+          "date": "2026-12-29T16:34:07-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+          "size": 7961073,
+          "sha256": "abbd3d8c25ba7737fc1d942f7df1f4b6731b0675645533fcbcd7e41dd7a4a6b9"
+        },
+        {
+          "version": "beta-6",
+          "buildVersion": "2000008",
+          "date": "2026-12-29T09:47:25-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-6/Cyanide-2.0.8-beta6.ipa",
+          "size": 7976119,
+          "sha256": "b2ea0eaa392a4cf4c2d34ad7ebb0f79029e2a338516af701d2f231e0482c300d"
+        },
+        {
+          "version": "beta-5",
+          "buildVersion": "2000007",
+          "date": "2026-12-28T18:44:34-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5/Cyanide-2.0.7-beta5.ipa",
+          "size": 7926962,
+          "sha256": "8dd111863be25aedca36e1680bfb2e8a6e66e8c5863e87234dc079c1a4b19137"
+        },
+        {
+          "version": "beta-5-preview-3",
+          "buildVersion": "2000006",
+          "date": "2026-12-28T16:04:22-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview-3/Cyanide-2.0.6-beta5-preview3.ipa",
+          "size": 7873967,
+          "sha256": "c511250eb7bd15e1e6be02bec66dbaab1736c6047c3f6f858083d6c7ec742052"
+        },
+        {
+          "version": "beta-5-preview-2",
+          "buildVersion": "2000005",
+          "date": "2026-12-28T14:58:34-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview-2/Cyanide-2.0.5-beta5-preview2.ipa",
+          "size": 7874673,
+          "sha256": "8a0e7b4b19c02426e5f2f08c127940a3c8ff466efef45b04d1a94902737cd596"
+        },
+        {
+          "version": "beta-5-preview",
+          "buildVersion": "2000005",
+          "date": "2026-12-28T14:52:09-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview/Cyanide-2.0.4-beta5.ipa",
+          "size": 7874675,
+          "sha256": "c0145ffbc0aa19f8aa6c8a9a3032f0d09e932559f4e2a5b8c256ce1c3f5ffdc2"
+        },
+        {
+          "version": "beta-4",
+          "buildVersion": "2000003",
+          "date": "2026-12-28T11:10:20-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-4/Cyanide-2.0.3-beta4.ipa",
+          "size": 7861737,
+          "sha256": "5962bb679c5750ec3ce9c61bfe8f88767e74493994631a8a4d1a132dfac62665"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.43.0-test1",
+      "versionDate": "2026-12-30T18:28:22-05:00",
+      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.43.0-test1/Cyanide-1.43.0.ipa",
+      "size": 9020091
     },
     {
       "name": "iRAM-Plus",
@@ -293,164 +1258,6 @@
       "size": 9595357
     },
     {
-      "name": "jinsb",
-      "bundleIdentifier": "com.34306.jinsb",
-      "developerName": "34306",
-      "subtitle": "GitHub project request: 34306/jinsb.",
-      "localizedDescription": "GitHub project request: 34306/jinsb.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "1.0.10",
-          "buildVersion": "1",
-          "date": "2026-12-30T17:46:39-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.10/jinsb.ipa",
-          "size": 2931514,
-          "sha256": "b6495044f626282d2954f897c14da583822e04c916fe6de5714af68510dafe8e"
-        },
-        {
-          "version": "1.0.9",
-          "buildVersion": "1",
-          "date": "2026-12-30T17:04:41-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.9/jinsb.ipa",
-          "size": 2930505,
-          "sha256": "ff45aff6e12818eb73bc2416ee1cbc1ad3adf46a266c863b9f3cb39f1de3fd4b"
-        },
-        {
-          "version": "1.0.8",
-          "buildVersion": "1",
-          "date": "2026-12-30T12:18:37-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
-          "size": 2924640,
-          "sha256": "8a10221bc08f9b3a1e476ceed64825b9156fc3e4afff60a99b6543bcf9bf76ad"
-        },
-        {
-          "version": "1.0.7",
-          "buildVersion": "1",
-          "date": "2026-12-30T12:01:28-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
-          "size": 2805268,
-          "sha256": "06e4275ddbc30ef8f08568eb411bca3dbff0f7ae2e39bd4509842e5d272039fb"
-        },
-        {
-          "version": "1.0.6",
-          "buildVersion": "1",
-          "date": "2026-12-30T11:48:05-05:00",
-          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
-          "size": 2792905,
-          "sha256": "e8a5990e3a3f4efce59bec40a7c564ddb0106754a3e45d076ce4f2f0f7cead48"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.10",
-      "versionDate": "2026-12-30T17:46:39-05:00",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.10/jinsb.ipa",
-      "size": 2931514
-    },
-    {
-      "name": "Cyanide-terminus",
-      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "developerName": "kolbicz",
-      "localizedDescription": "Cyanide-terminus\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.zeroxjf.ios-cyanide1-5b9e6140e50e.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "beta-9",
-          "buildVersion": "2000011",
-          "date": "2026-12-30T16:12:39-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-layout-diag-unsigned.ipa",
-          "size": 8316536,
-          "sha256": "da94fe54f808abdfcd64fc2b698721dde4de8c20000f98278ea8f13d689221ba"
-        },
-        {
-          "version": "beta-8",
-          "buildVersion": "2000010",
-          "date": "2026-12-30T08:50:10-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-8/Cyanide-2.0.10-beta8.ipa",
-          "size": 8261975,
-          "sha256": "d0446eec2e405275acec6bb74d1f1897791532d84b553d82afed886988ca628f"
-        },
-        {
-          "version": "beta-7",
-          "buildVersion": "2000009",
-          "date": "2026-12-29T16:34:07-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
-          "size": 7961073,
-          "sha256": "abbd3d8c25ba7737fc1d942f7df1f4b6731b0675645533fcbcd7e41dd7a4a6b9"
-        },
-        {
-          "version": "beta-6",
-          "buildVersion": "2000008",
-          "date": "2026-12-29T09:47:25-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-6/Cyanide-2.0.8-beta6.ipa",
-          "size": 7976119,
-          "sha256": "b2ea0eaa392a4cf4c2d34ad7ebb0f79029e2a338516af701d2f231e0482c300d"
-        },
-        {
-          "version": "beta-5",
-          "buildVersion": "2000007",
-          "date": "2026-12-28T18:44:34-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5/Cyanide-2.0.7-beta5.ipa",
-          "size": 7926962,
-          "sha256": "8dd111863be25aedca36e1680bfb2e8a6e66e8c5863e87234dc079c1a4b19137"
-        },
-        {
-          "version": "beta-5-preview-3",
-          "buildVersion": "2000006",
-          "date": "2026-12-28T16:04:22-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview-3/Cyanide-2.0.6-beta5-preview3.ipa",
-          "size": 7873967,
-          "sha256": "c511250eb7bd15e1e6be02bec66dbaab1736c6047c3f6f858083d6c7ec742052"
-        },
-        {
-          "version": "beta-5-preview-2",
-          "buildVersion": "2000005",
-          "date": "2026-12-28T14:58:34-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview-2/Cyanide-2.0.5-beta5-preview2.ipa",
-          "size": 7874673,
-          "sha256": "8a0e7b4b19c02426e5f2f08c127940a3c8ff466efef45b04d1a94902737cd596"
-        },
-        {
-          "version": "beta-5-preview",
-          "buildVersion": "2000005",
-          "date": "2026-12-28T14:52:09-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview/Cyanide-2.0.4-beta5.ipa",
-          "size": 7874675,
-          "sha256": "c0145ffbc0aa19f8aa6c8a9a3032f0d09e932559f4e2a5b8c256ce1c3f5ffdc2"
-        },
-        {
-          "version": "beta-4",
-          "buildVersion": "2000003",
-          "date": "2026-12-28T11:10:20-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-4/Cyanide-2.0.3-beta4.ipa",
-          "size": 7861737,
-          "sha256": "5962bb679c5750ec3ce9c61bfe8f88767e74493994631a8a4d1a132dfac62665"
-        },
-        {
-          "version": "beta-3",
-          "buildVersion": "2000002",
-          "date": "2026-12-27T17:11:13-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-3/Cyanide-2.0.2-beta3.ipa",
-          "size": 7785199,
-          "sha256": "b5edb289035255504d9e6514c6721dc107ddcef3fa8305da9ad983bb60c8c5a9"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "beta-9",
-      "versionDate": "2026-12-30T16:12:39-05:00",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-layout-diag-unsigned.ipa",
-      "size": 8316536
-    },
-    {
       "name": "GameStream",
       "bundleIdentifier": "com.gamestream.app",
       "developerName": "ITZproVenom",
@@ -649,104 +1456,6 @@
       "size": 1161765
     },
     {
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "developerName": "huami1314",
-      "localizedDescription": "Facet\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.huami.facet-990cd00f708f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v0.4.8",
-          "buildVersion": "9",
-          "date": "2026-12-30T15:09:16-05:00",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-          "size": 4244344,
-          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6"
-        },
-        {
-          "version": "071955d49ad189a3feb319103d82c09dcfba5960",
-          "buildVersion": "8",
-          "date": "2026-12-30T13:55:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-071955d49ad189a3feb319103d82c09dcfba5960-75612ea683b6.ipa",
-          "size": 4244542,
-          "sha256": "75612ea683b60517d73624c6ab7254d7fdecef3fe07375b223286a7ffcfb14fd"
-        },
-        {
-          "version": "69870cf36aa47859604168299a65df0c45af43b3",
-          "buildVersion": "8",
-          "date": "2026-12-30T12:17:34-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-69870cf36aa47859604168299a65df0c45af43b3-b5b191023785.ipa",
-          "size": 4242849,
-          "sha256": "b5b191023785d9f276e9d6f2a80dc32a67ed25e9977f61819081776d4d351f86"
-        },
-        {
-          "version": "v0.4.7",
-          "buildVersion": "8",
-          "date": "2026-12-30T12:15:01-05:00",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.7/Facet_0.4.7.ipa",
-          "size": 4241554,
-          "sha256": "a1daa8d3f3ad21ef616b5f6bb95d174b7f68d0fcd7177ddc823b8dee21ed0b9a"
-        },
-        {
-          "version": "v0.4.6",
-          "buildVersion": "7",
-          "date": "2026-12-30T11:40:36-05:00",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-          "size": 4238354,
-          "sha256": "bb1f15d12b57d6da326847e17ba10e2d650beeaa438c3cdafaa648110d327afe"
-        },
-        {
-          "version": "v0.4.5",
-          "buildVersion": "7",
-          "date": "2026-12-29T13:09:42-05:00",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267,
-          "sha256": "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0"
-        },
-        {
-          "version": "42892d5375cc3f95a30aa609907bcca48cf8b5eb",
-          "buildVersion": "7",
-          "date": "2026-12-29T12:57:52-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-42892d5375cc3f95a30aa609907bcca48cf8b5eb-f9dd80bfe00a.tipa",
-          "size": 4386899,
-          "sha256": "f9dd80bfe00a430a1afd8816081c106fbf0353dac83f115cc486c10299ca414d"
-        },
-        {
-          "version": "1f5ba6c6a6d7f22d98a1dad83b78422d55625deb",
-          "buildVersion": "7",
-          "date": "2026-12-29T12:47:57-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-1f5ba6c6a6d7f22d98a1dad83b78422d55625deb-ad2ab471725d.tipa",
-          "size": 4386905,
-          "sha256": "ad2ab471725d79ad0f5dcfb692166228bd7901450d484cbe38a5a932805ed1e4"
-        },
-        {
-          "version": "996e0653c964e6ea6cedc1efd2ec4a1466c76b23",
-          "buildVersion": "6",
-          "date": "2026-12-29T10:46:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-996e0653c964e6ea6cedc1efd2ec4a1466c76b23-7b8c9db4715d.tipa",
-          "size": 4377875,
-          "sha256": "7b8c9db4715ddf1e1852026afff1ceeec3163c0cb996f39af33fff37ff5c3992"
-        },
-        {
-          "version": "d958916c4d4222ca2d0b62b17790ef283e2b49c7",
-          "buildVersion": "6",
-          "date": "2026-12-29T10:30:30-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-d958916c4d4222ca2d0b62b17790ef283e2b49c7-5066cae7d933.tipa",
-          "size": 4374967,
-          "sha256": "5066cae7d933c5b882d06f4377e2a86584a7cac1075be157d2aab488f4693310"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v0.4.8",
-      "versionDate": "2026-12-30T15:09:16-05:00",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-      "size": 4244344
-    },
-    {
       "name": "Terminus",
       "bundleIdentifier": "com.forcequit.demo",
       "developerName": "Revealer-team",
@@ -831,64 +1540,6 @@
       "versionDate": "2026-12-30T14:12:42-05:00",
       "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.30-465/LemoNX-2026.12.30-465.ipa",
       "size": 139978228
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1865",
-          "date": "2026-12-30T13:15:56-05:00",
-          "localizedDescription": "iCube nightly #1865 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1865.ipa",
-          "size": 146107629,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-30T13:15:56-05:00",
-      "versionDescription": "iCube nightly #1865 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1865.ipa",
-      "size": 146107629
     },
     {
       "name": "AltStore",
@@ -1351,104 +2002,6 @@
       "size": 133517137
     },
     {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "81dce2976d40795f5e258cd4b4a9daebcf82106f",
-          "buildVersion": "331",
-          "date": "2026-12-30T12:07:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-81dce2976d40795f5e258cd4b4a9daebcf82106f-bca4e118bb9a.ipa",
-          "size": 291284526,
-          "sha256": "bca4e118bb9a111e4f81e1d4aea134e48fe230c0737c93fa3df99c562f2335a7"
-        },
-        {
-          "version": "d42ab7638ff039cb47f7b8339458b72a71019571",
-          "buildVersion": "331",
-          "date": "2026-12-30T10:28:54-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d42ab7638ff039cb47f7b8339458b72a71019571-9ca8a95c66df.ipa",
-          "size": 291284577,
-          "sha256": "9ca8a95c66df4316d5e91b96bf1f27b326a49597315cd70c6fa0aeeb07ba3d43"
-        },
-        {
-          "version": "29119976c110bbbc16020665408e7b72c34dc23c",
-          "buildVersion": "331",
-          "date": "2026-12-30T09:36:28-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-29119976c110bbbc16020665408e7b72c34dc23c-afc1870387db.ipa",
-          "size": 291285586,
-          "sha256": "afc1870387db76223a036416c4d098693e4b3feae3bb5c5bc637b57fb5a45948"
-        },
-        {
-          "version": "589b5040829679b6cac872b08be500f2008e4fde",
-          "buildVersion": "331",
-          "date": "2026-12-30T05:31:18-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-589b5040829679b6cac872b08be500f2008e4fde-289ecb147344.ipa",
-          "size": 291285565,
-          "sha256": "289ecb147344982cf8fa693247333adb3802d947dba8c5dce0f8f5772d4ac242"
-        },
-        {
-          "version": "993cc61e9f6b03c3414150ee5c6645714b905f97",
-          "buildVersion": "331",
-          "date": "2026-12-30T04:10:43-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-993cc61e9f6b03c3414150ee5c6645714b905f97-120d0b38c86d.ipa",
-          "size": 291285576,
-          "sha256": "120d0b38c86d066732e984415a277b300067452917c6dc99876ce0282edb6292"
-        },
-        {
-          "version": "eaf34f98b3374ddefc0e55cf2e39e5dec2e974b8",
-          "buildVersion": "331",
-          "date": "2026-12-29T11:45:19-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-eaf34f98b3374ddefc0e55cf2e39e5dec2e974b8-3a804feab6df.ipa",
-          "size": 291284561,
-          "sha256": "3a804feab6df70a6cdaae6ca9e12028812c5793d88ff9cf9362b5ea1558f797b"
-        },
-        {
-          "version": "bbe835dea74c158cd93e5fa5f418316b9aedee0a",
-          "buildVersion": "331",
-          "date": "2026-12-29T02:24:28-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-bbe835dea74c158cd93e5fa5f418316b9aedee0a-278c3a978624.ipa",
-          "size": 291283718,
-          "sha256": "278c3a978624df7d314ee2b67ac05361d3dc9e941957081f1ae10e25ad16c8f9"
-        },
-        {
-          "version": "v0.3.31",
-          "buildVersion": "331",
-          "date": "2026-12-29T01:30:48-05:00",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
-          "size": 447796869,
-          "sha256": "ef0e22d08af3a2d11727ac6c492fc15bf927467ee806b36224d6d8c3c3e1c1bc"
-        },
-        {
-          "version": "1efdeba99d1d9f5feae588431569ef6ce1481e8d",
-          "buildVersion": "330",
-          "date": "2026-12-28T20:46:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-1efdeba99d1d9f5feae588431569ef6ce1481e8d-571223c2897a.ipa",
-          "size": 291267889,
-          "sha256": "571223c2897a94e51329f025f5f12cc1847b126405f15bd69006707b4d6c6b4e"
-        },
-        {
-          "version": "10e871fc0c24883b57fa4607d3e74d281c38d4d3",
-          "buildVersion": "330",
-          "date": "2026-12-28T15:25:20-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-10e871fc0c24883b57fa4607d3e74d281c38d4d3-c554f974c3e8.ipa",
-          "size": 291267763,
-          "sha256": "c554f974c3e8547ff7fd5189b05eef847723af787469b69ab5e3a5035cf5b38a"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "81dce2976d40795f5e258cd4b4a9daebcf82106f",
-      "versionDate": "2026-12-30T12:07:00-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-81dce2976d40795f5e258cd4b4a9daebcf82106f-bca4e118bb9a.ipa",
-      "size": 291284526
-    },
-    {
       "name": "ePhone",
       "bundleIdentifier": "com.ephone.app",
       "developerName": "ePhone-ios",
@@ -1583,104 +2136,6 @@
       "versionDate": "2026-12-30T11:24:39-05:00",
       "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.8/Vesper.ipa",
       "size": 18578313
-    },
-    {
-      "name": "3uFPSync-iOS",
-      "bundleIdentifier": "com.sociart.fpsync",
-      "developerName": "soci-art",
-      "localizedDescription": "3uFPSync-iOS\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.1.0-build8",
-          "buildVersion": "8",
-          "date": "2026-12-30T10:48:22-05:00",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
-          "size": 9883945,
-          "sha256": "ccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24"
-        },
-        {
-          "version": "5270732268839aac562a6b95a6d829a9c72e3487",
-          "buildVersion": "8",
-          "date": "2026-12-30T10:37:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-5270732268839aac562a6b95a6d829a9c72e3487-ccb62a90323d.ipa",
-          "size": 9883945,
-          "sha256": "ccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24"
-        },
-        {
-          "version": "v1.1.0-build7",
-          "buildVersion": "7",
-          "date": "2026-12-30T07:33:41-05:00",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build7/3uFPSync-iOS-1.1.0-build7-unsigned.ipa",
-          "size": 9893886,
-          "sha256": "cc6d747f14c9c632e9925f069a4f8a4acbd5b6de764c8b888732ab0b3d4f6b71"
-        },
-        {
-          "version": "e5cca74875ca8ed0587b68ab621064c6c2fe82b1",
-          "buildVersion": "7",
-          "date": "2026-12-30T07:25:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e5cca74875ca8ed0587b68ab621064c6c2fe82b1-cc6d747f14c9.ipa",
-          "size": 9893886,
-          "sha256": "cc6d747f14c9c632e9925f069a4f8a4acbd5b6de764c8b888732ab0b3d4f6b71"
-        },
-        {
-          "version": "v1.1.0-build6",
-          "buildVersion": "6",
-          "date": "2026-12-30T05:59:48-05:00",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build6/3uFPSync-iOS-1.1.0-build6-unsigned.ipa",
-          "size": 9891722,
-          "sha256": "5322b618906df84488a5a054a22b6883225a1ef64935129fe74069cf4572f469"
-        },
-        {
-          "version": "baf6823dcc466b4d8389f5698c633396fc244674",
-          "buildVersion": "6",
-          "date": "2026-12-30T05:47:53-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-baf6823dcc466b4d8389f5698c633396fc244674-5322b618906d.ipa",
-          "size": 9891722,
-          "sha256": "5322b618906df84488a5a054a22b6883225a1ef64935129fe74069cf4572f469"
-        },
-        {
-          "version": "v1.1.0-build5",
-          "buildVersion": "5",
-          "date": "2026-12-30T03:56:48-05:00",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build5/3uFPSync-iOS-1.1.0-build5-unsigned.ipa",
-          "size": 9889964,
-          "sha256": "5ef0d525c07eb4df624ef479f8b9c3691a9a2e4dcec4ccca02fe211d9e8dca69"
-        },
-        {
-          "version": "89cb1ff7a2f19e1589bb7f14d44643b170d334ac",
-          "buildVersion": "5",
-          "date": "2026-12-30T03:42:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-89cb1ff7a2f19e1589bb7f14d44643b170d334ac-5ef0d525c07e.ipa",
-          "size": 9889964,
-          "sha256": "5ef0d525c07eb4df624ef479f8b9c3691a9a2e4dcec4ccca02fe211d9e8dca69"
-        },
-        {
-          "version": "v1.1.0-build4",
-          "buildVersion": "4",
-          "date": "2026-12-30T01:43:18-05:00",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
-          "size": 9889961,
-          "sha256": "3e5d1d91fe4172f37a2d1b29e512149287b605e4c5c8f50785342f4dcd7131c5"
-        },
-        {
-          "version": "85c2db9ebf878d93736c19d89686708ebc5cd29c",
-          "buildVersion": "4",
-          "date": "2026-12-30T01:29:01-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-85c2db9ebf878d93736c19d89686708ebc5cd29c-3e5d1d91fe41.ipa",
-          "size": 9889961,
-          "sha256": "3e5d1d91fe4172f37a2d1b29e512149287b605e4c5c8f50785342f4dcd7131c5"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.1.0-build8",
-      "versionDate": "2026-12-30T10:48:22-05:00",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
-      "size": 9883945
     },
     {
       "name": "Xenios",
@@ -1882,41 +2337,6 @@
       "versionDate": "2026-12-30T10:09:32-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-9214ae8749f28b5e7b46dcfb58ad4d4c901b5757-d1f7663b69e4.ipa",
       "size": 19163073
-    },
-    {
-      "name": "Provenance",
-      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-Emu",
-      "localizedDescription": "Provenance\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "alpha",
-          "buildVersion": "11884",
-          "date": "2026-12-30T07:48:05-05:00",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828138587,
-          "sha256": "74300cb71008d25665d8ff165cccb7f2ede067b87f8f6d716bae041c2ae0f374"
-        },
-        {
-          "version": "3.4.0",
-          "buildVersion": "11879",
-          "date": "2026-12-29T23:10:25-05:00",
-          "localizedDescription": "## Alpha Build `ad50498`",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828091710,
-          "sha256": "3ae60bccb29604b14d3086914a558308f3d06e8f2c856939337ed628be467be9"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "alpha",
-      "versionDate": "2026-12-30T07:48:05-05:00",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 828138587
     },
     {
       "name": "Cartouche",
@@ -3003,105 +3423,6 @@
       "size": 16648722
     },
     {
-      "name": "alink-apps-plus",
-      "bundleIdentifier": "com.pcgger.alink.apps.plus",
-      "developerName": "pcgger",
-      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
-      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.4.7-build358",
-          "buildVersion": "358",
-          "date": "2026-12-29T16:31:05-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
-          "size": 580351931,
-          "sha256": "e2c3f6950f2dcab5af3af5a54b75210e5d8e34a4075c025af226b43afc045645"
-        },
-        {
-          "version": "v1.4.6-build348",
-          "buildVersion": "348",
-          "date": "2026-12-28T20:10:35-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.6-build348/ALink-Apps-Plus-1.4.6-build348.ipa",
-          "size": 580293844,
-          "sha256": "a92ff4a1bff4b380fde881519df6bf1d3e97ea51284c54b8d1e802ff7ad0ad90"
-        },
-        {
-          "version": "v1.4.5-build338",
-          "buildVersion": "338",
-          "date": "2026-12-27T17:37:28-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build338/ALink-Apps-Plus-1.4.5-build338.ipa",
-          "size": 580246319,
-          "sha256": "82234fc7cbd9818a2b63fe6bd1b1774ec72cd67b020e4672a42c9caa9cdb71ce"
-        },
-        {
-          "version": "v1.4.5-build333",
-          "buildVersion": "333",
-          "date": "2026-12-27T02:30:29-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
-          "size": 580241076,
-          "sha256": "088ae3abe1498ad80e011cdcf79e7c54861726c289cb968ec0b52475605d3bd6"
-        },
-        {
-          "version": "v1.4.4-build332",
-          "buildVersion": "332",
-          "date": "2026-12-26T23:33:06-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
-          "size": 580236864,
-          "sha256": "b92ee32ad22720bd23775175e5053ef4340296759b63e87fbc0615ac872a9d0a"
-        },
-        {
-          "version": "v1.4.3-build325",
-          "buildVersion": "325",
-          "date": "2026-12-26T15:45:57-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
-          "size": 580167337,
-          "sha256": "5f3b364d37c2227a00305135fb68bebe6e2d6e3640eb8c168300b8e1ac9c5c63"
-        },
-        {
-          "version": "v1.4.2-build324",
-          "buildVersion": "324",
-          "date": "2026-12-26T07:23:40-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.2-build324/ALink-Apps-Plus-1.4.2-build324.ipa",
-          "size": 580172949,
-          "sha256": "c3f98a0c491d4da5cebeaa033efb460c9f1ec53342266139cc4e064f4e9f8400"
-        },
-        {
-          "version": "v1.4.1-build323",
-          "buildVersion": "323",
-          "date": "2026-12-26T06:24:07-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
-          "size": 577802268,
-          "sha256": "eb13475680eca1c40885475955506a8a36c77b620accb6f7b92ddfdbb7029f3e"
-        },
-        {
-          "version": "v1.4.0-build322",
-          "buildVersion": "322",
-          "date": "2026-12-26T04:22:04-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.0-build322/ALink-Apps-Plus-1.4.0-build322.ipa",
-          "size": 580143476,
-          "sha256": "02ae955861b8738b382e62be284281117324244194d0768b4a96ef601c181b66"
-        },
-        {
-          "version": "v1.3.4-build305",
-          "buildVersion": "305",
-          "date": "2026-12-25T00:46:02-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.4-build305/ALink-Apps-Plus-1.3.4-build305.ipa",
-          "size": 579578267,
-          "sha256": "fa5e301677e4fec866ba1151e781141ed44cab3305fd0273e161d41b071545a5"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.4.7-build358",
-      "versionDate": "2026-12-29T16:31:05-05:00",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
-      "size": 580351931
-    },
-    {
       "name": "AltLoad",
       "bundleIdentifier": "com.mirazbakis.altload",
       "developerName": "mirazbakis",
@@ -3395,105 +3716,6 @@
       "versionDate": "2026-12-29T12:56:23-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.4-27d1360461cb.ipa",
       "size": 14075619
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "GitHub project request: Predidit/Kazumi.",
-      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "57b0b779b03b466465f511045f78bedb9ae21cc5",
-          "buildVersion": "20502",
-          "date": "2026-12-29T11:25:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57b0b779b03b466465f511045f78bedb9ae21cc5-fb2de777db96.ipa",
-          "size": 31536856,
-          "sha256": "fb2de777db964198130ef12d02b92516f288b566d5febd79c7bec255cfaf7e77"
-        },
-        {
-          "version": "2bb744efdd74352178f9c4ddb1123a67c07e73dc",
-          "buildVersion": "20502",
-          "date": "2026-12-29T05:07:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-2bb744efdd74352178f9c4ddb1123a67c07e73dc-b16b59dc5056.ipa",
-          "size": 31529719,
-          "sha256": "b16b59dc50568b5ed79b9921b9ed4b1bdace80b2a1777c576e5c994c73fc02d5"
-        },
-        {
-          "version": "a97a3692d507243a79c0661b6eebb94f69f8175e",
-          "buildVersion": "20502",
-          "date": "2026-12-29T01:14:03-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-a97a3692d507243a79c0661b6eebb94f69f8175e-5dc04ee774ce.ipa",
-          "size": 31529732,
-          "sha256": "5dc04ee774ce9fc7b5fc87113b483eb65c25d239e95c66757f85131679001543"
-        },
-        {
-          "version": "f7bfa28e31f6449d7d0a1512db1f13014a18a2a4",
-          "buildVersion": "20502",
-          "date": "2026-12-28T10:30:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f7bfa28e31f6449d7d0a1512db1f13014a18a2a4-bff4edf621ea.ipa",
-          "size": 31528530,
-          "sha256": "bff4edf621ea00c4b6e25e09011f34d993c9b3cb8fcf39b46f3b6bdfee59832f"
-        },
-        {
-          "version": "2.5.2",
-          "buildVersion": "20502",
-          "date": "2026-12-28T07:51:57-05:00",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
-          "size": 31508308,
-          "sha256": "9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6"
-        },
-        {
-          "version": "7274d9f5921a4a067a387ddcc3958fa1024ac2e3",
-          "buildVersion": "20501",
-          "date": "2026-12-26T23:47:42-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7274d9f5921a4a067a387ddcc3958fa1024ac2e3-81cdf68ae17f.ipa",
-          "size": 31643448,
-          "sha256": "81cdf68ae17f69a6933846ebc77451ef9f19d52389f7776003265cb74305f15f"
-        },
-        {
-          "version": "0c105bc88d569d63aa68a34a1a1da9d03ae358a3",
-          "buildVersion": "20501",
-          "date": "2026-12-26T23:09:34-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0c105bc88d569d63aa68a34a1a1da9d03ae358a3-6f7462ee3e8c.ipa",
-          "size": 31643514,
-          "sha256": "6f7462ee3e8c51e460274b609a2af22f33051317c3dfcb45c5497d0633dd180c"
-        },
-        {
-          "version": "faa38fd326c3c00b434bf935825316e556b205c5",
-          "buildVersion": "20501",
-          "date": "2026-12-26T07:50:18-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-faa38fd326c3c00b434bf935825316e556b205c5-6123732aeebe.ipa",
-          "size": 31641957,
-          "sha256": "6123732aeebe347830dcc5640c5e5819e66e0fd85622429c0ed54d3bf6cc5b3c"
-        },
-        {
-          "version": "5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb",
-          "buildVersion": "20501",
-          "date": "2026-12-26T07:20:56-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb-9c83321ec49f.ipa",
-          "size": 31639873,
-          "sha256": "9c83321ec49ffe2430fe3606ee4e23805bbce47e3f9bc85c86a345c0692ee0bf"
-        },
-        {
-          "version": "123e6bb324e6e7d3265b222810839fe7d9a3d619",
-          "buildVersion": "20501",
-          "date": "2026-12-26T06:49:23-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-123e6bb324e6e7d3265b222810839fe7d9a3d619-caf95f555ada.ipa",
-          "size": 31635523,
-          "sha256": "caf95f555adab1acfa4e6ca76474e25ff99b44dd93533588c99e037c36a4ef97"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "57b0b779b03b466465f511045f78bedb9ae21cc5",
-      "versionDate": "2026-12-29T11:25:32-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57b0b779b03b466465f511045f78bedb9ae21cc5-fb2de777db96.ipa",
-      "size": 31536856
     },
     {
       "name": "iLoaderX",
@@ -7759,88 +7981,6 @@
       "size": 37795418
     },
     {
-      "name": "iPoGo",
-      "bundleIdentifier": "com.nianticlabs.pokemongo",
-      "developerName": "iPoGo",
-      "subtitle": "iPoGo is Pokémon GO with a full set of extra tools built in. Teleport anywhere in the world, walk routes on their own or with an on-screen joystick, browse nearby and global lists of Pokémon, raids, and quests, preview IVs right on the encounter screen, and land excellent curveballs every time. VIP adds Auto Catch and Spin, Release on Catch, a one-tap bag cleaner, and blocking every Pokémon that isn't shiny. This is iPoGo 4.4.2, built on Pokémon GO 0.433.0.",
-      "localizedDescription": "iPoGo is Pokémon GO with a full set of extra tools built in. Teleport anywhere in the world, walk routes on their own or with an on-screen joystick, browse nearby and global lists of Pokémon, raids, and quests, preview IVs right on the encounter screen, and land excellent curveballs every time. VIP adds Auto Catch and Spin, Release on Catch, a one-tap bag cleaner, and blocking every Pokémon that isn't shiny. This is iPoGo 4.4.2, built on Pokémon GO 0.433.0.\n\nSource: ryP0",
-      "iconURL": "https://repo.getzeus.app/assets/apps/ipogo/icon.jpg",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.441.2",
-          "date": "2026-12-25T19:00:00-05:00",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.8.5.ipa",
-          "size": 148665861
-        },
-        {
-          "version": "0.441.1",
-          "date": "2026-12-11T19:00:00-05:00",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.8.1.ipa",
-          "size": 148742791
-        },
-        {
-          "version": "0.441.0",
-          "date": "2026-12-08T19:00:00-05:00",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.8.0.ipa",
-          "size": 148645407
-        },
-        {
-          "version": "0.439.0",
-          "date": "2026-12-03T19:00:00-05:00",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.7.9.ipa",
-          "size": 144419589
-        },
-        {
-          "version": "0.437.0",
-          "date": "2026-11-23T19:00:00-05:00",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.7.5.ipa",
-          "size": 142882408
-        },
-        {
-          "version": "0.435.2",
-          "date": "2026-11-16T19:00:00-05:00",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.7.1.ipa",
-          "size": 143172299
-        },
-        {
-          "version": "0.435.1",
-          "date": "2026-11-08T19:00:00-05:00",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.6.1.ipa",
-          "size": 147193773
-        },
-        {
-          "version": "3.6.0",
-          "date": "2024-11-14T00:00:00-05:00",
-          "localizedDescription": "Pokemon GO with a bunch of cheats, including joystick-to-walk, increased catch accuracy, sniping, teleporting, etc. USE RESPONSIBLY, OVERUSE CAN GET YOU BANNED.\nLast updated: 08-15-2024\nStatus: ✅",
-          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-14-2024/ipogo-3.6.0.ipa",
-          "size": 149124005
-        },
-        {
-          "version": "2.7.5",
-          "date": "2024-10-17T00:00:00-04:00",
-          "localizedDescription": "Pokemon GO with a bunch of cheats, including joystick-to-walk, increased catch accuracy, sniping, teleporting, etc. USE RESPONSIBLY, OVERUSE CAN GET YOU BANNED.\nLast updated: 08-15-2024\nStatus: ✅",
-          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/iPoGo/iPoGo-2.7.5.ipa",
-          "size": 115862609
-        },
-        {
-          "version": "2.8.1",
-          "date": "2024-10-17T00:00:00-04:00",
-          "localizedDescription": "Pokemon GO with a bunch of cheats, including joystick-to-walk, increased catch accuracy, sniping, teleporting, etc. USE RESPONSIBLY, OVERUSE CAN GET YOU BANNED.\nLast updated: 08-15-2024\nStatus: ✅",
-          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/iPoGo/iPoGo-2.8.1.ipa",
-          "size": 123001961
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.441.2",
-      "versionDate": "2026-12-25T19:00:00-05:00",
-      "downloadURL": "https://ipogo.app/download/ipogo-4.8.5.ipa",
-      "size": 148665861
-    },
-    {
       "name": "paper-cut",
       "bundleIdentifier": "io.github.ttyd-port.us",
       "developerName": "LLCOOLT",
@@ -8589,97 +8729,6 @@
       "versionDescription": "Features\n- Put the Holiday extras on one page under Settings → Appearance → Theme Manager → Reborn Themes → Holiday, with a Holiday Theme switch for all of them and a Snowfall slider for how much snow falls (#1936: @icpryde)\n- The slider's middle is today's amount and the right end is four times that; dragging it all the way left turns Snowfall off\n- Subreddit List Icons replaces the Holiday choice in Feed Shortcuts → Icon Style, and your holiday settings carry over\n- Add six more options to the Holiday page, all off by default: holiday art on the Post Action Buttons, a Crystal Loader snowflake for loading spinners, Candy Cane Threads, a Peppermint Jump Button, Holly Flairs, and Lights & Ornaments on the Subreddits list (#1941: @IllIIllIllIllII)\n- Show Apollo in your iPhone's language, or in another one you pick under Settings → Apollo Reborn → Language: its own screens, the Apollo Reborn settings, menus, alerts and what VoiceOver reads (#1961: @icpryde)\n- Simplified and Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil) and Russian are included, and Google translates 34 more when you pick one\n- Posts, comments and names stay as they are; translating posts is still under Settings → General → Translation\n- Play YouTube videos right in the post: Settings → General → Open in App → YouTube is now a choice of Off, YouTube App, Classic Player or Play in Post, and yours stays as it was until you change it (#1965: @icpryde)\n- The video moves to the top of the page when you open the comments, and to the Picture in Picture card when you scroll past it there with In-App PiP on\n- Open in YouTube, on the post, the card and in the fullscreen player's menu, carries on from the same second\n- Open the Picture in Picture card from any feed video with In-App PiP on: hold the video and pick Picture in Picture, or tap the PiP button in the fullscreen player, which now also shows with autoplay on and in compact feeds (#1927: @cachrisman, @icpryde)\n- The card keeps playing while you scroll and open other posts, and goes back into its own post when you scroll to it\n- Settings → General → Picture-in-Picture gets Return Video to Post, When Another Video Gets Sound and Unmute When Opened\n- With Enable PiP When Leaving App on, YouTube videos can play in the system's PiP window too\n- Add Anime Lookup under Settings → Apollo Reborn → Anime Lookup, off by default: Look Up Anime in a post's ••• menu finds the series the post is about, so you can add it to your AniList, MyAnimeList or Kitsu list or open it there (#1939: @icpryde)\n- Links to a series on AniList, MyAnimeList, Kitsu or AniDB open the same sheet, whichever of the trackers your list is on. Looking a series up needs no account\n- Keep subreddits in Floating Tabs: pick Keep in Floating Tab in a feed's ••• menu, for Popular, All, Moderator Posts and multireddits too, and it comes back at the same spot and sort. Up to 8 tabs instead of 5 (#1959: @icpryde)\n- Match threads in football club subreddits show both teams' crests, split on a diagonal in the clubs' colors\n- Show Outside Apollo, off by default, lists your tabs in the Dynamic Island and on the Lock Screen while you're in another app (iOS 17 and a build with extensions)\n- Press and hold •••, Sort and the other menu buttons in the navigation bar, or the feed title, and slide to an option before letting go, the way iOS menus work, instead of the menu opening only once you lift your finger (#1921: @icpryde)\n- Works on Liquid Glass, with both subreddit switcher styles. With Collapse Navigation Actions on, a tap on ••• still expands the buttons and a hold opens its menu\n- Add a Search Bars setting under Settings → Apollo Reborn → Interface → Display & Navigation on Liquid Glass: keep the search field under feed titles and Find in Comments in threads (On), hide them until you pull down (Hidden), or turn them Off (#1899: @IllIIllIllIllII, @Dragooon)\n- With Off, ••• → Find in Comments still opens a search bar for that one search, and Settings' own search field hides like Hidden instead\n- Add Customize Editor Toolbar under Settings → Apollo Reborn → Interface: put the buttons above the keyboard in any order and hide the ones you never use (#1952: @icpryde)\n- With Liquid Glass off, choose which buttons sit in the row and which go in the ••• menu\n- Translate your own comment or post title before posting, with a Translate button above the keyboard and Translate To… in the title's edit menu (iOS 16 and later); turn it off or pick the engine under Settings → General → Translation → Composer (#1949: @icpryde)\n- Cap the iPhone Duo side rail's Back button and its trophy and ••• pill with Snow on Tab Bar too; the caps follow the buttons through presses, menus and folds (#1905: @IllIIllIllIllII)\n\nFixes\n- Fix a crash when tapping a comment to collapse it, which could happen with the same post open twice (#1964: @icpryde)\n- Attach photos in the comment composer again, instead of \"Error Uploading Album … Reddit did not provide upload fields\", on API-key and API-Key-Free accounts (#1934: @EricKirschenmann, @icpryde)\n- Show the GIF in a comment you just posted right away, instead of only its caption until a pull to refresh (#1938: @icpryde)\n- Look up deleted comments only in the posts you ask for: the setting is now Off or On, and On adds Show Deleted Comments to a post's ••• menu. Always Show is gone, and anyone using it moves to On (#1955: @icpryde)\n- When the archive behind it is down, Apollo says so. With Tap to Show on, one tap opens a hidden comment instead of two, and reopening a post no longer leaves blank rows\n- Keep a spoiler you've revealed showing in Share as Image, the hold preview and Select Text, instead of it coming back as a SPOILER pill there (#1890: @Thetromboneman1)\n- Stop the feed freezing for a moment each time more posts load, a freeze that grew the further you scrolled and could make a tap to stop the feed land late (#1926: @icpryde)\n- Smooth out jerky scrolling with Profile Picture Tab Icon on: the tab's picture was redrawn for every new author that scrolled by (#1957: @icpryde)\n- Stop the picture freezing for a second or two at the start of a video on very fast connections (#1963: @icpryde)\n- Keep a video playing after you scrub it when the controls appear mid-slide, instead of it staying paused (#1954: @icpryde)\n- Bring back Download Video… in the hold menu of feed videos and the video at the top of a post, between Save Video and Share (#1917: @Thetromboneman1)\n- Play streamain goal clips from r/soccer in the feed again, and add streamff.top (#1968: @icpryde)\n- Stop the feed showing through for a moment while a YouTube video opens in the classic player, and mark a post read when its X link opens through Nitter or in another app (#1965: @icpryde)\n- Unmute the video in Gallery View's viewer and in the iPhone Duo's post column with a volume button, as the feed and the fullscreen viewer already do (#1932: @icpryde)\n- Leave subreddits on your Filtered Subreddits list out of For You, as on All Posts and Popular, and move on to the next page when a whole page is filtered (#1924: @icpryde)\n- Keep the subreddits you moderate when Reddit fails to answer one of the requests for them after a launch or sign-in, instead of the Moderator section, Moderator Posts and mod tools disappearing until a refresh (#1928: @icpryde)\n- Show the lock from the first frame when you come back to Apollo the first time after turning on Lock with Face ID & Passcode, instead of the feed showing for a moment (#1931: @icpryde)\n- Spread NSFW posts through r/all with All+ on, instead of an occasional run of dozens in a row when one post on a page ranked far below the rest (#1933: @icpryde)\n- Suggest subreddits in the Search tab when a whole word goes in at once, as with a paste or dictation, instead of only the ones Apollo already knew (#1923: @icpryde)\n- Animate opening and closing a multireddit in the Subreddits list again: the arrow flips and its subreddits slide in and out instead of popping (#1914: @icpryde, @ayelvs)\n- Keep the favorite star on the right in the Subreddits list when Hide Bars on Scroll hides the bars with Liquid Glass off, instead of one landing on top of a subreddit's name (#1909: @icpryde)\n- Dim read post titles in every Theme Gallery theme, so you can tell read posts from unread ones; in 65 of the 100 theme modes they looked almost the same (#1900: @icpryde)\n- Clear the blue dots on new app icons once you've opened their pack, and stop iOS's \"You have changed the icon\" message after every update on some sideloaded installs (#1948: @icpryde)\n- Wrap long limit titles in Settings clear of their value on narrow screens or with larger text, and close the keyboard on a tap outside the field (#1940: @icpryde, @AcornElf)\n- Forget a post's comment count when you remove it from Recently Read or clear the list, instead of the post still showing a \"+N\" new comments bubble in feeds and \"N New\" in its thread (#1945: @IllIIllIllIllII)\n- Pause Snowfall while the photo picker, the Files picker or the share sheet is open, so taps work in them again on a device, such as picking a photo, saving a backup or sending from Messages (#1902, #1915, #1944: @IllIIllIllIllII, @EricKirschenmann)\n- It pauses over Gallery View too, and over a photo opened full screen from the iPhone Duo's Post & Comments\n- With Use GraphQL (Beta) on, show a subreddit's banner and its sharp icon, draw pictures and videos in post text and comments instead of \"[Unknown Image]\", and stop a subreddit you left or joined snapping back when you reopen it (#1929, #1937: @DeltAndy123)\n- A \"more replies\" row that fails to load tries once more instead of staying put until a pull to refresh\n- Hide the tab bar on the first scroll down from the top with Hide Bars on Scroll set to Left or Right, instead of it staying up after you go Back (#1920: @IllIIllIllIllII)\n- Stop comments and post text flashing on the Mac when Apollo's window gains or loses focus (#1956: @icpryde)\n- Stop blocked analytics from keeping Apollo running after you leave it, and from slowly using more memory while it's open (#1962: @icpryde)\n- Keep your place in a thread's comments when you fold or unfold the iPhone Duo, instead of the first fold jumping to the top of the thread and later unfolds moving it a few lines (#1925: @icpryde)\n- Keep your place in the feed on the folded iPhone Duo when you leave Apollo and come back, instead of it landing a few posts higher or lower each time (#1942: @Tokahiro)\n- Bring the tab names back when Icon-Only Tab Bar is turned off on the iPhone Duo after the side rail has shown, even while the bar is minimized (#1919: @IllIIllIllIllII)\n- Keep Back's glass bubble in the iPhone Duo's side rail after a menu or a scroll with Collapse Navigation Actions on (#1918: @IllIIllIllIllII)\n- Center the loading spinners in the list on the folded iPhone Duo, Chat's \"Opening Messages\" included, instead of them sitting too close to the side rail (#1943: @IllIIllIllIllII)\n- Show the whole word Multireddit under a multireddit's name in the title on the iPhone Duo, instead of \"Multire…\" (#1973: @icpryde)\n- Fix Icon-Only Tab Bar on the iPad with Liquid Glass off or on iPadOS 18: the icons are whole and evenly spaced, and turning it off brings the tab names back (#1922: @icpryde)",
       "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
       "size": 138390526
-    },
-    {
-      "name": "Slay the Spire 2 Launcher",
-      "bundleIdentifier": "io.github.mikemikerson.sts2mobile",
-      "developerName": "MikeMikerson",
-      "subtitle": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.",
-      "localizedDescription": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.mikemikerson.sts2mobile-6fc44d97c183.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.6.1",
-          "buildVersion": "10",
-          "date": "2026-12-24T13:04:05-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.6.1/STS2Mobile-1.6.1.ipa",
-          "size": 130722397,
-          "sha256": "bb97a597dfbc1e9dbc8a06950779931d881b045f793fb8ea16a4699e60ea238f"
-        },
-        {
-          "version": "v1.6.0",
-          "buildVersion": "9",
-          "date": "2026-12-20T16:09:20-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.6.0/STS2Mobile-1.6.0.ipa",
-          "size": 130717452,
-          "sha256": "a6c4f093e88d38f170f6f4849e534812f3545dda3efafac1d659e99534dd6ad8"
-        },
-        {
-          "version": "v1.5.0",
-          "buildVersion": "8",
-          "date": "2026-12-11T12:28:33-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.5.0/STS2Mobile-1.5.0.ipa",
-          "size": 130571364,
-          "sha256": "2825a9fd564d39c670d7f313ca98a37ead46df3144dfb3f9e464cee221ca0496"
-        },
-        {
-          "version": "v1.4.0",
-          "buildVersion": "7",
-          "date": "2026-11-29T18:31:22-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.4.0/STS2Mobile-1.4.0.ipa",
-          "size": 129737677,
-          "sha256": "2913cc366d72e11330e9c54fad6c04179118f0d2a82f2031cceed56f4190d315"
-        },
-        {
-          "version": "v1.3.0",
-          "buildVersion": "6",
-          "date": "2026-11-23T04:34:07-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.3.0/STS2Mobile-1.3.0.ipa",
-          "size": 127464459,
-          "sha256": "71ff98ae836c99f0a35eaf1480b28cc416de08b7e77e2206b0ac1719e0811b4a"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "5",
-          "date": "2026-11-15T23:02:41-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.2.0/STS2Mobile-1.2.0.ipa",
-          "size": 127243069,
-          "sha256": "6fc44d97c18336fdd04654f88b45713f7dfa63d72645c1a8d974ecf66f908447"
-        },
-        {
-          "version": "v1.1.1",
-          "buildVersion": "4",
-          "date": "2026-11-13T08:16:45-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.1.1/STS2Mobile-1.1.1.ipa",
-          "size": 127007620,
-          "sha256": "4aa3cd06cf3907058ed42653a5da67f818fd789da35e933b99271a048529e0d8"
-        },
-        {
-          "version": "v1.1.0",
-          "buildVersion": "3",
-          "date": "2026-11-12T16:58:04-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.1.0/STS2Mobile-1.1.0.ipa",
-          "size": 126990348,
-          "sha256": "9556946fa9d5f71b33a08c55482e273dc4a0978a23a25fcd3da7ae0ae3152985"
-        },
-        {
-          "version": "v1.0.0",
-          "buildVersion": "2",
-          "date": "2026-11-07T00:35:27-05:00",
-          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.0.0/STS2Mobile-1.0.0.ipa",
-          "size": 126562848,
-          "sha256": "a39c7a1b388188894a6f7dea5c889e85dddd3a4e2e62a3c0651dd237ec834417"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.6.1",
-      "versionDate": "2026-12-24T13:04:05-05:00",
-      "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.6.1/STS2Mobile-1.6.1.ipa",
-      "size": 130722397
     },
     {
       "name": "Hinoki",
@@ -138257,14 +138306,6 @@
       "title": "2 new apps",
       "caption": "DroidDeck-iOS, Xenith",
       "date": "2026-12-25T00:00:00-05:00",
-      "tintColor": "#8A5CF5",
-      "notify": false
-    },
-    {
-      "identifier": "new-apps-2026-12-24",
-      "title": "20 new apps",
-      "caption": "APEX Racer, Altos Odyssey, Cash App, Crossy Road, ESign, Egg, Inc., Horizon, ImageSearch, and 12 more",
-      "date": "2026-12-24T00:00:00-05:00",
       "tintColor": "#8A5CF5",
       "notify": false
     }

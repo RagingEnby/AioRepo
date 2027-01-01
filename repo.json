@@ -1,7 +1,7 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[1/1/27 09:36] Every single repo I could find, united.",
+  "subtitle": "[1/1/27 18:18] Every single repo I could find, united.",
   "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 155 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
@@ -17,6 +17,409 @@
   ],
   "apps": [
     {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.73",
+          "buildVersion": "112",
+          "date": "2027-01-01T18:18:11-05:00",
+          "localizedDescription": "• 换一套布局，换一个样子\n• 制作并分享自己的布局\n• 播放器更顺手\n• 发现页海报更清晰\n• B 站搜索可以筛选\n• 音乐、漫画与小说\n• 订阅和片源更好管理\n• 修复与数据保护\n\n• A New Look for Every Page\n• Make and Share Your Own Layout\n• A Calmer Player\n• Clearer Posters on Discover\n• Filters for Bilibili Search\n• Music, Comics and Novels\n• Tidier Subscriptions and Sources\n• Fixes and Safer Data",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.73/Yingxia-1.8.73-ios.ipa",
+          "size": 211861763,
+          "sha256": "92bac5860cc2036970eecca40e9084dcfd4c91e8fc1b92d089d386da2dd4f820",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.72",
+          "buildVersion": "111",
+          "date": "2027-01-01T00:00:00-05:00",
+          "localizedDescription": "• 3D 音乐和书架\n• 继续观看更清爽\n• 字幕放进黑边\n• 播放器更顺手\n• 直播换台更直接\n• 音乐更多玩法\n• 漫画、小说与听书\n• 修复与数据保护\n\n• Music and Books in 3D\n• Continue Watching, Tidied\n• Subtitles in the Black Bars\n• Easier Player Controls\n• Live TV, Closer at Hand\n• More for Music\n• Comics, Novels and Audiobooks\n• Fixes and Safer Data",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.72/Yingxia-1.8.72-ios.ipa",
+          "size": 210733698,
+          "sha256": "a51dd9432bc98ab402705ec1fe1aa7a7e5df834b2a9e55cce174fbab7bbadaf8",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.71",
+          "buildVersion": "110",
+          "date": "2026-12-31T00:00:00-05:00",
+          "localizedDescription": "• 自己设计页面\n• 一起看更好用\n• 更快、更小\n• 网盘顺序由你定\n• 找片更方便\n• 音乐与漫画\n• 更多改进\n\n• Design Your Own Pages\n• Better Watch Together\n• Faster and Smaller\n• Your Order for Cloud Drives\n• Easier to Find Things\n• Music and Comics\n• More Improvements",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.71/Yingxia-1.8.71-ios.ipa",
+          "size": 210099193,
+          "sha256": "dec0436690e7bf6013029664f34f6c8e3aa15235db5311d1c99583afb5c84871",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.70",
+          "buildVersion": "109",
+          "date": "2026-12-30T00:00:00-05:00",
+          "localizedDescription": "• 一起看\n• 自定义播放器布局\n• 参与哔哩哔哩评论\n• 连接 AI 助手无需账号\n• 接着上次继续\n• 小说与音乐\n• 修复\n\n• Watch Together\n• Arrange the Player Your Way\n• Join In on Bilibili\n• Connect Agents Without an Account\n• Pick Up Where You Were\n• Books and Music\n• Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.70/Yingxia-1.8.70-ios.ipa",
+          "size": 277993485,
+          "sha256": "5410e216f6dd547bdc7103d93828647741694941506de1b92d7c39a8a3d1da4e",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.69",
+          "buildVersion": "108",
+          "date": "2026-12-29T00:00:00-05:00",
+          "localizedDescription": "• 按声音自动跳过片头片尾\n• 让你的 AI 助手操控映匣\n• 弹幕也能发到哔哩哔哩\n• 漫画与小说\n• Trakt 观看记录\n• 网盘文件也能投屏\n• 修复\n\n• Skip Intros by Their Sound\n• Let Your AI Agent Use Yingxia\n• Send Danmaku to Bilibili Too\n• Comics and Novels\n• Your Trakt History\n• Cast Videos from Cloud Files\n• Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.69/Yingxia-1.8.69-ios.ipa",
+          "size": 276145291,
+          "sha256": "6caacfc09b50bb7d9c3aff86d57fc22c085d8bab81614352b5315f251b2ff014",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      },
+      "version": "1.8.73",
+      "versionDate": "2027-01-01T18:18:11-05:00",
+      "versionDescription": "• 换一套布局，换一个样子\n• 制作并分享自己的布局\n• 播放器更顺手\n• 发现页海报更清晰\n• B 站搜索可以筛选\n• 音乐、漫画与小说\n• 订阅和片源更好管理\n• 修复与数据保护\n\n• A New Look for Every Page\n• Make and Share Your Own Layout\n• A Calmer Player\n• Clearer Posters on Discover\n• Filters for Bilibili Search\n• Music, Comics and Novels\n• Tidier Subscriptions and Sources\n• Fixes and Safer Data",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.73/Yingxia-1.8.73-ios.ipa",
+      "size": 211861763
+    },
+    {
+      "name": "Neroli",
+      "bundleIdentifier": "org.jmillz269.neroli",
+      "developerName": "JMillz269",
+      "localizedDescription": "Neroli\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "3e3a7f87f9774404118771860d2fb1e54e3bba96",
+          "buildVersion": "0",
+          "date": "2027-01-01T17:18:26-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3e3a7f87f9774404118771860d2fb1e54e3bba96-dfec7011a1ea.ipa",
+          "size": 12711109,
+          "sha256": "dfec7011a1eab66dcd543c98fbf824eb0ca153a498e8ad97eb1f2fd09961a76d"
+        },
+        {
+          "version": "6f2155e008b83bdd0072bd2327d9df4300e4a9ce",
+          "buildVersion": "0",
+          "date": "2026-12-31T22:24:31-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-6f2155e008b83bdd0072bd2327d9df4300e4a9ce-e842b14c5693.ipa",
+          "size": 12696036,
+          "sha256": "e842b14c56933891d5f1d0870afcedfcdf15839f838fc50b2f1580911728feb1"
+        },
+        {
+          "version": "d776ba6a48949e6fc7bd5485080219aaff350aad",
+          "buildVersion": "0",
+          "date": "2026-12-31T21:48:40-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d776ba6a48949e6fc7bd5485080219aaff350aad-b512969a4790.ipa",
+          "size": 12693794,
+          "sha256": "b512969a4790312ea1d021338043cd84059ad6356078572361da1c8fc685e1f0"
+        },
+        {
+          "version": "c523694167b0010464f457798181a20552f8961d",
+          "buildVersion": "0",
+          "date": "2026-12-26T02:20:54-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c523694167b0010464f457798181a20552f8961d-dbcaaa86d4e0.ipa",
+          "size": 12567642,
+          "sha256": "dbcaaa86d4e03a37e08c3a758cf706a71dff6af8d256eb5b414c8e574827b6c6"
+        },
+        {
+          "version": "06d247bd892bebe3e933435a1a39d73ebcac2718",
+          "buildVersion": "0",
+          "date": "2026-12-20T13:49:05-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-06d247bd892bebe3e933435a1a39d73ebcac2718-4430ea76badf.ipa",
+          "size": 12557771,
+          "sha256": "4430ea76badf8ddce6c0eb74364f611fbf6c5124b9a2c8476a0039fa1923577c"
+        },
+        {
+          "version": "38afab4692969ef8b7b46e7f83dc1c993d9e9b73",
+          "buildVersion": "0",
+          "date": "2026-12-20T12:01:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-38afab4692969ef8b7b46e7f83dc1c993d9e9b73-8f4e7208ed35.ipa",
+          "size": 12561527,
+          "sha256": "8f4e7208ed35705af153d05c84ebad143752c0e3185f55fcf308be1dcffdcce6"
+        },
+        {
+          "version": "a1e0b7332bd7482cc9c4fd6429d0283e124aad2f",
+          "buildVersion": "0",
+          "date": "2026-12-20T10:17:27-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a1e0b7332bd7482cc9c4fd6429d0283e124aad2f-524dbe35f31c.ipa",
+          "size": 12558205,
+          "sha256": "524dbe35f31c969f63408ae7e80a2c3a91c9d764eb25be72c42663f36fe8eb46"
+        },
+        {
+          "version": "f4c3598e41a8d04caa51d3845fd97a5daea1b243",
+          "buildVersion": "0",
+          "date": "2026-12-20T09:52:52-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-f4c3598e41a8d04caa51d3845fd97a5daea1b243-2ada3027067e.ipa",
+          "size": 12552623,
+          "sha256": "2ada3027067e88011cedfbcc66d7e9d8a2b17b2ea61856b7778194ff6040670d"
+        },
+        {
+          "version": "43dd41d5b1875ded4cab11632e2990d77b9f3ea0",
+          "buildVersion": "0",
+          "date": "2026-12-19T20:27:24-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-43dd41d5b1875ded4cab11632e2990d77b9f3ea0-86b8012ca4a4.ipa",
+          "size": 12551997,
+          "sha256": "86b8012ca4a4e4ba75cd2a9324f6d723808bf293e4a61895c7b683daeb7ad9b5"
+        },
+        {
+          "version": "a56df626bc93a5113406797ad9f1315e0bc9354b",
+          "buildVersion": "0",
+          "date": "2026-12-19T20:01:08-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a56df626bc93a5113406797ad9f1315e0bc9354b-a81e8485ba51.ipa",
+          "size": 12550348,
+          "sha256": "a81e8485ba51f35375220fdc74a747b5f35955678f87fb41fe24887329b4c0f0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3e3a7f87f9774404118771860d2fb1e54e3bba96",
+      "versionDate": "2027-01-01T17:18:26-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3e3a7f87f9774404118771860d2fb1e54e3bba96-dfec7011a1ea.ipa",
+      "size": 12711109
+    },
+    {
+      "name": "ePhone",
+      "bundleIdentifier": "com.ephone.app",
+      "developerName": "ePhone-ios",
+      "subtitle": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
+      "localizedDescription": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ephone.app-3d8700d89426.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "v2.2.17-build.84",
+          "buildVersion": "84",
+          "date": "2027-01-01T16:50:23-05:00",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com.ephone.app/release-094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c.ipa",
+          "size": 89309049,
+          "sha256": "094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c"
+        },
+        {
+          "version": "v2.2.16-build.83",
+          "buildVersion": "83",
+          "date": "2027-01-01T16:06:25-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.16-build.83/ePhone-2.2.16-adhoc.ipa",
+          "size": 89289092,
+          "sha256": "d023414bdeddea6280a3e8bd2d424f5776234eb9f72cb9dc4611919bd273b168"
+        },
+        {
+          "version": "v2.2.15-build.82",
+          "buildVersion": "82",
+          "date": "2027-01-01T14:23:17-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
+          "size": 89284335,
+          "sha256": "cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb"
+        },
+        {
+          "version": "v2.2.14-build.81",
+          "buildVersion": "81",
+          "date": "2027-01-01T12:44:17-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.14-build.81/ePhone-2.2.14-adhoc.ipa",
+          "size": 89280758,
+          "sha256": "96c9fc3983c216d729faf1457e819b5f0e879b4456af9e0f6a2bf1724eb5adba"
+        },
+        {
+          "version": "v2.2.13-build.80",
+          "buildVersion": "80",
+          "date": "2027-01-01T11:40:42-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.13-build.80/ePhone-2.2.13-adhoc.ipa",
+          "size": 89265157,
+          "sha256": "99e79d11b9397336aba7983a61ab9ac0dbc341b0a6fe992f68ff59a70b5493a9"
+        },
+        {
+          "version": "v2.2.12-build.79",
+          "buildVersion": "79",
+          "date": "2027-01-01T10:53:02-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.12-build.79/ePhone-2.2.12-adhoc.ipa",
+          "size": 89264986,
+          "sha256": "b1258dee1ad7dd8a80f84f7648879d14f93dca762e50a76b56e7e91a448ca094"
+        },
+        {
+          "version": "v2.2.11-build.78",
+          "buildVersion": "78",
+          "date": "2026-12-31T10:15:30-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
+          "size": 89265108,
+          "sha256": "ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6"
+        },
+        {
+          "version": "v2.2.10-build.77",
+          "buildVersion": "77",
+          "date": "2026-12-30T11:48:37-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.10-build.77/ePhone-2.2.10-adhoc.ipa",
+          "size": 63332640,
+          "sha256": "0d2450bef9696ebcb78298659a27d20602f671a71fdd7e5cd43d816638313b32"
+        },
+        {
+          "version": "v2.2.9-build.76",
+          "buildVersion": "76",
+          "date": "2026-12-29T17:10:32-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.9-build.76/ePhone-2.2.9-adhoc.ipa",
+          "size": 63192432,
+          "sha256": "2afc135c1e2c3cc768dbd5226cb3f5547d0595650a861994c0ab7c058acfbe8b"
+        },
+        {
+          "version": "v2.2.8-build.75",
+          "buildVersion": "75",
+          "date": "2026-12-29T16:11:34-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.8-build.75/ePhone-2.2.8-adhoc.ipa",
+          "size": 63190740,
+          "sha256": "22c15c999d3db9605b65b378f24e021116029664087b4ccb3393cdd2468258cb"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v2.2.17-build.84",
+      "versionDate": "2027-01-01T16:50:23-05:00",
+      "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com.ephone.app/release-094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c.ipa",
+      "size": 89309049
+    },
+    {
+      "name": "Apps2Samsung",
+      "bundleIdentifier": "nl.madebypatrick.apps2samsung",
+      "developerName": "MadeByPatrick",
+      "subtitle": "Install Jellyfin and other apps on your Samsung Tizen TV from your phone.",
+      "localizedDescription": "Apps2Samsung installs Jellyfin and other web and community apps onto your Samsung Tizen TV — no PC, no Tizen Studio, and no manual sideloading.\n\nThis is the mobile (phone) installer head of Apps2Samsung. Put your TV into Developer Mode, point the app at it over your local network, sign in once with a free Samsung account to provision a signing certificate, and install.\n\nFeatures:\n\n* Finds Samsung Tizen TVs on your network, or connect directly by IP.\n* Installs Jellyfin (multiple build variants) and a catalog of community apps.\n* Give any app a custom launcher icon and a custom title.\n* Optional Jellyfin server pre-configuration: server URL, auto-login, and custom CSS.\n* Uses a free Samsung account certificate — no paid developer account required.\n\nRequirements:\n\n* A Samsung Tizen TV in Developer Mode, on the same local network as your phone.\n\nDesktop versions for Windows, macOS and Linux are also available. Apps2Samsung is free and open source (GPL-3.0).\n\nSource: Apps2Samsung",
+      "iconURL": "https://apps2samsung.com/sidestore/icon.png",
+      "tintColor": "#10B981",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.3.3",
+          "buildVersion": "11683",
+          "date": "2027-01-01T15:16:12-05:00",
+          "localizedDescription": "## 📦 v3.3.3 - 2027-01-01\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n- Say when the catalog is the saved copy, and Reload on mobile really reloads (#1233)\n- CLI: your own launcher icon per app with the icons verb (#975) (#1238)\n- Diagnostics: Check connection (IPv4 and IPv6 to apps2samsung.com and GitHub) (#1260)\n- Desktop: Show all opens the category as a page of its own (#1261)\n- Read a native package's IDs for the install, and keep dotted IDs whole (#1262) (#1263)\n- Read an Android APK in Core: manifest, resources, ABIs and icon (#1262) (#1264)\n- Check an APK's signature in Core: schemes v2 and v3 (#1262) (#1265)\n- Check the v1 signature of an APK, through a strict zip reader and one verified way in (#1262) (#1266)\n- CLI: apk, what an Android app is and whether it fits a TV, from a file or a Downloader code (#1262) (#1269)\n- Install on the TV's USB drive from the phone, the desktop and the CLI (#1275) (#1277)\n- Forget records of removed apps, switch for automatic certificate backups (#1280) (#1286)\n- Ask where an app goes when the USB drive switch is on (#1275) (#1289)\n- USB installs: a .tpk goes to the drive from every head too (#1291)\n- TV toolbox: Probe the TV's installer (the 9013 app list by type, through the debug agent) (#1293)\n- Beta builds: show the commit and its date behind the version (#1295) (#1296)\n- TV-Store is told which catalog file sits under another file's package id (#1302)\n- Plugins in Core and the CLI: a space is its maker's file (TV-Store#206) (#1306)\n- Plugins on the desktop and the phone: Settings page, card and space (TV-Store#206) (#1307)\n- TV toolbox: show the apps the TV's own list leaves out and offer to uninstall them (#1314)\n- Toolbox: offer the reinstall after an unlisted app is removed (#1322)\n- A failure offers the log right there, on every head (#1333)\n- Settings: names wrap and the pane dividers can be dragged (#1334) (#1335)\n### 🐛 Bug fixes\n- Desktop dialogs: Cancel cancels, X answers no, errors get a button, Enter and Escape (#1124) (#1130)\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n- fix: Arm TV-Store and Sign a package keep the DUID reason (mobile + desktop) (#1230)\n- Debug console: hide on close, destroy after the detach, stop an attach that outlives the window (#1236) (#1237)\n- On the TV: TizenTube is no longer offered its fork's update; icon and update line follow the matched file (#1252) (#1257)\n- Linux: the catalog caches go to the user's cache folder, not next to the binary (#1258)\n- A catalog that cannot connect: scan at once, connect over both address families, give up in seconds (#1267) (#1268)\n- Desktop: a notice with Try again when the catalog could not be reached (#1267) (#1270)\n- Desktop: keep the app details sheet inside the screen (#1272) (#1273)\n- On the TV: a remembered install of TizenTube is no longer matched to the fork with the same file name (#1276)\n- On the TV: without a record, TizenTube and its forks are told apart the way TV-Store does (#1288)\n- USB drive: a .tpk needs TV-Store 0.3.67, and an older TV-Store is named (#1297)\n- A remembered package id is reused only for the catalog file it was made for (#1299)\n- Most downloaded and Recently added keep a card for each of two apps of one name (#1300)\n- An app under another catalog file's id is read from what was written down (#1301)\n- Fix issue with wrong IP being displayed in Developer Mode guide (#1285)\n- An app under another build's package id: updates land on it, and it can be moved to its own (#1276) (#1303)\n- A TV-Store update that did not land says so, and names storage (#1308)\n- Install and uninstall failures get the meaning a TV's firmware gives their codes (#1316)\n- USB drive: no drive offer for a .tpk on a TV older than Tizen 5.0 (#1320)\n- Tests: the USB question test no longer depends on test order (#1325)\n- Remote: live keyboard forgets the text when the TV's field closes (#1313) (#1324)\n- Live keyboard: a field that opens with text in it keeps that text (#1313) (#1327)\n- Toolbox: the TV's app list and Uninstall work while the debug agent is attached (#1328)\n- Toolbox: parts of the TV are no longer offered as apps to uninstall (#1332)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n- i18n: new translations from Crowdin (#1235)\n- i18n: new translations from Crowdin (#1239)\n- i18n: new translations from Crowdin (#1253)\n- i18n: new translations from Crowdin (#1259)\n- i18n: new translations from Crowdin (#1271)\n- i18n: new translations from Crowdin (#1278)\n- i18n: new translations from Crowdin (#1292)\n- i18n: new translations from Crowdin (#1294)\n- Blocked package id: point to the toolbox, not a Smart Hub reset (#1318)\n- i18n: new translations from Crowdin (#1323)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n- CI: bump getplumber/plumber from 0.7.27 to 0.7.37 in the actions group (#1240)\n- ci: write release tags with the admin PAT ahead of a tag ruleset (#1242)\n- deps: Bump the nuget group with 3 updates (#1241)\n- README: terms for reusing the code, the texts and the catalog (#1244)\n- Carry the catalog's license and attribution into resolved.json (#1245)\n- Site: drop the AUR mentions (#1247)\n- Site: phone screenshots from 3.3.3-beta, app count 190+ (#1248)\n- Linux packages: the licence is GPL-3.0-only, not MIT (#1246)\n- State the licence and credit in resolved.json and downloads.json (#1249)\n- Site: TV-Store section, open catalog block, app colours with light and dark (#1250)\n- CI: bump the actions group with 2 updates (#1254)\n- deps: Bump the nuget group with 5 updates (#1255)\n- README: beta badge that loads again (#1279)\n- deps: Bump the nuget group with 1 update (#1282)\n- CI: bump the actions group with 2 updates (#1283)\n- Plugins on the site and in the README (#1311)\n- Site: TV-Store is no longer called experimental (#1312)\n- Catalog snapshot: sign and publish TV-Store's language files (#1330) (#1331)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n* @kevdah made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1285\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.1...v3.3.3",
+          "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.3/Apps2Samsung-v3.3.3-ios-unsigned.ipa",
+          "size": 46662098,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Apps2Samsung looks for Samsung TVs on your Wi-Fi network and talks to the TV you pick to install apps on it."
+        }
+      },
+      "version": "3.3.3",
+      "versionDate": "2027-01-01T15:16:12-05:00",
+      "versionDescription": "## 📦 v3.3.3 - 2027-01-01\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n- Say when the catalog is the saved copy, and Reload on mobile really reloads (#1233)\n- CLI: your own launcher icon per app with the icons verb (#975) (#1238)\n- Diagnostics: Check connection (IPv4 and IPv6 to apps2samsung.com and GitHub) (#1260)\n- Desktop: Show all opens the category as a page of its own (#1261)\n- Read a native package's IDs for the install, and keep dotted IDs whole (#1262) (#1263)\n- Read an Android APK in Core: manifest, resources, ABIs and icon (#1262) (#1264)\n- Check an APK's signature in Core: schemes v2 and v3 (#1262) (#1265)\n- Check the v1 signature of an APK, through a strict zip reader and one verified way in (#1262) (#1266)\n- CLI: apk, what an Android app is and whether it fits a TV, from a file or a Downloader code (#1262) (#1269)\n- Install on the TV's USB drive from the phone, the desktop and the CLI (#1275) (#1277)\n- Forget records of removed apps, switch for automatic certificate backups (#1280) (#1286)\n- Ask where an app goes when the USB drive switch is on (#1275) (#1289)\n- USB installs: a .tpk goes to the drive from every head too (#1291)\n- TV toolbox: Probe the TV's installer (the 9013 app list by type, through the debug agent) (#1293)\n- Beta builds: show the commit and its date behind the version (#1295) (#1296)\n- TV-Store is told which catalog file sits under another file's package id (#1302)\n- Plugins in Core and the CLI: a space is its maker's file (TV-Store#206) (#1306)\n- Plugins on the desktop and the phone: Settings page, card and space (TV-Store#206) (#1307)\n- TV toolbox: show the apps the TV's own list leaves out and offer to uninstall them (#1314)\n- Toolbox: offer the reinstall after an unlisted app is removed (#1322)\n- A failure offers the log right there, on every head (#1333)\n- Settings: names wrap and the pane dividers can be dragged (#1334) (#1335)\n### 🐛 Bug fixes\n- Desktop dialogs: Cancel cancels, X answers no, errors get a button, Enter and Escape (#1124) (#1130)\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n- fix: Arm TV-Store and Sign a package keep the DUID reason (mobile + desktop) (#1230)\n- Debug console: hide on close, destroy after the detach, stop an attach that outlives the window (#1236) (#1237)\n- On the TV: TizenTube is no longer offered its fork's update; icon and update line follow the matched file (#1252) (#1257)\n- Linux: the catalog caches go to the user's cache folder, not next to the binary (#1258)\n- A catalog that cannot connect: scan at once, connect over both address families, give up in seconds (#1267) (#1268)\n- Desktop: a notice with Try again when the catalog could not be reached (#1267) (#1270)\n- Desktop: keep the app details sheet inside the screen (#1272) (#1273)\n- On the TV: a remembered install of TizenTube is no longer matched to the fork with the same file name (#1276)\n- On the TV: without a record, TizenTube and its forks are told apart the way TV-Store does (#1288)\n- USB drive: a .tpk needs TV-Store 0.3.67, and an older TV-Store is named (#1297)\n- A remembered package id is reused only for the catalog file it was made for (#1299)\n- Most downloaded and Recently added keep a card for each of two apps of one name (#1300)\n- An app under another catalog file's id is read from what was written down (#1301)\n- Fix issue with wrong IP being displayed in Developer Mode guide (#1285)\n- An app under another build's package id: updates land on it, and it can be moved to its own (#1276) (#1303)\n- A TV-Store update that did not land says so, and names storage (#1308)\n- Install and uninstall failures get the meaning a TV's firmware gives their codes (#1316)\n- USB drive: no drive offer for a .tpk on a TV older than Tizen 5.0 (#1320)\n- Tests: the USB question test no longer depends on test order (#1325)\n- Remote: live keyboard forgets the text when the TV's field closes (#1313) (#1324)\n- Live keyboard: a field that opens with text in it keeps that text (#1313) (#1327)\n- Toolbox: the TV's app list and Uninstall work while the debug agent is attached (#1328)\n- Toolbox: parts of the TV are no longer offered as apps to uninstall (#1332)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n- i18n: new translations from Crowdin (#1235)\n- i18n: new translations from Crowdin (#1239)\n- i18n: new translations from Crowdin (#1253)\n- i18n: new translations from Crowdin (#1259)\n- i18n: new translations from Crowdin (#1271)\n- i18n: new translations from Crowdin (#1278)\n- i18n: new translations from Crowdin (#1292)\n- i18n: new translations from Crowdin (#1294)\n- Blocked package id: point to the toolbox, not a Smart Hub reset (#1318)\n- i18n: new translations from Crowdin (#1323)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n- CI: bump getplumber/plumber from 0.7.27 to 0.7.37 in the actions group (#1240)\n- ci: write release tags with the admin PAT ahead of a tag ruleset (#1242)\n- deps: Bump the nuget group with 3 updates (#1241)\n- README: terms for reusing the code, the texts and the catalog (#1244)\n- Carry the catalog's license and attribution into resolved.json (#1245)\n- Site: drop the AUR mentions (#1247)\n- Site: phone screenshots from 3.3.3-beta, app count 190+ (#1248)\n- Linux packages: the licence is GPL-3.0-only, not MIT (#1246)\n- State the licence and credit in resolved.json and downloads.json (#1249)\n- Site: TV-Store section, open catalog block, app colours with light and dark (#1250)\n- CI: bump the actions group with 2 updates (#1254)\n- deps: Bump the nuget group with 5 updates (#1255)\n- README: beta badge that loads again (#1279)\n- deps: Bump the nuget group with 1 update (#1282)\n- CI: bump the actions group with 2 updates (#1283)\n- Plugins on the site and in the README (#1311)\n- Site: TV-Store is no longer called experimental (#1312)\n- Catalog snapshot: sign and publish TV-Store's language files (#1330) (#1331)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n* @kevdah made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1285\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.1...v3.3.3",
+      "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.3/Apps2Samsung-v3.3.3-ios-unsigned.ipa",
+      "size": 46662098
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "b56b781a007f2f8444ef52ae7c8010fe9ffd0e13",
+          "buildVersion": "331",
+          "date": "2027-01-01T14:35:47-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b56b781a007f2f8444ef52ae7c8010fe9ffd0e13-6505d6056256.ipa",
+          "size": 291390890,
+          "sha256": "6505d60562568a4cba47abc77a1e8ea9d27b5e2fa746fc122fef87ed18eda755"
+        },
+        {
+          "version": "c3f132ad8121a3b01b50bddd9be21e01ddfe21cd",
+          "buildVersion": "331",
+          "date": "2026-12-31T18:18:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c3f132ad8121a3b01b50bddd9be21e01ddfe21cd-5915fc997b2d.ipa",
+          "size": 291331201,
+          "sha256": "5915fc997b2d1fae547d767cdc75e7cf64c3251dce8282cd254b8af3893d0e43"
+        },
+        {
+          "version": "243e204ca5d943dda4587d05cd703e01412bd3fb",
+          "buildVersion": "331",
+          "date": "2026-12-31T16:22:13-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-243e204ca5d943dda4587d05cd703e01412bd3fb-d1c03c70e7db.ipa",
+          "size": 291283919,
+          "sha256": "d1c03c70e7db466372d43f528326d3e265888122bf9a585233f055704a99cd15"
+        },
+        {
+          "version": "aa6b2b5379360bc4996abe1e4e3237d514463e1b",
+          "buildVersion": "331",
+          "date": "2026-12-31T15:29:56-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-aa6b2b5379360bc4996abe1e4e3237d514463e1b-d2e9c1cdeca6.ipa",
+          "size": 291283959,
+          "sha256": "d2e9c1cdeca6208f57d3e949e1dbaa851e69bc2c52810882a02b24cd2d49fa20"
+        },
+        {
+          "version": "a74bdada1015bba8470879ec58b1bcbd53179572",
+          "buildVersion": "331",
+          "date": "2026-12-31T08:16:29-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a74bdada1015bba8470879ec58b1bcbd53179572-ffbcd459116a.ipa",
+          "size": 291310500,
+          "sha256": "ffbcd459116a9d0c82f691e393b627c71e8849cdbecf161a0e429df270b62457"
+        },
+        {
+          "version": "171d28425b1d2fa3e8edb0183862f3ed650d7909",
+          "buildVersion": "331",
+          "date": "2026-12-31T04:15:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-171d28425b1d2fa3e8edb0183862f3ed650d7909-bad20ba43a2b.ipa",
+          "size": 291292538,
+          "sha256": "bad20ba43a2b35413d72a4df67b88d714218f421aefb81aeed4c93a0f6e9529c"
+        },
+        {
+          "version": "87555dc1d4499a3f3c076a4ddf5091350c4e45c7",
+          "buildVersion": "331",
+          "date": "2026-12-31T03:28:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-87555dc1d4499a3f3c076a4ddf5091350c4e45c7-5348eff1371a.ipa",
+          "size": 291283324,
+          "sha256": "5348eff1371a235af0c0b6cf00db1032ae4f0c9a04b4b20041ec4dd61f3a6fdb"
+        },
+        {
+          "version": "7663830f65ff53692f8cdc972c0a254a3cda2813",
+          "buildVersion": "331",
+          "date": "2026-12-31T02:30:06-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-7663830f65ff53692f8cdc972c0a254a3cda2813-225b98784884.ipa",
+          "size": 291283912,
+          "sha256": "225b9878488477ec320b227e18aa399b414aa5dc22cc995146c684d077fdca80"
+        },
+        {
+          "version": "046b223f2307879a74244bf04370e2e33c514d67",
+          "buildVersion": "331",
+          "date": "2026-12-31T01:42:45-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-046b223f2307879a74244bf04370e2e33c514d67-ffcb8d187eb5.ipa",
+          "size": 291283986,
+          "sha256": "ffcb8d187eb55d8cc8f1257de624663d4d7d8231d97d8cdcf505ddb33199b4d0"
+        },
+        {
+          "version": "c0d292e8647b84f90c37fa789c409867c01e571f",
+          "buildVersion": "331",
+          "date": "2026-12-30T18:33:18-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c0d292e8647b84f90c37fa789c409867c01e571f-a59abd0ad736.ipa",
+          "size": 291345294,
+          "sha256": "a59abd0ad73617c5aef1d6f995b52f34371a352ff2f832e26320961bee80f82f"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "b56b781a007f2f8444ef52ae7c8010fe9ffd0e13",
+      "versionDate": "2027-01-01T14:35:47-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b56b781a007f2f8444ef52ae7c8010fe9ffd0e13-6505d6056256.ipa",
+      "size": 291390890
+    },
+    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -25,6 +428,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
       "category": "other",
       "versions": [
+        {
+          "version": "058c36227f8c4910a5c36492757ef75496cc1106",
+          "buildVersion": "20502",
+          "date": "2027-01-01T11:06:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-058c36227f8c4910a5c36492757ef75496cc1106-308f2e82ba6b.ipa",
+          "size": 31499030,
+          "sha256": "308f2e82ba6bf701a5a237d9c0aa3428e7e89759def8f1fe2fd6e9d41367b1c1"
+        },
         {
           "version": "f18564c556a38e06a5b98ca7115ba217b86db98b",
           "buildVersion": "20502",
@@ -96,68 +507,148 @@
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57b0b779b03b466465f511045f78bedb9ae21cc5-fb2de777db96.ipa",
           "size": 31536856,
           "sha256": "fb2de777db964198130ef12d02b92516f288b566d5febd79c7bec255cfaf7e77"
-        },
-        {
-          "version": "2bb744efdd74352178f9c4ddb1123a67c07e73dc",
-          "buildVersion": "20502",
-          "date": "2026-12-29T05:07:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-2bb744efdd74352178f9c4ddb1123a67c07e73dc-b16b59dc5056.ipa",
-          "size": 31529719,
-          "sha256": "b16b59dc50568b5ed79b9921b9ed4b1bdace80b2a1777c576e5c994c73fc02d5"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "f18564c556a38e06a5b98ca7115ba217b86db98b",
-      "versionDate": "2027-01-01T08:03:54-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f18564c556a38e06a5b98ca7115ba217b86db98b-958fd8ed8595.ipa",
-      "size": 31534295
+      "version": "058c36227f8c4910a5c36492757ef75496cc1106",
+      "versionDate": "2027-01-01T11:06:51-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-058c36227f8c4910a5c36492757ef75496cc1106-308f2e82ba6b.ipa",
+      "size": 31499030
     },
     {
-      "name": "GoldenNugget-mobile",
-      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
-      "developerName": "GoldensHQ",
-      "subtitle": "GitHub project request: GoldensHQ/GoldenNugget-mobile.",
-      "localizedDescription": "GitHub project request: GoldensHQ/GoldenNugget-mobile.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.goldenshq.goldennuggetmobile-62a4d4599bdf.png",
+      "name": "Odysseus",
+      "bundleIdentifier": "com.mirazbakis.Odysseus",
+      "developerName": "mirazbakis",
+      "subtitle": "An on-device app store and signer.",
+      "localizedDescription": "Odysseus combines every app from your sources into one catalog, signs apps on your iPhone with your own certificate or your Apple ID, and installs them. It's based on Feather and FreeSign, under the GPL-3.0.\n\nSource: AltLoad",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/Odysseus/master/Images/logo.png",
+      "tintColor": "#5B7DB8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "8",
+          "date": "2027-01-01T11:03:07-05:00",
+          "localizedDescription": "The first full release of Odysseus.\n\n### New\n- **File manager.** Look inside your apps, edit text files and property lists, unzip, and package an app as an IPA.\n- **App updates.** See when a source has a newer version of an app you signed, and install it over the old one.\n- **Refresh All** signs your Apple ID apps for another 7 days.\n- **Several apps at once.** Select apps in the Library to sign, install or delete them together.\n- **More tweak types.** Add a `.zip` with a `.framework` or `.bundle`.\n- **Entitlements.** See an app's entitlements, use your own file, or keep its keychain groups.\n- **Disable Liquid Glass** for apps that look wrong with it.\n- **11 more languages:** Arabic, Chinese (Simplified), German, Italian, Japanese, Korean, Lithuanian, Polish, Russian, Turkish and Vietnamese.\n- **More sources** to start with.\n\n### Faster\n- Your sources show up right away and refresh in the background.\n- One slow source no longer holds up the others.\n- Smoother scrolling with very big sources.\n\n### Changed\n- Remove Provisioning is on by default. If an app won't install, turn it off in Signing Options.\n- Installs use Semi Local with the localhost address by default.\n- The expiry warning comes 30 days ahead.\n- Install links ask before they download.\n\n### Fixed\n- Apple ID sign-ins that Apple always turned away.\n- Installs that got stuck in Fully Local, because its certificate has expired. Semi Local is used instead.\n- Files that were greyed out in the file picker.\n- Signing options no longer reset after an update.\n- A newer signing engine.",
+          "downloadURL": "https://github.com/mirazbakis/Odysseus/releases/download/v1.0/Odysseus.ipa",
+          "size": 16746963,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Odysseus uses the camera to scan QR codes with source links.",
+          "NSFaceIDUsageDescription": "Odysseus asks for Face ID before exporting your Apple ID certificate.",
+          "NSLocalNetworkUsageDescription": "Odysseus uses the local network to pair with this device, so it can read the device's UDID and install apps."
+        }
+      },
+      "version": "1.0",
+      "versionDate": "2027-01-01T11:03:07-05:00",
+      "versionDescription": "The first full release of Odysseus.\n\n### New\n- **File manager.** Look inside your apps, edit text files and property lists, unzip, and package an app as an IPA.\n- **App updates.** See when a source has a newer version of an app you signed, and install it over the old one.\n- **Refresh All** signs your Apple ID apps for another 7 days.\n- **Several apps at once.** Select apps in the Library to sign, install or delete them together.\n- **More tweak types.** Add a `.zip` with a `.framework` or `.bundle`.\n- **Entitlements.** See an app's entitlements, use your own file, or keep its keychain groups.\n- **Disable Liquid Glass** for apps that look wrong with it.\n- **11 more languages:** Arabic, Chinese (Simplified), German, Italian, Japanese, Korean, Lithuanian, Polish, Russian, Turkish and Vietnamese.\n- **More sources** to start with.\n\n### Faster\n- Your sources show up right away and refresh in the background.\n- One slow source no longer holds up the others.\n- Smoother scrolling with very big sources.\n\n### Changed\n- Remove Provisioning is on by default. If an app won't install, turn it off in Signing Options.\n- Installs use Semi Local with the localhost address by default.\n- The expiry warning comes 30 days ahead.\n- Install links ask before they download.\n\n### Fixed\n- Apple ID sign-ins that Apple always turned away.\n- Installs that got stuck in Fully Local, because its certificate has expired. Semi Local is used instead.\n- Files that were greyed out in the file picker.\n- Signing options no longer reset after an update.\n- A newer signing engine.",
+      "downloadURL": "https://github.com/mirazbakis/Odysseus/releases/download/v1.0/Odysseus.ipa",
+      "size": 16746963
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "localizedDescription": "AltLoad\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "category": "other",
       "versions": [
         {
-          "version": "10.3",
-          "buildVersion": "17",
-          "date": "2027-01-01T08:03:25-05:00",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
-          "size": 10788516,
-          "sha256": "2ed389cf90b09bb743e9fbd330a6ad1411e905969f05ecb0f0acbf2a8d742d6f"
+          "version": "v3.4.0",
+          "buildVersion": "33",
+          "date": "2027-01-01T10:59:28-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
+          "size": 26269612,
+          "sha256": "2a2e06794b279237d0368e4883e53c1374332044fb82f06ce62f912c178e1c8e"
         },
         {
-          "version": "10.2",
-          "buildVersion": "15",
-          "date": "2026-12-28T18:24:59-05:00",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
-          "size": 10914474,
-          "sha256": "66c2c6840d76d404905d05c0b351d5ace09db0593fef723a32db745bc709a1b9"
+          "version": "3.4.0",
+          "date": "2027-01-01T10:31:57-05:00",
+          "localizedDescription": "## AltLoad 3.4.0\n\nApple ID sign-in works again, and there are new tools for logs, crashes and older versions.\n\n**If 3.3.0 can't sign in to install this update:** open Settings › Anisette › Client Config there, set the serial number to `C02000010000`, save, and try again. Clear it after the update.\n\n### New\n- **Live Logs.** Tools › Live Logs shows what an app writes while it runs. You can search, show only errors, and share the lines.\n- **Crash Reports.** Tools › Crash Reports lists the apps that crashed, says why in plain words, and lets you share the report.\n- **History.** Tools › History keeps the versions you installed. You can install one again while AltLoad or a source still has it.\n- **This iPhone.** Battery health and charge cycles, free storage, and a restart.\n- **Progress for each app** while apps are refreshed, right in the list ([#73](https://github.com/mirazbakis/AltLoad/issues/73)).\n- **Skip This Update**, in an app's menu, until there's a newer one.\n- **URL schemes and extensions.** Customize can add URL schemes to an app, and extensions from a `.zip` or `.deb`.\n- **Search and sort** in Your Apps, once there are more than five.\n- **A bell for each source** turns its update notifications on or off.\n- **No VPN at home**, for routers set up to send 10.7.0.1 back to the iPhone. It's in Settings › Connection Details.\n- **Discord** is in About.\n\n### Fixed\n- Apple ID sign-in no longer stops at error -20970. Apple stopped accepting the serial number AltLoad used, so each sign-in now has its own ([#76](https://github.com/mirazbakis/AltLoad/issues/76)).\n- An app downloaded from a source no longer loses its IPA before it's installed ([#71](https://github.com/mirazbakis/AltLoad/issues/71)).\n- \"Certificate revoked\" goes away after an app is signed again ([#71](https://github.com/mirazbakis/AltLoad/issues/71)).\n- AltLoad closes by itself when it updates or refreshes itself, instead of stopping at 70% ([#71](https://github.com/mirazbakis/AltLoad/issues/71)).\n- Cancel works in every step of an install ([#72](https://github.com/mirazbakis/AltLoad/issues/72)).\n- Downloading an app no longer deletes the IPA of another app whose name starts the same way.\n\n### Changed\n- An app signed with a revoked certificate says so, and isn't sent to the iPhone a second time ([#75](https://github.com/mirazbakis/AltLoad/issues/75)).\n- AltLoad warns you before you install an older version over a newer one from a source.\n- Pairing files go to the right place in more apps.\n\n<!-- built:1798818966 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
+          "size": 26269612,
+          "minOSVersion": "27.0"
         },
         {
-          "version": "10.1",
-          "buildVersion": "15",
-          "date": "2026-12-21T17:50:26-05:00",
-          "localizedDescription": "# GoldenNugget Mobile 10.1.1",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1.1/GoldenNuggetMobile.ipa",
-          "size": 10095765,
-          "sha256": "62a4d4599bdf973bcf51611d5328ed2ed68437c306de3e7579fbb180b9b96ae0"
+          "version": "v3.3.0",
+          "buildVersion": "32",
+          "date": "2026-12-29T13:24:22-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
+          "size": 25553481,
+          "sha256": "7037cf1f5863fe31ffbf00015084cc1ceb0d90a796f8358e406a39c691d663be"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-29T13:24:22-05:00",
+          "localizedDescription": "## AltLoad 3.3.0\n\nAltLoad stays signed in, Sources got better, and there are 35 new languages.\n\n### New\n- **Staying signed in.** AltLoad keeps Apple's token after a sign-in, so installs, refreshes and updates don't need a new sign-in until the token ends or Apple refuses it. You sign in once after this update. Signing out deletes it ([#64](https://github.com/mirazbakis/AltLoad/issues/64)).\n- **Codes by phone call.** Apple can call one of your numbers and read the code out.\n- **Client Config.** Settings › Anisette › Client Config sets what AltLoad tells Apple about the device it signs in from. It reads and writes SideStore's file.\n- **JIT for apps inside LiveContainer.** Tools › JIT lists them and opens them directly.\n- **Betas in Sources.** Test versions have their own section and are never offered as an update.\n- **35 new languages**, 80 in all, including Bulgarian, Croatian, Georgian, Nepali, Serbian, Slovak and Welsh. Native speakers haven't read the new ones yet.\n\n### Fixed\n- Apple ID sign-in stops at the first refused password instead of trying another server, so an Apple ID is less likely to be locked ([#68](https://github.com/mirazbakis/AltLoad/issues/68)).\n- Two sign-ins no longer run at the same time, so it's clear which one a code is for.\n- When Apple won't send a text, you can still get the code another way.\n- A source that doesn't answer keeps its apps in the list, with the date they were last read.\n- Very long sources only build the rows on screen.\n- An app can be refreshed after its IPA was deleted, when it only needs a new profile.\n- The expiry reminder has a short title, with the app, the date and the days left in the text ([#66](https://github.com/mirazbakis/AltLoad/issues/66)).\n- Many corrections in the older languages.\n\n### Changed\n- AltLoad no longer pauses sign-ins for 15 minutes ([#63](https://github.com/mirazbakis/AltLoad/issues/63), [#67](https://github.com/mirazbakis/AltLoad/issues/67)). After a refusal, automatic refresh leaves that Apple ID alone until a refresh you start yourself works.\n- Automatic goes on to every anisette server that may work, not only three. A server you pick in Settings is the only one used.\n- A new build of the same version counts as an update, for apps installed from a source with this version or later.\n- Reset Anisette Data signs you out.\n\n<!-- built:1798568417 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
+          "size": 25553481,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v3.2.0",
+          "buildVersion": "31",
+          "date": "2026-12-28T10:32:26-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa",
+          "size": 20386124,
+          "sha256": "82319359c0a70ea92b8772d98ed30fa9a1755ff4513bb5cbcb28518f0e2c02db"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-12-27T06:54:49-05:00",
+          "localizedDescription": "## AltLoad 3.2.0\n\nA fix for Apple ID sign-in, installs in the Dynamic Island, and more location options.\n\n### New\n- **Without the VPN (beta).** Only for pairing files made on a computer, for example with iloader. AltLoad then connects over Wi-Fi or Personal Hotspot by itself. If you paired in AltLoad itself, you still need the VPN ([#33](https://github.com/mirazbakis/AltLoad/issues/33)).\n- **Installs in the Dynamic Island.** See how far an install is and when it needs you, while you use another app.\n- **Customize stores.** SideStore, AltStore and the others keep your changes with every update.\n- **A friend's iPhone.** Install your own IPA on it, not only the stores.\n- **Early checks.** An app that needs a newer iOS or more space stops before it's signed.\n- **Server Status.** Which anisette servers answer right now, and how fast.\n- **Location.** Routes with several stops, a pause button, a choice of how a route ends, and a timer.\n- **Appearance.** AltLoad's color and sounds.\n- **App notes.** Write a line about an app, shown under its name.\n- **Language on the welcome screen.** Pick your language before you start.\n- **Passwords in backups.** A backup can include your Apple ID passwords, locked with a password you choose. Off by default.\n\n### Fixed\n- Apple ID sign-in after Apple's change of December 25. Updated December 28: AltLoad now sends a serial number, so Apple takes new sign-in identities much more often and the first sign-in is faster ([#56](https://github.com/mirazbakis/AltLoad/issues/56), [#57](https://github.com/mirazbakis/AltLoad/issues/57), [#58](https://github.com/mirazbakis/AltLoad/issues/58)).\n- AltLoad no longer says \"Wrong Apple ID or password\" when Apple may have refused the sign-in data, and the next try uses new data.\n- With Pause to switch VPNs on, the install no longer goes back to Apple sign-in after you switch to the AltLoad tunnel ([#33](https://github.com/mirazbakis/AltLoad/issues/33)).\n- JIT follows LiveContainer when it opens itself again.\n\n### Changed\n- Automatic tries SideStore's new anisette server first and iloader's last, and at most three in one sign-in.\n\n<!-- built:1798471749 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa",
+          "size": 20386124,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "v3.1.0",
+          "buildVersion": "30",
+          "date": "2026-12-25T10:45:08-05:00",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.1.0/AltLoad.ipa",
+          "size": 19886744,
+          "sha256": "8c2d5ad58662e4afce9a7cf5c430f9e1f096da9b3d9e0a698adf451e02dd61f4"
+        },
+        {
+          "version": "3.1.0",
+          "date": "2026-12-25T10:45:08-05:00",
+          "localizedDescription": "## AltLoad 3.1.0\n\nRefreshing with the iPhone locked, Update All, a clearer developer portal and 20 new languages.\n\n### New\n- **Update All.** Update every app from your sources at once, and get a notification when newer versions are out.\n- **Choose the extensions.** Pick which extensions of an IPA stay when you install it.\n- **App and App ID counts.** See how many apps and App IDs you have left, with a warning before an install that needs more.\n- **App ID reminder.** When all your App IDs are used, AltLoad can tell you when the next one is free.\n- **Developer Portal menu.** Your account, warnings and counts on one page.\n- **Icons.** Custom IPAs show their own icon everywhere. For plain blue ones, turn on Simple Icons in Settings › Installing ([#52](https://github.com/mirazbakis/AltLoad/issues/52)).\n- **20 languages.** Azerbaijani, Czech, Danish, Filipino, Finnish, Gujarati, Hebrew, Hungarian, Icelandic, Kannada, Kazakh, Malay, Malayalam, Marathi, Norwegian, Persian, Swahili, Telugu, Urdu and Uzbek.\n\n### Fixed\n- Refreshing from Shortcuts or in the background while the iPhone is locked ([#53](https://github.com/mirazbakis/AltLoad/issues/53)).\n- A refresh that ends before it starts now shows up in the log and the refresh history.\n- Running out of App IDs is explained, with the day the next one frees up ([#54](https://github.com/mirazbakis/AltLoad/issues/54)).\n\n### Changed\n- Logs no longer include the name of your developer team, which is your own name on a free Apple ID.\n- Certificates from altload.org show the team name and bundle ID, in the app and on the Direct Install page.\n\n<!-- built:1798213321 -->",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.1.0/AltLoad.ipa",
+          "size": 19886744,
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "9d50137c945890f293527cae6dd9a7b58cfc26e5",
+          "buildVersion": "29",
+          "date": "2026-12-24T12:02:25-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-9d50137c945890f293527cae6dd9a7b58cfc26e5-6dba89c0cda0.ipa",
+          "size": 19460742,
+          "sha256": "6dba89c0cda061793e6a260e24daa4de061294259d508d5d04a873ac87a29d3b"
+        },
+        {
+          "version": "8eeaa7809e073fd596580ce3e254f396ae535dc7",
+          "buildVersion": "29",
+          "date": "2026-12-24T10:44:01-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-8eeaa7809e073fd596580ce3e254f396ae535dc7-5e54f747a4cc.ipa",
+          "size": 18116749,
+          "sha256": "5e54f747a4ccf6ce2de3f34d8486729225199abf0f6c773eb98e596b07f4106f"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "10.3",
-      "versionDate": "2027-01-01T08:03:25-05:00",
-      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
-      "size": 10788516
+      "version": "v3.4.0",
+      "versionDate": "2027-01-01T10:59:28-05:00",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
+      "size": 26269612
     },
     {
       "name": "Cyanide-terminus",
@@ -167,6 +658,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.zeroxjf.ios-cyanide1-5b9e6140e50e.png",
       "category": "other",
       "versions": [
+        {
+          "version": "beta-12",
+          "buildVersion": "2000014",
+          "date": "2027-01-01T10:47:53-05:00",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
+          "size": 8547986,
+          "sha256": "dc21c17a4b01de11296b4d63cf165155b61221ac59691a61e19ae6ba85f09546"
+        },
         {
           "version": "beta-12-dynamic-diag",
           "buildVersion": "2000013",
@@ -238,24 +737,259 @@
           "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-6/Cyanide-2.0.8-beta6.ipa",
           "size": 7976119,
           "sha256": "b2ea0eaa392a4cf4c2d34ad7ebb0f79029e2a338516af701d2f231e0482c300d"
-        },
-        {
-          "version": "beta-5",
-          "buildVersion": "2000007",
-          "date": "2026-12-28T18:44:34-05:00",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5/Cyanide-2.0.7-beta5.ipa",
-          "size": 7926962,
-          "sha256": "8dd111863be25aedca36e1680bfb2e8a6e66e8c5863e87234dc079c1a4b19137"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "beta-12-dynamic-diag",
-      "versionDate": "2027-01-01T07:10:36-05:00",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12-dynamic-diag/Cyanide-2.0.13-beta12-dynamic-diag.ipa",
-      "size": 8466204
+      "version": "beta-12",
+      "versionDate": "2027-01-01T10:47:53-05:00",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
+      "size": 8547986
+    },
+    {
+      "name": "TiebaPure-iOS",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
+      "localizedDescription": "GitHub project request: infinityf4p/TiebaPure-iOS.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.infinityf4p.tiebapure-28fbe31e673b.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "v1.5.2",
+          "buildVersion": "66",
+          "date": "2027-01-01T10:01:21-05:00",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+          "size": 9727719,
+          "sha256": "3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2"
+        },
+        {
+          "version": "v1.5.1",
+          "buildVersion": "65",
+          "date": "2026-12-30T17:47:47-05:00",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357,
+          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4"
+        },
+        {
+          "version": "6381ea716201d650d124c8dabd824c38dcfe1f50",
+          "buildVersion": "65",
+          "date": "2026-12-30T15:29:43-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-6381ea716201d650d124c8dabd824c38dcfe1f50-ca69f34776ec.ipa",
+          "size": 9595357,
+          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4"
+        },
+        {
+          "version": "5b8d235d4098cc725570d12b8160b0444de8bf67",
+          "buildVersion": "65",
+          "date": "2026-12-30T14:43:16-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-5b8d235d4098cc725570d12b8160b0444de8bf67-a90b17f7daa3.ipa",
+          "size": 9593370,
+          "sha256": "a90b17f7daa3198e7163a8baac087d308074f9d42d2e7219ee3a96f61798c80a"
+        },
+        {
+          "version": "ad02afc380d96b6f34d05166d11caa3ca0934b4e",
+          "buildVersion": "65",
+          "date": "2026-12-30T02:59:58-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-ad02afc380d96b6f34d05166d11caa3ca0934b4e-1938a1c9eec7.ipa",
+          "size": 9584012,
+          "sha256": "1938a1c9eec7e3bfb2af00e3e87920fc489e8b0c7193b2ed15516b745133ce6b"
+        },
+        {
+          "version": "873cdde89c616c0ac72e5f912a8611223eb6203a",
+          "buildVersion": "64",
+          "date": "2026-12-29T21:58:23-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-873cdde89c616c0ac72e5f912a8611223eb6203a-481536ac54c8.ipa",
+          "size": 9583018,
+          "sha256": "481536ac54c8fb844574d05c694cdedaed0172b01ed90001859f7c1188af8f04"
+        },
+        {
+          "version": "3ad64e8f513630d932f034f509750faa8e3a4b6f",
+          "buildVersion": "61",
+          "date": "2026-12-29T02:52:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-3ad64e8f513630d932f034f509750faa8e3a4b6f-3f3f2640bb59.ipa",
+          "size": 9555946,
+          "sha256": "3f3f2640bb5920a356b2576b887273bd62e608c865a61516eb24c71d6642f5ac"
+        },
+        {
+          "version": "v1.5.0",
+          "buildVersion": "60",
+          "date": "2026-12-28T17:01:14-05:00",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+          "size": 9640960,
+          "sha256": "0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba"
+        },
+        {
+          "version": "v1.4.15",
+          "buildVersion": "59",
+          "date": "2026-10-10T02:07:37-04:00",
+          "localizedDescription": "## What's included - Stabilizes Home tab reselection and refresh behavior after scrolling. - Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed. - A Home tap during an in-flight refresh returns to the top without creating a duplicate request. - Bumps the app and Open In extension to version `1.4.15` (build `59`). ## Download `TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing. - Minimum iOS: `16.4` - Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7` - SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123` CI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
+        },
+        {
+          "version": "1.4.15",
+          "buildVersion": "59",
+          "date": "2026-10-10T02:07:37-04:00",
+          "localizedDescription": "## What's included - Stabilizes Home tab reselection and refresh behavior after scrolling. - Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed. - A Home tap during an in-flight refresh returns to the top without creating a duplicate request. - Bumps the app and Open In extension to version `1.4.15` (build `59`). ## Download `TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing. - Minimum iOS: `16.4` - Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7` - SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123` CI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.5.2",
+      "versionDate": "2027-01-01T10:01:21-05:00",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+      "size": 9727719
+    },
+    {
+      "name": "iLoaderX",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "localizedDescription": "iLoaderX\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "fa97eeb4dc98e9e0ce990821e7a3027c25b9ef75",
+          "buildVersion": "108",
+          "date": "2027-01-01T09:23:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-fa97eeb4dc98e9e0ce990821e7a3027c25b9ef75-28fad3952867.tipa",
+          "size": 27730025,
+          "sha256": "28fad39528678960f240856674859c525054473fa1b89f32f73c70b1898d0466"
+        },
+        {
+          "version": "v1.8.2",
+          "buildVersion": "107",
+          "date": "2026-12-29T07:51:16-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.2/iLoaderX.tipa",
+          "size": 27723988,
+          "sha256": "f234ac856ff4c92d3fada4a9ef455b3af9fe9df385be3659f04d2783750c486a"
+        },
+        {
+          "version": "0c5dc4dfe6debd5f75fed713a0cc889208e8c3c5",
+          "buildVersion": "104",
+          "date": "2026-12-28T18:36:54-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-0c5dc4dfe6debd5f75fed713a0cc889208e8c3c5-bd96d5133021.tipa",
+          "size": 27713631,
+          "sha256": "bd96d51330210db358d67aec3947bee19f152efc24b1529bacff2481edecaa42"
+        },
+        {
+          "version": "32538f47d2d8823366f9159eafc5025e643813b4",
+          "buildVersion": "103",
+          "date": "2026-12-28T11:13:45-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-32538f47d2d8823366f9159eafc5025e643813b4-ad1c026e0de1.tipa",
+          "size": 27630947,
+          "sha256": "ad1c026e0de1ecd58e06b5bb695e128465485707719c09b221ed00274f58e994"
+        },
+        {
+          "version": "v1.8.1",
+          "buildVersion": "102",
+          "date": "2026-12-26T09:47:29-05:00",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.ipa",
+          "size": 26926827,
+          "sha256": "495b627689ff2101484057ea5bd3c03084c7d51d6bcbe91a37ab665969c16fd2"
+        },
+        {
+          "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
+          "buildVersion": "100",
+          "date": "2026-12-26T07:17:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-e51925ffc70e.tipa",
+          "size": 27024182,
+          "sha256": "e51925ffc70e8e49d5ed9bd483c328fee1ff0e614e2ed3f50c76fbfedc007584"
+        },
+        {
+          "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
+          "buildVersion": "98",
+          "date": "2026-12-26T06:42:05-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
+          "size": 26920036,
+          "sha256": "e10f99167174e3ee7d219be7107c6b6cf40bd0c03a59fc386046a5e095fcdc29"
+        },
+        {
+          "version": "33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf",
+          "buildVersion": "97",
+          "date": "2026-12-26T05:36:25-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf-d02a42141497.tipa",
+          "size": 27017381,
+          "sha256": "d02a4214149786bcbd9b7b9b98505ef5313a5c6e533d0c9ed65a2d48a3cc9890"
+        },
+        {
+          "version": "08d7140de229693f0cb648a3dd925beb981815bb",
+          "buildVersion": "96",
+          "date": "2026-12-26T05:07:24-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-08d7140de229693f0cb648a3dd925beb981815bb-6f9a07971b7c.tipa",
+          "size": 26999327,
+          "sha256": "6f9a07971b7c9bbd5fad01198b63ad65cc982b9bed6988d8bc3a21cdb0a37756"
+        },
+        {
+          "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
+          "buildVersion": "95",
+          "date": "2026-12-26T04:43:31-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-9847ae18856e.tipa",
+          "size": 26794075,
+          "sha256": "9847ae18856e178d314812a97679532706b1a436a971a6d724302bd86ec5836a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "fa97eeb4dc98e9e0ce990821e7a3027c25b9ef75",
+      "versionDate": "2027-01-01T09:23:34-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-fa97eeb4dc98e9e0ce990821e7a3027c25b9ef75-28fad3952867.tipa",
+      "size": 27730025
+    },
+    {
+      "name": "GoldenNugget-mobile",
+      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
+      "developerName": "GoldensHQ",
+      "subtitle": "GitHub project request: GoldensHQ/GoldenNugget-mobile.",
+      "localizedDescription": "GitHub project request: GoldensHQ/GoldenNugget-mobile.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.goldenshq.goldennuggetmobile-62a4d4599bdf.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "10.3",
+          "buildVersion": "17",
+          "date": "2027-01-01T08:03:25-05:00",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
+          "size": 10788516,
+          "sha256": "2ed389cf90b09bb743e9fbd330a6ad1411e905969f05ecb0f0acbf2a8d742d6f"
+        },
+        {
+          "version": "10.2",
+          "buildVersion": "15",
+          "date": "2026-12-28T18:24:59-05:00",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
+          "size": 10914474,
+          "sha256": "66c2c6840d76d404905d05c0b351d5ace09db0593fef723a32db745bc709a1b9"
+        },
+        {
+          "version": "10.1",
+          "buildVersion": "15",
+          "date": "2026-12-21T17:50:26-05:00",
+          "localizedDescription": "# GoldenNugget Mobile 10.1.1",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1.1/GoldenNuggetMobile.ipa",
+          "size": 10095765,
+          "sha256": "62a4d4599bdf973bcf51611d5328ed2ed68437c306de3e7579fbb180b9b96ae0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "10.3",
+      "versionDate": "2027-01-01T08:03:25-05:00",
+      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
+      "size": 10788516
     },
     {
       "name": "Dartotsu-Downloader",
@@ -454,6 +1188,49 @@
       "versionDate": "2027-01-01T06:43:39-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.5-b3e4b9a24efa.ipa",
       "size": 14078940
+    },
+    {
+      "name": "Hana",
+      "bundleIdentifier": "sh.celia.hana",
+      "developerName": "CELIA",
+      "subtitle": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。",
+      "localizedDescription": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。\n\nSource: ryP0",
+      "iconURL": "https://sideload.celia.sh/assets/apps/hana.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2027-01-01T05:56:20-05:00",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.1/Hana-iOS-1.2.1-93-unsigned.ipa",
+          "size": 8292014
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-31T14:15:54-05:00",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
+          "size": 8292933
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-12-31T04:40:01-05:00",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
+          "size": 5196659
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-08-27T05:13:24-04:00",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
+          "size": 5181163
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.1",
+      "versionDate": "2027-01-01T05:56:20-05:00",
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.1/Hana-iOS-1.2.1-93-unsigned.ipa",
+      "size": 8292014
     },
     {
       "name": "Laya",
@@ -1238,80 +2015,33 @@
       "size": 61517337
     },
     {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon\n\nSource: Yingxia 映匣",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
+      "name": "Prism",
+      "bundleIdentifier": "app.prism.mobile",
+      "developerName": "FortoGraphy",
+      "subtitle": "Prism downloads files, videos, music and torrents and keeps going when the connection drops. • Share a link to Prism from any app and the download starts • Prism Browser finds the files and videos on a page • Prism Tube plays and downloads videos • Prism Send moves files between your phone, tablet and computer Free and open source, without ads and without collecting data. This is a beta: please tell us what doesn't work on your device. Keep the app extensions when AltStore or SideStore asks, sharing to Prism needs them.",
+      "localizedDescription": "Prism downloads files, videos, music and torrents and keeps going when the connection drops. • Share a link to Prism from any app and the download starts • Prism Browser finds the files and videos on a page • Prism Tube plays and downloads videos • Prism Send moves files between your phone, tablet and computer Free and open source, without ads and without collecting data. This is a beta: please tell us what doesn't work on your device. Keep the app extensions when AltStore or SideStore asks, sharing to Prism needs them.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.prism.mobile-bc9048150ce8.png",
+      "category": "utilities",
       "versions": [
         {
-          "version": "1.8.72",
-          "buildVersion": "111",
+          "version": "0.1.0",
+          "buildVersion": "20261231.1130",
           "date": "2027-01-01T00:00:00-05:00",
-          "localizedDescription": "• 3D 音乐和书架\n• 继续观看更清爽\n• 字幕放进黑边\n• 播放器更顺手\n• 直播换台更直接\n• 音乐更多玩法\n• 漫画、小说与听书\n• 修复与数据保护\n\n• Music and Books in 3D\n• Continue Watching, Tidied\n• Subtitles in the Black Bars\n• Easier Player Controls\n• Live TV, Closer at Hand\n• More for Music\n• Comics, Novels and Audiobooks\n• Fixes and Safer Data",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.72/Yingxia-1.8.72-ios.ipa",
-          "size": 210733698,
-          "sha256": "a51dd9432bc98ab402705ec1fe1aa7a7e5df834b2a9e55cce174fbab7bbadaf8",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.71",
-          "buildVersion": "110",
-          "date": "2026-12-31T00:00:00-05:00",
-          "localizedDescription": "• 自己设计页面\n• 一起看更好用\n• 更快、更小\n• 网盘顺序由你定\n• 找片更方便\n• 音乐与漫画\n• 更多改进\n\n• Design Your Own Pages\n• Better Watch Together\n• Faster and Smaller\n• Your Order for Cloud Drives\n• Easier to Find Things\n• Music and Comics\n• More Improvements",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.71/Yingxia-1.8.71-ios.ipa",
-          "size": 210099193,
-          "sha256": "dec0436690e7bf6013029664f34f6c8e3aa15235db5311d1c99583afb5c84871",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.70",
-          "buildVersion": "109",
-          "date": "2026-12-30T00:00:00-05:00",
-          "localizedDescription": "• 一起看\n• 自定义播放器布局\n• 参与哔哩哔哩评论\n• 连接 AI 助手无需账号\n• 接着上次继续\n• 小说与音乐\n• 修复\n\n• Watch Together\n• Arrange the Player Your Way\n• Join In on Bilibili\n• Connect Agents Without an Account\n• Pick Up Where You Were\n• Books and Music\n• Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.70/Yingxia-1.8.70-ios.ipa",
-          "size": 277993485,
-          "sha256": "5410e216f6dd547bdc7103d93828647741694941506de1b92d7c39a8a3d1da4e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.69",
-          "buildVersion": "108",
-          "date": "2026-12-29T00:00:00-05:00",
-          "localizedDescription": "• 按声音自动跳过片头片尾\n• 让你的 AI 助手操控映匣\n• 弹幕也能发到哔哩哔哩\n• 漫画与小说\n• Trakt 观看记录\n• 网盘文件也能投屏\n• 修复\n\n• Skip Intros by Their Sound\n• Let Your AI Agent Use Yingxia\n• Send Danmaku to Bilibili Too\n• Comics and Novels\n• Your Trakt History\n• Cast Videos from Cloud Files\n• Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.69/Yingxia-1.8.69-ios.ipa",
-          "size": 276145291,
-          "sha256": "6caacfc09b50bb7d9c3aff86d57fc22c085d8bab81614352b5315f251b2ff014",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.68",
-          "buildVersion": "107",
-          "date": "2026-12-28T00:00:00-05:00",
-          "localizedDescription": "• 自动接着播下一集\n• 弹幕更丰富\n• 发现页新增“即将上映”\n• 漫画翻译与上色\n• 关闭书本，继续听书\n• 电台、音乐与耳机\n• 播放历史由你决定\n• 动画同步到 Bangumi\n• 修复\n\n• The Next Episode Plays by Itself\n• Fuller Danmaku\n• Coming Soon on Discover\n• Comics: Translation and Coloring\n• Keep Listening to Your Book\n• Radio, Music and Headphones\n• Choose What History Keeps\n• Anime on Bangumi\n• Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.68/Yingxia-1.8.68-ios.ipa",
-          "size": 275414072,
-          "sha256": "02ecdd7fea0dd1279bc35682d3926e9692f828bf5ac256f91e85bfa82737ba47",
-          "minOSVersion": "17.0"
+          "localizedDescription": "The first public beta of Prism for phones. Share a link to Prism from any app, download files, videos and torrents, browse with Prism Browser and Prism Tube, and send files between your devices with Prism Send. Please tell us how it works on your device, good or bad: Settings, About Prism, Report a problem.",
+          "downloadURL": "https://github.com/FortoGraphy/prism-download-manager/releases/download/mobile-v0.1.0-beta.1/Prism-0.1.0-beta.1.ipa",
+          "size": 44364018,
+          "sha256": "bc9048150ce8a7e2b35d8420a02412d9c4d0e09d7aa7821f5ebc5927755b9a58"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
-        }
+        "privacy": {}
       },
-      "version": "1.8.72",
+      "version": "0.1.0",
       "versionDate": "2027-01-01T00:00:00-05:00",
-      "versionDescription": "• 3D 音乐和书架\n• 继续观看更清爽\n• 字幕放进黑边\n• 播放器更顺手\n• 直播换台更直接\n• 音乐更多玩法\n• 漫画、小说与听书\n• 修复与数据保护\n\n• Music and Books in 3D\n• Continue Watching, Tidied\n• Subtitles in the Black Bars\n• Easier Player Controls\n• Live TV, Closer at Hand\n• More for Music\n• Comics, Novels and Audiobooks\n• Fixes and Safer Data",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.72/Yingxia-1.8.72-ios.ipa",
-      "size": 210733698
+      "versionDescription": "The first public beta of Prism for phones. Share a link to Prism from any app, download files, videos and torrents, browse with Prism Browser and Prism Tube, and send files between your devices with Prism Send. Please tell us how it works on your device, good or bad: Settings, About Prism, Report a problem.",
+      "downloadURL": "https://github.com/FortoGraphy/prism-download-manager/releases/download/mobile-v0.1.0-beta.1/Prism-0.1.0-beta.1.ipa",
+      "size": 44364018
     },
     {
       "name": "Mornye",
@@ -1447,6 +2177,120 @@
       "versionDescription": "## What's Changed\n\n🎉 Happy New Year! Happy reading in 2027!\n\n### Added\n- Customize nine tap zones under Settings → Reading settings → Gesture settings → Custom tap grid. The switch is off by default, so your existing tap settings still apply. When it’s on, choose Previous page, Next page, Toggle toolbar, or No action for each cell. Assigning an action to a cell or applying a preset also turns the switch on. The Anti-accidental tap preset leaves only the center cell active to toggle the toolbar. (#442)\n- Linux RPM packages are now available for x86_64 and aarch64. On Fedora, download the RPM for your architecture and use DNF to install or upgrade it. (#441)\n\n### Changed\n- Choosing “Turn off effects for this holiday” on the Home card now hides the current holiday’s effects on this device only. To restore them during the holiday, turn on Holiday effects under Settings → Appearance & layout. If the switch is already on, turn it off and back on. The main switch is on by default and still follows your appearance sync preference.\n- The reader now reuses valid cached images without requesting or processing them again. It also releases script resources promptly after processing images to reduce memory pressure. The reported crash still needs to be retested on the affected device, and its direct cause remains unconfirmed. (#444)\n- On Windows and Linux, installing Local OCR acceleration components now includes stricter checks for malformed archive entries. (#443)\n\n### Fixed\n- Fixed repeated initialization of the JavaScript worker pool when running comic source scripts in the foreground. Concurrent tasks now share one initialization and reuse up to four workers.\n- Fixed a startup crash on Linux with some graphics configurations. (#441)\n- Fixed an issue that could prevent VS Code from opening when editing a comic source after launching the app from the macOS Dock. If VS Code fails to start on desktop, the app now shows a message and opens the built-in editor. (#440)\n- Fixed a crash that could occur on iOS when opening Advanced translation settings → Local OCR acceleration. (#435)\n- Fixed comics with image translation enabled sometimes showing only an ID and no cover under Translation Library → Not translated if you had never read them or had cleared their reading history. Titles and covers are now filled in from available local records without restoring deleted reading history. (#439)\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.7...v3.0.8",
       "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.8/VeneraX-ios-3.0.8%2B275.ipa",
       "size": 41659033
+    },
+    {
+      "name": "Reticulum",
+      "bundleIdentifier": "io.github.thatsfguy.reticulum.ios",
+      "developerName": "thatSFguy",
+      "subtitle": "Off-grid encrypted mesh messaging.",
+      "localizedDescription": "Native iOS client for the Reticulum mesh network — end-to-end encrypted LXMF messaging over LoRa radio or the internet, NomadNet page browsing, and Reticulum Relay Chat rooms. No servers, no accounts, no phone number, no tracking.\n\nThis is an unsigned build: AltStore / SideStore re-signs it locally with your free Apple ID before installing.\n\nSource: Reticulum Mobile App",
+      "iconURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "#5EB0FF",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/messages.jpeg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/nomad%20browser.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/graph.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.130",
+          "date": "2027-01-01T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.130.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.130/Reticulum-iOS-1.0.130-unsigned.ipa",
+          "size": 4169028,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.129",
+          "date": "2026-12-30T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.129.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.129/Reticulum-iOS-1.0.129-unsigned.ipa",
+          "size": 4159303,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.128",
+          "date": "2026-12-27T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.128.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.128/Reticulum-iOS-1.0.128-unsigned.ipa",
+          "size": 4159261,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.126",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.126.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.126/Reticulum-iOS-1.0.126-unsigned.ipa",
+          "size": 4155441,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.125",
+          "date": "2026-12-18T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.125.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.125/Reticulum-iOS-1.0.125-unsigned.ipa",
+          "size": 4136799,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.124",
+          "date": "2026-12-17T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.124.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.124/Reticulum-iOS-1.0.124-unsigned.ipa",
+          "size": 4131353,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.123",
+          "date": "2026-12-17T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.123.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.123/Reticulum-iOS-1.0.123-unsigned.ipa",
+          "size": 4129983,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.122",
+          "date": "2026-12-17T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.122.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.122/Reticulum-iOS-1.0.122-unsigned.ipa",
+          "size": 4123914,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.121",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.121.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.121/Reticulum-iOS-1.0.121-unsigned.ipa",
+          "size": 4097342,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.120",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "See the GitHub release notes for ios-v1.0.120.",
+          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.120/Reticulum-iOS-1.0.120-unsigned.ipa",
+          "size": 4127783,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.130",
+      "versionDate": "2027-01-01T00:00:00-05:00",
+      "versionDescription": "See the GitHub release notes for ios-v1.0.130.",
+      "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.130/Reticulum-iOS-1.0.130-unsigned.ipa",
+      "size": 4169028
     },
     {
       "name": "Empo",
@@ -1750,104 +2594,6 @@
       "versionDate": "2026-12-31T22:42:19-05:00",
       "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
       "size": 13637823
-    },
-    {
-      "name": "Neroli",
-      "bundleIdentifier": "org.jmillz269.neroli",
-      "developerName": "JMillz269",
-      "localizedDescription": "Neroli\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "6f2155e008b83bdd0072bd2327d9df4300e4a9ce",
-          "buildVersion": "0",
-          "date": "2026-12-31T22:24:31-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-6f2155e008b83bdd0072bd2327d9df4300e4a9ce-e842b14c5693.ipa",
-          "size": 12696036,
-          "sha256": "e842b14c56933891d5f1d0870afcedfcdf15839f838fc50b2f1580911728feb1"
-        },
-        {
-          "version": "d776ba6a48949e6fc7bd5485080219aaff350aad",
-          "buildVersion": "0",
-          "date": "2026-12-31T21:48:40-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d776ba6a48949e6fc7bd5485080219aaff350aad-b512969a4790.ipa",
-          "size": 12693794,
-          "sha256": "b512969a4790312ea1d021338043cd84059ad6356078572361da1c8fc685e1f0"
-        },
-        {
-          "version": "c523694167b0010464f457798181a20552f8961d",
-          "buildVersion": "0",
-          "date": "2026-12-26T02:20:54-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c523694167b0010464f457798181a20552f8961d-dbcaaa86d4e0.ipa",
-          "size": 12567642,
-          "sha256": "dbcaaa86d4e03a37e08c3a758cf706a71dff6af8d256eb5b414c8e574827b6c6"
-        },
-        {
-          "version": "06d247bd892bebe3e933435a1a39d73ebcac2718",
-          "buildVersion": "0",
-          "date": "2026-12-20T13:49:05-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-06d247bd892bebe3e933435a1a39d73ebcac2718-4430ea76badf.ipa",
-          "size": 12557771,
-          "sha256": "4430ea76badf8ddce6c0eb74364f611fbf6c5124b9a2c8476a0039fa1923577c"
-        },
-        {
-          "version": "38afab4692969ef8b7b46e7f83dc1c993d9e9b73",
-          "buildVersion": "0",
-          "date": "2026-12-20T12:01:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-38afab4692969ef8b7b46e7f83dc1c993d9e9b73-8f4e7208ed35.ipa",
-          "size": 12561527,
-          "sha256": "8f4e7208ed35705af153d05c84ebad143752c0e3185f55fcf308be1dcffdcce6"
-        },
-        {
-          "version": "a1e0b7332bd7482cc9c4fd6429d0283e124aad2f",
-          "buildVersion": "0",
-          "date": "2026-12-20T10:17:27-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a1e0b7332bd7482cc9c4fd6429d0283e124aad2f-524dbe35f31c.ipa",
-          "size": 12558205,
-          "sha256": "524dbe35f31c969f63408ae7e80a2c3a91c9d764eb25be72c42663f36fe8eb46"
-        },
-        {
-          "version": "f4c3598e41a8d04caa51d3845fd97a5daea1b243",
-          "buildVersion": "0",
-          "date": "2026-12-20T09:52:52-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-f4c3598e41a8d04caa51d3845fd97a5daea1b243-2ada3027067e.ipa",
-          "size": 12552623,
-          "sha256": "2ada3027067e88011cedfbcc66d7e9d8a2b17b2ea61856b7778194ff6040670d"
-        },
-        {
-          "version": "43dd41d5b1875ded4cab11632e2990d77b9f3ea0",
-          "buildVersion": "0",
-          "date": "2026-12-19T20:27:24-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-43dd41d5b1875ded4cab11632e2990d77b9f3ea0-86b8012ca4a4.ipa",
-          "size": 12551997,
-          "sha256": "86b8012ca4a4e4ba75cd2a9324f6d723808bf293e4a61895c7b683daeb7ad9b5"
-        },
-        {
-          "version": "a56df626bc93a5113406797ad9f1315e0bc9354b",
-          "buildVersion": "0",
-          "date": "2026-12-19T20:01:08-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a56df626bc93a5113406797ad9f1315e0bc9354b-a81e8485ba51.ipa",
-          "size": 12550348,
-          "sha256": "a81e8485ba51f35375220fdc74a747b5f35955678f87fb41fe24887329b4c0f0"
-        },
-        {
-          "version": "709bba2a0effbb2fb9f3220c29023f3eddc7da25",
-          "buildVersion": "0",
-          "date": "2026-12-19T19:29:55-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-709bba2a0effbb2fb9f3220c29023f3eddc7da25-143d497c49cb.ipa",
-          "size": 12550481,
-          "sha256": "143d497c49cb69750748fcede4830ef3c801f54e939daa0fc52ab6f01d6e5a06"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6f2155e008b83bdd0072bd2327d9df4300e4a9ce",
-      "versionDate": "2026-12-31T22:24:31-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-6f2155e008b83bdd0072bd2327d9df4300e4a9ce-e842b14c5693.ipa",
-      "size": 12696036
     },
     {
       "name": "iCube",
@@ -2333,104 +3079,6 @@
       "size": 335732587
     },
     {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "c3f132ad8121a3b01b50bddd9be21e01ddfe21cd",
-          "buildVersion": "331",
-          "date": "2026-12-31T18:18:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c3f132ad8121a3b01b50bddd9be21e01ddfe21cd-5915fc997b2d.ipa",
-          "size": 291331201,
-          "sha256": "5915fc997b2d1fae547d767cdc75e7cf64c3251dce8282cd254b8af3893d0e43"
-        },
-        {
-          "version": "243e204ca5d943dda4587d05cd703e01412bd3fb",
-          "buildVersion": "331",
-          "date": "2026-12-31T16:22:13-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-243e204ca5d943dda4587d05cd703e01412bd3fb-d1c03c70e7db.ipa",
-          "size": 291283919,
-          "sha256": "d1c03c70e7db466372d43f528326d3e265888122bf9a585233f055704a99cd15"
-        },
-        {
-          "version": "aa6b2b5379360bc4996abe1e4e3237d514463e1b",
-          "buildVersion": "331",
-          "date": "2026-12-31T15:29:56-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-aa6b2b5379360bc4996abe1e4e3237d514463e1b-d2e9c1cdeca6.ipa",
-          "size": 291283959,
-          "sha256": "d2e9c1cdeca6208f57d3e949e1dbaa851e69bc2c52810882a02b24cd2d49fa20"
-        },
-        {
-          "version": "a74bdada1015bba8470879ec58b1bcbd53179572",
-          "buildVersion": "331",
-          "date": "2026-12-31T08:16:29-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a74bdada1015bba8470879ec58b1bcbd53179572-ffbcd459116a.ipa",
-          "size": 291310500,
-          "sha256": "ffbcd459116a9d0c82f691e393b627c71e8849cdbecf161a0e429df270b62457"
-        },
-        {
-          "version": "171d28425b1d2fa3e8edb0183862f3ed650d7909",
-          "buildVersion": "331",
-          "date": "2026-12-31T04:15:34-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-171d28425b1d2fa3e8edb0183862f3ed650d7909-bad20ba43a2b.ipa",
-          "size": 291292538,
-          "sha256": "bad20ba43a2b35413d72a4df67b88d714218f421aefb81aeed4c93a0f6e9529c"
-        },
-        {
-          "version": "87555dc1d4499a3f3c076a4ddf5091350c4e45c7",
-          "buildVersion": "331",
-          "date": "2026-12-31T03:28:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-87555dc1d4499a3f3c076a4ddf5091350c4e45c7-5348eff1371a.ipa",
-          "size": 291283324,
-          "sha256": "5348eff1371a235af0c0b6cf00db1032ae4f0c9a04b4b20041ec4dd61f3a6fdb"
-        },
-        {
-          "version": "7663830f65ff53692f8cdc972c0a254a3cda2813",
-          "buildVersion": "331",
-          "date": "2026-12-31T02:30:06-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-7663830f65ff53692f8cdc972c0a254a3cda2813-225b98784884.ipa",
-          "size": 291283912,
-          "sha256": "225b9878488477ec320b227e18aa399b414aa5dc22cc995146c684d077fdca80"
-        },
-        {
-          "version": "046b223f2307879a74244bf04370e2e33c514d67",
-          "buildVersion": "331",
-          "date": "2026-12-31T01:42:45-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-046b223f2307879a74244bf04370e2e33c514d67-ffcb8d187eb5.ipa",
-          "size": 291283986,
-          "sha256": "ffcb8d187eb55d8cc8f1257de624663d4d7d8231d97d8cdcf505ddb33199b4d0"
-        },
-        {
-          "version": "c0d292e8647b84f90c37fa789c409867c01e571f",
-          "buildVersion": "331",
-          "date": "2026-12-30T18:33:18-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c0d292e8647b84f90c37fa789c409867c01e571f-a59abd0ad736.ipa",
-          "size": 291345294,
-          "sha256": "a59abd0ad73617c5aef1d6f995b52f34371a352ff2f832e26320961bee80f82f"
-        },
-        {
-          "version": "81dce2976d40795f5e258cd4b4a9daebcf82106f",
-          "buildVersion": "331",
-          "date": "2026-12-30T12:07:00-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-81dce2976d40795f5e258cd4b4a9daebcf82106f-bca4e118bb9a.ipa",
-          "size": 291284526,
-          "sha256": "bca4e118bb9a111e4f81e1d4aea134e48fe230c0737c93fa3df99c562f2335a7"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "c3f132ad8121a3b01b50bddd9be21e01ddfe21cd",
-      "versionDate": "2026-12-31T18:18:32-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c3f132ad8121a3b01b50bddd9be21e01ddfe21cd-5915fc997b2d.ipa",
-      "size": 291331201
-    },
-    {
       "name": "PokeMMO",
       "bundleIdentifier": "eu.pokemmo.client",
       "developerName": "PokeMMO",
@@ -2572,43 +3220,6 @@
       "versionDate": "2026-12-31T14:21:27-05:00",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "size": 828130095
-    },
-    {
-      "name": "Hana",
-      "bundleIdentifier": "sh.celia.hana",
-      "developerName": "CELIA",
-      "subtitle": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。",
-      "localizedDescription": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。\n\nSource: ryP0",
-      "iconURL": "https://sideload.celia.sh/assets/apps/hana.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-12-31T14:15:54-05:00",
-          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
-          "size": 8292933
-        },
-        {
-          "version": "1.1.1",
-          "date": "2026-12-31T04:40:01-05:00",
-          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
-          "size": 5196659
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-08-27T05:13:24-04:00",
-          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
-          "size": 5181163
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.0",
-      "versionDate": "2026-12-31T14:15:54-05:00",
-      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
-      "size": 8292933
     },
     {
       "name": "Resonus",
@@ -2772,82 +3383,6 @@
       "versionDescription": "DouDuo 3.4.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
       "downloadURL": "https://dl.oneduo.app/douduo/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
       "size": 25406829
-    },
-    {
-      "name": "ePhone",
-      "bundleIdentifier": "com.ephone.app",
-      "developerName": "ePhone-ios",
-      "subtitle": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
-      "localizedDescription": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ephone.app-3d8700d89426.png",
-      "category": "games",
-      "versions": [
-        {
-          "version": "v2.2.11-build.78",
-          "buildVersion": "78",
-          "date": "2026-12-31T10:15:30-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
-          "size": 89265108,
-          "sha256": "ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6"
-        },
-        {
-          "version": "v2.2.10-build.77",
-          "buildVersion": "77",
-          "date": "2026-12-30T11:48:37-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.10-build.77/ePhone-2.2.10-adhoc.ipa",
-          "size": 63332640,
-          "sha256": "0d2450bef9696ebcb78298659a27d20602f671a71fdd7e5cd43d816638313b32"
-        },
-        {
-          "version": "v2.2.9-build.76",
-          "buildVersion": "76",
-          "date": "2026-12-29T17:10:32-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.9-build.76/ePhone-2.2.9-adhoc.ipa",
-          "size": 63192432,
-          "sha256": "2afc135c1e2c3cc768dbd5226cb3f5547d0595650a861994c0ab7c058acfbe8b"
-        },
-        {
-          "version": "v2.2.8-build.75",
-          "buildVersion": "75",
-          "date": "2026-12-29T16:11:34-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.8-build.75/ePhone-2.2.8-adhoc.ipa",
-          "size": 63190740,
-          "sha256": "22c15c999d3db9605b65b378f24e021116029664087b4ccb3393cdd2468258cb"
-        },
-        {
-          "version": "v2.2.7-build.74",
-          "buildVersion": "74",
-          "date": "2026-12-29T12:32:32-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.7-build.74/ePhone-2.2.7-adhoc.ipa",
-          "size": 63175415,
-          "sha256": "688672b2bdc7696337e15ec2725a6ef707512179a74a5e3c7f18afb4fc2f18b9"
-        },
-        {
-          "version": "v2.2.6-build.73",
-          "buildVersion": "73",
-          "date": "2026-12-27T11:09:40-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
-          "size": 63177941,
-          "sha256": "f2cf1bb9675dbfc1b227998ad352f775c9800d461a3e043788244496707f4ffd"
-        },
-        {
-          "version": "2.2.6",
-          "buildVersion": "73",
-          "date": "2026-12-26T12:44:45-05:00",
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.6, build 73.",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
-          "size": 63145861,
-          "sha256": "3d8700d894260a9663b24f26d7e13b82de66580ea261fb9de742d3ece6c9d2ba"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v2.2.11-build.78",
-      "versionDate": "2026-12-31T10:15:30-05:00",
-      "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
-      "size": 89265108
     },
     {
       "name": "paper-cut",
@@ -3912,108 +4447,6 @@
       "versionDate": "2026-12-30T19:00:00-05:00",
       "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.12-41.ipa",
       "size": 36721331
-    },
-    {
-      "name": "TiebaPure-iOS",
-      "bundleIdentifier": "dev.infinityf4p.tiebapure",
-      "developerName": "infinityf4p",
-      "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
-      "localizedDescription": "GitHub project request: infinityf4p/TiebaPure-iOS.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.infinityf4p.tiebapure-28fbe31e673b.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "v1.5.1",
-          "buildVersion": "65",
-          "date": "2026-12-30T17:47:47-05:00",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-          "size": 9595357,
-          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4"
-        },
-        {
-          "version": "6381ea716201d650d124c8dabd824c38dcfe1f50",
-          "buildVersion": "65",
-          "date": "2026-12-30T15:29:43-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-6381ea716201d650d124c8dabd824c38dcfe1f50-ca69f34776ec.ipa",
-          "size": 9595357,
-          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4"
-        },
-        {
-          "version": "5b8d235d4098cc725570d12b8160b0444de8bf67",
-          "buildVersion": "65",
-          "date": "2026-12-30T14:43:16-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-5b8d235d4098cc725570d12b8160b0444de8bf67-a90b17f7daa3.ipa",
-          "size": 9593370,
-          "sha256": "a90b17f7daa3198e7163a8baac087d308074f9d42d2e7219ee3a96f61798c80a"
-        },
-        {
-          "version": "ad02afc380d96b6f34d05166d11caa3ca0934b4e",
-          "buildVersion": "65",
-          "date": "2026-12-30T02:59:58-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-ad02afc380d96b6f34d05166d11caa3ca0934b4e-1938a1c9eec7.ipa",
-          "size": 9584012,
-          "sha256": "1938a1c9eec7e3bfb2af00e3e87920fc489e8b0c7193b2ed15516b745133ce6b"
-        },
-        {
-          "version": "873cdde89c616c0ac72e5f912a8611223eb6203a",
-          "buildVersion": "64",
-          "date": "2026-12-29T21:58:23-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-873cdde89c616c0ac72e5f912a8611223eb6203a-481536ac54c8.ipa",
-          "size": 9583018,
-          "sha256": "481536ac54c8fb844574d05c694cdedaed0172b01ed90001859f7c1188af8f04"
-        },
-        {
-          "version": "3ad64e8f513630d932f034f509750faa8e3a4b6f",
-          "buildVersion": "61",
-          "date": "2026-12-29T02:52:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-3ad64e8f513630d932f034f509750faa8e3a4b6f-3f3f2640bb59.ipa",
-          "size": 9555946,
-          "sha256": "3f3f2640bb5920a356b2576b887273bd62e608c865a61516eb24c71d6642f5ac"
-        },
-        {
-          "version": "v1.5.0",
-          "buildVersion": "60",
-          "date": "2026-12-28T17:01:14-05:00",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-          "size": 9640960,
-          "sha256": "0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba"
-        },
-        {
-          "version": "v1.4.15",
-          "buildVersion": "59",
-          "date": "2026-10-10T02:07:37-04:00",
-          "localizedDescription": "## What's included - Stabilizes Home tab reselection and refresh behavior after scrolling. - Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed. - A Home tap during an in-flight refresh returns to the top without creating a duplicate request. - Bumps the app and Open In extension to version `1.4.15` (build `59`). ## Download `TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing. - Minimum iOS: `16.4` - Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7` - SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123` CI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-          "size": 9347637,
-          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
-        },
-        {
-          "version": "1.4.15",
-          "buildVersion": "59",
-          "date": "2026-10-10T02:07:37-04:00",
-          "localizedDescription": "## What's included - Stabilizes Home tab reselection and refresh behavior after scrolling. - Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed. - A Home tap during an in-flight refresh returns to the top without creating a duplicate request. - Bumps the app and Open In extension to version `1.4.15` (build `59`). ## Download `TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing. - Minimum iOS: `16.4` - Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7` - SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123` CI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-          "size": 9347637,
-          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
-        },
-        {
-          "version": "v1.4.14",
-          "buildVersion": "58",
-          "date": "2026-08-23T21:40:29-04:00",
-          "localizedDescription": "## 修改内容 - 新增帖子本地保存：支持完整楼层和楼中楼离线阅读、媒体下载、搜索、回复更新、存储管理及备份导入导出。 - 新增内置与自定义阅读字体，并完善首页重复点击刷新。 - 自动检测账号登录失效，提示后清理当前登录态，同时避免旧请求或网络中断误触发退出。 - 修复 iOS 16 嵌套搜索布局递归卡死、文字选择与导航手势冲突，并将媒体、字体、语音和存储文件 I/O 移出主线程。 - 加固本地帖子并发写入、媒体事务崩溃恢复、备份校验与字体目录一致性。 ## 验证 - GitHub Actions ci-ok 全部通过，包含单元测试、iOS 16 兼容检查、iPhone/iPad UI 测试和 Release 构建。 - App 与扩展均为 1.4.14 (58)、arm64、最低 iOS 16.4；IPA 压缩结构正常且未签名。 - 发帖和回帖夹具 UI 测试通过；本次未改动认证写入路径，因此未重复进行真实账号写入测试。",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.14/TiebaPure-v1.4.14-unsigned.ipa",
-          "size": 3787516,
-          "sha256": "04f5f0356c3cc5b493a1e31110f9cc49fc4e1267ba8e4d0299567e9478c1ca7a"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.5.1",
-      "versionDate": "2026-12-30T17:47:47-05:00",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-      "size": 9595357
     },
     {
       "name": "GameStream",
@@ -5436,120 +5869,6 @@
       "size": 28583255
     },
     {
-      "name": "Reticulum",
-      "bundleIdentifier": "io.github.thatsfguy.reticulum.ios",
-      "developerName": "thatSFguy",
-      "subtitle": "Off-grid encrypted mesh messaging.",
-      "localizedDescription": "Native iOS client for the Reticulum mesh network — end-to-end encrypted LXMF messaging over LoRa radio or the internet, NomadNet page browsing, and Reticulum Relay Chat rooms. No servers, no accounts, no phone number, no tracking.\n\nThis is an unsigned build: AltStore / SideStore re-signs it locally with your free Apple ID before installing.\n\nSource: Reticulum Mobile App",
-      "iconURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/fastlane/metadata/android/en-US/images/icon.png",
-      "tintColor": "#5EB0FF",
-      "category": "social",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/messages.jpeg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/nomad%20browser.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/graph.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.129",
-          "date": "2026-12-30T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.129.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.129/Reticulum-iOS-1.0.129-unsigned.ipa",
-          "size": 4159303,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.128",
-          "date": "2026-12-27T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.128.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.128/Reticulum-iOS-1.0.128-unsigned.ipa",
-          "size": 4159261,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.126",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.126.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.126/Reticulum-iOS-1.0.126-unsigned.ipa",
-          "size": 4155441,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.125",
-          "date": "2026-12-18T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.125.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.125/Reticulum-iOS-1.0.125-unsigned.ipa",
-          "size": 4136799,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.124",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.124.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.124/Reticulum-iOS-1.0.124-unsigned.ipa",
-          "size": 4131353,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.123",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.123.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.123/Reticulum-iOS-1.0.123-unsigned.ipa",
-          "size": 4129983,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.122",
-          "date": "2026-12-17T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.122.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.122/Reticulum-iOS-1.0.122-unsigned.ipa",
-          "size": 4123914,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.121",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.121.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.121/Reticulum-iOS-1.0.121-unsigned.ipa",
-          "size": 4097342,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.120",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.120.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.120/Reticulum-iOS-1.0.120-unsigned.ipa",
-          "size": 4127783,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.119",
-          "date": "2026-12-03T00:00:00-05:00",
-          "localizedDescription": "See the GitHub release notes for ios-v1.0.119.",
-          "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.119/Reticulum-iOS-1.0.119-unsigned.ipa",
-          "size": 4128040,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.129",
-      "versionDate": "2026-12-30T00:00:00-05:00",
-      "versionDescription": "See the GitHub release notes for ios-v1.0.129.",
-      "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.129/Reticulum-iOS-1.0.129-unsigned.ipa",
-      "size": 4159303
-    },
-    {
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
@@ -5858,111 +6177,6 @@
       "size": 16648722
     },
     {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "Your iPhone is the computer now.",
-      "localizedDescription": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.\n\nSource: AltLoad",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
-      "tintColor": "#4C8DFF",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "3.3.0",
-          "date": "2026-12-29T13:24:22-05:00",
-          "localizedDescription": "## AltLoad 3.3.0\n\nAltLoad stays signed in, Sources got better, and there are 35 new languages.\n\n### New\n- **Staying signed in.** AltLoad keeps Apple's token after a sign-in, so installs, refreshes and updates don't need a new sign-in until the token ends or Apple refuses it. You sign in once after this update. Signing out deletes it ([#64](https://github.com/mirazbakis/AltLoad/issues/64)).\n- **Codes by phone call.** Apple can call one of your numbers and read the code out.\n- **Client Config.** Settings › Anisette › Client Config sets what AltLoad tells Apple about the device it signs in from. It reads and writes SideStore's file.\n- **JIT for apps inside LiveContainer.** Tools › JIT lists them and opens them directly.\n- **Betas in Sources.** Test versions have their own section and are never offered as an update.\n- **35 new languages**, 80 in all, including Bulgarian, Croatian, Georgian, Nepali, Serbian, Slovak and Welsh. Native speakers haven't read the new ones yet.\n\n### Fixed\n- Apple ID sign-in stops at the first refused password instead of trying another server, so an Apple ID is less likely to be locked ([#68](https://github.com/mirazbakis/AltLoad/issues/68)).\n- Two sign-ins no longer run at the same time, so it's clear which one a code is for.\n- When Apple won't send a text, you can still get the code another way.\n- A source that doesn't answer keeps its apps in the list, with the date they were last read.\n- Very long sources only build the rows on screen.\n- An app can be refreshed after its IPA was deleted, when it only needs a new profile.\n- The expiry reminder has a short title, with the app, the date and the days left in the text ([#66](https://github.com/mirazbakis/AltLoad/issues/66)).\n- Many corrections in the older languages.\n\n### Changed\n- AltLoad no longer pauses sign-ins for 15 minutes ([#63](https://github.com/mirazbakis/AltLoad/issues/63), [#67](https://github.com/mirazbakis/AltLoad/issues/67)). After a refusal, automatic refresh leaves that Apple ID alone until a refresh you start yourself works.\n- Automatic goes on to every anisette server that may work, not only three. A server you pick in Settings is the only one used.\n- A new build of the same version counts as an update, for apps installed from a source with this version or later.\n- Reset Anisette Data signs you out.\n\n<!-- built:1798568417 -->",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
-          "size": 25553481,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v3.3.0",
-          "buildVersion": "32",
-          "date": "2026-12-29T13:24:22-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
-          "size": 25553481,
-          "sha256": "7037cf1f5863fe31ffbf00015084cc1ceb0d90a796f8358e406a39c691d663be"
-        },
-        {
-          "version": "v3.2.0",
-          "buildVersion": "31",
-          "date": "2026-12-28T10:32:26-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa",
-          "size": 20386124,
-          "sha256": "82319359c0a70ea92b8772d98ed30fa9a1755ff4513bb5cbcb28518f0e2c02db"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-27T06:54:49-05:00",
-          "localizedDescription": "## AltLoad 3.2.0\n\nA fix for Apple ID sign-in, installs in the Dynamic Island, and more location options.\n\n### New\n- **Without the VPN (beta).** Only for pairing files made on a computer, for example with iloader. AltLoad then connects over Wi-Fi or Personal Hotspot by itself. If you paired in AltLoad itself, you still need the VPN ([#33](https://github.com/mirazbakis/AltLoad/issues/33)).\n- **Installs in the Dynamic Island.** See how far an install is and when it needs you, while you use another app.\n- **Customize stores.** SideStore, AltStore and the others keep your changes with every update.\n- **A friend's iPhone.** Install your own IPA on it, not only the stores.\n- **Early checks.** An app that needs a newer iOS or more space stops before it's signed.\n- **Server Status.** Which anisette servers answer right now, and how fast.\n- **Location.** Routes with several stops, a pause button, a choice of how a route ends, and a timer.\n- **Appearance.** AltLoad's color and sounds.\n- **App notes.** Write a line about an app, shown under its name.\n- **Language on the welcome screen.** Pick your language before you start.\n- **Passwords in backups.** A backup can include your Apple ID passwords, locked with a password you choose. Off by default.\n\n### Fixed\n- Apple ID sign-in after Apple's change of December 25. Updated December 28: AltLoad now sends a serial number, so Apple takes new sign-in identities much more often and the first sign-in is faster ([#56](https://github.com/mirazbakis/AltLoad/issues/56), [#57](https://github.com/mirazbakis/AltLoad/issues/57), [#58](https://github.com/mirazbakis/AltLoad/issues/58)).\n- AltLoad no longer says \"Wrong Apple ID or password\" when Apple may have refused the sign-in data, and the next try uses new data.\n- With Pause to switch VPNs on, the install no longer goes back to Apple sign-in after you switch to the AltLoad tunnel ([#33](https://github.com/mirazbakis/AltLoad/issues/33)).\n- JIT follows LiveContainer when it opens itself again.\n\n### Changed\n- Automatic tries SideStore's new anisette server first and iloader's last, and at most three in one sign-in.\n\n<!-- built:1798471749 -->",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa",
-          "size": 20386124,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "3.1.0",
-          "date": "2026-12-25T10:45:08-05:00",
-          "localizedDescription": "## AltLoad 3.1.0\n\nRefreshing with the iPhone locked, Update All, a clearer developer portal and 20 new languages.\n\n### New\n- **Update All.** Update every app from your sources at once, and get a notification when newer versions are out.\n- **Choose the extensions.** Pick which extensions of an IPA stay when you install it.\n- **App and App ID counts.** See how many apps and App IDs you have left, with a warning before an install that needs more.\n- **App ID reminder.** When all your App IDs are used, AltLoad can tell you when the next one is free.\n- **Developer Portal menu.** Your account, warnings and counts on one page.\n- **Icons.** Custom IPAs show their own icon everywhere. For plain blue ones, turn on Simple Icons in Settings › Installing ([#52](https://github.com/mirazbakis/AltLoad/issues/52)).\n- **20 languages.** Azerbaijani, Czech, Danish, Filipino, Finnish, Gujarati, Hebrew, Hungarian, Icelandic, Kannada, Kazakh, Malay, Malayalam, Marathi, Norwegian, Persian, Swahili, Telugu, Urdu and Uzbek.\n\n### Fixed\n- Refreshing from Shortcuts or in the background while the iPhone is locked ([#53](https://github.com/mirazbakis/AltLoad/issues/53)).\n- A refresh that ends before it starts now shows up in the log and the refresh history.\n- Running out of App IDs is explained, with the day the next one frees up ([#54](https://github.com/mirazbakis/AltLoad/issues/54)).\n\n### Changed\n- Logs no longer include the name of your developer team, which is your own name on a free Apple ID.\n- Certificates from altload.org show the team name and bundle ID, in the app and on the Direct Install page.\n\n<!-- built:1798213321 -->",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.1.0/AltLoad.ipa",
-          "size": 19886744,
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "v3.1.0",
-          "buildVersion": "30",
-          "date": "2026-12-25T10:45:08-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.1.0/AltLoad.ipa",
-          "size": 19886744,
-          "sha256": "8c2d5ad58662e4afce9a7cf5c430f9e1f096da9b3d9e0a698adf451e02dd61f4"
-        },
-        {
-          "version": "9d50137c945890f293527cae6dd9a7b58cfc26e5",
-          "buildVersion": "29",
-          "date": "2026-12-24T12:02:25-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-9d50137c945890f293527cae6dd9a7b58cfc26e5-6dba89c0cda0.ipa",
-          "size": 19460742,
-          "sha256": "6dba89c0cda061793e6a260e24daa4de061294259d508d5d04a873ac87a29d3b"
-        },
-        {
-          "version": "8eeaa7809e073fd596580ce3e254f396ae535dc7",
-          "buildVersion": "29",
-          "date": "2026-12-24T10:44:01-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-8eeaa7809e073fd596580ce3e254f396ae535dc7-5e54f747a4cc.ipa",
-          "size": 18116749,
-          "sha256": "5e54f747a4ccf6ce2de3f34d8486729225199abf0f6c773eb98e596b07f4106f"
-        },
-        {
-          "version": "v3.0.0",
-          "buildVersion": "29",
-          "date": "2026-12-23T09:36:41-05:00",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-          "size": 17084938,
-          "sha256": "acc76ddaae64d60961b9dac21c618d301903544ed3d8fcf8cdfcc24ae84f144d"
-        },
-        {
-          "version": "3.0.0",
-          "date": "2026-12-22T12:13:29-05:00",
-          "localizedDescription": "## AltLoad 3.0.0\n\nPairing and sign-in fixes, a developer portal, widgets, news, and an AltLoad that refreshes itself.\n\n### New\n- **AltLoad refreshes itself.** Sign AltLoad with your own Apple ID, and it refreshes and updates like your other apps. A copy from altload.org can install one for you and hand over your settings.\n- **Developer Portal.** Certificates, App IDs, devices, app groups and profiles in one place, in Tools. Export your `.p12` and `.mobileprovision`, with a password you choose.\n- **Widgets.** See how many days your apps have left on the Home Screen and Lock Screen. They need an AltLoad signed with your own Apple ID.\n- **News.** Posts from your sources on one page. iContain and Odysseus are in AltLoad's source.\n- **App data backups.** Back up an app's data without removing the app, put it back, or export it as a `.zip`.\n- **A look before you install.** AltLoad compares an app from a source with what the source says, and shows what it may use. App pages have screenshots and permissions.\n- **Look inside an IPA.** Its files, Info.plist, entitlements and libraries.\n- **Refresh All, refresh history and reminders** before an app expires.\n- **Make room.** When a free Apple ID already has 3 apps, pick one to deactivate and go on.\n- **Error help.** Common errors come with what they mean and what to do.\n- **Connection Details**, profiles on this iPhone, AltLoad's own files, signed IPA export, and opening an app after it's installed.\n- **Shortcuts for mobile data.** Airplane Mode is still the default.\n- **Account file.** Move your Apple IDs and signing keys to another iPhone in a file locked with a password.\n\n### Fixed\n- Pairing stopped when iOS dropped the first connection. AltLoad now keeps waiting and offers a fresh pairing.\n- Files that were listed but couldn't be picked.\n- Sign-in with anisette servers that Apple treats as a very old Mac. You may be asked for a code once after updating.\n- Sign-in stopping at \"environment mismatch\" (-29004). AltLoad now makes new sign-in data when Apple refuses it, and tries the next server if that doesn't help ([#49](https://github.com/mirazbakis/AltLoad/issues/49), [#50](https://github.com/mirazbakis/AltLoad/issues/50)).\n- Restarting the tunnel could fail with \"Address already in use\". When another app holds the tunnel, AltLoad now says so.\n- JIT shows why iOS wouldn't open an app, and tries once more.\n- \"Permission denied\" when signing some IPAs.\n- Scrolling on the Install tab works differently on iOS 17, where it could get stuck.\n\n### Changed\n- The stores, AltLoad and iContain are always signed with your Apple ID.\n\n<!-- built:1798036463 -->",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-          "size": 17084938,
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings.",
-          "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
-        }
-      },
-      "version": "3.3.0",
-      "versionDate": "2026-12-29T13:24:22-05:00",
-      "versionDescription": "## AltLoad 3.3.0\n\nAltLoad stays signed in, Sources got better, and there are 35 new languages.\n\n### New\n- **Staying signed in.** AltLoad keeps Apple's token after a sign-in, so installs, refreshes and updates don't need a new sign-in until the token ends or Apple refuses it. You sign in once after this update. Signing out deletes it ([#64](https://github.com/mirazbakis/AltLoad/issues/64)).\n- **Codes by phone call.** Apple can call one of your numbers and read the code out.\n- **Client Config.** Settings › Anisette › Client Config sets what AltLoad tells Apple about the device it signs in from. It reads and writes SideStore's file.\n- **JIT for apps inside LiveContainer.** Tools › JIT lists them and opens them directly.\n- **Betas in Sources.** Test versions have their own section and are never offered as an update.\n- **35 new languages**, 80 in all, including Bulgarian, Croatian, Georgian, Nepali, Serbian, Slovak and Welsh. Native speakers haven't read the new ones yet.\n\n### Fixed\n- Apple ID sign-in stops at the first refused password instead of trying another server, so an Apple ID is less likely to be locked ([#68](https://github.com/mirazbakis/AltLoad/issues/68)).\n- Two sign-ins no longer run at the same time, so it's clear which one a code is for.\n- When Apple won't send a text, you can still get the code another way.\n- A source that doesn't answer keeps its apps in the list, with the date they were last read.\n- Very long sources only build the rows on screen.\n- An app can be refreshed after its IPA was deleted, when it only needs a new profile.\n- The expiry reminder has a short title, with the app, the date and the days left in the text ([#66](https://github.com/mirazbakis/AltLoad/issues/66)).\n- Many corrections in the older languages.\n\n### Changed\n- AltLoad no longer pauses sign-ins for 15 minutes ([#63](https://github.com/mirazbakis/AltLoad/issues/63), [#67](https://github.com/mirazbakis/AltLoad/issues/67)). After a refusal, automatic refresh leaves that Apple ID alone until a refresh you start yourself works.\n- Automatic goes on to every anisette server that may work, not only three. A server you pick in Settings is the only one used.\n- A new build of the same version counts as an update, for apps installed from a source with this version or later.\n- Reset Anisette Data signs you out.\n\n<!-- built:1798568417 -->",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
-      "size": 25553481
-    },
-    {
       "name": "Xenith",
       "bundleIdentifier": "org.xenith.app",
       "developerName": "ibuhs",
@@ -6052,104 +6266,6 @@
       "versionDate": "2026-12-29T13:00:21-05:00",
       "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.9/Xenith-Emulators-Only.ipa",
       "size": 403514333
-    },
-    {
-      "name": "iLoaderX",
-      "bundleIdentifier": "com.iamgasgass.iloaderx",
-      "developerName": "iamgasgass",
-      "localizedDescription": "iLoaderX\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.8.2",
-          "buildVersion": "107",
-          "date": "2026-12-29T07:51:16-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.2/iLoaderX.tipa",
-          "size": 27723988,
-          "sha256": "f234ac856ff4c92d3fada4a9ef455b3af9fe9df385be3659f04d2783750c486a"
-        },
-        {
-          "version": "0c5dc4dfe6debd5f75fed713a0cc889208e8c3c5",
-          "buildVersion": "104",
-          "date": "2026-12-28T18:36:54-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-0c5dc4dfe6debd5f75fed713a0cc889208e8c3c5-bd96d5133021.tipa",
-          "size": 27713631,
-          "sha256": "bd96d51330210db358d67aec3947bee19f152efc24b1529bacff2481edecaa42"
-        },
-        {
-          "version": "32538f47d2d8823366f9159eafc5025e643813b4",
-          "buildVersion": "103",
-          "date": "2026-12-28T11:13:45-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-32538f47d2d8823366f9159eafc5025e643813b4-ad1c026e0de1.tipa",
-          "size": 27630947,
-          "sha256": "ad1c026e0de1ecd58e06b5bb695e128465485707719c09b221ed00274f58e994"
-        },
-        {
-          "version": "v1.8.1",
-          "buildVersion": "102",
-          "date": "2026-12-26T09:47:29-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.ipa",
-          "size": 26926827,
-          "sha256": "495b627689ff2101484057ea5bd3c03084c7d51d6bcbe91a37ab665969c16fd2"
-        },
-        {
-          "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
-          "buildVersion": "100",
-          "date": "2026-12-26T07:17:34-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-e51925ffc70e.tipa",
-          "size": 27024182,
-          "sha256": "e51925ffc70e8e49d5ed9bd483c328fee1ff0e614e2ed3f50c76fbfedc007584"
-        },
-        {
-          "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
-          "buildVersion": "98",
-          "date": "2026-12-26T06:42:05-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
-          "size": 26920036,
-          "sha256": "e10f99167174e3ee7d219be7107c6b6cf40bd0c03a59fc386046a5e095fcdc29"
-        },
-        {
-          "version": "33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf",
-          "buildVersion": "97",
-          "date": "2026-12-26T05:36:25-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf-d02a42141497.tipa",
-          "size": 27017381,
-          "sha256": "d02a4214149786bcbd9b7b9b98505ef5313a5c6e533d0c9ed65a2d48a3cc9890"
-        },
-        {
-          "version": "08d7140de229693f0cb648a3dd925beb981815bb",
-          "buildVersion": "96",
-          "date": "2026-12-26T05:07:24-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-08d7140de229693f0cb648a3dd925beb981815bb-6f9a07971b7c.tipa",
-          "size": 26999327,
-          "sha256": "6f9a07971b7c9bbd5fad01198b63ad65cc982b9bed6988d8bc3a21cdb0a37756"
-        },
-        {
-          "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
-          "buildVersion": "95",
-          "date": "2026-12-26T04:43:31-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-9847ae18856e.tipa",
-          "size": 26794075,
-          "sha256": "9847ae18856e178d314812a97679532706b1a436a971a6d724302bd86ec5836a"
-        },
-        {
-          "version": "v1.8.0",
-          "buildVersion": "93",
-          "date": "2026-12-25T09:50:10-05:00",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.tipa",
-          "size": 26266207,
-          "sha256": "033edb7d46e9e233b1443c2caa4fc59cc3778dc07b92afa29003c6d45d910b2b"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.8.2",
-      "versionDate": "2026-12-29T07:51:16-05:00",
-      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.2/iLoaderX.tipa",
-      "size": 27723988
     },
     {
       "name": "Venera Prime",
@@ -11488,6 +11604,35 @@
       "size": 7237103
     },
     {
+      "name": "Appwright",
+      "bundleIdentifier": "studio.blackpaw.appwright",
+      "developerName": "Blackpaw Studio",
+      "subtitle": "Appwright builds SwiftUI apps on your iPhone. Write Swift in the editor, compile it on the device with the real Swift compiler, and run the result as its own app. An optional AI agent can write, build and fix the code for you; it uses your own API key (Anthropic, OpenAI, DeepSeek, OpenRouter or a server you run), and the key stays in the Keychain. On first run Appwright downloads Apple's iOS SDK from Apple with your Apple ID (about 309 MB), and apps you build are signed with a certificate you import from SideStore, AltStore or a .p12 file. Open source under AGPL-3.0: https://github.com/blackpaw-studio/appwright",
+      "localizedDescription": "Appwright builds SwiftUI apps on your iPhone. Write Swift in the editor, compile it on the device with the real Swift compiler, and run the result as its own app. An optional AI agent can write, build and fix the code for you; it uses your own API key (Anthropic, OpenAI, DeepSeek, OpenRouter or a server you run), and the key stays in the Keychain. On first run Appwright downloads Apple's iOS SDK from Apple with your Apple ID (about 309 MB), and apps you build are signed with a certificate you import from SideStore, AltStore or a .p12 file. Open source under AGPL-3.0: https://github.com/blackpaw-studio/appwright\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/studio.blackpaw.appwright-5e0e3c031d0b.png",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "59",
+          "date": "2026-12-20T20:59:42-05:00",
+          "localizedDescription": "Every public iOS framework in the SDK index can now be imported, including AppIntents, StoreKit and Intents. Fixes CommonCrypto and CryptoKit imports.",
+          "downloadURL": "https://apps.blackpaw.studio/ipa/Appwright-1.0-59.ipa",
+          "size": 63934941,
+          "sha256": "5e0e3c031d0b555b3b0aff19f51186a05a8dfbe61260c6252b45ba434ad6c954"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0",
+      "versionDate": "2026-12-20T20:59:42-05:00",
+      "versionDescription": "Every public iOS framework in the SDK index can now be imported, including AppIntents, StoreKit and Intents. Fixes CommonCrypto and CryptoKit imports.",
+      "downloadURL": "https://apps.blackpaw.studio/ipa/Appwright-1.0-59.ipa",
+      "size": 63934941
+    },
+    {
       "name": "Air",
       "bundleIdentifier": "com.air-devs.air",
       "developerName": "herbrine8403",
@@ -16766,40 +16911,6 @@
       "size": 117415847
     },
     {
-      "name": "Odysseus",
-      "bundleIdentifier": "com.mirazbakis.Odysseus",
-      "developerName": "mirazbakis",
-      "subtitle": "An on-device app store and signer.",
-      "localizedDescription": "Odysseus combines every app from your sources into one catalog, signs apps on your iPhone with your own certificate or your Apple ID, and installs them. It's based on Feather and FreeSign, under the GPL-3.0. These are nightly builds.\n\nSource: AltLoad",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/Odysseus/master/Images/logo.png",
-      "tintColor": "#5B7DB8",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.0-nightly.6",
-          "buildVersion": "6",
-          "date": "2026-11-19T17:15:17-05:00",
-          "localizedDescription": "Automatic unsigned build from the latest commit on master.",
-          "downloadURL": "https://github.com/mirazbakis/Odysseus/releases/download/nightly/Odysseus.ipa",
-          "size": 16241916,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "Odysseus uses the camera to scan QR codes with source links.",
-          "NSFaceIDUsageDescription": "Odysseus asks for Face ID before exporting your Apple ID certificate.",
-          "NSLocalNetworkUsageDescription": "Odysseus uses the local network to pair with this device, so it can read the device's UDID and install apps."
-        }
-      },
-      "version": "1.0.0-nightly.6",
-      "versionDate": "2026-11-19T17:15:17-05:00",
-      "versionDescription": "Automatic unsigned build from the latest commit on master.",
-      "downloadURL": "https://github.com/mirazbakis/Odysseus/releases/download/nightly/Odysseus.ipa",
-      "size": 16241916
-    },
-    {
       "name": "Berserk-iOS",
       "bundleIdentifier": "com.devz.berserk",
       "developerName": "DevZer0D4Y",
@@ -17158,38 +17269,6 @@
       "versionDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes.\n* (macOS) **Smoother displays**: VMs now follow your display's refresh rate, so motion is fluid at up to 120 Hz on ProMotion displays.\n* **More reliable USB**: Fast external SSDs can now be shared with a VM, and disconnecting a drive no longer freezes UTM. On macOS, drives are safely unmounted before they are handed to a VM.\n* (iOS) **Better touch controls**: Gestures respond immediately, with new middle-click and right-drag actions and a new drag-to-scroll touch mode.\n* (iOS) **iPhone Duo**: Fold your iPhone Duo like a laptop, and the bottom half becomes a keyboard or touchpad for your VM.\n\n## Notes\n* Suspended VMs may not resume correctly after updating. We recommend shutting down all VMs before you update UTM.\n* The minimum supported versions are now macOS 12 and iOS 15.\n* (macOS) Check out [UTM Games Database](https://db.getutm.app/) to see and report game compatibility for the experimental 3D driver. Re-install the Windows guest tools to get the latest driver.\n* We now have a [development blog](https://blog.getutm.app)! Follow us for in-depth technical deep dives such as how we brought DirectX to QEMU.\n* (macOS) To use the new graphics driver for Windows 11, we recommend a fresh install because the driver is still experimental and its use could lead to instability in the system. During the install of the guest tools, you will be prompted to select the experimental graphics driver. If you wish to install the new driver on a system that already is running the older display only driver, you need to run the uninstall script provided on the guest tools install ISO first.\n* (macOS) Apple CoreGL backend does not support Vulkan or DirectX.\n* Linux desktop rendering in Vulkan does not work due to lack of support for indirect draws for geometry shaders. Please configure your guest to use the older VirGL Gallium driver.\n* SCSI drives on ARM64 virtual machines now use a VirtIO SCSI controller. A VM with a SCSI drive that was suspended, or has a snapshot with saved state, from an earlier version cannot resume it: delete the saved state and start the VM again.\n\n## Changes (v5.0.9)\n* (macOS 14) Display: Reverted the fix for VM windows being limited to 60 fps on ProMotion displays, because it could crash a VM at startup (#8204) and blurred Retina mode (#8191). VM windows still run at 120 Hz on a ProMotion display, unless a slower external display is the main display (added 2026-11-18)\n* Fixed Windows games hanging at startup while compiling shaders, in-game videos stalling after the first frame, and a failed 3D command resetting the guest's display (#7984)\n* Fixed X11 apps under Xwayland not displaying with Vulkan on Linux\n* Updated the virglrenderer, MoltenVK and DXMT graphics backends\n* Security: Fixed memory corruption issues that could allow a malicious guest to gain sandboxed code execution in the isolated rendering process (thanks Xusheng Li at Vector 35 Inc)\n* Home: VM notes now render Markdown (#3547) (thanks @pingu-the-penguin)\n* Home: Fixed the confirmation for Clone, Stop or Move not appearing the second time it was requested for the same VM (thanks @ianplusplus)\n* Home: Fixed the screenshot in the VM details being covered by a flat color on iOS 26, macOS 26 and visionOS 26\n* Home: The size shown in the VM details now updates after the settings are closed (#7923)\n* Home: A VM on an external drive that is listed as unavailable now stays available after its .utm is opened again (#7762)\n* Home: Fixed one unreadable saved entry making every VM lose its saved location, window state and external drives\n* Config: SCSI drives on ARM64 virtual machines now use a VirtIO SCSI controller, so guests without an LSI driver such as Rocky Linux and RHEL can see them (#7712)\n* Config: Fixed PowerPC VMs created with the default settings failing to start because of too many CPU cores\n* Config: Fixed the default devices of the Heathrow PowerMac (g3beige) machine keeping the VM from starting (#7803)\n* Config: Fixed the default configuration of the Sam460ex machine failing to start (#7603)\n* Config: Fixed new PowerPC VMs such as pseries defaulting to a network card that the machine rejects (#7592)\n* Config: Fixed saving a VM failing after adding a TPM on RISC-V and LoongArch\n* Config: Fixed a crash opening the terminal window of a VM whose configuration has no terminal settings\n* Config: Fixed the host port of port forwards being replaced by the guest port when migrating a UTM 3 configuration\n* QEMU: Guests with a VirtIO GPU now use the host display's refresh rate instead of always 75 Hz (#7820) (thanks @dragoshont)\n* QEMU: Fixed saving a VM state that takes longer than 10 seconds being reported as \"Timed out waiting for RPC\" (#8052)\n* QEMU: Fixed networking and the guest agent stalling once QEMU holds about a thousand open files, such as with a busy shared directory or 3D acceleration (#7624)\n* QEMU: Fixed the display modes missing from the Monitors control panel of Mac OS guests on the mac99 machine (thanks @giovariot)\n* QEMU: Fixed sound in Mac OS 9 and a hang at startup in its sound driver (#8033)\n* QEMU: Fixed Mac OS 9 restarting to a black screen (#7999)\n* QEMU: Fixed sound crackling and dropping out while the host is busy\n* QEMU: Fixed Windows showing \"Display output is not active.\" for several seconds on every boot with GPU acceleration\n* QEMU: Fixed wrong colors in Windows programs that run in exclusive fullscreen with a 10-bit display format\n* QEMU: Fixed a newly created VM not writing its debug log until UTM was restarted\n* SPICE: Fixed sound staying silent until UTM was restarted after the guest stopped playing audio (#8148)\n* CocoaSpice: Fixed a VM restored from a saved state showing a black screen until the guest draws again (#8050)\n* CocoaSpice: Fixed a crash when a VM's screenshot was redrawn after the guest changed resolution or the VM stopped (#7745)\n* Guest Agent: Fixed a guest being able to crash UTM through the guest agent port (#7684)\n* USB: Fixed sharing 10 Gbps (USB 3.2 Gen 2) devices such as external SSDs and NVMe enclosures (#7530) (thanks @giovariot)\n* USB: Fixed UTM freezing when a USB 3 drive is disconnected from a running VM (#5851)\n* USB: Fixed USB audio devices playing slowly and stuttering (#8028) (thanks @gitwillsky)\n* Downloader: Fixed the guest tools never updating after the first download when UTM runs in a language other than English (#7978)\n* Downloader: VMs downloaded from a link now show the same warning about custom QEMU arguments as imported VMs (#7733)\n* Downloader: Fixed some ZIP files importing as an empty VM\n* Shortcuts: Fixed \"Pause Virtual Machine\" with Save State not saving the state\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS 15) Fixed a crash on launch\n* (iOS) Fixed the state saved by \"Auto save on background\" being lost when iOS ends UTM (#8051)\n* (iOS) Home: Fixed a crash when selecting a VM whose configuration failed to load\n* (iOS) Home: Fixed the settings closing right away when editing a VM while the list is in edit mode (#7939)\n* (iOS SE) QEMU: Fixed wrong results from vector comparisons in guests (#7722)\n* (macOS) Fixed a VM never starting, and blocking every later start, when it is started while UTM is hidden (#4091, #7988)\n* (macOS) Fixed D3DMetal being selected on Apple Silicon Macs running macOS 27 without Rosetta (#8002) (thanks @pingu-the-penguin)\n* (macOS) Fixed Windows 3D acceleration on Intel Macs by no longer selecting D3DMetal there (#8040) (thanks @nightness)\n* (macOS) Updated the D3DMetal graphics backend with fixes for corrupted geometry and GPU hangs in games\n* (macOS 12) Fixed the Virtual Machine menu having no title in the menu bar (#8117)\n* (macOS 14) ~~Display: Fixed VM windows being limited to 60 fps on ProMotion displays when connected to an external display (thanks @dragoshont)~~\n* (macOS) Display: Holding a key now repeats it in guests that use a PS/2 keyboard, such as DOS and Windows 98 (#7766)\n* (macOS) Display: Fixed clicks from automation, accessibility tools and touch displays landing at the previous pointer position\n* (macOS) Toolbar: The USB, drives, shared folder, windows and keyboard shortcut menus now open under their button instead of at the pointer\n* (macOS 12) Wizard: Fixed the summary page renaming the library window to \"Summary\"\n* (macOS) Wizard: Going back to the hardware page no longer discards the machine, memory, cores and storage that were chosen\n* (macOS 26) Settings: Fixed the Input pane being cut off at both edges of the settings window (#7990, #8022)\n* (macOS) Settings: Fixed the Display and Input panes of a VM being cut off in languages with long labels (#7782)\n* (macOS) Settings: Fixed number fields with steppers not lining up with the rest of the form (#7702)\n* (macOS) Settings: Fixed a click not selecting a port forward (#7600)\n* (macOS) Settings: Fixed a crash in the keyboard shortcut editor after deleting a shortcut (thanks @namoen0301)\n* (macOS) QEMU: Better performance and steadier sound for x86_64 guests on Intel Macs, with new \"Interrupt remapping\" and \"Lock guest memory\" options under QEMU → Tweaks that are on by default (#8046) (thanks @nightness)\n* (macOS) QEMU: Fixed GPU-accelerated VMs crashing at startup on Intel Macs (#8036)\n* (macOS) QEMU: Fixed multi-core VMs hanging after the guest reboots (#8009)\n* (macOS) QEMU: Fixed Windows VMs crashing on reboot or shutdown with the 3D graphics driver (#7981)\n* (macOS) SPICE: Fixed a crash while sharing the clipboard with the guest (#8106)\n* (macOS) USB: A drive's volumes are now unmounted before it is connected to a VM, which avoids the \"Disk Not Ejected Properly\" warning (#5650) (thanks @giovariot)\n* (macOS) USB: A device set to \"Auto connect on start\" is now connected again when it is plugged back in while the VM runs (thanks @giovariot)\n* (macOS) AVF: Fixed Linux guests having no sound output (#8105)\n* (macOS) AVF: Clones now get new MAC addresses when \"Regenerate MAC addresses on clone\" is on (#7895)\n* (macOS) AVF: Say that the disk is full when a macOS install fails because the Mac ran out of space (#7958)\n* (macOS) AVF: Side mouse buttons are no longer sent to Linux guests as a middle click (#7739)\n* (macOS) AVF: Fixed a crash when taking a screenshot of a VM window with no size (#7650)\n* (macOS) Scripting: New `capture screen` and `install guest tools` commands, a `file` property for the location of a VM, and `start … environment` to pass environment variables to QEMU, also as `utmctl start --env` (#5341, #6933)\n* (macOS) Scripting: More QEMU options and the sound devices can be set in the configuration, and `guest size` now grows an existing drive\n* (macOS) Scripting: The input commands and `capture screen` now work with Apple VMs, and a macOS VM can be created and installed without supplying an IPSW\n* (macOS) Scripting: `get configuration` now returns the `source` of each drive (#7743)\n* (macOS) Scripting: Suspending with save state now leaves the VM running when its state can't be saved, instead of leaving it paused (#7934)\n* (macOS) Scripting: Fixed scripting and utmctl finding no VMs when UTM is launched hidden without its main window (#7949)\n* (macOS) Scripting: Fixed a removable drive set from a script on an Apple VM failing on the first start (#8129)\n* (macOS) Scripting: Fixed `protocol:TCP` being rejected in a port forward\n* (macOS) Scripting: A failed `update configuration` or `duplicate` no longer leaves its unsaved changes behind\n* (macOS) utmctl: Commands now exit with a failure status when they fail (#7933)\n* (macOS) utmctl: `exec` now waits for the guest process to finish and returns its exit status (#7932)\n* (macOS) utmctl: Removed the `attach` command and `start --attach`, which never worked (#7987)\n\n## Changes (v5.0.8)\n* Fixed several changes listed for v5.0.7 being left out of that build by mistake.\n* (macOS) Fixed Windows 3D acceleration on Apple Silicon Macs without Rosetta by falling back to DXMT\n* (macOS) QEMU: Fixed Windows installs from the USB CD drive stalling repeatedly, which made them much slower in v5.0.7 (#7970)\n\n## Changes (v5.0.7)\n* Updated the virglrenderer, MoltenVK and DXMT graphics backends with fixes for Windows 3D acceleration\n* ~~QEMU: Windows guests now use the host display's refresh rate instead of always 60 Hz, which also fixes 3D acceleration failing on displays faster than 125 Hz (#7820)~~ This was dropped and will be included in the next update.\n* QEMU: Fixed VirtIO GPU stalls that hung Windows at shutdown, stalled 3D benchmarks on Linux, and could leave the Windows 3D driver without a display\n* Snapshots: Fixed saving and restoring the state of VMs with compressed disks (#7916)\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS 27.1) Support for iPhone Duo: the VM toolbar sits in the outer display's camera strip, and a new laptop mode turns the bottom half of the folded screen into a keyboard or touchpad\n* (macOS) Fixed headless VMs keeping the Mac from sleeping after they were paused or stopped\n* (macOS) Closing a VM window or quitting UTM while a VM runs now confirms with \"Close\" or \"Quit\" instead of \"OK\"\n* (macOS) Fixed shaders using instancing or integer vertex attributes drawing incorrectly with the Apple Core OpenGL backend (#7944)\n* (macOS) Updated the D3DMetal graphics backend with fixes for DirectX 12\n* (macOS) Display: The option to use the area beside the camera housing in full screen is now available on macOS 12 and later (#6183)\n* (macOS) Wizard: Fixed the Name field's focus ring being clipped on the summary page (thanks @dnicolson)\n* (macOS 15) QEMU: Better performance on Apple Silicon with the Hypervisor.framework built-in interrupt controller\n* (macOS) Scripting: Force stopping a paused VM is now allowed\n* (macOS 27) AVF: Explain when a USB device such as a webcam or phone can't be passed through, instead of showing \"VZErrorDomain error -6\" (#7914)\n* (macOS) Guest Agent: Fixed an issue where clipboard sharing fails upon suspend-resume in macOS guests (you need to re-install the latest guest tools) (#7717)\n\n## Changes (v5.0.6)\n* Raised the minimum supported versions to macOS 12 and iOS 15 (#7758)\n* Updated the DXMT and MoltenVK graphics backends\n* Updated the KosmicKrisp Vulkan driver, which now requires macOS 26 or iOS 26\n* Home: The welcome screen now offers to open an existing VM instead of linking to the gallery\n* Snapshots: New Snapshots tab to save, overwrite, restore, rename and delete snapshots of QEMU and Apple VMs. Requires iOS 26 on iOS and macOS 27 for Apple VMs (#5484)\n* Settings: Custom QEMU arguments moved to their own page, and the full command line is shown as read-only text that can be copied (#489, #7604)\n* SPICE: Fixed microphone audio quality (#7751)\n* SPICE: Fixed display and input freezing when audio playback hangs under memory pressure (thanks @evan314159)\n* CocoaSpice: Fixed typing into the built-in serial terminal (#7814)\n* Terminal: Updated SwiftTerm with a new Metal renderer, and only web links printed by the guest can be opened\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS) Fixed the VM toolbar and external display on iOS 26 and iOS 27\n* (iOS 26) Reclaim Space, Compress, Resize and converting imported drives to qcow2 are now available on iOS (#4774)\n* (iOS 27) Confirm before closing the window of a running VM on iPad\n* (iOS) Display: Long press and pan gestures respond immediately, touches at the screen edges reach the guest, new middle click and right/middle drag actions, and a new \"Touch mode (drag to scroll)\" (#4738)\n* (iOS) Display: Redesigned the keyboard accessory bar to match the iOS 26 keyboard\n* (iOS) Input: Game controller Options and Home buttons can now be mapped\n* (iOS) Settings: Fixed selecting the KosmicKrisp Vulkan driver\n* (macOS) VoiceOver now announces file browse fields by their name (thanks @lprazdnik)\n* (macOS) Terminal: Added a find bar (Cmd-F)\n* (macOS 27) Display: New option to use the area beside the camera housing in full screen (#6183)\n* (macOS 27) Display: Hot Corners are turned off while a VM is in full screen\n* (macOS) Settings: Improved the notes field\n* (macOS 26) Settings: The \"New…\" device menu now matches the sidebar\n* (macOS) AVF: Sound input and output can be enabled separately, so \"Output Only\" no longer switches Bluetooth headphones to headset mode (#7875)\n* (macOS 26) AVF: New \"Shared Network (VM to VM)\" and \"Host Only\" networking modes (#6975, #7480) (thanks @lovon-spec)\n* (macOS 27) AVF: USB passthrough, also available from scripting and utmctl (#3778, #7777)\n* (macOS 27) AVF: Run without saving changes (#4201, #7326)\n* (macOS 27) AVF: Secure Boot option for UEFI guests (#7874)\n* (macOS) Scripting: Snapshots are now scriptable objects, and utmctl gains `snapshot` and `discard-state` commands\n* (macOS) Scripting: Create and install macOS VMs on the Apple backend (#6092) (thanks @meisenbarth)\n* (macOS 27) Scripting: Set up the user account, automatic login and Remote Login of a new macOS VM on first boot (#7757)\n* (macOS) Scripting: Fixed shared directories set with `update registry` failing to open on Apple VMs (thanks @atkinsam)\n* (macOS) Scripting: Fixed a crash when starting a VM after removing its displays with `update configuration` (#7882)\n\n## Changes (v5.0.5)\n* ~~Reverted minimum version requirement imposed by v5.0.4: once again we support versions down to macOS 11.3 and iOS 14.0. However, DirectX support is still limited to macOS 13.0 and iOS 16.0.~~\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* Config: For ARM64 configs, GICv3 is now selected by default. Previously this was only the case for > 8 vCPUs. This improves performance for higher vCPU counts < 8.\n* Downloader: Path traversal and symlink checks added when unpacking downloaded ZIP files\n* Wizard: scaling is now default to \"nearest\" when a \"classic\" computer emulation is created in the wizard and \"linear\" otherwise. Previously it was \"nearest\" for all configurations which led to poor scaling filter for anything with higher resolutions.\n* (iOS) Support DirectX 11 with DXMT. Note that due to older iOS version (which supports TrollStore + Hypervisor), compatibility of DirectX titles is worse than macOS.\n* (iOS) QEMU: Fixed MMIO BAR bug which prevented large hostmem window from working\n* (iOS) Config: Improved RAM limit detection\n* (macOS) DirectX 12 is now supported with D3DMetal backend (when available). You must (re)install the latest UTM guest tools experimental 3D graphics driver.\n* (macOS) Support holding down Caps Lock key when input capture is enabled (#7840) (thanks @lprazdnik)\n* (macOS) Settings: new options to gracefully power down all running VMs on exit (#7829) (thanks @vectorseven)\n* (macOS) Settings: support Cmd<->Opt swapping (#7837) (thanks @lprazdnik)\n* (macOS) Scripting: add snapshots commands to scripting interface (#7832) (thanks @naveenrajm7)\n* (macOS) AVF: Better error message when macOS guest version is too high (#7806) (thanks @sigitkusuma)\n\n## Changes (v5.0.4)\n* (macOS) Added support for Neptune backend in virglrenderer for DirectX support\n* Localization: Updated German (thanks @Benjamin123-tech)\n* Scripting: new reload config and VLAN commands (#7710, #7711) (thanks @GregOriol)\n* SPICE: Fixed various bugs in renderer that leads to performance and tearing issues\n* SPICE: Fixed a memory leak that could result in large amount of memory use by UTM\n* Updated USB icon (#7718) (thanks @tan9)\n* Fixed crash in UTMRegistry and memory leak in AVF installer (#7701) (thanks @Casey)\n\n## Changes (v5.0.3)\n* Fixed regression in GRUB rendering time due to new graphics backend\n* Fixed Vulkan issues on latest Wayland\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* Home: Confirm delete when using swipe left (#3086)\n* Home: Prevent duplicate VMs from appearing (#7533) (thanks @DevSecTim)\n* AVF: Fixed CPU spike and mic loss due to two audio devices (thanks @matapo)\n* Scripting: Added ability to get IP address from AVF machines (#7643) (thanks @hellcastter)\n* Scripting: Fixed \"update registry\" for AVM backend (#7664) (thanks @EkkoG)\n* Scripting: Improve USB device matching logic (thanks @TronickDev)\n\n## Changes (v5.0.2)\n* Environment variables are now logged when debug log is enabled\n* Fixed a regression in GL acceleration where desktop might not render correctly (#7626)\n* Added geometry shaders support to MoltenVK to enable DXVK (thanks @Anducalliew433) (#7575)\n* (iOS) Fixed an issue where EAGL backend boots into a black screen (#7587)\n* (iOS) Fixed a crash on iOS 15 due to incompatible symbols (#7593)\n* (iOS) Fixed verbose logging for graphics backend\n* (iOS) Fixed a crash when GL is enabled due to missing support for glDrawElementsInstancedBaseVertex (#7596)\n* (macOS) Fixed an issue when after resizing a window if the guest outputs a different resolution size, the wrong texture resolution is used leading to misaligned cursor and warped graphics (#5781)\n* (macOS) Fixed an issue where the window resizes to 0x0 when native scaling is enabled\n\n## Changes (v5.0.1)\n* CocoaSpice: Reworked Metal renderer to be faster and have lower latency\n* Fixed an issue where a BIOS file with a comma in the filename will fail to load\n* Default FPS will now be the maximum refresh rate of the display on macOS and iPadOS (iPhone with ProMotion will still have 60Hz as the default rate but can be overridden to 120Hz through settings)\n* (macOS) Fixed issue causing `HV_UNSUPPORTED` on startup with Vulkan enabled (#7579)\n* (iOS) Fixed resolution issue on external displays (#6040)\n* (iOS) Pinch to zoom will turn off automatically updating zoom from the guest (until reset with the resize button)\n* (iOS) Fixed external display menu not updating\n* (iOS) Fixed incorrect scale on external displays and connecting an external display will now automatically scale to fit\n* (iOS) Fixed an issue where powering off the VM will show the home screen but not terminate UTM in the background\n\n## Changes (v5.0.0)\n* Add Venus support for Vulkan (#4551)\n* Add Apple Core OpenGL support for OpenGL 4.1 (#4285) (thanks @startergo)\n\n## Issues\nPlease check the full list on [Github](https://github.com/utmapp/UTM/issues) and help report any bug you find that is not listed.\n\n## Installation\n\n* [iOS](https://docs.getutm.app/installation/ios/)\n* [macOS](https://docs.getutm.app/installation/macos/)\n\n| File | Description | Installation | JIT | Hypervisor | USB |\n|------|------------|--------------|-----|-----------|-----|\n| UTM.deb | Jailbroken iOS version | Open in Cydia, dpkg, or Sileo | Yes | Yes(1) | Yes |\n| UTM.dmg | macOS version | Mounting and copying UTM.app to /Applications | Yes | Yes | Yes |\n| UTM.ipa | Non-jailbroken iOS version (sideloading) | AltStore, etc (see guide) | Yes(2) | No | No |\n| UTM-HV.ipa | Non-jailbroken iOS version (TrollStore) | TrollStore | Yes | Yes(1) | Yes |\n| UTM-SE.ipa | Non-jailbroken iOS version (sideloading) | AltStore, enterprise signing, etc | No | No | No |\n| UTM-Remote.ipa | Remote client | Any | No | No | No |\n\n1. Hypervisor on iOS requires an M1 iPad or newer.\n2. Enabling JIT may require a separate JIT enabler such as [Jitterbug][2] or Jitstreamer.\n\n### Verification (macOS)\n\nThe macOS release (`UTM.dmg`) is notarized by Apple. To verify the download, run `xcrun stapler validate UTM.dmg`. To verify the install, run `spctl -a -vv /Applications/UTM.app` and check that it is notarized and signed by `Turing Software, LLC (WDNLXAD4W8)`. This needs a network connection, so it cannot run from a sandbox that blocks outgoing connections.\n\n[1]: https://getutm.app/install/\n[2]: https://github.com/osy/Jitterbug",
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
       "size": 237418770
-    },
-    {
-      "name": "Apps2Samsung",
-      "bundleIdentifier": "nl.madebypatrick.apps2samsung",
-      "developerName": "MadeByPatrick",
-      "subtitle": "Install Jellyfin and other apps on your Samsung Tizen TV from your phone.",
-      "localizedDescription": "Apps2Samsung installs Jellyfin and other web and community apps onto your Samsung Tizen TV — no PC, no Tizen Studio, and no manual sideloading.\n\nThis is the mobile (phone) installer head of Apps2Samsung. Put your TV into Developer Mode, point the app at it over your local network, sign in once with a free Samsung account to provision a signing certificate, and install.\n\nFeatures:\n\n* Finds Samsung Tizen TVs on your network, or connect directly by IP.\n* Installs Jellyfin (multiple build variants) and a catalog of community apps.\n* Give any app a custom launcher icon and a custom title.\n* Optional Jellyfin server pre-configuration: server URL, auto-login, and custom CSS.\n* Uses a free Samsung account certificate — no paid developer account required.\n\nRequirements:\n\n* A Samsung Tizen TV in Developer Mode, on the same local network as your phone.\n\nDesktop versions for Windows, macOS and Linux are also available. Apps2Samsung is free and open source (GPL-3.0).\n\nSource: Apps2Samsung",
-      "iconURL": "https://apps2samsung.com/sidestore/icon.png",
-      "tintColor": "#10B981",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.3.1",
-          "buildVersion": "11598",
-          "date": "2026-11-17T10:11:14-05:00",
-          "localizedDescription": "## 📦 v3.3.1 - 2026-11-17\n\n\n### 🚀 New features\n- Back up signing certificates automatically (desktop, CLI, phone) (#1070)\n- Update all on desktop, phone and CLI (#1072)\n- Install links: apps2samsung:// in Core and the CLI (#1066) (#1073)\n- Catalog: say so when schemaVersion is newer than this build knows (#1077)\n- Install links: open them in the desktop app (#1066) (#1075)\n- Install links: open them in the phone app (#1066) (#1076)\n- Restore a TV: TV profiles in Core and the CLI (#1069) (#1085)\n- Restore a TV: the desktop screens and saved app lists per TV (#1069) (#1086)\n- Restore a TV on the phone (#1069) (#1087)\n- Restore a TV: saved lists in the backup zip, and the CLI menu (#1069) (#1090)\n- Phone TV list: a Needs attention group that says why (#1079) (#1094)\n- Phone TV card: say why the TV in use refuses this phone (#1079) (#1096)\n- feat(cli): self-update, on the command line and in the menu (#975) (#1099)\n- Add the Reddit community link next to Discord (#1105)\n- Show the app's birthday on 13 May, and Since May 2025 in the footer (#1108)\n- Jellyfin: compare an installed build on its jellyfin-web version (#1113) (#1117)\n### 🐛 Bug fixes\n- Read the DUID past a warning line in the TV's reply (#1081) (#1083)\n- Polish: Saved TVs row, TV-Store page, toolbox header, relay pill, no dash placeholders (#1089)\n- Scan log: an open port is not Ready when Host PC IP names another machine (#1079) (#1093)\n- fix(desktop): status line follows an install from a file to the end (#1100) (#1101)\n- fix(desktop): Partner certificate ignored on Tizen 4.1 to 6.x (#1107) (#1111)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1080)\n- i18n: new translations from Crowdin (#1097)\n- i18n: new translations from Crowdin (#1110)\n- Developer Mode guide: the Tizen 10 step (#1112) (#1120)\n- i18n: new translations from Crowdin (#1121)\n### 🧰 Maintenance & CI\n- chore: version 3.3.1 (#1071)\n- Install links: the apps2samsung.com/install page (#1066) (#1074)\n- rpm: require the OpenSSL library the .NET runtime loads (#1082) (#1084)\n- Show that the project started in May 2025, and fix the license on the website (#1104)\n- Website and README: 31 languages, with Slovenian (#1106)\n- deps: Bump the nuget group with 9 updates (#1116)\n- Store listing: phone screenshots of version 3 (#1112) (#1119)\n### 🔀 Other changes\n- Release v3.3.1 (beta → master) (#1098)\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.0...v3.3.1",
-          "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.1/Apps2Samsung-v3.3.1-ios-unsigned.ipa",
-          "size": 44584719,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Apps2Samsung looks for Samsung TVs on your Wi-Fi network and talks to the TV you pick to install apps on it."
-        }
-      },
-      "version": "3.3.1",
-      "versionDate": "2026-11-17T10:11:14-05:00",
-      "versionDescription": "## 📦 v3.3.1 - 2026-11-17\n\n\n### 🚀 New features\n- Back up signing certificates automatically (desktop, CLI, phone) (#1070)\n- Update all on desktop, phone and CLI (#1072)\n- Install links: apps2samsung:// in Core and the CLI (#1066) (#1073)\n- Catalog: say so when schemaVersion is newer than this build knows (#1077)\n- Install links: open them in the desktop app (#1066) (#1075)\n- Install links: open them in the phone app (#1066) (#1076)\n- Restore a TV: TV profiles in Core and the CLI (#1069) (#1085)\n- Restore a TV: the desktop screens and saved app lists per TV (#1069) (#1086)\n- Restore a TV on the phone (#1069) (#1087)\n- Restore a TV: saved lists in the backup zip, and the CLI menu (#1069) (#1090)\n- Phone TV list: a Needs attention group that says why (#1079) (#1094)\n- Phone TV card: say why the TV in use refuses this phone (#1079) (#1096)\n- feat(cli): self-update, on the command line and in the menu (#975) (#1099)\n- Add the Reddit community link next to Discord (#1105)\n- Show the app's birthday on 13 May, and Since May 2025 in the footer (#1108)\n- Jellyfin: compare an installed build on its jellyfin-web version (#1113) (#1117)\n### 🐛 Bug fixes\n- Read the DUID past a warning line in the TV's reply (#1081) (#1083)\n- Polish: Saved TVs row, TV-Store page, toolbox header, relay pill, no dash placeholders (#1089)\n- Scan log: an open port is not Ready when Host PC IP names another machine (#1079) (#1093)\n- fix(desktop): status line follows an install from a file to the end (#1100) (#1101)\n- fix(desktop): Partner certificate ignored on Tizen 4.1 to 6.x (#1107) (#1111)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1080)\n- i18n: new translations from Crowdin (#1097)\n- i18n: new translations from Crowdin (#1110)\n- Developer Mode guide: the Tizen 10 step (#1112) (#1120)\n- i18n: new translations from Crowdin (#1121)\n### 🧰 Maintenance & CI\n- chore: version 3.3.1 (#1071)\n- Install links: the apps2samsung.com/install page (#1066) (#1074)\n- rpm: require the OpenSSL library the .NET runtime loads (#1082) (#1084)\n- Show that the project started in May 2025, and fix the license on the website (#1104)\n- Website and README: 31 languages, with Slovenian (#1106)\n- deps: Bump the nuget group with 9 updates (#1116)\n- Store listing: phone screenshots of version 3 (#1112) (#1119)\n### 🔀 Other changes\n- Release v3.3.1 (beta → master) (#1098)\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.0...v3.3.1",
-      "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.1/Apps2Samsung-v3.3.1-ios-unsigned.ipa",
-      "size": 44584719
     },
     {
       "name": "MaxPS4",
@@ -138365,8 +138444,8 @@
   "news": [
     {
       "identifier": "new-apps-2027-01-01",
-      "title": "1 new app",
-      "caption": "F0nt",
+      "title": "3 new apps",
+      "caption": "Appwright, F0nt, Prism",
       "date": "2027-01-01T00:00:00-05:00",
       "tintColor": "#8A5CF5",
       "notify": false

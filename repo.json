@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[1/2/27 00:01] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 156 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[1/2/27 08:07] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 155 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -16,6 +16,991 @@
     "com.SideStore.SideStore"
   ],
   "apps": [
+    {
+      "name": "LatentJam",
+      "bundleIdentifier": "io.github.nikitasud.latentjam.kmp",
+      "developerName": "LatentJam Project",
+      "subtitle": "Local music player with an on-device recommender. No account, no network.",
+      "localizedDescription": "LatentJam is a music player for the files on your phone that understands what your library sounds like. A small neural model runs on the device and listens to your tracks in the background, so SMART mode can queue the next song from your own collection. There is no account, no catalogue and no network permission: nothing about your listening leaves the phone.\n\n\nSMART queue: the next track picked from your library by sound, by its tags and by what a compact offline pack knows about 350,000 artists — their language, era and style. The queue avoids big jumps in energy.\nFor You: rows for this time of day, the phase you are in, one wildcard, and a sonic journey across the library.\nSearch that ranks like you expect: title, artist, album and genre first, then the lyrics in your files, then meaning, in any of twenty languages. A year or decade in the query (\"80s\", \"1985\") keeps results to those years.\nA map of your library: clusters are your genres as the model hears them.\nA player built for touch: the cover flips to the track's facts, holds for actions and swipes between tracks; a live seek bar with fine scrubbing and the lyric line under the handle; pause and resume fade instead of cutting.\nLyrics: timed lyrics follow the song, and a tap on a line seeks there.\nEvery tag the file carries: all genres, credited artists and the original release year, read from FLAC, Opus and mp3. Albums play in disc and track order, and a collaboration is listed under every artist it names.\nA real player underneath: playlists with M3U import and export and independent custom and recently added track orders, album, artist, genre and folder browsing behind an A–Z rail, with folders also as a tree, crossfade and volume normalization, a duplicate finder that says which copy to keep, statistics, tag editing, local backup and restore.\nOn the home screen and in the car: three widgets, a Quick Settings tile and an Android Auto browse tree.\nYour pages, your order: show, hide and reorder the browsing pages, and choose the one it opens on.\n18 languages, including Russian, Romanian, Arabic, Hebrew, Chinese, Japanese and Korean.\n\n\nSMART gets good once a chunk of your library has been analysed in the background; leaving the phone charging overnight speeds that up.\n\nSource: LatentJam",
+      "iconURL": "https://raw.githubusercontent.com/Nikita-sud/latentjam/main/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "#8E24AA",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "52",
+          "date": "2027-01-02T05:47:28-05:00",
+          "localizedDescription": "LatentJam is out of beta. SMART has a new, smaller sound model, search understands how a song sounds, and your favourites, playlists and history can stay the same on several devices. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v1.0.0/LatentJam-v1.0.0-unsigned.ipa",
+          "size": 38893897,
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "0.9.10",
+          "date": "2026-12-27T09:29:48-05:00",
+          "localizedDescription": "This release is a long round of fixes: no new features apart from the notice above. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.10/LatentJam-v0.9.10-unsigned.ipa",
+          "size": 46789413
+        },
+        {
+          "version": "0.9.9",
+          "date": "2026-12-20T14:28:09-05:00",
+          "localizedDescription": "AAC and M4A files that stuttered on some Android versions now play through a decoder of LatentJam's own, the equaliser's graph behaves, and playback needs less memory on phones with a small heap. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.9/LatentJam-v0.9.9-unsigned.ipa",
+          "size": 46349315
+        },
+        {
+          "version": "0.9.8",
+          "date": "2026-12-10T15:15:25-05:00",
+          "localizedDescription": "Any audio file can be opened and played without adding it to the library, each output gets its own level for sensitive headphones, and the equaliser keeps the presets you save. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.8/LatentJam-v0.9.8-unsigned.ipa",
+          "size": 46345730
+        },
+        {
+          "version": "0.9.7",
+          "date": "2026-12-01T01:57:39-05:00",
+          "localizedDescription": "Folders can be albums again, the sound of a video can become a track, moved files keep their history on Android 11+, and SMART builds its queues with a new engine. Plus a long list of fixes on Android and iOS. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.7/LatentJam-v0.9.7-unsigned.ipa",
+          "size": 46134642
+        },
+        {
+          "version": "0.9.6",
+          "date": "2026-11-24T13:55:09-05:00",
+          "localizedDescription": "A release of fixes: more than a hundred of them, across playback, history, the library, tags, backups and analysis, on Android and on iOS. Two things are new: a smart crossfade, and albums that play without gaps on iPhone. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.6/LatentJam-v0.9.6-unsigned.ipa",
+          "size": 46300119
+        },
+        {
+          "version": "0.9.5",
+          "date": "2026-11-15T06:26:57-05:00",
+          "localizedDescription": "SMART can now be switched off, so LatentJam also works as a plain music player. Apple Lossless files play and are analysed on Android, playlists show how long they play and can be pinned to the home screen, and a deleted playlist can be brought back. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.5/LatentJam-v0.9.5-unsigned.ipa",
+          "size": 46155628
+        },
+        {
+          "version": "0.9.4",
+          "date": "2026-11-05T03:52:50-05:00",
+          "localizedDescription": "Your Last.fm history imported straight from a CSV file, sorting by date added and date modified, and SMART queues that fit better: cleaner, with artist names merged and every genre and language of a track counted. Crossfade no longer restarts the next song. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.4/LatentJam-v0.9.4-unsigned.ipa",
+          "size": 46060442
+        },
+        {
+          "version": "0.9.3",
+          "date": "2026-10-29T09:58:59-04:00",
+          "localizedDescription": "Crossfades that really overlap, a SMART engine retrained on licence-clean data that can now learn from your own habits, and your ListenBrainz history imported in one go. Still fully on-device: no account, no catalogue, no network.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.3/LatentJam-v0.9.3-unsigned.ipa",
+          "size": 41746122
+        },
+        {
+          "version": "0.9.2",
+          "date": "2026-10-21T12:28:31-04:00",
+          "localizedDescription": "Make LatentJam look the way you like: your own accent colour, pure black, rounder or sharper shapes, five page-header styles and a left-handed layout. Statistics now show how you listen, not only how much, several playlists import at once, and seeks and skips no longer click. Still fully on-device: no account, no catalogue, no network. Nothing about your listening leaves the phone.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.2/LatentJam-v0.9.2-unsigned.ipa",
+          "size": 45104282
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "LatentJam uses your on-device music library to organize tracks and make private recommendations locally."
+        }
+      },
+      "version": "1.0.0",
+      "versionDate": "2027-01-02T05:47:28-05:00",
+      "versionDescription": "LatentJam is out of beta. SMART has a new, smaller sound model, search understands how a song sounds, and your favourites, playlists and history can stay the same on several devices. Still fully on-device: no account, no catalogue, no network.",
+      "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v1.0.0/LatentJam-v1.0.0-unsigned.ipa",
+      "size": 38893897
+    },
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "subtitle": "GitHub project request: 34306/jinsb.",
+      "localizedDescription": "GitHub project request: 34306/jinsb.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "buildVersion": "1",
+          "date": "2027-01-02T05:24:28-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+          "size": 6046494,
+          "sha256": "a5b367decdc5200188dce352573f4608b6ce6b6a1377c5a6f6ea1e39dcf3163b"
+        },
+        {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T04:00:08-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 4102203,
+          "sha256": "b9745340e27287ef60cd2ee33fe0049e6d7ce77d8aedac6798bd087a0dce7824"
+        },
+        {
+          "version": "2.5.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T03:31:02-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
+          "size": 4084382,
+          "sha256": "c2d0b355603edc2c8ee56af8a306e5c140c8cb67b3c6d3dc3b278cfd9efb21c8"
+        },
+        {
+          "version": "2.4.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T00:08:17-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "size": 3972490,
+          "sha256": "c850be9cc788a9c546617b4cb1cf87bcbd6570f1fc2ab3fd8288dc79fdf87d1a"
+        },
+        {
+          "version": "2.3.2",
+          "buildVersion": "1",
+          "date": "2026-12-31T17:20:58-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "size": 3764999,
+          "sha256": "887cdd91d3ef29893c6eebe87f73ef3be5fbb02c36c2dafab78d6595b6159cd9"
+        },
+        {
+          "version": "2.3.1",
+          "buildVersion": "1",
+          "date": "2026-12-31T16:05:12-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.1/jinsb.ipa",
+          "size": 3764559,
+          "sha256": "2a17926ee7d2765be0044a89aaf2a7c5c8a2c1707bfa80bb1f8003ee9cb58687"
+        },
+        {
+          "version": "2.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T13:06:30-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
+          "size": 3764248,
+          "sha256": "27db0a4bd2a4cd285a3389b5fb4fea2bda5c97a90996a88fc6ad08b952aa7ce3"
+        },
+        {
+          "version": "2.2.2",
+          "buildVersion": "1",
+          "date": "2026-12-31T12:07:03-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
+          "size": 3722018,
+          "sha256": "3f4bd61bee511ca406ca0e3582c89476c997658b6f7f7efbbf206ce74e7b818e"
+        },
+        {
+          "version": "2.2.1",
+          "buildVersion": "1",
+          "date": "2026-12-31T09:54:18-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.1/jinsb.ipa",
+          "size": 3713937,
+          "sha256": "5567bb25dd0371d971c6398a1cff9c567191d6ebebb186d85a0535afbe821d78"
+        },
+        {
+          "version": "2.2",
+          "buildVersion": "1",
+          "date": "2026-12-31T08:26:23-05:00",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
+          "size": 3708668,
+          "sha256": "476134c6130714fc809fb41410624ae48f7eb98613f17fa9e6eef956a57a2718"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.7.0",
+      "versionDate": "2027-01-02T05:24:28-05:00",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+      "size": 6046494
+    },
+    {
+      "name": "alink-apps-plus",
+      "bundleIdentifier": "com.pcgger.alink.apps.plus",
+      "developerName": "pcgger",
+      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
+      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.4.9-build370",
+          "buildVersion": "370",
+          "date": "2027-01-02T05:21:23-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build370/ALink-Apps-Plus-1.4.9-build370.ipa",
+          "size": 579620996,
+          "sha256": "c4e1bd8a2bea9926af3c58ba795d725bde560de7d270a2420af43e51df14618d"
+        },
+        {
+          "version": "v1.4.9-build369",
+          "buildVersion": "369",
+          "date": "2027-01-02T04:19:54-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build369/ALink-Apps-Plus-1.4.9-build369.ipa",
+          "size": 579617895,
+          "sha256": "022181524b1735519decfb95e97f6cd2ff17e50a0fe5806a96ab5efb218c5acc"
+        },
+        {
+          "version": "v1.4.9-build368",
+          "buildVersion": "368",
+          "date": "2027-01-02T01:18:04-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build368/ALink-Apps-Plus-1.4.9-build368.ipa",
+          "size": 579591765,
+          "sha256": "6d73a10b3f817447ff481cc116f14b9ee32e11f8f7b302f330eeade8d5574483"
+        },
+        {
+          "version": "v1.4.8-build366",
+          "buildVersion": "366",
+          "date": "2026-12-30T20:17:45-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
+          "size": 580419455,
+          "sha256": "340a8f0920eb4435fe237756491d7a8a5e6a14f1092712c8ac9b2ec328e60cf4"
+        },
+        {
+          "version": "v1.4.7-build358",
+          "buildVersion": "358",
+          "date": "2026-12-29T16:31:05-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
+          "size": 580351931,
+          "sha256": "e2c3f6950f2dcab5af3af5a54b75210e5d8e34a4075c025af226b43afc045645"
+        },
+        {
+          "version": "v1.4.6-build348",
+          "buildVersion": "348",
+          "date": "2026-12-28T20:10:35-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.6-build348/ALink-Apps-Plus-1.4.6-build348.ipa",
+          "size": 580293844,
+          "sha256": "a92ff4a1bff4b380fde881519df6bf1d3e97ea51284c54b8d1e802ff7ad0ad90"
+        },
+        {
+          "version": "v1.4.5-build338",
+          "buildVersion": "338",
+          "date": "2026-12-27T17:37:28-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build338/ALink-Apps-Plus-1.4.5-build338.ipa",
+          "size": 580246319,
+          "sha256": "82234fc7cbd9818a2b63fe6bd1b1774ec72cd67b020e4672a42c9caa9cdb71ce"
+        },
+        {
+          "version": "v1.4.5-build333",
+          "buildVersion": "333",
+          "date": "2026-12-27T02:30:29-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
+          "size": 580241076,
+          "sha256": "088ae3abe1498ad80e011cdcf79e7c54861726c289cb968ec0b52475605d3bd6"
+        },
+        {
+          "version": "v1.4.4-build332",
+          "buildVersion": "332",
+          "date": "2026-12-26T23:33:06-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+          "size": 580236864,
+          "sha256": "b92ee32ad22720bd23775175e5053ef4340296759b63e87fbc0615ac872a9d0a"
+        },
+        {
+          "version": "v1.4.3-build325",
+          "buildVersion": "325",
+          "date": "2026-12-26T15:45:57-05:00",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
+          "size": 580167337,
+          "sha256": "5f3b364d37c2227a00305135fb68bebe6e2d6e3640eb8c168300b8e1ac9c5c63"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.4.9-build370",
+      "versionDate": "2027-01-02T05:21:23-05:00",
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build370/ALink-Apps-Plus-1.4.9-build370.ipa",
+      "size": 579620996
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.3.35",
+          "buildVersion": "335",
+          "date": "2027-01-02T05:05:27-05:00",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+          "size": 438118744,
+          "sha256": "8a10333959cba5a9bc7c9cfa13e03206fefa7e45062964a0d5aca175378c6d92"
+        },
+        {
+          "version": "b6e8b50c1fa02d2568c237bb21c46f05633e8ab4",
+          "buildVersion": "331",
+          "date": "2027-01-01T21:03:10-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b6e8b50c1fa02d2568c237bb21c46f05633e8ab4-2c32426b8f5d.ipa",
+          "size": 291437732,
+          "sha256": "2c32426b8f5df1771833951a7ac917f719e7bc6aef557d9224f934e429560a68"
+        },
+        {
+          "version": "b56b781a007f2f8444ef52ae7c8010fe9ffd0e13",
+          "buildVersion": "331",
+          "date": "2027-01-01T14:35:47-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b56b781a007f2f8444ef52ae7c8010fe9ffd0e13-6505d6056256.ipa",
+          "size": 291390890,
+          "sha256": "6505d60562568a4cba47abc77a1e8ea9d27b5e2fa746fc122fef87ed18eda755"
+        },
+        {
+          "version": "c3f132ad8121a3b01b50bddd9be21e01ddfe21cd",
+          "buildVersion": "331",
+          "date": "2026-12-31T18:18:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c3f132ad8121a3b01b50bddd9be21e01ddfe21cd-5915fc997b2d.ipa",
+          "size": 291331201,
+          "sha256": "5915fc997b2d1fae547d767cdc75e7cf64c3251dce8282cd254b8af3893d0e43"
+        },
+        {
+          "version": "243e204ca5d943dda4587d05cd703e01412bd3fb",
+          "buildVersion": "331",
+          "date": "2026-12-31T16:22:13-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-243e204ca5d943dda4587d05cd703e01412bd3fb-d1c03c70e7db.ipa",
+          "size": 291283919,
+          "sha256": "d1c03c70e7db466372d43f528326d3e265888122bf9a585233f055704a99cd15"
+        },
+        {
+          "version": "aa6b2b5379360bc4996abe1e4e3237d514463e1b",
+          "buildVersion": "331",
+          "date": "2026-12-31T15:29:56-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-aa6b2b5379360bc4996abe1e4e3237d514463e1b-d2e9c1cdeca6.ipa",
+          "size": 291283959,
+          "sha256": "d2e9c1cdeca6208f57d3e949e1dbaa851e69bc2c52810882a02b24cd2d49fa20"
+        },
+        {
+          "version": "a74bdada1015bba8470879ec58b1bcbd53179572",
+          "buildVersion": "331",
+          "date": "2026-12-31T08:16:29-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a74bdada1015bba8470879ec58b1bcbd53179572-ffbcd459116a.ipa",
+          "size": 291310500,
+          "sha256": "ffbcd459116a9d0c82f691e393b627c71e8849cdbecf161a0e429df270b62457"
+        },
+        {
+          "version": "171d28425b1d2fa3e8edb0183862f3ed650d7909",
+          "buildVersion": "331",
+          "date": "2026-12-31T04:15:34-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-171d28425b1d2fa3e8edb0183862f3ed650d7909-bad20ba43a2b.ipa",
+          "size": 291292538,
+          "sha256": "bad20ba43a2b35413d72a4df67b88d714218f421aefb81aeed4c93a0f6e9529c"
+        },
+        {
+          "version": "87555dc1d4499a3f3c076a4ddf5091350c4e45c7",
+          "buildVersion": "331",
+          "date": "2026-12-31T03:28:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-87555dc1d4499a3f3c076a4ddf5091350c4e45c7-5348eff1371a.ipa",
+          "size": 291283324,
+          "sha256": "5348eff1371a235af0c0b6cf00db1032ae4f0c9a04b4b20041ec4dd61f3a6fdb"
+        },
+        {
+          "version": "7663830f65ff53692f8cdc972c0a254a3cda2813",
+          "buildVersion": "331",
+          "date": "2026-12-31T02:30:06-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-7663830f65ff53692f8cdc972c0a254a3cda2813-225b98784884.ipa",
+          "size": 291283912,
+          "sha256": "225b9878488477ec320b227e18aa399b414aa5dc22cc995146c684d077fdca80"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.3.35",
+      "versionDate": "2027-01-02T05:05:27-05:00",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+      "size": 438118744
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "PiliPlus\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.piliplus-6cccd84c5459.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "5791",
+          "date": "2027-01-02T04:31:51-05:00",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
+          "size": 25446239,
+          "sha256": "8c91730518c668f684724ca6d250a97e2d14001d2eebf2b69e25be4e9d25d7a7"
+        },
+        {
+          "version": "2.2.2-pre3",
+          "buildVersion": "5765",
+          "date": "2026-12-30T01:13:01-05:00",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "size": 25433314,
+          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443"
+        },
+        {
+          "version": "1a302c67fd2736f481d11221e48e7f70f73df37b",
+          "buildVersion": "5761",
+          "date": "2026-12-29T06:12:37-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1a302c67fd2736f481d11221e48e7f70f73df37b-0270ce80ec7d.ipa",
+          "size": 25437792,
+          "sha256": "0270ce80ec7d47c1c6b0011e4f927a0906325e7d5a6de4a8d79a8a0d3e39e08e"
+        },
+        {
+          "version": "4c1647462281d4885cefd5231c665b8637dfc86d",
+          "buildVersion": "5758",
+          "date": "2026-12-29T04:17:06-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-4c1647462281d4885cefd5231c665b8637dfc86d-72a67569b92b.ipa",
+          "size": 25438474,
+          "sha256": "72a67569b92b3a32ec326aa6b4dfdd4e22a07069b1690a23a02822aa209e5998"
+        },
+        {
+          "version": "efea12f900a8392c93db4537af2aac8ade796732",
+          "buildVersion": "5741",
+          "date": "2026-12-28T06:01:09-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-efea12f900a8392c93db4537af2aac8ade796732-3410f28cd9e8.ipa",
+          "size": 25418884,
+          "sha256": "3410f28cd9e8b0a4045bda2df6b43e7ee10fa4937e30e6bab6d3cda456bce3f5"
+        },
+        {
+          "version": "2.2.2-pre2",
+          "buildVersion": "5726",
+          "date": "2026-12-27T08:32:27-05:00",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "size": 25155285,
+          "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c"
+        },
+        {
+          "version": "3a69534d47a8de9519c533aa2248136d412f5dce",
+          "buildVersion": "5725",
+          "date": "2026-12-27T00:01:12-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-3a69534d47a8de9519c533aa2248136d412f5dce-9ab1f0f9bfa5.ipa",
+          "size": 25142443,
+          "sha256": "9ab1f0f9bfa5ba3d86ad660416562c5d5d29baa0ea1d38a1b03313800fd8c910"
+        },
+        {
+          "version": "cca1335579b9b2cec91234ecca589c95ea5db8e6",
+          "buildVersion": "5723",
+          "date": "2026-12-26T23:04:07-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cca1335579b9b2cec91234ecca589c95ea5db8e6-7bd5edb5870f.ipa",
+          "size": 25142048,
+          "sha256": "7bd5edb5870ffd71432901a84eed8fe075ac529b66376d67d3c14698cdeb4639"
+        },
+        {
+          "version": "2.2.2-pre",
+          "buildVersion": "5717",
+          "date": "2026-12-26T05:47:21-05:00",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+          "size": 25152372,
+          "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5"
+        },
+        {
+          "version": "26b27fcbf8aaf44b3b53a837dc6486f7f8b70583",
+          "buildVersion": "5710",
+          "date": "2026-12-25T04:10:22-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-26b27fcbf8aaf44b3b53a837dc6486f7f8b70583-dea53ed29c8f.ipa",
+          "size": 25138598,
+          "sha256": "dea53ed29c8f450d840cc9569d93046c8a00227d9242da9a37714d4cdc19e1b3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2.2",
+      "versionDate": "2027-01-02T04:31:51-05:00",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
+      "size": 25446239
+    },
+    {
+      "name": "Kazumi for iOS",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "LinkPass888",
+      "subtitle": "原生 SwiftUI 实现Kazumi，支持Anskip自动跳过片头片尾，支持番剧更新提醒，原版有的都有，没有的也有。",
+      "localizedDescription": "原生 SwiftUI 实现Kazumi，支持Anskip自动跳过片头片尾，支持番剧更新提醒，原版有的都有，没有的也有。\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-f6deff302401.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v3.2.5",
+          "buildVersion": "30205",
+          "date": "2027-01-02T04:13:31-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.5/Kazumi_ios_v3.2.5_no_sign.ipa",
+          "size": 21203163,
+          "sha256": "1e9faa81c0c2e57691b073aa79e592ad6cc63551bf7fbb1dda9425c8032b83ab"
+        },
+        {
+          "version": "v3.2.4",
+          "buildVersion": "30204",
+          "date": "2027-01-01T07:35:37-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+          "size": 21189714,
+          "sha256": "6a26de0013db0c5b86e8886f50439309758ba4a11857df765ec8611f945d3f53"
+        },
+        {
+          "version": "v3.2.3",
+          "buildVersion": "30203",
+          "date": "2026-12-29T00:49:02-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+          "size": 21143556,
+          "sha256": "373260218deeb92f620575d8c2bd9cf1154a5e5c585f5e946ccc0173ce4a4b83"
+        },
+        {
+          "version": "v3.2.2",
+          "buildVersion": "30202",
+          "date": "2026-12-26T05:47:22-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+          "size": 21073700,
+          "sha256": "81c7085f77f0e4f6c669480f9860d8d4746d8bc3fcf5642fb1c03e98d5bd9fc9"
+        },
+        {
+          "version": "v3.2.1",
+          "buildVersion": "30201",
+          "date": "2026-12-21T11:04:47-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+          "size": 21056800,
+          "sha256": "d28307c0ad43339dfcfff815735e8f4979948b2a02e1eebb8664696f4fa75a56"
+        },
+        {
+          "version": "v3.2.0",
+          "buildVersion": "30200",
+          "date": "2026-12-16T04:38:22-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+          "size": 20629713,
+          "sha256": "fb9ef50b906c636dc4e39d1263f18b85772fdef31963fa88a06178c53a2a1ed6"
+        },
+        {
+          "version": "v3.1.10",
+          "buildVersion": "30110",
+          "date": "2026-12-12T02:24:26-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
+          "size": 21486513,
+          "sha256": "6d9d9a61a6995d25e297bb008048de19cbc31ef359efcb53df418190a33d8650"
+        },
+        {
+          "version": "v3.1.9",
+          "buildVersion": "30109",
+          "date": "2026-12-08T04:08:42-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
+          "size": 21430046,
+          "sha256": "a17b1ecbd63263e67b34a61b94ad206d27dbc3a05c1f71c3ace933c431e2f791"
+        },
+        {
+          "version": "v3.1.8",
+          "buildVersion": "30108",
+          "date": "2026-12-07T11:28:35-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
+          "size": 21469654,
+          "sha256": "340e5e172f06790e5670770d9e8633f9a01d07220bb4360af494cc648e47813c"
+        },
+        {
+          "version": "v3.1.7",
+          "buildVersion": "30107",
+          "date": "2026-12-06T09:49:48-05:00",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
+          "size": 21460605,
+          "sha256": "e3d476dd03118f27f569ef8b851909eb19344a5f5a995e7dd9bd0e79ee4297e2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v3.2.5",
+      "versionDate": "2027-01-02T04:13:31-05:00",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.5/Kazumi_ios_v3.2.5_no_sign.ipa",
+      "size": 21203163
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "Ping-2o",
+      "subtitle": "For iOS 27.0 - 27.2.1",
+      "localizedDescription": "For iOS 27.0 - 27.2.1\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.roooot.lara-1da01a2bab34.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v2.1.2",
+          "buildVersion": "55",
+          "date": "2027-01-02T02:55:09-05:00",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
+          "size": 16266414,
+          "sha256": "fb185e404d51f4f061ab5a6f70f5912112092f972553e1f3bb1c15834e79df71"
+        },
+        {
+          "version": "v2.1.1",
+          "buildVersion": "54",
+          "date": "2027-01-02T02:21:45-05:00",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.1.1/lara-f2.ipa",
+          "size": 16170693,
+          "sha256": "f17924978090ddc7fd6103ad1bcb25c3b1e6e5d30f17ba1e85ece6661f68a061"
+        },
+        {
+          "version": "v2.1.0",
+          "buildVersion": "53",
+          "date": "2027-01-02T01:54:16-05:00",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.1.0/lara-f2.ipa",
+          "size": 16170466,
+          "sha256": "c4b9f770546eb513f3506702594137cd9f9c7af026b0f9d0c65d701ff3877c95"
+        },
+        {
+          "version": "06cd6f13f6da67a4b671f9fa72d945468a3fbe14",
+          "buildVersion": "52",
+          "date": "2027-01-02T01:35:07-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-06cd6f13f6da67a4b671f9fa72d945468a3fbe14-f456fa049234.ipa",
+          "size": 19680358,
+          "sha256": "f456fa0492349054af8c72ebb3660ab20c76f6f2e40bf95fcef81780c1bb57c2"
+        },
+        {
+          "version": "9214ae8749f28b5e7b46dcfb58ad4d4c901b5757",
+          "buildVersion": "52",
+          "date": "2026-12-30T10:09:32-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-9214ae8749f28b5e7b46dcfb58ad4d4c901b5757-d1f7663b69e4.ipa",
+          "size": 19163073,
+          "sha256": "d1f7663b69e4855c7aa7d78a6b302c9081260fdce8a847a376f7bd8dfa5b2a60"
+        },
+        {
+          "version": "v2.0.4-terminus",
+          "buildVersion": "52",
+          "date": "2026-12-28T15:35:48-05:00",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+          "size": 15668370,
+          "sha256": "944faf2427878e3bcefd4547c8ec4c5ccbfcf08ccfe42248ad0f21313cf10dc4"
+        },
+        {
+          "version": "v2.0.3-terminus",
+          "buildVersion": "51",
+          "date": "2026-12-28T15:04:25-05:00",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+          "size": 15665715,
+          "sha256": "09ba09d4851863244eb30cf246d33254373c2d0b7b399775c820b31c45de06c2"
+        },
+        {
+          "version": "v2.0.2-terminus",
+          "buildVersion": "50",
+          "date": "2026-12-28T14:30:11-05:00",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.2-terminus/lara-f2.ipa",
+          "size": 13117813,
+          "sha256": "d625fce680af1fa33a20e4e3f5bcfded0d7908d7bc87d84d93518875523c25a2"
+        },
+        {
+          "version": "v2.0.1-terminus",
+          "buildVersion": "49",
+          "date": "2026-12-28T13:46:03-05:00",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.1-terminus/lara-f2.ipa",
+          "size": 13109768,
+          "sha256": "59969f9d9b4f4dac7b0741e4e053e578526d8b53cddb6a14725b31d252cf426a"
+        },
+        {
+          "version": "v2.0.0-terminus",
+          "buildVersion": "48",
+          "date": "2026-12-28T13:26:55-05:00",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.0-terminus/lara-f2.ipa",
+          "size": 13108597,
+          "sha256": "44cf7d6344ed4f274fea15b4b2df3310858f3e92d043402ed9e9f72f64bf3502"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v2.1.2",
+      "versionDate": "2027-01-02T02:55:09-05:00",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
+      "size": 16266414
+    },
+    {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.163",
+          "buildVersion": "532",
+          "date": "2027-01-02T02:48:38-05:00",
+          "localizedDescription": "- VODs: the title shown now follows the one the stream had at that moment (streams since January 2, 2027, on channels followed with notifications by someone, which my server watches).\n- Chat: a line above the message box now says what still stops you from writing (not following a followers-only chat, follow time left, subscribers-only chat, slow mode wait), with Follow or Subscribe when it helps.\n- Chat moderation: time someone out for any length from 1 second to 14 days, and add an optional reason to timeouts and bans.\n- Sleep timer: a Custom… choice under the usual lengths takes any length from 1 to 600 minutes, and the length picked stays marked while it runs.",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-532/TwitchUnblock-Test-1.7.163.ipa",
+          "size": 5785449
+        },
+        {
+          "version": "1.7.159",
+          "buildVersion": "531",
+          "date": "2027-01-01T19:01:12-05:00",
+          "localizedDescription": "- One more contributor in Settings → About, for the smoother rewinding.\n- Rewinding a live past the part the stream can rewind: the last picture stays on screen while the recording loads, the bar stays on the moment picked instead of jumping to 0:00, and a spinner shows if it takes a moment.\n- Dragging the progress bar is faster, and a jump that misses is tried again.",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-531/TwitchUnblock-Test-1.7.159.ipa",
+          "size": 5728984
+        },
+        {
+          "version": "1.7.157",
+          "buildVersion": "529",
+          "date": "2026-12-26T13:58:50-05:00",
+          "localizedDescription": "- Chat: swiping down to close the keyboard no longer leaves it stuck on screen\n- iPhone Duo in portrait: the video goes edge to edge and the clock no longer pushes it down\n- Settings: a search field at the top finds any setting\n- Discover: option to show the channels Twitch recommends first (Settings → General, off by default)\n- iPad and Mac: move around a zoomed video with two fingers on the trackpad, no click needed\n- Channel pages: a Retry button when Twitch doesn't answer, instead of an empty list\n- VOD chat no longer stops near the edge of a stream still being recorded\n- A channel points chest already there when you open a stream is claimed automatically\n- Fixes for My proxy during ads, relays after a network drop, live notifications, downloads and chat moderation\n- Apple TV: Following asks you to sign in again when your Twitch sign-in is no longer valid, instead of an endless error\n- Apple TV: Retry on a channel page when Twitch doesn't answer, and VOD chat that keeps going near the edge of a live recording\n- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-529/TwitchUnblock-Test-1.7.157.ipa",
+          "size": 5718836
+        },
+        {
+          "version": "1.7.155",
+          "buildVersion": "527",
+          "date": "2026-12-26T11:07:27-05:00",
+          "localizedDescription": "- Background playback set to Audio only or Pause: a Picture in Picture window you opened in the app now closes when you leave the app, and the sound goes on or pauses\n- Background playback set to Audio only or Pause: leaving the app from a full-screen video no longer opens Picture in Picture",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-527/TwitchUnblock-Test-1.7.155.ipa",
+          "size": 5678699
+        },
+        {
+          "version": "1.7.154",
+          "buildVersion": "526",
+          "date": "2026-12-26T10:32:17-05:00",
+          "localizedDescription": "- Background playback set to Audio only or Pause: leaving the app from a full-screen video no longer opens Picture in Picture",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-526/TwitchUnblock-Test-1.7.154.ipa",
+          "size": 5677688
+        },
+        {
+          "version": "1.7.153",
+          "buildVersion": "525",
+          "date": "2026-12-26T08:04:31-05:00",
+          "localizedDescription": "- Background playback set to Audio only: leaving the app no longer opens Picture in Picture, so the Dynamic Island shows the player",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-525/TwitchUnblock-Test-1.7.153.ipa",
+          "size": 5675505
+        },
+        {
+          "version": "1.7.152",
+          "buildVersion": "524",
+          "date": "2026-12-26T04:07:25-05:00",
+          "localizedDescription": "- Sideloaded installs: tapping the Dynamic Island while a video plays should now open TwitchUnblock instead of another app (being tested)",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-524/TwitchUnblock-Test-1.7.152.ipa",
+          "size": 5674829
+        },
+        {
+          "version": "1.7.151",
+          "buildVersion": "523",
+          "date": "2026-12-24T14:55:41-05:00",
+          "localizedDescription": "- Apple TV: you should no longer get signed out when the network drops while your session is being renewed\n- Arabic: corrected wording and terms across the app and the Apple TV app.\n- Channel Points: Highlight My Message and Send a Message in Sub-Only Mode, with the channel's price (the second only when the chat is subscriber-only)\n- Background playback set to Pause now really pauses: leaving the app no longer starts Picture-in-Picture on its own, and the video stops on the lock screen too (the PiP button still works)",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-523/TwitchUnblock-Test-1.7.151.ipa",
+          "size": 5672390
+        },
+        {
+          "version": "1.7.146",
+          "buildVersion": "515",
+          "date": "2026-12-23T05:52:11-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-515/TwitchUnblock-Test-1.7.146.ipa",
+          "size": 5652441
+        },
+        {
+          "version": "1.7.145",
+          "buildVersion": "514",
+          "date": "2026-12-23T05:04:01-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-514/TwitchUnblock-Test-1.7.145.ipa",
+          "size": 5633054
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.163",
+      "versionDate": "2027-01-02T02:48:38-05:00",
+      "versionDescription": "- VODs: the title shown now follows the one the stream had at that moment (streams since January 2, 2027, on channels followed with notifications by someone, which my server watches).\n- Chat: a line above the message box now says what still stops you from writing (not following a followers-only chat, follow time left, subscribers-only chat, slow mode wait), with Follow or Subscribe when it helps.\n- Chat moderation: time someone out for any length from 1 second to 14 days, and add an optional reason to timeouts and bans.\n- Sleep timer: a Custom… choice under the usual lengths takes any length from 1 to 600 minutes, and the length picked stays marked while it runs.",
+      "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-532/TwitchUnblock-Test-1.7.163.ipa",
+      "size": 5785449
+    },
+    {
+      "name": "Regitela",
+      "bundleIdentifier": "com.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "localizedDescription": "Regitela\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ichitaso.regitela-581577627113.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v1.2.1",
+          "buildVersion": "1",
+          "date": "2027-01-02T02:32:16-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.1/Regitela_1.2.1.ipa",
+          "size": 4160966,
+          "sha256": "3e6e5fa2d3d4484f48039f24142fde4b6df4e25920f6af215d9f6adc9681b28a"
+        },
+        {
+          "version": "v1.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-29T20:15:35-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
+          "size": 4153776,
+          "sha256": "4e488833a9112b06a2ae6e0360063aa1e72090c635debc3e0b18eb6d5ce3909c"
+        },
+        {
+          "version": "v1.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-19T09:19:51-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+          "size": 4147230,
+          "sha256": "408b1470b88ed93fd90c3a8a8f05bd6f538519e60d376601635c8159d39043c9"
+        },
+        {
+          "version": "v1.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-13T16:39:13-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
+          "size": 4098466,
+          "sha256": "316e0a2344a75d7b63cc61ff5373bfb00745934bee302485d848ee1724bab60e"
+        },
+        {
+          "version": "v1.0.9",
+          "buildVersion": "1",
+          "date": "2026-12-06T15:19:06-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
+          "size": 3863425,
+          "sha256": "4a32d52025732024cfe92b3e701a816359c1a9c93da2b293c7c11565c3b850bd"
+        },
+        {
+          "version": "v1.0.8",
+          "buildVersion": "1",
+          "date": "2026-12-06T14:29:16-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.8/Regitela_1.0.8.ipa",
+          "size": 3859106,
+          "sha256": "665a0565a9ad481a0784ceb462e78bea714fdf1fea2b364837f1854d061f1b17"
+        },
+        {
+          "version": "v1.0.7",
+          "buildVersion": "1",
+          "date": "2026-11-22T08:13:43-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.7/Regitela_1.0.7.ipa",
+          "size": 3785530,
+          "sha256": "d295bac8b985ba0c97b8f8aebe6d4d4c54e8e4919a4fa03fc97e73622926d73a"
+        },
+        {
+          "version": "v1.0.6",
+          "buildVersion": "1",
+          "date": "2026-11-20T15:33:32-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.6/Regitela_1.0.6.ipa",
+          "size": 3784869,
+          "sha256": "004bd1b1f63648d1b868987a908d156c6c43a256e9a6731e147177319299c70a"
+        },
+        {
+          "version": "v1.0.5",
+          "buildVersion": "1",
+          "date": "2026-11-17T18:07:30-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.5/Regitela_1.0.5.ipa",
+          "size": 3782806,
+          "sha256": "40c25dca5f6d12c61450a2d01ccdf9b18ac38d8232349874502a6210c74e841a"
+        },
+        {
+          "version": "v1.0.4",
+          "buildVersion": "1",
+          "date": "2026-11-17T02:11:54-05:00",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.4/Regitela_1.0.4.ipa",
+          "size": 3782768,
+          "sha256": "af3421b88ee2699cc07aa58d2b687655b15a033d595832967937a55ed607646a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v1.2.1",
+      "versionDate": "2027-01-02T02:32:16-05:00",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.1/Regitela_1.2.1.ipa",
+      "size": 4160966
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "GitHub project request: pxx917144686/APP.",
+      "localizedDescription": "GitHub project request: pxx917144686/APP.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pxx917144686.App-2f9f54d5a495.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "3.4.1",
+          "buildVersion": "1",
+          "date": "2027-01-02T02:21:00-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+          "size": 69492440,
+          "sha256": "b169ffb3c9d976068701a9e39b2308c62e44e110501b90b2d5ef4d369d320efa"
+        },
+        {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T02:40:02-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+          "size": 69461021,
+          "sha256": "194ff54be75fd7e7b6a12f0671aa6851d6754c900aa26090136ee2eb6ccfb25b"
+        },
+        {
+          "version": "3.3.9",
+          "buildVersion": "1",
+          "date": "2026-12-31T09:49:41-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69424428,
+          "sha256": "62156bf7d1ad5a7a9750c7836738757fb3d9fe74339416ad58e2ba6cbd63ad60"
+        },
+        {
+          "version": "3.3.8",
+          "buildVersion": "1",
+          "date": "2026-12-30T07:09:07-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "size": 69218408,
+          "sha256": "c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c"
+        },
+        {
+          "version": "3.3.7",
+          "buildVersion": "1",
+          "date": "2026-12-29T01:59:28-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+          "size": 69202904,
+          "sha256": "51a9bcb826637942eaafc49967910b5bd571ec9dec8629a85edb37241b2bae2f"
+        },
+        {
+          "version": "3.3.6",
+          "buildVersion": "1",
+          "date": "2026-12-28T09:57:59-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+          "size": 69202119,
+          "sha256": "997d120795cfc85cb9e4424647af225c057788b23370312e80bd14f183f8f299"
+        },
+        {
+          "version": "3.3.5",
+          "buildVersion": "1",
+          "date": "2026-12-28T02:43:01-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
+          "size": 69128217,
+          "sha256": "fd7aa1e4244a0917be7c2ef42507037312c2812cde88783dc8847cbefa6b2844"
+        },
+        {
+          "version": "3.3.4",
+          "buildVersion": "1",
+          "date": "2026-12-26T04:57:05-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+          "size": 70370411,
+          "sha256": "968ca5f93147fcc0047269d183a14772ee160ed0404401cf0b198c3fd2f901f8"
+        },
+        {
+          "version": "3.3.3",
+          "buildVersion": "1",
+          "date": "2026-12-26T02:32:44-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
+          "size": 70289665,
+          "sha256": "b79bb72dc5c48304926d409e1faf2e671ce3d34731fe3daa34a6b92654199481"
+        },
+        {
+          "version": "3.3.2",
+          "buildVersion": "1",
+          "date": "2026-12-25T12:39:02-05:00",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+          "size": 70257601,
+          "sha256": "b6b836bddc39eaa5e49d7bbf17809cc2d360bd35eb41e31341634b144a8f3bc9"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.4.1",
+      "versionDate": "2027-01-02T02:21:00-05:00",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+      "size": 69492440
+    },
     {
       "name": "Yingxia 映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
@@ -206,6 +1191,276 @@
       "size": 28838458
     },
     {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "subtitle": "Use your iPhone and computers together.",
+      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
+      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "4.0.1",
+          "buildVersion": "244",
+          "date": "2027-01-02T00:00:00-05:00",
+          "localizedDescription": "The computer's screen over TdStream, with less delay, when TwinDesk 4 is on both. General in sections, and Clipboard and Notifications that fit the screen. A new, flat logo; any earlier one is in General › Appearance. Phones, tablets and TVs are in Nearby beside the computers.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v4.0.1/TwinDesk.ipa",
+          "size": 10359764,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.6.5",
+          "buildVersion": "237",
+          "date": "2026-12-29T00:00:00-05:00",
+          "localizedDescription": "Unlock the computer from Home, the Remote and its screen with a button. A new logo and icons, and Korean. Home changes smoothly as a computer connects or goes, and as the app opens. Disconnect lasts until someone connects again.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
+          "size": 7656922,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.6.4",
+          "buildVersion": "230",
+          "date": "2026-12-29T00:00:00-05:00",
+          "localizedDescription": "Unlock the computer from Home, the Remote and its screen with a button. A new logo and icons, and Korean. Home changes smoothly as a computer connects or goes, and as the app opens. Disconnect lasts until someone connects again.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.4/TwinDesk.ipa",
+          "size": 7233009,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.6.3",
+          "buildVersion": "226",
+          "date": "2026-12-28T00:00:00-05:00",
+          "localizedDescription": "Flick: files leave and come in with the edge glowing and the screen bending, as on the computer, under any of the Flick plugin's animations. iPhone Duo: open, TwinDesk fills the inner screen. Received pictures and videos are saved to Photos. Home and Quick Settings appear smoothly as a computer connects, plugins can be tabs of their own (General › Modules), an iPhone's notifications, calls and music on the computer over Bluetooth, and new icons.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk.ipa",
+          "size": 7245358,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.5.1",
+          "buildVersion": "177",
+          "date": "2026-12-26T00:00:00-05:00",
+          "localizedDescription": "A new look with glass icons, Home cards that come and go with what is happening, and French and Indonesian. On an iPad, the computer's controls on Home are no longer cut off.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
+          "size": 6294852,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.4.2",
+          "buildVersion": "163",
+          "date": "2026-12-25T00:00:00-05:00",
+          "localizedDescription": "The computer's virtual desktops in the Deck: switch, or drag a window onto one. The gamepad can be a DualShock 4, with its touchpad and gyro.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
+          "size": 5762227,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.4.1",
+          "buildVersion": "159",
+          "date": "2026-12-24T00:00:00-05:00",
+          "localizedDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
+          "size": 5708407,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.5",
+          "buildVersion": "132",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+          "size": 4517062,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.4",
+          "buildVersion": "126",
+          "date": "2026-12-08T00:00:00-05:00",
+          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "size": 4414945,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "buildVersion": "121",
+          "date": "2026-12-04T00:00:00-05:00",
+          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "size": 4315769,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
+          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
+          "NSFaceIDUsageDescription": "Confirm it’s you before restarting, shutting down or unlocking a computer of your mesh, or answering a pairing.",
+          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
+          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
+          "NSMicrophoneUsageDescription": "Send this microphone’s sound to your computer, while you let it.",
+          "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen.",
+          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
+        }
+      },
+      "version": "4.0.1",
+      "versionDate": "2027-01-02T00:00:00-05:00",
+      "versionDescription": "The computer's screen over TdStream, with less delay, when TwinDesk 4 is on both. General in sections, and Clipboard and Notifications that fit the screen. A new, flat logo; any earlier one is in General › Appearance. Phones, tablets and TVs are in Nearby beside the computers.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v4.0.1/TwinDesk.ipa",
+      "size": 10359764
+    },
+    {
+      "name": "Empo",
+      "bundleIdentifier": "sh.mateo.empo",
+      "developerName": "Mateo M.",
+      "subtitle": "Run RPG Maker and PSDK games on iPhone and iPad.",
+      "localizedDescription": "Empo is a native SwiftUI game library with customizable touch controls. It runs RPG Maker XP, VX, and VX Ace games, modern Pokemon Essentials forks, and PSDK games on the device, with no desktop emulator.\n\nFeatures:\n- Plays games made for RGSS1 (XP), RGSS2 (VX), RGSS3 (VX Ace), modern mkxp-z forks, and PSDK\n- Picks the right engine and Ruby version (1.8, 1.9, 3.0, 3.1) for each game\n- Imports games from folders, .zip, .7z, .rar, and JoiPlay's .jgp format\n- Customizable on-screen D-pad and action buttons, with per-game layouts\n- Pause and resume from the library with a hero zoom transition\n- Library with sort, search, grid/list views, and bulk delete\n\nSource: Empo",
+      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/empo-icon.png",
+      "tintColor": "#FA8F29",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-cinematic.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-battle.png"
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-overworld.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.15.0",
+          "buildVersion": "1035",
+          "date": "2027-01-02T00:00:00-05:00",
+          "localizedDescription": "New\n• Import and play Ren'Py games\n• Add an EasyRPG core that plays RPG Maker 2000 and 2003 games\n• Move through the library, sheets, and settings with a controller\n• Reach pickers, menus, sliders and links with a controller\n• Answer dialogs with a controller\n• Open the More menu with Select and show when Y has more actions\n• Type with a controller on a keyboard of Empo's own\n• Sign in to Google Drive on a phone when a controller is in use\n• Move through the library, settings and game windows with a controller\n• Replace the system alerts with Empo dialogs\n• Add a controller menu and Empo dialogs to the game window\n• Give the focus ring the shape and color of the focused item\n\nFixed\n• Keep the picture of a movie after a pause\n• Keep the backup records when another connection locks them\n• Hold a movie during a call and keep the sound when headphones go away\n• Keep taps on the card that shows, not the cropped part of its cover\n• Draw at the window's new size so full screen on the Mac shows no old picture\n\nOther changes\n• Update mimalloc to v3.7.3\n• Update the core and ANGLE pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.15.0/Empo-ios.ipa",
+          "size": 165989946,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.14.5",
+          "buildVersion": "1014",
+          "date": "2027-01-01T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Start Pokemon Anil after its VSync option is turned off\n• Accept games whose mkxp.json has comments\n• Read an mkxp.json with extra commas so Pokemon Anil starts after VSync is turned off",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.5/Empo-ios.ipa",
+          "size": 102940069,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.14.4",
+          "buildVersion": "1010",
+          "date": "2026-12-31T00:00:00-05:00",
+          "localizedDescription": "New\n• Report freezes, and whether the player had left before a crash",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.4/Empo-ios.ipa",
+          "size": 102938238,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.14.3",
+          "buildVersion": "1001",
+          "date": "2026-12-31T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Send the pixels of set_pixel to the GPU in one upload so trainer battles do not freeze\n• Write ANGLE's error messages to the debug log so a report shows why graphics did not start\n• Turn off error reports without waiting for the server\n\nOther changes\n• Update the core and ANGLE pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.3/Empo-ios.ipa",
+          "size": 102935411,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.14.2",
+          "buildVersion": "991",
+          "date": "2026-12-26T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Keep a game's fonts in a whole-game backup\n• Start the backup when resume comes after the automatic one ended\n• Report no size limit so Essentials games draw tiles low in tall tilesets\n• Give bitmaps a memory address so games keep the screenshot in a save\n• Load still GIFs larger than the GPU texture limit\n• Fill the whole screen when a viewport covers it at high resolution\n• Let a check for a missing constant raise NameError so scripts skip add-ons a game lacks\n• Read and write the pixels the player sees in high-res mode\n• Draw every map tile when a frame has many draws\n\nFaster\n• Download only the Sentry binary that Empo links\n• Share the downloaded cores and ANGLE between worktrees\n• Stop the game folder search at the first match\n• Stop blank rows after a switch between grid and list\n• Keep only the blob hashes while the cleanup reads the snapshots\n• Search a game for its sound font without a query for each file\n• Keep the script scan of each game after an app update\n• Save one row per uploaded file instead of the whole list\n• Look up watched files instead of comparing every file with each one\n• Find the devices on a WebDAV server without reading every folder\n• Delete the leftovers of a killed import in the background\n• Save the size of each game instead of reading every file list\n• Read file types from the folder listing when a game starts\n• List a folder again for a missing file only when the folder changed\n• Show mv pictures while an ogg track converts\n\nOther changes\n• Keep the commit id out of the Swift module\n• Update the core and ANGLE pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.2/Empo-ios.ipa",
+          "size": 102379649,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.14.1",
+          "buildVersion": "967",
+          "date": "2026-12-21T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Refuse a sign-in to another account for a saved location\n• Print a lone % at the end of a format string in legacy scripts\n• Stop the endless loop when a game prepends its own snap_to_bitmap\n• Read and write the ini files that games keep settings in\n• Keep a battle animation going when its frames are skipped\n• Let binary and UTF-8 text mix when a game targets Ruby 1.8\n• Let top-level scripts of rgss1 games set instance variables on ruby 3.1\n• Give games the windows profile folders and utf-8 env values\n• List glob results in the windows order so scripts load in the order games expect\n• Start games that load the greenworks Steam library\n• Play ogg-only mv sounds and keep game videos inside the page on ios\n\nOther changes\n• Update the core pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.1/Empo-ios.ipa",
+          "size": 102352454,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.14.0",
+          "buildVersion": "962",
+          "date": "2026-12-15T00:00:00-05:00",
+          "localizedDescription": "New\n• Split oversized bitmaps into GPU page textures and drop the Ruby tilemap patch\n\nFixed\n• Compute the version marker off the main thread\n• Send missing windows functions to sentry as logs, not issues\n• Stop the freeze when the phone turns while a game loads\n• Open get items in games with Arcky's Poke Market\n• Give the hn_light dark sprite stub a bitmap that the game's dispose can free\n• Stop the audio thread before the movie frees its audio queue\n• Let const_get of a missing constant raise NameError\n• Give plugins the kernel release of the os module\n• Give plugins a child_process module whose calls fail as in Node\n\nOther changes\n• Update the core and ANGLE pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.0/Empo-ios.ipa",
+          "size": 102313563,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.2",
+          "buildVersion": "955",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "Fixed\n• Start the game sound again after a call\n• Give a game loader that does not sort its files the Windows order\n• Let the host restart the sound device after a call\n• Send a tile past the first page to the paged lookup when a game plugin replaces it\n• Reopen the sound device when its resume fails\n\nOther changes\n• Update the core and ANGLE pins",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.2/Empo-ios.ipa",
+          "size": 102267859,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.1",
+          "buildVersion": "950",
+          "date": "2026-12-07T00:00:00-05:00",
+          "localizedDescription": "New\n• Report each missing Windows function\n• Report each missing Windows function to the host\n\nFixed\n• Send one release name for all sideloaded copies\n• Keep a game that is in a subfolder of another game in that game\n• Show an alert when a game core cannot open\n• Pick Ruby 3.1 for one Ruby 2 syntax line\n• Keep the empty folders of a game\n• Drop crashes of other apps that have frames with no binary\n• Search for a game's sound font off the main thread before it starts\n• Answer AmUtils GetSecurityCode from the game's own files and add SHGetFolderPath\n• Clear the display data after a screen disconnects\n• Keep the methods that nil already has\n• Size the ruby 1.8 stack check from the rgss thread\n• Run the game's own loader to pick the Data/Scripts files\n• Give plugins the util and process modules\n\nOther changes\n• Update the MV/MZ core pin to v13\n• Update mimalloc to v3.7.2\n• Update the core pin to v34\n• Update the core and ANGLE pins\n• Update the core pin to v36",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.1/Empo-ios.ipa",
+          "size": 102269610,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "933",
+          "date": "2026-11-28T00:00:00-05:00",
+          "localizedDescription": "New\n• Import the rpg maker rtp from the official downloads or a windows folder\n• Announce the rpg maker files in what's new",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.0/Empo-ios.ipa",
+          "size": 102246083,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Game controllers may connect over Bluetooth.",
+          "NSCameraUsageDescription": "Take a photo to use as custom game artwork or banner."
+        }
+      },
+      "version": "0.15.0",
+      "versionDate": "2027-01-02T00:00:00-05:00",
+      "versionDescription": "New\n• Import and play Ren'Py games\n• Add an EasyRPG core that plays RPG Maker 2000 and 2003 games\n• Move through the library, sheets, and settings with a controller\n• Reach pickers, menus, sliders and links with a controller\n• Answer dialogs with a controller\n• Open the More menu with Select and show when Y has more actions\n• Type with a controller on a keyboard of Empo's own\n• Sign in to Google Drive on a phone when a controller is in use\n• Move through the library, settings and game windows with a controller\n• Replace the system alerts with Empo dialogs\n• Add a controller menu and Empo dialogs to the game window\n• Give the focus ring the shape and color of the focused item\n\nFixed\n• Keep the picture of a movie after a pause\n• Keep the backup records when another connection locks them\n• Hold a movie during a call and keep the sound when headphones go away\n• Keep taps on the card that shows, not the cropped part of its cover\n• Draw at the window's new size so full screen on the Mac shows no old picture\n\nOther changes\n• Update mimalloc to v3.7.3\n• Update the core and ANGLE pins",
+      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.15.0/Empo-ios.ipa",
+      "size": 165989946
+    },
+    {
       "name": "PokeMMO",
       "bundleIdentifier": "eu.pokemmo.client",
       "developerName": "PokeMMO",
@@ -314,105 +1569,6 @@
       "size": 140917430
     },
     {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "GitHub project request: Predidit/Kazumi.",
-      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "0f0216be7e0efe601478c4408ea138bcbfa08621",
-          "buildVersion": "20502",
-          "date": "2027-01-01T21:46:39-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0f0216be7e0efe601478c4408ea138bcbfa08621-65ef285c79ed.ipa",
-          "size": 31541369,
-          "sha256": "65ef285c79ed10f1f857f33f7cb97e68a22f190160ed479a17a2a395d0ff830a"
-        },
-        {
-          "version": "058c36227f8c4910a5c36492757ef75496cc1106",
-          "buildVersion": "20502",
-          "date": "2027-01-01T11:06:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-058c36227f8c4910a5c36492757ef75496cc1106-308f2e82ba6b.ipa",
-          "size": 31499030,
-          "sha256": "308f2e82ba6bf701a5a237d9c0aa3428e7e89759def8f1fe2fd6e9d41367b1c1"
-        },
-        {
-          "version": "f18564c556a38e06a5b98ca7115ba217b86db98b",
-          "buildVersion": "20502",
-          "date": "2027-01-01T08:03:54-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f18564c556a38e06a5b98ca7115ba217b86db98b-958fd8ed8595.ipa",
-          "size": 31534295,
-          "sha256": "958fd8ed8595d5548e76d59fe3c15771c24441f34c068e4728d071cbc6687e6e"
-        },
-        {
-          "version": "5ad81a9c21d60e3ad7034fdb866d303944b446c8",
-          "buildVersion": "20502",
-          "date": "2026-12-31T08:13:24-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5ad81a9c21d60e3ad7034fdb866d303944b446c8-24c002bf8cdd.ipa",
-          "size": 31499021,
-          "sha256": "24c002bf8cdd6def027754d7c5640396768a45c8cc864636897dbb77b78f5c68"
-        },
-        {
-          "version": "5e9db705a2b01950a4f22d8d8ae21c83bc64eb18",
-          "buildVersion": "20502",
-          "date": "2026-12-31T07:30:03-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5e9db705a2b01950a4f22d8d8ae21c83bc64eb18-9cfdfbcda26f.ipa",
-          "size": 31498904,
-          "sha256": "9cfdfbcda26fe5a31f229b286757725cb3292e82226167338a8301cc36331975"
-        },
-        {
-          "version": "f4983058f2d64d45eb07ec388dab75f16c26f248",
-          "buildVersion": "20502",
-          "date": "2026-12-31T07:16:30-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f4983058f2d64d45eb07ec388dab75f16c26f248-2a9d4d0112b7.ipa",
-          "size": 31508879,
-          "sha256": "2a9d4d0112b7a6808b2ad3a693930695d76a6eab6147aca57a38e08479b2eeb6"
-        },
-        {
-          "version": "1d82dcc8829d21fdd870b9caa304c214bec051de",
-          "buildVersion": "20502",
-          "date": "2026-12-31T07:06:44-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-1d82dcc8829d21fdd870b9caa304c214bec051de-f3ab48e5547b.ipa",
-          "size": 31508621,
-          "sha256": "f3ab48e5547ba759166cb5e0bebc60140503fb846725cc729bbf54ab231c8642"
-        },
-        {
-          "version": "3668051b9f7f198af6ff7215dba6de296fbfc4d8",
-          "buildVersion": "20502",
-          "date": "2026-12-31T06:32:57-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-3668051b9f7f198af6ff7215dba6de296fbfc4d8-0fc10b0426a9.ipa",
-          "size": 31512725,
-          "sha256": "0fc10b0426a9530826261335d3f142ecb46b0ec6c9cd2c9b282f1f59ab96387c"
-        },
-        {
-          "version": "57a0844122e8eb0d85bf8ea1544e8898e83fd88f",
-          "buildVersion": "20502",
-          "date": "2026-12-31T02:44:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57a0844122e8eb0d85bf8ea1544e8898e83fd88f-8567b043f71c.ipa",
-          "size": 31524573,
-          "sha256": "8567b043f71c41dd002b968031009f177a345921bfeb94a84b956acbb8f7ce26"
-        },
-        {
-          "version": "07920864ce87aee3f60b664c7c83d6c0437cc3d9",
-          "buildVersion": "20502",
-          "date": "2026-12-30T23:49:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-07920864ce87aee3f60b664c7c83d6c0437cc3d9-4e6f7efea8f6.ipa",
-          "size": 31517773,
-          "sha256": "4e6f7efea8f69aa6fc8c68605e9aa577b8d286ae58712d19992ade0b9c836179"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0f0216be7e0efe601478c4408ea138bcbfa08621",
-      "versionDate": "2027-01-01T21:46:39-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0f0216be7e0efe601478c4408ea138bcbfa08621-65ef285c79ed.ipa",
-      "size": 31541369
-    },
-    {
       "name": "iCube",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
@@ -469,6 +1625,55 @@
       "versionDescription": "iCube nightly #1939 · unsigned iOS build",
       "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1939.ipa",
       "size": 146254551
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "subtitle": "Animeko 是一个 Kotlin/Compose Multiplatform 打造的一站式弹幕追番平台，集找番、追番、看番于一体，支持 Bangumi 云同步观看记录、多视频数据源聚合（含 BitTorrent、Jellyfin、Emby）、离线缓存与弹幕云过滤。",
+      "localizedDescription": "Animeko 是一个 Kotlin/Compose Multiplatform 打造的一站式弹幕追番平台，集找番、追番、看番于一体，支持 Bangumi 云同步观看记录、多视频数据源聚合（含 BitTorrent、Jellyfin、Emby）、离线缓存与弹幕云过滤。\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.animeko.animeko-c5797e772fa6.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "6.5.2",
+          "date": "2027-01-01T20:19:24-05:00",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "size": 49912613
+        },
+        {
+          "version": "6.5.1",
+          "date": "2026-12-29T19:22:07-05:00",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460
+        },
+        {
+          "version": "6.5.0",
+          "date": "2026-12-29T08:30:57-05:00",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
+          "size": 49912940
+        },
+        {
+          "version": "6.4.1",
+          "date": "2026-11-18T09:44:06-05:00",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+          "size": 48615556
+        },
+        {
+          "version": "6.4.0",
+          "date": "2026-10-24T00:52:28-04:00",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.0/ani-6.4.0.ipa",
+          "size": 48615547
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.5.2",
+      "versionDate": "2027-01-01T20:19:24-05:00",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+      "size": 49912613
     },
     {
       "name": "ePhone",
@@ -695,107 +1900,6 @@
       "size": 5789400
     },
     {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.159",
-          "buildVersion": "531",
-          "date": "2027-01-01T19:01:12-05:00",
-          "localizedDescription": "- One more contributor in Settings → About, for the smoother rewinding.\n- Rewinding a live past the part the stream can rewind: the last picture stays on screen while the recording loads, the bar stays on the moment picked instead of jumping to 0:00, and a spinner shows if it takes a moment.\n- Dragging the progress bar is faster, and a jump that misses is tried again.",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-531/TwitchUnblock-Test-1.7.159.ipa",
-          "size": 5728984
-        },
-        {
-          "version": "1.7.157",
-          "buildVersion": "529",
-          "date": "2026-12-26T13:58:50-05:00",
-          "localizedDescription": "- Chat: swiping down to close the keyboard no longer leaves it stuck on screen\n- iPhone Duo in portrait: the video goes edge to edge and the clock no longer pushes it down\n- Settings: a search field at the top finds any setting\n- Discover: option to show the channels Twitch recommends first (Settings → General, off by default)\n- iPad and Mac: move around a zoomed video with two fingers on the trackpad, no click needed\n- Channel pages: a Retry button when Twitch doesn't answer, instead of an empty list\n- VOD chat no longer stops near the edge of a stream still being recorded\n- A channel points chest already there when you open a stream is claimed automatically\n- Fixes for My proxy during ads, relays after a network drop, live notifications, downloads and chat moderation\n- Apple TV: Following asks you to sign in again when your Twitch sign-in is no longer valid, instead of an endless error\n- Apple TV: Retry on a channel page when Twitch doesn't answer, and VOD chat that keeps going near the edge of a live recording\n- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-529/TwitchUnblock-Test-1.7.157.ipa",
-          "size": 5718836
-        },
-        {
-          "version": "1.7.155",
-          "buildVersion": "527",
-          "date": "2026-12-26T11:07:27-05:00",
-          "localizedDescription": "- Background playback set to Audio only or Pause: a Picture in Picture window you opened in the app now closes when you leave the app, and the sound goes on or pauses\n- Background playback set to Audio only or Pause: leaving the app from a full-screen video no longer opens Picture in Picture",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-527/TwitchUnblock-Test-1.7.155.ipa",
-          "size": 5678699
-        },
-        {
-          "version": "1.7.154",
-          "buildVersion": "526",
-          "date": "2026-12-26T10:32:17-05:00",
-          "localizedDescription": "- Background playback set to Audio only or Pause: leaving the app from a full-screen video no longer opens Picture in Picture",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-526/TwitchUnblock-Test-1.7.154.ipa",
-          "size": 5677688
-        },
-        {
-          "version": "1.7.153",
-          "buildVersion": "525",
-          "date": "2026-12-26T08:04:31-05:00",
-          "localizedDescription": "- Background playback set to Audio only: leaving the app no longer opens Picture in Picture, so the Dynamic Island shows the player",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-525/TwitchUnblock-Test-1.7.153.ipa",
-          "size": 5675505
-        },
-        {
-          "version": "1.7.152",
-          "buildVersion": "524",
-          "date": "2026-12-26T04:07:25-05:00",
-          "localizedDescription": "- Sideloaded installs: tapping the Dynamic Island while a video plays should now open TwitchUnblock instead of another app (being tested)",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-524/TwitchUnblock-Test-1.7.152.ipa",
-          "size": 5674829
-        },
-        {
-          "version": "1.7.151",
-          "buildVersion": "523",
-          "date": "2026-12-24T14:55:41-05:00",
-          "localizedDescription": "- Apple TV: you should no longer get signed out when the network drops while your session is being renewed\n- Arabic: corrected wording and terms across the app and the Apple TV app.\n- Channel Points: Highlight My Message and Send a Message in Sub-Only Mode, with the channel's price (the second only when the chat is subscriber-only)\n- Background playback set to Pause now really pauses: leaving the app no longer starts Picture-in-Picture on its own, and the video stops on the lock screen too (the PiP button still works)",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-523/TwitchUnblock-Test-1.7.151.ipa",
-          "size": 5672390
-        },
-        {
-          "version": "1.7.146",
-          "buildVersion": "515",
-          "date": "2026-12-23T05:52:11-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-515/TwitchUnblock-Test-1.7.146.ipa",
-          "size": 5652441
-        },
-        {
-          "version": "1.7.145",
-          "buildVersion": "514",
-          "date": "2026-12-23T05:04:01-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-514/TwitchUnblock-Test-1.7.145.ipa",
-          "size": 5633054
-        },
-        {
-          "version": "1.7.143",
-          "buildVersion": "512",
-          "date": "2026-12-22T17:16:31-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-512/TwitchUnblock-Test-1.7.143.ipa",
-          "size": 5630106
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.159",
-      "versionDate": "2027-01-01T19:01:12-05:00",
-      "versionDescription": "- One more contributor in Settings → About, for the smoother rewinding.\n- Rewinding a live past the part the stream can rewind: the last picture stays on screen while the recording loads, the bar stays on the moment picked instead of jumping to 0:00, and a spinner shows if it takes a moment.\n- Dragging the progress bar is faster, and a jump that misses is tried again.",
-      "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-531/TwitchUnblock-Test-1.7.159.ipa",
-      "size": 5728984
-    },
-    {
       "name": "YTMACE",
       "bundleIdentifier": "com.google.ios.youtubemusic",
       "developerName": "itzzace0",
@@ -966,104 +2070,6 @@
       "versionDescription": "## 📦 v3.3.3 - 2027-01-01\n\n\n### 🚀 New features\n- Core: typed install failures, so a head can localize them (#1146) (#1151)\n- Desktop: every install signs, the stock Jellyfin build with the shipped certificate (#1148) (#1152)\n- Core: the desktop's recovery paths in PackageInstaller (#1147) (#1154)\n- Desktop: install through Core PackageInstaller, the duplicate flow is gone (#1149) (#1156)\n- Pick up a newer catalog while the app is open (#1157) (#1159)\n- Core: read the end dates of the shipped authorities and fetch newer ones (#1153) (#1161)\n- Desktop: ask before going on when the shipped certificates have ended (#1153) (#1163)\n- The ended-certificates question in the CLI, on the phone and in Prepare the certificate now (#1153) (#1165)\n- Refresh the catalog by hand, and On the TV starts over after a newer catalog (#1162) (#1166)\n- Installed apps: offer Uninstall for the TV's own apps too (is_removable 0) (#1178)\n- Saved TVs: a copy of each TV's app list as a file, by itself (#1180)\n- Backup & restore: carry TV-Store's own data (A2SStore.backup / restore) (#1181)\n- Automatic TV copies: take TV-Store's backup without keys from the TV by itself (#1186)\n- Pull request builds: Core and CLI (#1192) (#1193)\n- Pull request builds: desktop, phone and web page (#1192) (#1194)\n- Beta versions of catalog apps: Core, snapshot and CLI (#1191) (#1196)\n- Beta versions: setting, tag and choice on the desktop and the phone (#1191) (#1198)\n- Sign in with GitHub, ready for the client id (#1192) (#1200)\n- Beta versions from a signed repository (#1191) (#1201)\n- Sign in with GitHub: switched on, with the public_repo scope (#1192) (#1203)\n- Community bundle: read where each file is from catalog.json (delta bundles) (#1219)\n- Android: native Material 3 controls in the app's colours (#1210) (#1212)\n- Android: optional \"Use system theme\" setting (#1210) (#1214)\n- Catalog: Paid and Freemium badges for the pricing flags (#1223) (#1225)\n- Catalog: Recently added, from the catalog's added date (#1226) (#1227)\n- Say when the catalog is the saved copy, and Reload on mobile really reloads (#1233)\n- CLI: your own launcher icon per app with the icons verb (#975) (#1238)\n- Diagnostics: Check connection (IPv4 and IPv6 to apps2samsung.com and GitHub) (#1260)\n- Desktop: Show all opens the category as a page of its own (#1261)\n- Read a native package's IDs for the install, and keep dotted IDs whole (#1262) (#1263)\n- Read an Android APK in Core: manifest, resources, ABIs and icon (#1262) (#1264)\n- Check an APK's signature in Core: schemes v2 and v3 (#1262) (#1265)\n- Check the v1 signature of an APK, through a strict zip reader and one verified way in (#1262) (#1266)\n- CLI: apk, what an Android app is and whether it fits a TV, from a file or a Downloader code (#1262) (#1269)\n- Install on the TV's USB drive from the phone, the desktop and the CLI (#1275) (#1277)\n- Forget records of removed apps, switch for automatic certificate backups (#1280) (#1286)\n- Ask where an app goes when the USB drive switch is on (#1275) (#1289)\n- USB installs: a .tpk goes to the drive from every head too (#1291)\n- TV toolbox: Probe the TV's installer (the 9013 app list by type, through the debug agent) (#1293)\n- Beta builds: show the commit and its date behind the version (#1295) (#1296)\n- TV-Store is told which catalog file sits under another file's package id (#1302)\n- Plugins in Core and the CLI: a space is its maker's file (TV-Store#206) (#1306)\n- Plugins on the desktop and the phone: Settings page, card and space (TV-Store#206) (#1307)\n- TV toolbox: show the apps the TV's own list leaves out and offer to uninstall them (#1314)\n- Toolbox: offer the reinstall after an unlisted app is removed (#1322)\n- A failure offers the log right there, on every head (#1333)\n- Settings: names wrap and the pane dividers can be dragged (#1334) (#1335)\n### 🐛 Bug fixes\n- Desktop dialogs: Cancel cancels, X answers no, errors get a button, Enter and Escape (#1124) (#1130)\n- Strings: hardcoded English, singular app count, Remote and Back translations (#1126) (#1132)\n- Mobile: reload the catalog, keyboards, confirmations, accessible names, monospace on iOS (#1127) (#1133)\n- CLI: honest uninstall result, token off the screen, one-line errors with a hint, help for every verb (#1128) (#1134)\n- Desktop polish: shortcuts, window placement remembered, accent toggles, older windows on the tokens (#1129) (#1135)\n- Wider sidebar and text that fits, desktop and mobile (#1123, #1125) (#1131)\n- Debug console: Attach service works while the app's console is open (#1140) (#1141)\n- Sign a renamed or patched package again on Tizen 4.1 to 6.x, and fix the Tizen certificate sheet crash (#1143) (#1144)\n- An empty translation is not a translation (#1167)\n- Debug console: stop waiting forever on a TV that never answers the debug launch (#1174)\n- Debug console: say a native app has no web inspector (#1176)\n- Scan: no manufacturer lookup at macvendors.com (#1187)\n- Tests: stop TvStoreArmLogTests failing when the clock steps back (#1204)\n- Beta versions: providers with the version in the file name (#1191) (#1205)\n- Detect package edits by content, not by write time (#1208) (#1209)\n- fix(signin): per-attempt state and loopback-only callback listener (#1218)\n- Community bundle: the newest is the one published last, and its files are the ones in catalog.json (#1220)\n- App sheet: a grouped app describes the selected file, not the group's first (#1221)\n- Desktop: an expanded catalog group no longer stretches the others (#1222) (#1224)\n- fix(desktop): stop the idle window redrawing every frame (#1228) (#1229)\n- fix: Arm TV-Store and Sign a package keep the DUID reason (mobile + desktop) (#1230)\n- Debug console: hide on close, destroy after the detach, stop an attach that outlives the window (#1236) (#1237)\n- On the TV: TizenTube is no longer offered its fork's update; icon and update line follow the matched file (#1252) (#1257)\n- Linux: the catalog caches go to the user's cache folder, not next to the binary (#1258)\n- A catalog that cannot connect: scan at once, connect over both address families, give up in seconds (#1267) (#1268)\n- Desktop: a notice with Try again when the catalog could not be reached (#1267) (#1270)\n- Desktop: keep the app details sheet inside the screen (#1272) (#1273)\n- On the TV: a remembered install of TizenTube is no longer matched to the fork with the same file name (#1276)\n- On the TV: without a record, TizenTube and its forks are told apart the way TV-Store does (#1288)\n- USB drive: a .tpk needs TV-Store 0.3.67, and an older TV-Store is named (#1297)\n- A remembered package id is reused only for the catalog file it was made for (#1299)\n- Most downloaded and Recently added keep a card for each of two apps of one name (#1300)\n- An app under another catalog file's id is read from what was written down (#1301)\n- Fix issue with wrong IP being displayed in Developer Mode guide (#1285)\n- An app under another build's package id: updates land on it, and it can be moved to its own (#1276) (#1303)\n- A TV-Store update that did not land says so, and names storage (#1308)\n- Install and uninstall failures get the meaning a TV's firmware gives their codes (#1316)\n- USB drive: no drive offer for a .tpk on a TV older than Tizen 5.0 (#1320)\n- Tests: the USB question test no longer depends on test order (#1325)\n- Remote: live keyboard forgets the text when the TV's field closes (#1313) (#1324)\n- Live keyboard: a field that opens with text in it keeps that text (#1313) (#1327)\n- Toolbox: the TV's app list and Uninstall work while the debug agent is attached (#1328)\n- Toolbox: parts of the TV are no longer offered as apps to uninstall (#1332)\n### 🌍 Translations\n- i18n: new translations from Crowdin (#1139)\n- i18n: new translations from Crowdin (#1168)\n- i18n: new translations from Crowdin (#1184)\n- i18n: new translations from Crowdin (#1188)\n- i18n: new translations from Crowdin (#1202)\n- i18n: new translations from Crowdin (#1206)\n- i18n: new translations from Crowdin (#1215)\n- i18n: new translations from Crowdin (#1235)\n- i18n: new translations from Crowdin (#1239)\n- i18n: new translations from Crowdin (#1253)\n- i18n: new translations from Crowdin (#1259)\n- i18n: new translations from Crowdin (#1271)\n- i18n: new translations from Crowdin (#1278)\n- i18n: new translations from Crowdin (#1292)\n- i18n: new translations from Crowdin (#1294)\n- Blocked package id: point to the toolbox, not a Smart Hub reset (#1318)\n- i18n: new translations from Crowdin (#1323)\n### 🧰 Maintenance & CI\n- CI: pin the .NET SDK to 10.0, the iOS job broke on a runner image with .NET 11 (#1142)\n- CI: bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group (#1173)\n- deps: Bump the nuget group with 1 update (#1172)\n- Code signing policy, privacy policy and SignPath attribution (#1182)\n- ci: sign the Windows release files through SignPath (#1189)\n- docs: SignPath has approved the project (#1190)\n- deps: Bump the nuget group with 1 update (#1207)\n- deps: Bump the nuget group with 1 update (#1216)\n- CI: Bump the actions group with 3 updates (#1217)\n- CI: bump getplumber/plumber from 0.7.27 to 0.7.37 in the actions group (#1240)\n- ci: write release tags with the admin PAT ahead of a tag ruleset (#1242)\n- deps: Bump the nuget group with 3 updates (#1241)\n- README: terms for reusing the code, the texts and the catalog (#1244)\n- Carry the catalog's license and attribution into resolved.json (#1245)\n- Site: drop the AUR mentions (#1247)\n- Site: phone screenshots from 3.3.3-beta, app count 190+ (#1248)\n- Linux packages: the licence is GPL-3.0-only, not MIT (#1246)\n- State the licence and credit in resolved.json and downloads.json (#1249)\n- Site: TV-Store section, open catalog block, app colours with light and dark (#1250)\n- CI: bump the actions group with 2 updates (#1254)\n- deps: Bump the nuget group with 5 updates (#1255)\n- README: beta badge that loads again (#1279)\n- deps: Bump the nuget group with 1 update (#1282)\n- CI: bump the actions group with 2 updates (#1283)\n- Plugins on the site and in the README (#1311)\n- Site: TV-Store is no longer called experimental (#1312)\n- Catalog snapshot: sign and publish TV-Store's language files (#1330) (#1331)\n\n## New Contributors\n* @am2222 made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1212\n* @kevdah made their first contribution in https://github.com/Apps2Samsung/Apps2Samsung/pull/1285\n\n**Full Changelog**: https://github.com/Apps2Samsung/Apps2Samsung/compare/v3.3.1...v3.3.3",
       "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.3/Apps2Samsung-v3.3.3-ios-unsigned.ipa",
       "size": 46662098
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "Madeira\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "b56b781a007f2f8444ef52ae7c8010fe9ffd0e13",
-          "buildVersion": "331",
-          "date": "2027-01-01T14:35:47-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b56b781a007f2f8444ef52ae7c8010fe9ffd0e13-6505d6056256.ipa",
-          "size": 291390890,
-          "sha256": "6505d60562568a4cba47abc77a1e8ea9d27b5e2fa746fc122fef87ed18eda755"
-        },
-        {
-          "version": "c3f132ad8121a3b01b50bddd9be21e01ddfe21cd",
-          "buildVersion": "331",
-          "date": "2026-12-31T18:18:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c3f132ad8121a3b01b50bddd9be21e01ddfe21cd-5915fc997b2d.ipa",
-          "size": 291331201,
-          "sha256": "5915fc997b2d1fae547d767cdc75e7cf64c3251dce8282cd254b8af3893d0e43"
-        },
-        {
-          "version": "243e204ca5d943dda4587d05cd703e01412bd3fb",
-          "buildVersion": "331",
-          "date": "2026-12-31T16:22:13-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-243e204ca5d943dda4587d05cd703e01412bd3fb-d1c03c70e7db.ipa",
-          "size": 291283919,
-          "sha256": "d1c03c70e7db466372d43f528326d3e265888122bf9a585233f055704a99cd15"
-        },
-        {
-          "version": "aa6b2b5379360bc4996abe1e4e3237d514463e1b",
-          "buildVersion": "331",
-          "date": "2026-12-31T15:29:56-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-aa6b2b5379360bc4996abe1e4e3237d514463e1b-d2e9c1cdeca6.ipa",
-          "size": 291283959,
-          "sha256": "d2e9c1cdeca6208f57d3e949e1dbaa851e69bc2c52810882a02b24cd2d49fa20"
-        },
-        {
-          "version": "a74bdada1015bba8470879ec58b1bcbd53179572",
-          "buildVersion": "331",
-          "date": "2026-12-31T08:16:29-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a74bdada1015bba8470879ec58b1bcbd53179572-ffbcd459116a.ipa",
-          "size": 291310500,
-          "sha256": "ffbcd459116a9d0c82f691e393b627c71e8849cdbecf161a0e429df270b62457"
-        },
-        {
-          "version": "171d28425b1d2fa3e8edb0183862f3ed650d7909",
-          "buildVersion": "331",
-          "date": "2026-12-31T04:15:34-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-171d28425b1d2fa3e8edb0183862f3ed650d7909-bad20ba43a2b.ipa",
-          "size": 291292538,
-          "sha256": "bad20ba43a2b35413d72a4df67b88d714218f421aefb81aeed4c93a0f6e9529c"
-        },
-        {
-          "version": "87555dc1d4499a3f3c076a4ddf5091350c4e45c7",
-          "buildVersion": "331",
-          "date": "2026-12-31T03:28:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-87555dc1d4499a3f3c076a4ddf5091350c4e45c7-5348eff1371a.ipa",
-          "size": 291283324,
-          "sha256": "5348eff1371a235af0c0b6cf00db1032ae4f0c9a04b4b20041ec4dd61f3a6fdb"
-        },
-        {
-          "version": "7663830f65ff53692f8cdc972c0a254a3cda2813",
-          "buildVersion": "331",
-          "date": "2026-12-31T02:30:06-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-7663830f65ff53692f8cdc972c0a254a3cda2813-225b98784884.ipa",
-          "size": 291283912,
-          "sha256": "225b9878488477ec320b227e18aa399b414aa5dc22cc995146c684d077fdca80"
-        },
-        {
-          "version": "046b223f2307879a74244bf04370e2e33c514d67",
-          "buildVersion": "331",
-          "date": "2026-12-31T01:42:45-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-046b223f2307879a74244bf04370e2e33c514d67-ffcb8d187eb5.ipa",
-          "size": 291283986,
-          "sha256": "ffcb8d187eb55d8cc8f1257de624663d4d7d8231d97d8cdcf505ddb33199b4d0"
-        },
-        {
-          "version": "c0d292e8647b84f90c37fa789c409867c01e571f",
-          "buildVersion": "331",
-          "date": "2026-12-30T18:33:18-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c0d292e8647b84f90c37fa789c409867c01e571f-a59abd0ad736.ipa",
-          "size": 291345294,
-          "sha256": "a59abd0ad73617c5aef1d6f995b52f34371a352ff2f832e26320961bee80f82f"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "b56b781a007f2f8444ef52ae7c8010fe9ffd0e13",
-      "versionDate": "2027-01-01T14:35:47-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b56b781a007f2f8444ef52ae7c8010fe9ffd0e13-6505d6056256.ipa",
-      "size": 291390890
     },
     {
       "name": "Odysseus",
@@ -1884,105 +2890,6 @@
       "size": 58505987
     },
     {
-      "name": "jinsb",
-      "bundleIdentifier": "com.34306.jinsb",
-      "developerName": "34306",
-      "subtitle": "GitHub project request: 34306/jinsb.",
-      "localizedDescription": "GitHub project request: 34306/jinsb.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "2.6.0",
-          "buildVersion": "1",
-          "date": "2027-01-01T04:00:08-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-          "size": 4102203,
-          "sha256": "b9745340e27287ef60cd2ee33fe0049e6d7ce77d8aedac6798bd087a0dce7824"
-        },
-        {
-          "version": "2.5.0",
-          "buildVersion": "1",
-          "date": "2027-01-01T03:31:02-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
-          "size": 4084382,
-          "sha256": "c2d0b355603edc2c8ee56af8a306e5c140c8cb67b3c6d3dc3b278cfd9efb21c8"
-        },
-        {
-          "version": "2.4.0",
-          "buildVersion": "1",
-          "date": "2027-01-01T00:08:17-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
-          "size": 3972490,
-          "sha256": "c850be9cc788a9c546617b4cb1cf87bcbd6570f1fc2ab3fd8288dc79fdf87d1a"
-        },
-        {
-          "version": "2.3.2",
-          "buildVersion": "1",
-          "date": "2026-12-31T17:20:58-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
-          "size": 3764999,
-          "sha256": "887cdd91d3ef29893c6eebe87f73ef3be5fbb02c36c2dafab78d6595b6159cd9"
-        },
-        {
-          "version": "2.3.1",
-          "buildVersion": "1",
-          "date": "2026-12-31T16:05:12-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.1/jinsb.ipa",
-          "size": 3764559,
-          "sha256": "2a17926ee7d2765be0044a89aaf2a7c5c8a2c1707bfa80bb1f8003ee9cb58687"
-        },
-        {
-          "version": "2.3.0",
-          "buildVersion": "1",
-          "date": "2026-12-31T13:06:30-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
-          "size": 3764248,
-          "sha256": "27db0a4bd2a4cd285a3389b5fb4fea2bda5c97a90996a88fc6ad08b952aa7ce3"
-        },
-        {
-          "version": "2.2.2",
-          "buildVersion": "1",
-          "date": "2026-12-31T12:07:03-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
-          "size": 3722018,
-          "sha256": "3f4bd61bee511ca406ca0e3582c89476c997658b6f7f7efbbf206ce74e7b818e"
-        },
-        {
-          "version": "2.2.1",
-          "buildVersion": "1",
-          "date": "2026-12-31T09:54:18-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.1/jinsb.ipa",
-          "size": 3713937,
-          "sha256": "5567bb25dd0371d971c6398a1cff9c567191d6ebebb186d85a0535afbe821d78"
-        },
-        {
-          "version": "2.2",
-          "buildVersion": "1",
-          "date": "2026-12-31T08:26:23-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
-          "size": 3708668,
-          "sha256": "476134c6130714fc809fb41410624ae48f7eb98613f17fa9e6eef956a57a2718"
-        },
-        {
-          "version": "2.1.2",
-          "buildVersion": "1",
-          "date": "2026-12-31T06:48:39-05:00",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.2/jinsb.ipa",
-          "size": 3830075,
-          "sha256": "2073e04b6f2fa3722823489d3f4cc522f1c193b45a6594a8b4dd475020fb2d2a"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.6.0",
-      "versionDate": "2027-01-01T04:00:08-05:00",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-      "size": 4102203
-    },
-    {
       "name": "ARMSX2 (Stable)",
       "bundleIdentifier": "com.armsx2.stable",
       "developerName": "ARMSX2",
@@ -2168,105 +3075,6 @@
       "versionDate": "2027-01-01T03:04:34-05:00",
       "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_9.24.0.v4.0.0.ipa",
       "size": 388494818
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "GitHub project request: pxx917144686/APP.",
-      "localizedDescription": "GitHub project request: pxx917144686/APP.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pxx917144686.App-2f9f54d5a495.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "buildVersion": "1",
-          "date": "2027-01-01T02:40:02-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-          "size": 69461021,
-          "sha256": "194ff54be75fd7e7b6a12f0671aa6851d6754c900aa26090136ee2eb6ccfb25b"
-        },
-        {
-          "version": "3.3.9",
-          "buildVersion": "1",
-          "date": "2026-12-31T09:49:41-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-          "size": 69424428,
-          "sha256": "62156bf7d1ad5a7a9750c7836738757fb3d9fe74339416ad58e2ba6cbd63ad60"
-        },
-        {
-          "version": "3.3.8",
-          "buildVersion": "1",
-          "date": "2026-12-30T07:09:07-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-          "size": 69218408,
-          "sha256": "c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c"
-        },
-        {
-          "version": "3.3.7",
-          "buildVersion": "1",
-          "date": "2026-12-29T01:59:28-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-          "size": 69202904,
-          "sha256": "51a9bcb826637942eaafc49967910b5bd571ec9dec8629a85edb37241b2bae2f"
-        },
-        {
-          "version": "3.3.6",
-          "buildVersion": "1",
-          "date": "2026-12-28T09:57:59-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
-          "size": 69202119,
-          "sha256": "997d120795cfc85cb9e4424647af225c057788b23370312e80bd14f183f8f299"
-        },
-        {
-          "version": "3.3.5",
-          "buildVersion": "1",
-          "date": "2026-12-28T02:43:01-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-          "size": 69128217,
-          "sha256": "fd7aa1e4244a0917be7c2ef42507037312c2812cde88783dc8847cbefa6b2844"
-        },
-        {
-          "version": "3.3.4",
-          "buildVersion": "1",
-          "date": "2026-12-26T04:57:05-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-          "size": 70370411,
-          "sha256": "968ca5f93147fcc0047269d183a14772ee160ed0404401cf0b198c3fd2f901f8"
-        },
-        {
-          "version": "3.3.3",
-          "buildVersion": "1",
-          "date": "2026-12-26T02:32:44-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
-          "size": 70289665,
-          "sha256": "b79bb72dc5c48304926d409e1faf2e671ce3d34731fe3daa34a6b92654199481"
-        },
-        {
-          "version": "3.3.2",
-          "buildVersion": "1",
-          "date": "2026-12-25T12:39:02-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
-          "size": 70257601,
-          "sha256": "b6b836bddc39eaa5e49d7bbf17809cc2d360bd35eb41e31341634b144a8f3bc9"
-        },
-        {
-          "version": "3.3.1",
-          "buildVersion": "1",
-          "date": "2026-12-24T03:52:22-05:00",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-          "size": 70117452,
-          "sha256": "947369803f6e054091e3dcfc159c72c2d038757406b3197599190bb71aac2d54"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.4.0",
-      "versionDate": "2027-01-01T02:40:02-05:00",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-      "size": 69461021
     },
     {
       "name": "GetMoreRam",
@@ -2897,133 +3705,6 @@
       "versionDescription": "See the GitHub release notes for ios-v1.0.130.",
       "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.130/Reticulum-iOS-1.0.130-unsigned.ipa",
       "size": 4169028
-    },
-    {
-      "name": "Empo",
-      "bundleIdentifier": "sh.mateo.empo",
-      "developerName": "Mateo M.",
-      "subtitle": "Run RPG Maker and PSDK games on iPhone and iPad.",
-      "localizedDescription": "Empo is a native SwiftUI game library with customizable touch controls. It runs RPG Maker XP, VX, and VX Ace games, modern Pokemon Essentials forks, and PSDK games on the device, with no desktop emulator.\n\nFeatures:\n- Plays games made for RGSS1 (XP), RGSS2 (VX), RGSS3 (VX Ace), modern mkxp-z forks, and PSDK\n- Picks the right engine and Ruby version (1.8, 1.9, 3.0, 3.1) for each game\n- Imports games from folders, .zip, .7z, .rar, and JoiPlay's .jgp format\n- Customizable on-screen D-pad and action buttons, with per-game layouts\n- Pause and resume from the library with a hero zoom transition\n- Library with sort, search, grid/list views, and bulk delete\n\nSource: Empo",
-      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/empo-icon.png",
-      "tintColor": "#FA8F29",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-cinematic.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-battle.png"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/demo-overworld.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.14.5",
-          "buildVersion": "1014",
-          "date": "2027-01-01T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Start Pokemon Anil after its VSync option is turned off\n• Accept games whose mkxp.json has comments\n• Read an mkxp.json with extra commas so Pokemon Anil starts after VSync is turned off",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.5/Empo-ios.ipa",
-          "size": 102940069,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.14.4",
-          "buildVersion": "1010",
-          "date": "2026-12-31T00:00:00-05:00",
-          "localizedDescription": "New\n• Report freezes, and whether the player had left before a crash",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.4/Empo-ios.ipa",
-          "size": 102938238,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.14.3",
-          "buildVersion": "1001",
-          "date": "2026-12-31T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Send the pixels of set_pixel to the GPU in one upload so trainer battles do not freeze\n• Write ANGLE's error messages to the debug log so a report shows why graphics did not start\n• Turn off error reports without waiting for the server\n\nOther changes\n• Update the core and ANGLE pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.3/Empo-ios.ipa",
-          "size": 102935411,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.14.2",
-          "buildVersion": "991",
-          "date": "2026-12-26T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Keep a game's fonts in a whole-game backup\n• Start the backup when resume comes after the automatic one ended\n• Report no size limit so Essentials games draw tiles low in tall tilesets\n• Give bitmaps a memory address so games keep the screenshot in a save\n• Load still GIFs larger than the GPU texture limit\n• Fill the whole screen when a viewport covers it at high resolution\n• Let a check for a missing constant raise NameError so scripts skip add-ons a game lacks\n• Read and write the pixels the player sees in high-res mode\n• Draw every map tile when a frame has many draws\n\nFaster\n• Download only the Sentry binary that Empo links\n• Share the downloaded cores and ANGLE between worktrees\n• Stop the game folder search at the first match\n• Stop blank rows after a switch between grid and list\n• Keep only the blob hashes while the cleanup reads the snapshots\n• Search a game for its sound font without a query for each file\n• Keep the script scan of each game after an app update\n• Save one row per uploaded file instead of the whole list\n• Look up watched files instead of comparing every file with each one\n• Find the devices on a WebDAV server without reading every folder\n• Delete the leftovers of a killed import in the background\n• Save the size of each game instead of reading every file list\n• Read file types from the folder listing when a game starts\n• List a folder again for a missing file only when the folder changed\n• Show mv pictures while an ogg track converts\n\nOther changes\n• Keep the commit id out of the Swift module\n• Update the core and ANGLE pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.2/Empo-ios.ipa",
-          "size": 102379649,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.14.1",
-          "buildVersion": "967",
-          "date": "2026-12-21T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Refuse a sign-in to another account for a saved location\n• Print a lone % at the end of a format string in legacy scripts\n• Stop the endless loop when a game prepends its own snap_to_bitmap\n• Read and write the ini files that games keep settings in\n• Keep a battle animation going when its frames are skipped\n• Let binary and UTF-8 text mix when a game targets Ruby 1.8\n• Let top-level scripts of rgss1 games set instance variables on ruby 3.1\n• Give games the windows profile folders and utf-8 env values\n• List glob results in the windows order so scripts load in the order games expect\n• Start games that load the greenworks Steam library\n• Play ogg-only mv sounds and keep game videos inside the page on ios\n\nOther changes\n• Update the core pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.1/Empo-ios.ipa",
-          "size": 102352454,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.14.0",
-          "buildVersion": "962",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "New\n• Split oversized bitmaps into GPU page textures and drop the Ruby tilemap patch\n\nFixed\n• Compute the version marker off the main thread\n• Send missing windows functions to sentry as logs, not issues\n• Stop the freeze when the phone turns while a game loads\n• Open get items in games with Arcky's Poke Market\n• Give the hn_light dark sprite stub a bitmap that the game's dispose can free\n• Stop the audio thread before the movie frees its audio queue\n• Let const_get of a missing constant raise NameError\n• Give plugins the kernel release of the os module\n• Give plugins a child_process module whose calls fail as in Node\n\nOther changes\n• Update the core and ANGLE pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.0/Empo-ios.ipa",
-          "size": 102313563,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.13.2",
-          "buildVersion": "955",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "Fixed\n• Start the game sound again after a call\n• Give a game loader that does not sort its files the Windows order\n• Let the host restart the sound device after a call\n• Send a tile past the first page to the paged lookup when a game plugin replaces it\n• Reopen the sound device when its resume fails\n\nOther changes\n• Update the core and ANGLE pins",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.2/Empo-ios.ipa",
-          "size": 102267859,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.13.1",
-          "buildVersion": "950",
-          "date": "2026-12-07T00:00:00-05:00",
-          "localizedDescription": "New\n• Report each missing Windows function\n• Report each missing Windows function to the host\n\nFixed\n• Send one release name for all sideloaded copies\n• Keep a game that is in a subfolder of another game in that game\n• Show an alert when a game core cannot open\n• Pick Ruby 3.1 for one Ruby 2 syntax line\n• Keep the empty folders of a game\n• Drop crashes of other apps that have frames with no binary\n• Search for a game's sound font off the main thread before it starts\n• Answer AmUtils GetSecurityCode from the game's own files and add SHGetFolderPath\n• Clear the display data after a screen disconnects\n• Keep the methods that nil already has\n• Size the ruby 1.8 stack check from the rgss thread\n• Run the game's own loader to pick the Data/Scripts files\n• Give plugins the util and process modules\n\nOther changes\n• Update the MV/MZ core pin to v13\n• Update mimalloc to v3.7.2\n• Update the core pin to v34\n• Update the core and ANGLE pins\n• Update the core pin to v36",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.1/Empo-ios.ipa",
-          "size": 102269610,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.13.0",
-          "buildVersion": "933",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "New\n• Import the rpg maker rtp from the official downloads or a windows folder\n• Announce the rpg maker files in what's new",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.0/Empo-ios.ipa",
-          "size": 102246083,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.12.5",
-          "buildVersion": "929",
-          "date": "2026-11-28T00:00:00-05:00",
-          "localizedDescription": "New\n• Add the end, memory, and ruby details to the game crash report\n• Bind the hm7_* library\n\nFixed\n• Send no crash report after a start error that the player saw\n• Write core log lines only to the session log\n• Center the loading screen on the closed iPhone Duo\n• Copy the files next to the www folder of a desktop MV release\n• Send background ends to sentry as logs, not issues\n• Restart the game after iOS stops it during play\n• Drop the native Win32API branch that loops under a game's own wrap\n• Log a missing Win32API call once without a write to a frozen object\n• Hide Ruby's socket classes from RGSS games on the 1.8 and 1.9 VMs\n• Build the get items adapter on the item mart adapter when the game has one\n• Pass the arguments of a game's update call to the game's update\n• Find a file whose accented name is in another unicode form with the path cache off\n• Define save_to_file in the preload so it works with the fix-up scripts off\n• Lock the decoder lock itself, not a copy of it\n• Report a main.js error when a plugin sets window.onload after it\n• Give desktop plugins the node calls and platform they need at boot\n• Give desktop plugins a sha256 crypto module and the script files of the game folder\n• Give folder entries file types when a plugin asks\n• Give plugins promise file functions\n• Give plugins a write stream that writes the file when it ends\n• Load the game again after the web content process stops during play\n\nOther changes\n• Update the core and ANGLE pins\n• Update the MV/MZ core pin to v7\n• Update the MV/MZ core pin to v8\n• Update the MV/MZ core pin to v9\n• Update the MV/MZ core pin to v10\n• Update the core pin to v32\n• Update the core pin to v33",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.12.5/Empo-ios.ipa",
-          "size": 102140812,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "Game controllers may connect over Bluetooth.",
-          "NSCameraUsageDescription": "Take a photo to use as custom game artwork or banner."
-        }
-      },
-      "version": "0.14.5",
-      "versionDate": "2027-01-01T00:00:00-05:00",
-      "versionDescription": "Fixed\n• Start Pokemon Anil after its VSync option is turned off\n• Accept games whose mkxp.json has comments\n• Read an mkxp.json with extra commas so Pokemon Anil starts after VSync is turned off",
-      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.5/Empo-ios.ipa",
-      "size": 102940069
     },
     {
       "name": "Dopamine-roothide",
@@ -4510,105 +5191,6 @@
       "size": 22421966
     },
     {
-      "name": "alink-apps-plus",
-      "bundleIdentifier": "com.pcgger.alink.apps.plus",
-      "developerName": "pcgger",
-      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
-      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.4.8-build366",
-          "buildVersion": "366",
-          "date": "2026-12-30T20:17:45-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
-          "size": 580419455,
-          "sha256": "340a8f0920eb4435fe237756491d7a8a5e6a14f1092712c8ac9b2ec328e60cf4"
-        },
-        {
-          "version": "v1.4.7-build358",
-          "buildVersion": "358",
-          "date": "2026-12-29T16:31:05-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
-          "size": 580351931,
-          "sha256": "e2c3f6950f2dcab5af3af5a54b75210e5d8e34a4075c025af226b43afc045645"
-        },
-        {
-          "version": "v1.4.6-build348",
-          "buildVersion": "348",
-          "date": "2026-12-28T20:10:35-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.6-build348/ALink-Apps-Plus-1.4.6-build348.ipa",
-          "size": 580293844,
-          "sha256": "a92ff4a1bff4b380fde881519df6bf1d3e97ea51284c54b8d1e802ff7ad0ad90"
-        },
-        {
-          "version": "v1.4.5-build338",
-          "buildVersion": "338",
-          "date": "2026-12-27T17:37:28-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build338/ALink-Apps-Plus-1.4.5-build338.ipa",
-          "size": 580246319,
-          "sha256": "82234fc7cbd9818a2b63fe6bd1b1774ec72cd67b020e4672a42c9caa9cdb71ce"
-        },
-        {
-          "version": "v1.4.5-build333",
-          "buildVersion": "333",
-          "date": "2026-12-27T02:30:29-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
-          "size": 580241076,
-          "sha256": "088ae3abe1498ad80e011cdcf79e7c54861726c289cb968ec0b52475605d3bd6"
-        },
-        {
-          "version": "v1.4.4-build332",
-          "buildVersion": "332",
-          "date": "2026-12-26T23:33:06-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
-          "size": 580236864,
-          "sha256": "b92ee32ad22720bd23775175e5053ef4340296759b63e87fbc0615ac872a9d0a"
-        },
-        {
-          "version": "v1.4.3-build325",
-          "buildVersion": "325",
-          "date": "2026-12-26T15:45:57-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
-          "size": 580167337,
-          "sha256": "5f3b364d37c2227a00305135fb68bebe6e2d6e3640eb8c168300b8e1ac9c5c63"
-        },
-        {
-          "version": "v1.4.2-build324",
-          "buildVersion": "324",
-          "date": "2026-12-26T07:23:40-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.2-build324/ALink-Apps-Plus-1.4.2-build324.ipa",
-          "size": 580172949,
-          "sha256": "c3f98a0c491d4da5cebeaa033efb460c9f1ec53342266139cc4e064f4e9f8400"
-        },
-        {
-          "version": "v1.4.1-build323",
-          "buildVersion": "323",
-          "date": "2026-12-26T06:24:07-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
-          "size": 577802268,
-          "sha256": "eb13475680eca1c40885475955506a8a36c77b620accb6f7b92ddfdbb7029f3e"
-        },
-        {
-          "version": "v1.4.0-build322",
-          "buildVersion": "322",
-          "date": "2026-12-26T04:22:04-05:00",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.0-build322/ALink-Apps-Plus-1.4.0-build322.ipa",
-          "size": 580143476,
-          "sha256": "02ae955861b8738b382e62be284281117324244194d0768b4a96ef601c181b66"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.4.8-build366",
-      "versionDate": "2026-12-30T20:17:45-05:00",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
-      "size": 580419455
-    },
-    {
       "name": "Slay the Spire 2 Launcher",
       "bundleIdentifier": "io.github.mikemikerson.sts2mobile",
       "developerName": "MikeMikerson",
@@ -5701,105 +6283,6 @@
       "size": 54221174
     },
     {
-      "name": "lara-f2",
-      "bundleIdentifier": "com.roooot.lara",
-      "developerName": "Ping-2o",
-      "subtitle": "For iOS 27.0 - 27.2.1",
-      "localizedDescription": "For iOS 27.0 - 27.2.1\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.roooot.lara-1da01a2bab34.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "9214ae8749f28b5e7b46dcfb58ad4d4c901b5757",
-          "buildVersion": "52",
-          "date": "2026-12-30T10:09:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-9214ae8749f28b5e7b46dcfb58ad4d4c901b5757-d1f7663b69e4.ipa",
-          "size": 19163073,
-          "sha256": "d1f7663b69e4855c7aa7d78a6b302c9081260fdce8a847a376f7bd8dfa5b2a60"
-        },
-        {
-          "version": "v2.0.4-terminus",
-          "buildVersion": "52",
-          "date": "2026-12-28T15:35:48-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
-          "size": 15668370,
-          "sha256": "944faf2427878e3bcefd4547c8ec4c5ccbfcf08ccfe42248ad0f21313cf10dc4"
-        },
-        {
-          "version": "v2.0.3-terminus",
-          "buildVersion": "51",
-          "date": "2026-12-28T15:04:25-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
-          "size": 15665715,
-          "sha256": "09ba09d4851863244eb30cf246d33254373c2d0b7b399775c820b31c45de06c2"
-        },
-        {
-          "version": "v2.0.2-terminus",
-          "buildVersion": "50",
-          "date": "2026-12-28T14:30:11-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.2-terminus/lara-f2.ipa",
-          "size": 13117813,
-          "sha256": "d625fce680af1fa33a20e4e3f5bcfded0d7908d7bc87d84d93518875523c25a2"
-        },
-        {
-          "version": "v2.0.1-terminus",
-          "buildVersion": "49",
-          "date": "2026-12-28T13:46:03-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.1-terminus/lara-f2.ipa",
-          "size": 13109768,
-          "sha256": "59969f9d9b4f4dac7b0741e4e053e578526d8b53cddb6a14725b31d252cf426a"
-        },
-        {
-          "version": "v2.0.0-terminus",
-          "buildVersion": "48",
-          "date": "2026-12-28T13:26:55-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.0-terminus/lara-f2.ipa",
-          "size": 13108597,
-          "sha256": "44cf7d6344ed4f274fea15b4b2df3310858f3e92d043402ed9e9f72f64bf3502"
-        },
-        {
-          "version": "v1.1.3",
-          "buildVersion": "47",
-          "date": "2026-12-28T10:37:40-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
-          "size": 14460744,
-          "sha256": "92b2bc379da2e792f8dabbf896e8738ab8679d09150688ea5f52d62ee3a76f3d"
-        },
-        {
-          "version": "v1.1.2",
-          "buildVersion": "45",
-          "date": "2026-12-28T10:26:09-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.2/lara-f2.ipa",
-          "size": 14459697,
-          "sha256": "1a7d41aaceea533bf08e3e781bec75e968ca4ac841fb92be195fa3da3bb800cb"
-        },
-        {
-          "version": "v1.1.1",
-          "buildVersion": "45",
-          "date": "2026-12-28T10:14:18-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.1/lara-f2.ipa",
-          "size": 14459697,
-          "sha256": "1a7d41aaceea533bf08e3e781bec75e968ca4ac841fb92be195fa3da3bb800cb"
-        },
-        {
-          "version": "v1.1.0",
-          "buildVersion": "44",
-          "date": "2026-12-28T09:57:18-05:00",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.0/lara-f2.ipa",
-          "size": 14459089,
-          "sha256": "526adfb60f1fb03d5fa422a1006d0fb6f86f1b412b83c8c3725753087b4812d0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "9214ae8749f28b5e7b46dcfb58ad4d4c901b5757",
-      "versionDate": "2026-12-30T10:09:32-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-9214ae8749f28b5e7b46dcfb58ad4d4c901b5757-d1f7663b69e4.ipa",
-      "size": 19163073
-    },
-    {
       "name": "Cartouche",
       "bundleIdentifier": "io.github.clabeuhtegrite.cartouche",
       "developerName": "clabeuhtegrite",
@@ -5996,104 +6479,6 @@
       "size": 11958792
     },
     {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "localizedDescription": "PiliPlus\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.piliplus-6cccd84c5459.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "2.2.2-pre3",
-          "buildVersion": "5765",
-          "date": "2026-12-30T01:13:01-05:00",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
-          "size": 25433314,
-          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443"
-        },
-        {
-          "version": "1a302c67fd2736f481d11221e48e7f70f73df37b",
-          "buildVersion": "5761",
-          "date": "2026-12-29T06:12:37-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1a302c67fd2736f481d11221e48e7f70f73df37b-0270ce80ec7d.ipa",
-          "size": 25437792,
-          "sha256": "0270ce80ec7d47c1c6b0011e4f927a0906325e7d5a6de4a8d79a8a0d3e39e08e"
-        },
-        {
-          "version": "4c1647462281d4885cefd5231c665b8637dfc86d",
-          "buildVersion": "5758",
-          "date": "2026-12-29T04:17:06-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-4c1647462281d4885cefd5231c665b8637dfc86d-72a67569b92b.ipa",
-          "size": 25438474,
-          "sha256": "72a67569b92b3a32ec326aa6b4dfdd4e22a07069b1690a23a02822aa209e5998"
-        },
-        {
-          "version": "efea12f900a8392c93db4537af2aac8ade796732",
-          "buildVersion": "5741",
-          "date": "2026-12-28T06:01:09-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-efea12f900a8392c93db4537af2aac8ade796732-3410f28cd9e8.ipa",
-          "size": 25418884,
-          "sha256": "3410f28cd9e8b0a4045bda2df6b43e7ee10fa4937e30e6bab6d3cda456bce3f5"
-        },
-        {
-          "version": "2.2.2-pre2",
-          "buildVersion": "5726",
-          "date": "2026-12-27T08:32:27-05:00",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
-          "size": 25155285,
-          "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c"
-        },
-        {
-          "version": "3a69534d47a8de9519c533aa2248136d412f5dce",
-          "buildVersion": "5725",
-          "date": "2026-12-27T00:01:12-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-3a69534d47a8de9519c533aa2248136d412f5dce-9ab1f0f9bfa5.ipa",
-          "size": 25142443,
-          "sha256": "9ab1f0f9bfa5ba3d86ad660416562c5d5d29baa0ea1d38a1b03313800fd8c910"
-        },
-        {
-          "version": "cca1335579b9b2cec91234ecca589c95ea5db8e6",
-          "buildVersion": "5723",
-          "date": "2026-12-26T23:04:07-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cca1335579b9b2cec91234ecca589c95ea5db8e6-7bd5edb5870f.ipa",
-          "size": 25142048,
-          "sha256": "7bd5edb5870ffd71432901a84eed8fe075ac529b66376d67d3c14698cdeb4639"
-        },
-        {
-          "version": "2.2.2-pre",
-          "buildVersion": "5717",
-          "date": "2026-12-26T05:47:21-05:00",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-          "size": 25152372,
-          "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5"
-        },
-        {
-          "version": "26b27fcbf8aaf44b3b53a837dc6486f7f8b70583",
-          "buildVersion": "5710",
-          "date": "2026-12-25T04:10:22-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-26b27fcbf8aaf44b3b53a837dc6486f7f8b70583-dea53ed29c8f.ipa",
-          "size": 25138598,
-          "sha256": "dea53ed29c8f450d840cc9569d93046c8a00227d9242da9a37714d4cdc19e1b3"
-        },
-        {
-          "version": "6ebb99e6a42a222546fb8a8cc763b6e533dbc9fe",
-          "buildVersion": "5709",
-          "date": "2026-12-25T03:16:50-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-6ebb99e6a42a222546fb8a8cc763b6e533dbc9fe-6fb415cfbb7f.ipa",
-          "size": 25141699,
-          "sha256": "6fb415cfbb7f73e834d7da55426fb0f007ed1e1c8429593c6f9b9715db8c4f6e"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.2.2-pre3",
-      "versionDate": "2026-12-30T01:13:01-05:00",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
-      "size": 25433314
-    },
-    {
       "name": "FilzaJailed27",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
@@ -6192,147 +6577,6 @@
       "versionDate": "2026-12-29T22:04:22-05:00",
       "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
       "size": 21291580
-    },
-    {
-      "name": "Regitela",
-      "bundleIdentifier": "com.ichitaso.regitela",
-      "developerName": "ichitaso",
-      "localizedDescription": "Regitela\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ichitaso.regitela-581577627113.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "v1.2.0",
-          "buildVersion": "1",
-          "date": "2026-12-29T20:15:35-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
-          "size": 4153776,
-          "sha256": "4e488833a9112b06a2ae6e0360063aa1e72090c635debc3e0b18eb6d5ce3909c"
-        },
-        {
-          "version": "v1.1.1",
-          "buildVersion": "1",
-          "date": "2026-12-19T09:19:51-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
-          "size": 4147230,
-          "sha256": "408b1470b88ed93fd90c3a8a8f05bd6f538519e60d376601635c8159d39043c9"
-        },
-        {
-          "version": "v1.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-13T16:39:13-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
-          "size": 4098466,
-          "sha256": "316e0a2344a75d7b63cc61ff5373bfb00745934bee302485d848ee1724bab60e"
-        },
-        {
-          "version": "v1.0.9",
-          "buildVersion": "1",
-          "date": "2026-12-06T15:19:06-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
-          "size": 3863425,
-          "sha256": "4a32d52025732024cfe92b3e701a816359c1a9c93da2b293c7c11565c3b850bd"
-        },
-        {
-          "version": "v1.0.8",
-          "buildVersion": "1",
-          "date": "2026-12-06T14:29:16-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.8/Regitela_1.0.8.ipa",
-          "size": 3859106,
-          "sha256": "665a0565a9ad481a0784ceb462e78bea714fdf1fea2b364837f1854d061f1b17"
-        },
-        {
-          "version": "v1.0.7",
-          "buildVersion": "1",
-          "date": "2026-11-22T08:13:43-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.7/Regitela_1.0.7.ipa",
-          "size": 3785530,
-          "sha256": "d295bac8b985ba0c97b8f8aebe6d4d4c54e8e4919a4fa03fc97e73622926d73a"
-        },
-        {
-          "version": "v1.0.6",
-          "buildVersion": "1",
-          "date": "2026-11-20T15:33:32-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.6/Regitela_1.0.6.ipa",
-          "size": 3784869,
-          "sha256": "004bd1b1f63648d1b868987a908d156c6c43a256e9a6731e147177319299c70a"
-        },
-        {
-          "version": "v1.0.5",
-          "buildVersion": "1",
-          "date": "2026-11-17T18:07:30-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.5/Regitela_1.0.5.ipa",
-          "size": 3782806,
-          "sha256": "40c25dca5f6d12c61450a2d01ccdf9b18ac38d8232349874502a6210c74e841a"
-        },
-        {
-          "version": "v1.0.4",
-          "buildVersion": "1",
-          "date": "2026-11-17T02:11:54-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.4/Regitela_1.0.4.ipa",
-          "size": 3782768,
-          "sha256": "af3421b88ee2699cc07aa58d2b687655b15a033d595832967937a55ed607646a"
-        },
-        {
-          "version": "v1.0.3",
-          "buildVersion": "1",
-          "date": "2026-11-14T11:29:35-05:00",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.3/Regitela_1.0.3.ipa",
-          "size": 3777792,
-          "sha256": "6a6c1c53a607978e818a64f32c1c87520dc22d1ed5fdb500fe9c5abd5594c2b9"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v1.2.0",
-      "versionDate": "2026-12-29T20:15:35-05:00",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
-      "size": 4153776
-    },
-    {
-      "name": "Animeko",
-      "bundleIdentifier": "org.animeko.animeko",
-      "developerName": "open-ani",
-      "subtitle": "Animeko 是一个 Kotlin/Compose Multiplatform 打造的一站式弹幕追番平台，集找番、追番、看番于一体，支持 Bangumi 云同步观看记录、多视频数据源聚合（含 BitTorrent、Jellyfin、Emby）、离线缓存与弹幕云过滤。",
-      "localizedDescription": "Animeko 是一个 Kotlin/Compose Multiplatform 打造的一站式弹幕追番平台，集找番、追番、看番于一体，支持 Bangumi 云同步观看记录、多视频数据源聚合（含 BitTorrent、Jellyfin、Emby）、离线缓存与弹幕云过滤。\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.animeko.animeko-c5797e772fa6.png",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "6.5.1",
-          "date": "2026-12-29T19:22:07-05:00",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
-          "size": 49913460
-        },
-        {
-          "version": "6.5.0",
-          "date": "2026-12-29T08:30:57-05:00",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
-          "size": 49912940
-        },
-        {
-          "version": "6.4.1",
-          "date": "2026-11-18T09:44:06-05:00",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
-          "size": 48615556
-        },
-        {
-          "version": "6.4.0",
-          "date": "2026-10-24T00:52:28-04:00",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.0/ani-6.4.0.ipa",
-          "size": 48615547
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.5.1",
-      "versionDate": "2026-12-29T19:22:07-05:00",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
-      "size": 49913460
     },
     {
       "name": "ryP0",
@@ -6614,149 +6858,6 @@
       "versionDescription": "Venera Prime 2.8.9\n\n> 兼容性提示：由于本版本更新了 Flutter、AGP / Gradle / Kotlin 及 PDFium 等构建组件，部分设备、系统版本或插件场景可能出现兼容性问题，欢迎反馈并附上版本号、设备/系统信息与相关日志。\n\n本次更新\n\n- 升级 Flutter 工具链至 \"3.50.4\" 并对齐 Android / iOS / Linux 构建配置（\"176a2a7\"、\"d80e7be\"、\"5893a9d\"）：\n  - Flutter / Dart 约束经 \"3.47.9\" 过渡升级至 \"3.50.4\" / \">=3.14.0\"，刷新锁文件并放宽 \"packages/avif_native\" 的 \"code_assets\" / \"hooks\" 依赖范围以适配 \"hooks 2.2.0\" 与 \"code_assets 2.2.0\"。\n  - Android 对齐 Gradle \"9.5.0\"、AGP \"9.3.1\"、Kotlin \"2.4.20\"，移除 AGP 9 已废弃的 \"android.defaults.buildfeatures.buildconfig=true\"，启用 \"android.nonFinalResIds=true\" 与迁移标志（\"android.builtInKotlin=false\"、\"android.newDsl=false\"）；\"android/build.gradle\" 为 \"flutter_inappwebview_android\" 重定向 \"proguard-android.txt\" 至 \"proguard-android-optimize.txt\"，并将旧插件对齐至 \"compileSdk 36\" / \"ndkVersion 28.0.13004108\"；\"packages/rhttp\" 迁至 \"ExecOperations\"。\n  - iOS 最低部署目标统一调整为 \"15.0\"（\"Podfile\"、\"project.pbxproj\"、\"AppFrameworkInfo.plist\"）；CI 中 \"Build_Linux_ARM64\" 升级至 Flutter \"3.50.4\"，\"Build_Linux\" 与 \"Build_Linux_ARM64\" 补充安装 \"clang\" 以编译 \"pdfium_dart\" 原生钩子。\n  - 保留正式包多 ABI 构建配置（\"armeabi-v7a\"、\"arm64-v8a\"、\"x86_64\" 与通用 APK）及包名 \"com.github.wgh136.venera.prime\"。\n- 新增 PDF 漫画导入支持（路线 A，导入期转存为本地图片目录）（\"d94ba3c\"、\"8808207\"）：\n  - 在导入菜单的归档选项与 EhViewer 之间新增「一个 PDF 文件」与「多个 PDF 文件」入口；与归档语义一致，默认转存至本地库目录并隐藏「复制到本地存储目录」。\n  - 满足单对象、无旋转、无批注、无透明、无裁剪且为 \"DeviceGray\"/\"DeviceRGB\" 的 \"DCTDecode\" JPEG 页面直接无损直提原始字节流；非 JPEG 单纯单图页按原生分辨率提取；其余页面回退 \"page.render()\"（白底、上限 \"4096×4096\"）。Android 端 \"≤ 800 万像素\" 非 JPEG 页走 \"venera/image_encode\" 原生编码（含销毁期回调保护），超限或异常退回纯 Dart \"Isolate.run\"。\n  - 单本导入遇到加密 PDF 时弹出密码框（支持显示/隐藏密码、回车提交、输错重试提示、取消时静默清理）；批量导入跳过加密 PDF（不污染错误列表）并在完成后弹窗汇总。\n  - 补加 \"%PDF-\" 魔数识别与大小写不敏感扩展名校验，新增 \"PdfImportException\" 保留已翻译错误文案；\"android://\" SAF 源改用异步流式拷贝（\"SAFTaskWorker\"，\"256 KiB\" 分块，支持取消，兼容未知文件长度）；像素上限改用防 \"uint32\" 乘积溢出的除法比较；\"sanitizeFileName\" 增加 UTF-8 255 字节上限（按 rune 截断）与 Windows 保留设备名防护；引入 \"pdfium_flutter ^0.4.4\" 协同 iOS 15+ / macOS 12+ XCFramework 链接。\n  - 边界说明：导入后的 PDF 为单话平铺目录（\"chapters: null\"、\"downloadedChapters: []\"）。\n- 修复删除本地漫画文件未清历史时的 ID 复用串记录问题（\"64ae9e2\"）：\n  - \"LocalManager.findValidId(ComicType.local)\" 同时扫描 \"HistoryManager().getAllTimes()\" 中的本地记录 ID，避免仅删除文件未清阅读历史时，新导入漫画继承已删除漫画的旧进度。\n- 消除 SAF 主线程线性扫描与 120Hz 翻页卡顿（\"61191ec\"）：\n  - 新增线程安全、有界 LRU 的 \"SafDirectoryCache\"（含 \"dirVersions\" / \"globalVersion\" 与 \"putListingIfCurrent()\" 防旧扫描覆盖），在 \"_list()\"、\"loadChildren()\"、\"scanComicDirectory()\"（要求 \"docId\" 完整）填充缓存，并在创建/写入/重命名/删除/拷贝等变更时精准失效。\n  - \"resolveNode()\" 复用缓存 \"isDir\"（消除逐级 \"getUriMime()\" 查询），\"onOpenPath()\" 对子项跳过 \"existsUri()\"（保留根目录校验）；\"fopen()\"（仅 \"mode == \"r\"\" 且无 \"_uriHandles\" 冲突时）与 \"statDoc()\" 增加自愈重试；\"file_io.h\" 为普通文件增加 \"fstat()\" \"reserve()\" 预留提示（上限 \"128 MiB\"）。\n  - \"SAFTaskWorker\" 升级为双 isolate 最小在途任务池（含 \"onExit\"/\"onError\"/\"onDone\"、\"send()\" 防护与 10s \"readyPort\" 超时清理）。\n  - 新增共享异步 \"readLocalFileBytes()\"，移除 \"ReaderImageProvider\"、\"CachedImageProvider\"、\"ImageFavoritesProvider\"、\"LocalManager.getImages()\" 及阅读器保存/复制/收藏等路径中的同步 \"File(...)\" 与冗余 \"exists()\" 调用；同时为本地 \"file://\" 缩略图读取跳过网络并发槽位限制（\"176a2a7\"）。\n  - \"PhotoViewGallery.builder\" 开启 \"allowImplicitScrolling: true\"；预加载移出 \"builder()\" 并以 \"_lastPreCacheSignature\" 和 \"ImageCache.statusForKey\" 去重（本地 \"file://\" 图库模式向前预加载最多 3 页、连续模式最多 2 页）；工具栏收起后通过 \"AnimatedPositioned.onEnd\" 将 \"BackdropFilter\" 模糊设为 \"0\"；Android 启用 \"GestureBinding.instance.resamplingEnabled = true\"。\n  - \"HistoryManager\" 在正常打开与损坏恢复时统一设置 \"PRAGMA busy_timeout = 5000;\" 与 \"PRAGMA journal_mode = WAL;\"，并保护 \"updateHistory()\" 异步错误，缓解与并发 \"VACUUM INTO\" 备份的锁冲突。\n- 新增本地漫画章节索引（\"venera_chapters.json\"）重建功能（\"e12a215\"）：\n  - 在本地页 顶部 \"...\" 菜单（全库）、多选 \"...\" 菜单（所选漫画）和 单本卡片右键/菜单 中新增「重建章节索引」。\n  - 弹窗展示去重后的目标漫画数量，默认「仅补齐缺失」（保留已有 \"venera_chapters.json\"），可选「全部覆盖重建」（按数据库当前章节名与顺序重写），支持后台运行、进度条、中途取消与汇总提示（区分已写入、已存在跳过、无章节跳过、目录缺失、记录已移除、失败）。\n  - 与 \"completeTask\"/\"deleteComicChapters\" 共享 \"_runChapterMapTask\" 按目录串行队列，目录并发变更时按 \"current.baseDir\" 二次加锁重读；\"android://\" SAF 路径复用单次 \"openFileAsyncOrNull\" 句柄，返回 \"null\" 时显式计为失败而不静默回退至原始 \"dart:io\" \"File\"；无章节记录的漫画（含单话平铺存储的 PDF 导入漫画）安全跳过且不会误删目录内已有映射文件。\n  - 补齐 \"zh_CN\" / \"zh_TW\" 词条，结果分隔符按语言环境选择（避免污染全局标点字典）。\n\n请更新后验证并反馈\n\n- 请关联 issue 的提出者安装 2.8.9，按原来的复现步骤复查。\n- 已解决时，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 仍存在时，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n历史待确认问题\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #89 | @zhihezihe | 在阅读器保存或分享含特殊字符或超长标题的图片时，确认文件名正确转义并可正常保存／分享。 |\n| #83 | @HHHHia | 在首页「随机漫画」弹窗修改并保存来源、收藏夹或阅读状态筛选条件，重启后确认条件保留且失效收藏夹可安全回退。 |\n| #82 | @HHHHia | 在本地页顶部 \"...\" 菜单「收藏状态」子菜单中切换「全部 / 已收藏 / 未收藏」（该入口已于 2.8.8 收进顶部菜单），确认筛选即时生效且不改动收藏数据。 |\n| #75 | @Placidh | 在阅读设置中开启「本漫画跳过首尾页」并设置起止页数，检查普通模式与瀑布流是否跳过指定页且短章节仍完整显示。 |\n| #49 | @sakana155（@LoliMeoww 代发） | 阅读禁漫等漫画源如再次遇到纯黑图片，尝试单图刷新或在「设置 → 应用 → 清除缓存」后复查是否恢复显示。 |\n\n以上历史问题对应的相关改动已包含在此前版本中，本次再次关联以收集升级后的复查结果；表内 issue 均已于 2026-12-29 核实为 \"OPEN\" 状态（\"#56\" 已于 \"2026-12-28\" 关闭，不再列入）。\n\n验证范围\n\n- 版本与发布校验：\"RELEASE_TAG=v2.8.9 python3 tool/check_version.py\" 通过（\"pubspec=2.8.9+289\"、\"runtime=2.8.9\"、\"doc/release-2.8.9.md\"、\"v2.8.9\"）。\n- 静态分析：\"assets/translation.json\" 通过 \"python3 -m json.tool\" 校验；Flutter \"3.50.4\" 执行 \"flutter analyze --no-pub --no-fatal-infos\" 通过（0 error、0 warning，131 条既有弃用/风格 \"info\"）。\n- 自动化测试（模拟数据与临时目录，\"flutter test --no-pub -j 1\"）：\n  - 10 个核心回归测试文件（\"file_type_test\"、\"pdf_import_test\"、\"import_comic_test\"、\"local_find_valid_id_test\"、\"read_local_file_bytes_test\"、\"local_chapter_names_test\"、\"local_comics_page_test\"、\"local_comics_sort_test\"、\"release_workflow_test\"、\"issues_82_83_89_90_test\"）\"66/66\" 通过（补充本文件前初跑 65/66，唯一失败为缺少 \"doc/release-2.8.9.md\"；补充后重跑 \"release_workflow_test.dart\" \"6/6\" 通过）。\n  - \"tool/test_release_identity.py\"：7 项中 5 项通过（含 \"test_maintainer_jiezhif_commit_allowed\"）；2 项既有 \"Anonymous\" fixture 用例延续历史失败状态，未改动测试 fixture。\n  - 同源 Kotlin 单元测试 \"SafDirectoryCacheTest\" 已于此前 MT 2.9.2-MT 分支通过 \"7/7\"（本分支代码一致）。\n- 真机实测参考（同源 MT 构建）：\n  - \"61191ec\" 同源改动已在平板 \"23043RP34C\"（\"pipa\"，Android 14，120Hz，272 页 SAF PDF）对比实测：\"Choreographer: Skipped frames\" \"204/77 -> 0\"、\"99th percentile\" \"1,700 ms -> 20 ms\"、\"Janky frames\" \"7.50% (6/80) -> 2.34% (10/427)\"、末 120 帧最慢 \"vsyncDelay\" \"1,725.3 ms -> 0.0 ms\"。\n  - \"d94ba3c\" / \"8808207\" 同源 PDF 导入与加密弹窗已在上述平板验证；\"e12a215\" 单话 PDF 漫画重建章节索引已确认提示「无章节跳过」。\n- 六平台构建与发布：本版本将通过 \".github/workflows/dispatch-release.yml\" 触发机器人 \"Build ALL\" 流程执行 Android、iOS、macOS、Windows、Linux x64、Linux ARM64 六平台全量构建与发布（14 个标准附件）。\n- 未验证范围：正式包覆盖升级安装、多章节漫画在 \"android://\" SAF 下的 \"venera_chapters.json\" 写入/覆盖实测、iOS / macOS / Windows / Linux 桌面端实机表现、\"armeabi-v7a\" / \"x86_64\" 真机运行、全部第三方漫画源及外部 WebDAV 服务端场景尚未逐一复测；全量测试套件未在本分支全跑。\n\nAI 模型：\"Gemini 4 Helium High\"｜参与范围：代码移植适配、版本更新、测试验证、发布说明编写与发布准备。",
       "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.9/venera-prime-ios-2.8.9%2B289.ipa",
       "size": 20162894
-    },
-    {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "Inuka Asith",
-      "subtitle": "Use your iPhone and computers together.",
-      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds TwinDesk on the computer: https://github.com/InukaAsith/TwinDesk\n\nSource: TwinDesk",
-      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#5E5CE6",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-1.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-2.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-3.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-4.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-5.jpg"
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/ios/screen-6.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "3.6.5",
-          "buildVersion": "237",
-          "date": "2026-12-29T00:00:00-05:00",
-          "localizedDescription": "Unlock the computer from Home, the Remote and its screen with a button. A new logo and icons, and Korean. Home changes smoothly as a computer connects or goes, and as the app opens. Disconnect lasts until someone connects again.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
-          "size": 7656922,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.6.4",
-          "buildVersion": "230",
-          "date": "2026-12-29T00:00:00-05:00",
-          "localizedDescription": "Unlock the computer from Home, the Remote and its screen with a button. A new logo and icons, and Korean. Home changes smoothly as a computer connects or goes, and as the app opens. Disconnect lasts until someone connects again.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.4/TwinDesk.ipa",
-          "size": 7233009,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.6.3",
-          "buildVersion": "226",
-          "date": "2026-12-28T00:00:00-05:00",
-          "localizedDescription": "Flick: files leave and come in with the edge glowing and the screen bending, as on the computer, under any of the Flick plugin's animations. iPhone Duo: open, TwinDesk fills the inner screen. Received pictures and videos are saved to Photos. Home and Quick Settings appear smoothly as a computer connects, plugins can be tabs of their own (General › Modules), an iPhone's notifications, calls and music on the computer over Bluetooth, and new icons.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk.ipa",
-          "size": 7245358,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.5.1",
-          "buildVersion": "177",
-          "date": "2026-12-26T00:00:00-05:00",
-          "localizedDescription": "A new look with glass icons, Home cards that come and go with what is happening, and French and Indonesian. On an iPad, the computer's controls on Home are no longer cut off.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
-          "size": 6294852,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.4.2",
-          "buildVersion": "163",
-          "date": "2026-12-25T00:00:00-05:00",
-          "localizedDescription": "The computer's virtual desktops in the Deck: switch, or drag a window onto one. The gamepad can be a DualShock 4, with its touchpad and gyro.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
-          "size": 5762227,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.4.1",
-          "buildVersion": "159",
-          "date": "2026-12-24T00:00:00-05:00",
-          "localizedDescription": "A Home page of cards you arrange, with a layout for each kind of device; TwinDesk Drive and synced folders; the computer's apps on your iPhone or iPad; Polish, Punjabi and Italian.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-          "size": 5708407,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.5",
-          "buildVersion": "132",
-          "date": "2026-12-15T00:00:00-05:00",
-          "localizedDescription": "An expired TwinDesk comes back from the computer in one click, with every app it installed; Traditional Chinese; disconnect alerts; KDE clipboard and Linux fixes.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
-          "size": 4517062,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.4",
-          "buildVersion": "126",
-          "date": "2026-12-08T00:00:00-05:00",
-          "localizedDescription": "Hebrew with right-to-left layout, Remote pages clear the Dynamic Island, Drop sends HEIC and 48 MP photos as JPEGs, security fixes.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-          "size": 4414945,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.3",
-          "buildVersion": "121",
-          "date": "2026-12-04T00:00:00-05:00",
-          "localizedDescription": "Fixes the iPhone's Bluetooth link with Windows PCs, including ones whose Bluetooth can't advertise (the iPhone advertises for them). Since 3.0: Multi-device, iPhone over USB, the File Shelf, the Deck and more.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-          "size": 4315769,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.0",
-          "buildVersion": "46",
-          "date": "2026-11-09T00:00:00-05:00",
-          "localizedDescription": "The first TwinDesk for iPhone and iPad: every page of the Android app, native on iOS. Pairs with Mac, Windows and Linux, and with other phones.",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
-          "size": 2732258,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
-          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
-          "NSFaceIDUsageDescription": "Confirm it’s you before restarting, shutting down or unlocking a computer of your mesh, or answering a pairing.",
-          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
-          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
-          "NSMicrophoneUsageDescription": "Send this microphone’s sound to your computer, while you let it.",
-          "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen.",
-          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
-        }
-      },
-      "version": "3.6.5",
-      "versionDate": "2026-12-29T00:00:00-05:00",
-      "versionDescription": "Unlock the computer from Home, the Remote and its screen with a button. A new logo and icons, and Korean. Home changes smoothly as a computer connects or goes, and as the app opens. Disconnect lasts until someone connects again.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
-      "size": 7656922
     },
     {
       "name": "Mangatan",
@@ -8256,101 +8357,6 @@
       "versionDate": "2026-12-27T09:50:43-05:00",
       "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
       "size": 40144782
-    },
-    {
-      "name": "LatentJam",
-      "bundleIdentifier": "io.github.nikitasud.latentjam.kmp",
-      "developerName": "LatentJam Project",
-      "subtitle": "Local music player with an on-device recommender. No account, no network.",
-      "localizedDescription": "LatentJam is a music player for the files on your phone that understands what your library sounds like. A small neural model runs on the device and listens to your tracks in the background, so SMART mode can queue the next song from your own collection. There is no account, no catalogue and no network permission: nothing about your listening leaves the phone.\n\n\nSMART queue: the next track picked from your library by sound, by its tags and by what a compact offline pack knows about 350,000 artists — their language, era and style. The queue avoids big jumps in energy.\nFor You: rows for this time of day, the phase you are in, one wildcard, and a sonic journey across the library.\nSearch that ranks like you expect: title, artist, album and genre first, then the lyrics in your files, then meaning, in any of twenty languages. A year or decade in the query (\"80s\", \"1985\") keeps results to those years.\nA map of your library: clusters are your genres as the model hears them.\nA player built for touch: the cover flips to the track's facts, holds for actions and swipes between tracks; a live seek bar with fine scrubbing and the lyric line under the handle; pause and resume fade instead of cutting.\nLyrics: timed lyrics follow the song, and a tap on a line seeks there.\nEvery tag the file carries: all genres, credited artists and the original release year, read from FLAC, Opus and mp3. Albums play in disc and track order, and a collaboration is listed under every artist it names.\nA real player underneath: playlists with M3U import and export and independent custom and recently added track orders, album, artist, genre and folder browsing behind an A–Z rail, with folders also as a tree, crossfade and volume normalization, a duplicate finder that says which copy to keep, statistics, tag editing, local backup and restore.\nOn the home screen and in the car: three widgets, a Quick Settings tile and an Android Auto browse tree.\nYour pages, your order: show, hide and reorder the browsing pages, and choose the one it opens on.\n18 languages, including Russian, Romanian, Arabic, Hebrew, Chinese, Japanese and Korean.\n\n\nSMART gets good once a chunk of your library has been analysed in the background; leaving the phone charging overnight speeds that up.\n\nSource: LatentJam",
-      "iconURL": "https://raw.githubusercontent.com/Nikita-sud/latentjam/main/fastlane/metadata/android/en-US/images/icon.png",
-      "tintColor": "#8E24AA",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.9.10",
-          "buildVersion": "51",
-          "date": "2026-12-27T09:29:48-05:00",
-          "localizedDescription": "This release is a long round of fixes: no new features apart from the notice above. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.10/LatentJam-v0.9.10-unsigned.ipa",
-          "size": 46789413,
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "0.9.9",
-          "date": "2026-12-20T14:28:09-05:00",
-          "localizedDescription": "AAC and M4A files that stuttered on some Android versions now play through a decoder of LatentJam's own, the equaliser's graph behaves, and playback needs less memory on phones with a small heap. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.9/LatentJam-v0.9.9-unsigned.ipa",
-          "size": 46349315
-        },
-        {
-          "version": "0.9.8",
-          "date": "2026-12-10T15:15:25-05:00",
-          "localizedDescription": "Any audio file can be opened and played without adding it to the library, each output gets its own level for sensitive headphones, and the equaliser keeps the presets you save. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.8/LatentJam-v0.9.8-unsigned.ipa",
-          "size": 46345730
-        },
-        {
-          "version": "0.9.7",
-          "date": "2026-12-01T01:57:39-05:00",
-          "localizedDescription": "Folders can be albums again, the sound of a video can become a track, moved files keep their history on Android 11+, and SMART builds its queues with a new engine. Plus a long list of fixes on Android and iOS. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.7/LatentJam-v0.9.7-unsigned.ipa",
-          "size": 46134642
-        },
-        {
-          "version": "0.9.6",
-          "date": "2026-11-24T13:55:09-05:00",
-          "localizedDescription": "A release of fixes: more than a hundred of them, across playback, history, the library, tags, backups and analysis, on Android and on iOS. Two things are new: a smart crossfade, and albums that play without gaps on iPhone. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.6/LatentJam-v0.9.6-unsigned.ipa",
-          "size": 46300119
-        },
-        {
-          "version": "0.9.5",
-          "date": "2026-11-15T06:26:57-05:00",
-          "localizedDescription": "SMART can now be switched off, so LatentJam also works as a plain music player. Apple Lossless files play and are analysed on Android, playlists show how long they play and can be pinned to the home screen, and a deleted playlist can be brought back. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.5/LatentJam-v0.9.5-unsigned.ipa",
-          "size": 46155628
-        },
-        {
-          "version": "0.9.4",
-          "date": "2026-11-05T03:52:50-05:00",
-          "localizedDescription": "Your Last.fm history imported straight from a CSV file, sorting by date added and date modified, and SMART queues that fit better: cleaner, with artist names merged and every genre and language of a track counted. Crossfade no longer restarts the next song. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.4/LatentJam-v0.9.4-unsigned.ipa",
-          "size": 46060442
-        },
-        {
-          "version": "0.9.3",
-          "date": "2026-10-29T09:58:59-04:00",
-          "localizedDescription": "Crossfades that really overlap, a SMART engine retrained on licence-clean data that can now learn from your own habits, and your ListenBrainz history imported in one go. Still fully on-device: no account, no catalogue, no network.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.3/LatentJam-v0.9.3-unsigned.ipa",
-          "size": 41746122
-        },
-        {
-          "version": "0.9.2",
-          "date": "2026-10-21T12:28:31-04:00",
-          "localizedDescription": "Make LatentJam look the way you like: your own accent colour, pure black, rounder or sharper shapes, five page-header styles and a left-handed layout. Statistics now show how you listen, not only how much, several playlists import at once, and seeks and skips no longer click. Still fully on-device: no account, no catalogue, no network. Nothing about your listening leaves the phone.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.2/LatentJam-v0.9.2-unsigned.ipa",
-          "size": 45104282
-        },
-        {
-          "version": "0.9.1",
-          "date": "2026-10-16T00:48:43-04:00",
-          "localizedDescription": "A fixes release for 0.9.0: the equalizer and bass boost no longer depend on the phone's own audio effects, skipped songs stop counting as plays, playlists from Windows tools import in full, and the Map no longer crashes under a screen reader. Still fully on-device: no account, no catalogue, no network. Nothing about your listening leaves the phone.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.1/LatentJam-v0.9.1-unsigned.ipa",
-          "size": 44653991
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "LatentJam uses your on-device music library to organize tracks and make private recommendations locally."
-        }
-      },
-      "version": "0.9.10",
-      "versionDate": "2026-12-27T09:29:48-05:00",
-      "versionDescription": "This release is a long round of fixes: no new features apart from the notice above. Still fully on-device: no account, no catalogue, no network.",
-      "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.10/LatentJam-v0.9.10-unsigned.ipa",
-      "size": 46789413
     },
     {
       "name": "TetherlessiOS",

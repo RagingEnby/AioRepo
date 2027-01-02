@@ -1,12 +1,125 @@
 {
   "name": "RagingEnby's AIO Source++",
   "identifier": "dev.ragingenby.aiorepo.spam",
-  "subtitle": "[1/1/27 18:18] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
+  "subtitle": "[1/2/27 00:01] RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "description": "RagingEnby's AIO Source but with ONLY spam apps (99% Nabzclan slop)",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
   "apps": [
+    {
+      "name": "DtdSounds",
+      "bundleIdentifier": "com.dtd.aroundu",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
+      "versions": [
+        {
+          "version": "2.7.2",
+          "date": "2027-01-02T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/DtdSounds_2.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 158883549
+        },
+        {
+          "version": "2.7.1",
+          "date": "2026-12-31T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/DtdSounds_2.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 158473389
+        },
+        {
+          "version": "2.7",
+          "date": "2026-12-25T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/DtdSounds_2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 189528596
+        },
+        {
+          "version": "2.6",
+          "date": "2026-10-24T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/DtdSounds_2.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 188431708
+        },
+        {
+          "version": "2.5",
+          "date": "2026-09-13T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-09-2026/DtdSounds_2.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 188346530
+        },
+        {
+          "version": "2.4.6",
+          "date": "2026-08-16T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-08-2026/DtdSounds_2.4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 191142897
+        },
+        {
+          "version": "2.4.5",
+          "date": "2025-12-14T00:00:00-05:00",
+          "localizedDescription": "Injected with Premium",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2025/DtdSounds_2.4.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 184592077
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.7.2",
+      "versionDate": "2027-01-02T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/DtdSounds_2.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 158883549
+    },
+    {
+      "name": "SwiftyCompiler",
+      "bundleIdentifier": "com.hassantaleb.SwiftCompiler",
+      "developerName": "Unknown",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png",
+      "versions": [
+        {
+          "version": "10.0",
+          "date": "2027-01-02T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SwiftyCompiler_10.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 80638417
+        },
+        {
+          "version": "9.19",
+          "date": "2026-05-11T00:00:00-04:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 32575445
+        },
+        {
+          "version": "9.18",
+          "date": "2025-11-17T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2025/SwiftyCompiler_9.18_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 32345726
+        },
+        {
+          "version": "9.17",
+          "date": "2025-11-11T00:00:00-05:00",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-11-2025/SwiftyCompiler_9.17_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 32328816
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "10.0",
+      "versionDate": "2027-01-02T00:00:00-05:00",
+      "versionDescription": "Injected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SwiftyCompiler_10.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "size": 80638417
+    },
     {
       "name": "FitnessAI",
       "bundleIdentifier": "com.jakemor.firness-ai",
@@ -16,7 +129,7 @@
       "versions": [
         {
           "version": "26.3",
-          "date": "2027-01-01T18:18:11-05:00",
+          "date": "2027-01-02T00:00:00-05:00",
           "localizedDescription": "Injected with Subscription Unlocked",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/FitnessAI_26.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
           "size": 126129341
@@ -90,7 +203,7 @@
         "privacy": {}
       },
       "version": "26.3",
-      "versionDate": "2027-01-01T18:18:11-05:00",
+      "versionDate": "2027-01-02T00:00:00-05:00",
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/FitnessAI_26.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 126129341
@@ -104,7 +217,7 @@
       "versions": [
         {
           "version": "6.36",
-          "date": "2027-01-01T18:18:11-05:00",
+          "date": "2027-01-02T00:00:00-05:00",
           "localizedDescription": "Injected with Pro",
           "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SnapEdit_6.36_Pro_%40thisismanpreets_apptesters.org.ipa",
           "size": 111196782
@@ -178,7 +291,7 @@
         "privacy": {}
       },
       "version": "6.36",
-      "versionDate": "2027-01-01T18:18:11-05:00",
+      "versionDate": "2027-01-02T00:00:00-05:00",
       "versionDescription": "Injected with Pro",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SnapEdit_6.36_Pro_%40thisismanpreets_apptesters.org.ipa",
       "size": 111196782
@@ -195,7 +308,7 @@
       "versions": [
         {
           "version": "0.39.2",
-          "date": "2027-01-01T18:18:11-05:00",
+          "date": "2027-01-01T19:00:00-05:00",
           "localizedDescription": "This uses version 0.39.2 of OpenTubeX.",
           "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.39.2-ios.ipa",
           "size": 59508602
@@ -206,7 +319,7 @@
         "privacy": {}
       },
       "version": "0.39.2",
-      "versionDate": "2027-01-01T18:18:11-05:00",
+      "versionDate": "2027-01-01T19:00:00-05:00",
       "versionDescription": "This uses version 0.39.2 of OpenTubeX.",
       "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.39.2-ios.ipa",
       "size": 59508602
@@ -693,66 +806,6 @@
       "versionDescription": "Injected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/GrowMe_1.5.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "size": 184750780
-    },
-    {
-      "name": "DtdSounds",
-      "bundleIdentifier": "com.dtd.aroundu",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
-      "versions": [
-        {
-          "version": "2.7.1",
-          "date": "2026-12-31T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/DtdSounds_2.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 158473389
-        },
-        {
-          "version": "2.7",
-          "date": "2026-12-25T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/DtdSounds_2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 189528596
-        },
-        {
-          "version": "2.6",
-          "date": "2026-10-24T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/DtdSounds_2.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 188431708
-        },
-        {
-          "version": "2.5",
-          "date": "2026-09-13T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-09-2026/DtdSounds_2.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 188346530
-        },
-        {
-          "version": "2.4.6",
-          "date": "2026-08-16T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-08-2026/DtdSounds_2.4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 191142897
-        },
-        {
-          "version": "2.4.5",
-          "date": "2025-12-14T00:00:00-05:00",
-          "localizedDescription": "Injected with Premium",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2025/DtdSounds_2.4.5_Premium_%40thisismanpreets_apptesters.org.ipa",
-          "size": 184592077
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.7.1",
-      "versionDate": "2026-12-31T00:00:00-05:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/DtdSounds_2.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 158473389
     },
     {
       "name": "VlogNow",
@@ -49804,45 +49857,6 @@
       "size": 169926344
     },
     {
-      "name": "SwiftyCompiler",
-      "bundleIdentifier": "com.hassantaleb.SwiftCompiler",
-      "developerName": "Unknown",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nSource: AppTesters IPA Repo",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png",
-      "versions": [
-        {
-          "version": "9.19",
-          "date": "2026-05-11T00:00:00-04:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 32575445
-        },
-        {
-          "version": "9.18",
-          "date": "2025-11-17T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2025/SwiftyCompiler_9.18_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 32345726
-        },
-        {
-          "version": "9.17",
-          "date": "2025-11-11T00:00:00-05:00",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-11-2025/SwiftyCompiler_9.17_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 32328816
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "9.19",
-      "versionDate": "2026-05-11T00:00:00-04:00",
-      "versionDescription": "Injected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "size": 32575445
-    },
-    {
       "name": "Soundmap",
       "bundleIdentifier": "app.mmap.mobile",
       "developerName": "Unknown",
@@ -63078,6 +63092,32 @@
       "versionDescription": "This is not working. I'm uploading this version for archival purposes. Note: Initially this will work upon the first login after installation with TrollStore. However after restarting, it will start checking the App ID used for the purchase and close itself. I believe there's no way to bypass this..\nLast updated: 01-06-2024\nStatus: ❌",
       "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-17-2023/SpringForTwitter-4.3.1.ipa",
       "size": 39469083
+    },
+    {
+      "name": "TikWipe",
+      "bundleIdentifier": "com.tikwipe.tikwipe",
+      "developerName": "DPixel",
+      "localizedDescription": "Injected with Satella. TikTok video downloader (not photos). Click purchase at the end of the slideshow\nLast updated: 12-29-2022\nStatus: ⚠️\n\nSource: swaggyP36000 IPA Library",
+      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.tikwipe.tikwipe.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2022-12-29T00:00:00-05:00",
+          "localizedDescription": "Injected with Satella. TikTok video downloader (not photos). Click purchase at the end of the slideshow\nLast updated: 12-29-2022\nStatus: ⚠️",
+          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-29-2022/TikWipe-1.1.0.ipa",
+          "size": 7987560
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.0",
+      "versionDate": "2022-12-29T00:00:00-05:00",
+      "versionDescription": "Injected with Satella. TikTok video downloader (not photos). Click purchase at the end of the slideshow\nLast updated: 12-29-2022\nStatus: ⚠️",
+      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-29-2022/TikWipe-1.1.0.ipa",
+      "size": 7987560
     },
     {
       "name": "Violyn",

@@ -1,8 +1,8 @@
 {
   "name": "RagingEnby's AIO Source",
   "identifier": "dev.ragingenby.aiorepo",
-  "subtitle": "[1/1/27 18:18] Every single repo I could find, united.",
-  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 155 AltSources and combines them into one, beautiful, united repository.",
+  "subtitle": "[1/2/27 00:01] Every single repo I could find, united.",
+  "description": "I got really sick and tired of typing in a billion different repos. So this one repo scrapes 156 AltSources and combines them into one, beautiful, united repository.",
   "iconURL": "https://raw.githubusercontent.com/RagingEnby/RagingEnby/main/pfp.png",
   "website": "https://ragingenby.dev/",
   "patreonURL": "https://patreon.com/RagingEnby",
@@ -28,7 +28,7 @@
         {
           "version": "1.8.73",
           "buildVersion": "112",
-          "date": "2027-01-01T18:18:11-05:00",
+          "date": "2027-01-02T00:00:00-05:00",
           "localizedDescription": "• 换一套布局，换一个样子\n• 制作并分享自己的布局\n• 播放器更顺手\n• 发现页海报更清晰\n• B 站搜索可以筛选\n• 音乐、漫画与小说\n• 订阅和片源更好管理\n• 修复与数据保护\n\n• A New Look for Every Page\n• Make and Share Your Own Layout\n• A Calmer Player\n• Clearer Posters on Discover\n• Filters for Bilibili Search\n• Music, Comics and Novels\n• Tidier Subscriptions and Sources\n• Fixes and Safer Data",
           "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.73/Yingxia-1.8.73-ios.ipa",
           "size": 211861763,
@@ -87,10 +87,755 @@
         }
       },
       "version": "1.8.73",
-      "versionDate": "2027-01-01T18:18:11-05:00",
+      "versionDate": "2027-01-02T00:00:00-05:00",
       "versionDescription": "• 换一套布局，换一个样子\n• 制作并分享自己的布局\n• 播放器更顺手\n• 发现页海报更清晰\n• B 站搜索可以筛选\n• 音乐、漫画与小说\n• 订阅和片源更好管理\n• 修复与数据保护\n\n• A New Look for Every Page\n• Make and Share Your Own Layout\n• A Calmer Player\n• Clearer Posters on Discover\n• Filters for Bilibili Search\n• Music, Comics and Novels\n• Tidier Subscriptions and Sources\n• Fixes and Safer Data",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.73/Yingxia-1.8.73-ios.ipa",
       "size": 211861763
+    },
+    {
+      "name": "Shirox",
+      "bundleIdentifier": "com.shirox.app",
+      "developerName": "xibrox",
+      "subtitle": "Personal anime library manager for iOS",
+      "localizedDescription": "Shirox is a free, source-available personal anime library manager for iOS 15+.\n\n• Organize your anime collection with community-built modules\n• AniList integration for library management and discovery\n• Continue Watching: pick up right where you left off\n• Picture-in-Picture and AirPlay support\n• Subtitle support\n\nSource: Shirox",
+      "iconURL": "https://raw.githubusercontent.com/xibrox/Shirox/main/Shirox/shirox-icon.icon/Assets/%E7%99%BD-shiro.png",
+      "tintColor": "#EF4444",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "134",
+          "date": "2027-01-02T00:00:00-05:00",
+          "localizedDescription": "Novels: the reader shows the pictures in a chapter, in their place in the text, while scrolling and while turning pages. Some modules leave pictures out, and their chapters still have none.\n\nPlayer: in the new player, pressing the middle of the picture pauses and plays, even with the controls hidden. If you prefer the buttons there as in the old player, turn on Play Buttons in the Middle in Settings > Player.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 28838458,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.5",
+          "buildVersion": "110",
+          "date": "2026-08-30T00:00:00-04:00",
+          "localizedDescription": "Casting holds a whole movie now. Chromecast and AirPlay sessions no longer drop partway through, seeking on a cast works, encrypted and fMP4 streams play to the end, and header-authenticated streams no longer land on a black screen. Skipping an episode or switching quality goes to the TV instead of the handset, and the lock screen controls follow whatever is actually playing.\n\nStreams that used to quietly never load are now detected and offer a retry instead of stalling on a spinner or a black frame. The player no longer silently refuses to open after you pick a source, and it only forces landscape when Force Landscape is on. Tap the poster on any detail screen to open it full-size with pinch zoom, and long-press a title to copy it.\n\nPlus a wide bug audit: crashes in the Home carousel and the manga reader, manga chapters that finished downloading with pages missing, a reading position lost when the app is swiped away, episodes advancing twice after a quality switch, batch downloads and next-season lookups that could hang on some modules, silent failures when deleting or liking a post, pull-to-refresh on Browse, empty episode lists, subtitles using a tab before cue settings, AniList notifications that read just Activity instead of naming who liked or replied, forum notifications that showed no text at all and now name the thread and open it on AniList, and access tokens written into the exported log file.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9460825,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.4",
+          "buildVersion": "109",
+          "date": "2026-08-29T00:00:00-04:00",
+          "localizedDescription": "Rebuild of 1.0.3 submitted for TestFlight review.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9370894,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.3",
+          "buildVersion": "108",
+          "date": "2026-07-15T00:00:00-04:00",
+          "localizedDescription": "Stability improvements and bug fixes.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9355756,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.2",
+          "buildVersion": "107",
+          "date": "2026-07-13T00:00:00-04:00",
+          "localizedDescription": "Long-press the Shirox icon on your Home Screen for instant shortcuts. Jump straight to Search, Downloads, or Library — the app opens right onto the tab you picked, whether it was already running or fully closed. The shortcut icons match the tab bar, so it's a fast way into whatever you use most.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9295044,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.5",
+          "buildVersion": "104",
+          "date": "2026-07-09T00:00:00-04:00",
+          "localizedDescription": "Download manga chapters for offline reading — grab a single chapter with one tap, or flip on selection mode to download a whole range in one batch, right from the manga's detail screen. Every chapter row shows live download progress and a checkmark when it's done, and downloaded chapters read completely offline with pages loading straight from your device. The Downloads tab has a new Manga section grouped by source and title, so you can open a saved manga and read it fully offline. Also fixed: deleting a download now cleans up every file it leaves behind, removed downloads no longer redownload themselves after a relaunch, and downloaded episodes recover on their own after the app's been backgrounded.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9289241,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.4",
+          "buildVersion": "103",
+          "date": "2026-07-08T00:00:00-04:00",
+          "localizedDescription": "The player's options are native menus now — long-press for playback speed, quality, audio track, and source. Liquid Glass covers every control and the glass buttons are reliably tappable. AniList profiles are cached with a proper loading state and a graceful fallback when rate-limited, so they open fast instead of going blank, and the profile header now sits the avatar on the banner edge with your name and follow button beside it.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9212399,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.3",
+          "buildVersion": "102",
+          "date": "2026-07-07T00:00:00-04:00",
+          "localizedDescription": "Your Library now loads instantly from an on-device cache and keeps working offline. Edits you make without a connection — status, score, and episode or chapter progress — are queued and sync to AniList and MyAnimeList automatically once you're back online. Rate-limited requests retry with backoff instead of failing, the Anime | Manga switch no longer shows the wrong list, and manga chapters always sort in the right order.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9132843,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.2",
+          "buildVersion": "101",
+          "date": "2026-07-05T00:00:00-04:00",
+          "localizedDescription": "The video player controls get the iOS 26 Liquid Glass look — frosted, translucent buttons — with a thicker, easier-to-grab progress bar. New Liquid Glass Controls toggles in Settings switch the glass off for the player and reader independently. In the manga reader, auto-scroll is now a live speed slider that goes much faster, the play/pause button is always reachable, you can pinch to zoom in vertical mode, and pages load ahead of you so scrolling never stalls.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9151395,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "100",
+          "date": "2026-07-04T00:00:00-04:00",
+          "localizedDescription": "Manga now tracks itself. Each manga auto-matches to its AniList entry, and reading chapters updates your progress on AniList, MyAnimeList, and your on-device My Library. A new Anime | Manga switch in the Library tab shows your manga next to your anime, and you can relink a wrong match from the manga's detail screen.",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 9106413,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment"
+        ],
+        "privacy": {}
+      },
+      "version": "1.0.6",
+      "versionDate": "2027-01-02T00:00:00-05:00",
+      "versionDescription": "Novels: the reader shows the pictures in a chapter, in their place in the text, while scrolling and while turning pages. Some modules leave pictures out, and their chapters still have none.\n\nPlayer: in the new player, pressing the middle of the picture pauses and plays, even with the controls hidden. If you prefer the buttons there as in the old player, turn on Play Buttons in the Middle in Settings > Player.",
+      "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+      "size": 28838458
+    },
+    {
+      "name": "PokeMMO",
+      "bundleIdentifier": "eu.pokemmo.client",
+      "developerName": "PokeMMO",
+      "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.\n\nSource: PokeMMO",
+      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
+      "tintColor": "#73ACE2",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/c.b5d935d8.png"
+          },
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/b.3a233486.png"
+          },
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/d.4080dd9c.png"
+          },
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png"
+          },
+          {
+            "imageURL": "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "36729",
+          "date": "2027-01-01T22:16:29-05:00",
+          "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36729",
+          "size": 140917430
+        },
+        {
+          "version": "31249",
+          "date": "2025-12-24T21:25:32-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31249",
+          "size": 135387770,
+          "sha256": "ae0a09d95c8753c4f1cda9ae442aa9b425967197eb06fb4f990d463d01b30243"
+        },
+        {
+          "version": "31237",
+          "date": "2025-12-24T18:14:37-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31237",
+          "size": 135284931,
+          "sha256": "a59af7f408ca9992ca838a9eb6f639b3eb9766ff38efe323173a912b2d7348c5"
+        },
+        {
+          "version": "31230",
+          "date": "2025-12-24T16:44:41-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31230",
+          "size": 135300124,
+          "sha256": "66088d8de0e7f9fb5009dd932d737efffad716784595ea27b74431bcfbd4a3f7"
+        },
+        {
+          "version": "30989",
+          "date": "2025-12-01T21:03:33-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30989",
+          "size": 135806750,
+          "sha256": "801dcd1e1e3fadc02c9e9e69fd78d62fd38a956c87d8d7b553d892ae80597d01"
+        },
+        {
+          "version": "30987",
+          "date": "2025-12-01T18:38:10-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30987",
+          "size": 135815727,
+          "sha256": "746f3161a487e0ec5b0797c0f103845229ac393d253d025826554bf4eb2d1fb0"
+        },
+        {
+          "version": "30920",
+          "date": "2025-11-06T21:11:25-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30920",
+          "size": 135808526,
+          "sha256": "8108de39c12649755d758d9e5b4e4cfa42b3b2c428bab3526c2bce828fc04f07"
+        },
+        {
+          "version": "30836",
+          "date": "2025-11-04T16:56:32-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30836",
+          "size": 136251574,
+          "sha256": "39de5d9f2686cc6d8801e7a3424e46c46efdbd9cf4ca0ceea4dd9b677e708b77"
+        },
+        {
+          "version": "30807",
+          "date": "2025-11-02T16:09:02-05:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30807",
+          "size": 136262738,
+          "sha256": "c01995e0c5a33787beedfb93806341d68831529e3b6464f7c043ab8928678d8e"
+        },
+        {
+          "version": "30780",
+          "date": "2025-11-02T00:23:58-04:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30780",
+          "size": 135763398,
+          "sha256": "9ad0a3970f72ad15e37673bb29128d74a824d9fdfb95f77edb626b9a81302f2c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "36729",
+      "versionDate": "2027-01-01T22:16:29-05:00",
+      "versionDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
+      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36729",
+      "size": 140917430
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "GitHub project request: Predidit/Kazumi.",
+      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0f0216be7e0efe601478c4408ea138bcbfa08621",
+          "buildVersion": "20502",
+          "date": "2027-01-01T21:46:39-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0f0216be7e0efe601478c4408ea138bcbfa08621-65ef285c79ed.ipa",
+          "size": 31541369,
+          "sha256": "65ef285c79ed10f1f857f33f7cb97e68a22f190160ed479a17a2a395d0ff830a"
+        },
+        {
+          "version": "058c36227f8c4910a5c36492757ef75496cc1106",
+          "buildVersion": "20502",
+          "date": "2027-01-01T11:06:51-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-058c36227f8c4910a5c36492757ef75496cc1106-308f2e82ba6b.ipa",
+          "size": 31499030,
+          "sha256": "308f2e82ba6bf701a5a237d9c0aa3428e7e89759def8f1fe2fd6e9d41367b1c1"
+        },
+        {
+          "version": "f18564c556a38e06a5b98ca7115ba217b86db98b",
+          "buildVersion": "20502",
+          "date": "2027-01-01T08:03:54-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f18564c556a38e06a5b98ca7115ba217b86db98b-958fd8ed8595.ipa",
+          "size": 31534295,
+          "sha256": "958fd8ed8595d5548e76d59fe3c15771c24441f34c068e4728d071cbc6687e6e"
+        },
+        {
+          "version": "5ad81a9c21d60e3ad7034fdb866d303944b446c8",
+          "buildVersion": "20502",
+          "date": "2026-12-31T08:13:24-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5ad81a9c21d60e3ad7034fdb866d303944b446c8-24c002bf8cdd.ipa",
+          "size": 31499021,
+          "sha256": "24c002bf8cdd6def027754d7c5640396768a45c8cc864636897dbb77b78f5c68"
+        },
+        {
+          "version": "5e9db705a2b01950a4f22d8d8ae21c83bc64eb18",
+          "buildVersion": "20502",
+          "date": "2026-12-31T07:30:03-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5e9db705a2b01950a4f22d8d8ae21c83bc64eb18-9cfdfbcda26f.ipa",
+          "size": 31498904,
+          "sha256": "9cfdfbcda26fe5a31f229b286757725cb3292e82226167338a8301cc36331975"
+        },
+        {
+          "version": "f4983058f2d64d45eb07ec388dab75f16c26f248",
+          "buildVersion": "20502",
+          "date": "2026-12-31T07:16:30-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f4983058f2d64d45eb07ec388dab75f16c26f248-2a9d4d0112b7.ipa",
+          "size": 31508879,
+          "sha256": "2a9d4d0112b7a6808b2ad3a693930695d76a6eab6147aca57a38e08479b2eeb6"
+        },
+        {
+          "version": "1d82dcc8829d21fdd870b9caa304c214bec051de",
+          "buildVersion": "20502",
+          "date": "2026-12-31T07:06:44-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-1d82dcc8829d21fdd870b9caa304c214bec051de-f3ab48e5547b.ipa",
+          "size": 31508621,
+          "sha256": "f3ab48e5547ba759166cb5e0bebc60140503fb846725cc729bbf54ab231c8642"
+        },
+        {
+          "version": "3668051b9f7f198af6ff7215dba6de296fbfc4d8",
+          "buildVersion": "20502",
+          "date": "2026-12-31T06:32:57-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-3668051b9f7f198af6ff7215dba6de296fbfc4d8-0fc10b0426a9.ipa",
+          "size": 31512725,
+          "sha256": "0fc10b0426a9530826261335d3f142ecb46b0ec6c9cd2c9b282f1f59ab96387c"
+        },
+        {
+          "version": "57a0844122e8eb0d85bf8ea1544e8898e83fd88f",
+          "buildVersion": "20502",
+          "date": "2026-12-31T02:44:49-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57a0844122e8eb0d85bf8ea1544e8898e83fd88f-8567b043f71c.ipa",
+          "size": 31524573,
+          "sha256": "8567b043f71c41dd002b968031009f177a345921bfeb94a84b956acbb8f7ce26"
+        },
+        {
+          "version": "07920864ce87aee3f60b664c7c83d6c0437cc3d9",
+          "buildVersion": "20502",
+          "date": "2026-12-30T23:49:48-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-07920864ce87aee3f60b664c7c83d6c0437cc3d9-4e6f7efea8f6.ipa",
+          "size": 31517773,
+          "sha256": "4e6f7efea8f69aa6fc8c68605e9aa577b8d286ae58712d19992ade0b9c836179"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0f0216be7e0efe601478c4408ea138bcbfa08621",
+      "versionDate": "2027-01-01T21:46:39-05:00",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0f0216be7e0efe601478c4408ea138bcbfa08621-65ef285c79ed.ipa",
+      "size": 31541369
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#3B82F6",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
+          },
+          {
+            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1939",
+          "date": "2027-01-01T20:46:45-05:00",
+          "localizedDescription": "iCube nightly #1939 · unsigned iOS build",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1939.ipa",
+          "size": 146254551,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2027-01-01T20:46:45-05:00",
+      "versionDescription": "iCube nightly #1939 · unsigned iOS build",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1939.ipa",
+      "size": 146254551
+    },
+    {
+      "name": "ePhone",
+      "bundleIdentifier": "com.ephone.app",
+      "developerName": "ePhone-ios",
+      "subtitle": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
+      "localizedDescription": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ephone.app-3d8700d89426.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "v2.2.18-build.85",
+          "buildVersion": "85",
+          "date": "2027-01-01T20:01:26-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.18-build.85/ePhone-2.2.18-adhoc.ipa",
+          "size": 92584632,
+          "sha256": "591611a03494061f4ba34d9a42c2b3a2ab30852d2cc3704e4953998bfdf8731e"
+        },
+        {
+          "version": "v2.2.17-build.84",
+          "buildVersion": "84",
+          "date": "2027-01-01T16:50:23-05:00",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com.ephone.app/release-094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c.ipa",
+          "size": 89309049,
+          "sha256": "094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c"
+        },
+        {
+          "version": "v2.2.16-build.83",
+          "buildVersion": "83",
+          "date": "2027-01-01T16:06:25-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.16-build.83/ePhone-2.2.16-adhoc.ipa",
+          "size": 89289092,
+          "sha256": "d023414bdeddea6280a3e8bd2d424f5776234eb9f72cb9dc4611919bd273b168"
+        },
+        {
+          "version": "v2.2.15-build.82",
+          "buildVersion": "82",
+          "date": "2027-01-01T14:23:17-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
+          "size": 89284335,
+          "sha256": "cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb"
+        },
+        {
+          "version": "v2.2.14-build.81",
+          "buildVersion": "81",
+          "date": "2027-01-01T12:44:17-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.14-build.81/ePhone-2.2.14-adhoc.ipa",
+          "size": 89280758,
+          "sha256": "96c9fc3983c216d729faf1457e819b5f0e879b4456af9e0f6a2bf1724eb5adba"
+        },
+        {
+          "version": "v2.2.13-build.80",
+          "buildVersion": "80",
+          "date": "2027-01-01T11:40:42-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.13-build.80/ePhone-2.2.13-adhoc.ipa",
+          "size": 89265157,
+          "sha256": "99e79d11b9397336aba7983a61ab9ac0dbc341b0a6fe992f68ff59a70b5493a9"
+        },
+        {
+          "version": "v2.2.12-build.79",
+          "buildVersion": "79",
+          "date": "2027-01-01T10:53:02-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.12-build.79/ePhone-2.2.12-adhoc.ipa",
+          "size": 89264986,
+          "sha256": "b1258dee1ad7dd8a80f84f7648879d14f93dca762e50a76b56e7e91a448ca094"
+        },
+        {
+          "version": "v2.2.11-build.78",
+          "buildVersion": "78",
+          "date": "2026-12-31T10:15:30-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
+          "size": 89265108,
+          "sha256": "ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6"
+        },
+        {
+          "version": "v2.2.10-build.77",
+          "buildVersion": "77",
+          "date": "2026-12-30T11:48:37-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.10-build.77/ePhone-2.2.10-adhoc.ipa",
+          "size": 63332640,
+          "sha256": "0d2450bef9696ebcb78298659a27d20602f671a71fdd7e5cd43d816638313b32"
+        },
+        {
+          "version": "v2.2.9-build.76",
+          "buildVersion": "76",
+          "date": "2026-12-29T17:10:32-05:00",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.9-build.76/ePhone-2.2.9-adhoc.ipa",
+          "size": 63192432,
+          "sha256": "2afc135c1e2c3cc768dbd5226cb3f5547d0595650a861994c0ab7c058acfbe8b"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v2.2.18-build.85",
+      "versionDate": "2027-01-01T20:01:26-05:00",
+      "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.18-build.85/ePhone-2.2.18-adhoc.ipa",
+      "size": 92584632
+    },
+    {
+      "name": "hitode",
+      "bundleIdentifier": "org.hitode.launcher",
+      "developerName": "hitode-project",
+      "localizedDescription": "hitode\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.hitode.launcher-7075691abee0.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "v0.3.7",
+          "buildVersion": "0.3.7",
+          "date": "2027-01-01T20:00:46-05:00",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios.ipa",
+          "size": 67159007,
+          "sha256": "8deaaa74f995393ed2666335c91b21ece71e8bcf13ccb705a1738109f617ff3c"
+        },
+        {
+          "version": "5aa83484d809903ede8628f221d7dbe456049704",
+          "buildVersion": "0.3.6",
+          "date": "2026-12-31T23:53:23-05:00",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-d1c68eb222b0.ipa",
+          "size": 64402739,
+          "sha256": "d1c68eb222b04aa893962ef62ca036f09dee77e01786a74649852797950b7132"
+        },
+        {
+          "version": "v0.3.6",
+          "buildVersion": "0.3.6",
+          "date": "2026-12-26T16:01:13-05:00",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
+          "size": 73711024,
+          "sha256": "9ead7eec8040375cb5297806bd0e94f71d3991e1bfb8282b0c515de0b4fc3031"
+        },
+        {
+          "version": "0.3.6",
+          "buildVersion": "0.3.6",
+          "date": "2026-12-26T16:01:13-05:00",
+          "localizedDescription": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
+          "size": 73711107,
+          "sha256": "7075691abee049a7dd49d7df20803855fd066e0270b7c99db8c7da4423073175"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "v0.3.7",
+      "versionDate": "2027-01-01T20:00:46-05:00",
+      "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios.ipa",
+      "size": 67159007
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "jailbreakdotparty",
+      "localizedDescription": "Erosion\n\nSource: ryP0",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.jbdotparty.Erosion-8bf5e0252d8a.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "1",
+          "date": "2027-01-01T19:56:45-05:00",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+          "size": 5789400,
+          "sha256": "0bcfcc9d08fc416bbab4e18cfd305e2bff0743310aa16750270a83ba4ec8523e"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-08T01:45:34-05:00",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+          "size": 2464766,
+          "sha256": "4120b2b4de178996dfadfe3220c6613dd5704c2c5fe88f0d10fa35695fe8e160"
+        },
+        {
+          "version": "0.3.1",
+          "buildVersion": "1",
+          "date": "2026-11-09T23:44:50-05:00",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa",
+          "size": 2415476,
+          "sha256": "8bf5e0252d8a49f9bfeabca7ed7462d23e775f5fefab9ec27ea80442919ee685"
+        },
+        {
+          "version": "0.3",
+          "buildVersion": "1",
+          "date": "2026-11-08T20:48:59-05:00",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3/Erosion_v0.3.ipa",
+          "size": 2484800,
+          "sha256": "40f379ca7a4a2a9590f7d6b75c43382ff27f2eed138b7152b748ccba3387767b"
+        },
+        {
+          "version": "0.2.1",
+          "buildVersion": "1",
+          "date": "2026-09-18T00:59:59-04:00",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.2.1/Erosion_v0.2.1.ipa",
+          "size": 5414791,
+          "sha256": "8c1276ce6125052333d04200a1bc568fd6e59087eaacb054f3e5edc854f0e18c"
+        },
+        {
+          "version": "0.2",
+          "buildVersion": "1",
+          "date": "2026-09-14T23:42:30-04:00",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.2/Erosion_v0.2.ipa",
+          "size": 5409999,
+          "sha256": "ebfc4d2ab7f7ed282c742df7d3b1903dcfd5b5f0c02936789f8a0e6a3af2cea3"
+        },
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-08-24T22:03:18-04:00",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.1/Erosion_v0.1.ipa",
+          "size": 1025283,
+          "sha256": "f5714993a97a810e9cebb5c3fce24edc6adf153805b5bc62f009238c9d2c0153"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1",
+      "versionDate": "2027-01-01T19:56:45-05:00",
+      "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+      "size": 5789400
+    },
+    {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Test builds (test-17d298 branch)",
+      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "tintColor": "#9146FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.159",
+          "buildVersion": "531",
+          "date": "2027-01-01T19:01:12-05:00",
+          "localizedDescription": "- One more contributor in Settings → About, for the smoother rewinding.\n- Rewinding a live past the part the stream can rewind: the last picture stays on screen while the recording loads, the bar stays on the moment picked instead of jumping to 0:00, and a spinner shows if it takes a moment.\n- Dragging the progress bar is faster, and a jump that misses is tried again.",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-531/TwitchUnblock-Test-1.7.159.ipa",
+          "size": 5728984
+        },
+        {
+          "version": "1.7.157",
+          "buildVersion": "529",
+          "date": "2026-12-26T13:58:50-05:00",
+          "localizedDescription": "- Chat: swiping down to close the keyboard no longer leaves it stuck on screen\n- iPhone Duo in portrait: the video goes edge to edge and the clock no longer pushes it down\n- Settings: a search field at the top finds any setting\n- Discover: option to show the channels Twitch recommends first (Settings → General, off by default)\n- iPad and Mac: move around a zoomed video with two fingers on the trackpad, no click needed\n- Channel pages: a Retry button when Twitch doesn't answer, instead of an empty list\n- VOD chat no longer stops near the edge of a stream still being recorded\n- A channel points chest already there when you open a stream is claimed automatically\n- Fixes for My proxy during ads, relays after a network drop, live notifications, downloads and chat moderation\n- Apple TV: Following asks you to sign in again when your Twitch sign-in is no longer valid, instead of an endless error\n- Apple TV: Retry on a channel page when Twitch doesn't answer, and VOD chat that keeps going near the edge of a live recording\n- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-529/TwitchUnblock-Test-1.7.157.ipa",
+          "size": 5718836
+        },
+        {
+          "version": "1.7.155",
+          "buildVersion": "527",
+          "date": "2026-12-26T11:07:27-05:00",
+          "localizedDescription": "- Background playback set to Audio only or Pause: a Picture in Picture window you opened in the app now closes when you leave the app, and the sound goes on or pauses\n- Background playback set to Audio only or Pause: leaving the app from a full-screen video no longer opens Picture in Picture",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-527/TwitchUnblock-Test-1.7.155.ipa",
+          "size": 5678699
+        },
+        {
+          "version": "1.7.154",
+          "buildVersion": "526",
+          "date": "2026-12-26T10:32:17-05:00",
+          "localizedDescription": "- Background playback set to Audio only or Pause: leaving the app from a full-screen video no longer opens Picture in Picture",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-526/TwitchUnblock-Test-1.7.154.ipa",
+          "size": 5677688
+        },
+        {
+          "version": "1.7.153",
+          "buildVersion": "525",
+          "date": "2026-12-26T08:04:31-05:00",
+          "localizedDescription": "- Background playback set to Audio only: leaving the app no longer opens Picture in Picture, so the Dynamic Island shows the player",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-525/TwitchUnblock-Test-1.7.153.ipa",
+          "size": 5675505
+        },
+        {
+          "version": "1.7.152",
+          "buildVersion": "524",
+          "date": "2026-12-26T04:07:25-05:00",
+          "localizedDescription": "- Sideloaded installs: tapping the Dynamic Island while a video plays should now open TwitchUnblock instead of another app (being tested)",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-524/TwitchUnblock-Test-1.7.152.ipa",
+          "size": 5674829
+        },
+        {
+          "version": "1.7.151",
+          "buildVersion": "523",
+          "date": "2026-12-24T14:55:41-05:00",
+          "localizedDescription": "- Apple TV: you should no longer get signed out when the network drops while your session is being renewed\n- Arabic: corrected wording and terms across the app and the Apple TV app.\n- Channel Points: Highlight My Message and Send a Message in Sub-Only Mode, with the channel's price (the second only when the chat is subscriber-only)\n- Background playback set to Pause now really pauses: leaving the app no longer starts Picture-in-Picture on its own, and the video stops on the lock screen too (the PiP button still works)",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-523/TwitchUnblock-Test-1.7.151.ipa",
+          "size": 5672390
+        },
+        {
+          "version": "1.7.146",
+          "buildVersion": "515",
+          "date": "2026-12-23T05:52:11-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-515/TwitchUnblock-Test-1.7.146.ipa",
+          "size": 5652441
+        },
+        {
+          "version": "1.7.145",
+          "buildVersion": "514",
+          "date": "2026-12-23T05:04:01-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-514/TwitchUnblock-Test-1.7.145.ipa",
+          "size": 5633054
+        },
+        {
+          "version": "1.7.143",
+          "buildVersion": "512",
+          "date": "2026-12-22T17:16:31-05:00",
+          "localizedDescription": "- Other improvements and fixes",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-512/TwitchUnblock-Test-1.7.143.ipa",
+          "size": 5630106
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.159",
+      "versionDate": "2027-01-01T19:01:12-05:00",
+      "versionDescription": "- One more contributor in Settings → About, for the smoother rewinding.\n- Rewinding a live past the part the stream can rewind: the last picture stays on screen while the recording loads, the bar stays on the moment picked instead of jumping to 0:00, and a spinner shows if it takes a moment.\n- Dragging the progress bar is faster, and a jump that misses is tried again.",
+      "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-531/TwitchUnblock-Test-1.7.159.ipa",
+      "size": 5728984
+    },
+    {
+      "name": "YTMACE",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "itzzace0",
+      "localizedDescription": "YTMACE 0.2.2 | YouTube Music 9.51.1 | YTMACE_0.2.2_YouTubeMusic_9.51.1\n\nWhat's new:\n• Apple Watch: use the YouTube Music Watch app without Premium. Browse Home, your Library, playlists and downloads, and control the music playing on your phone. Needs the Watch IPA, then turn on Apple Watch App (Playback & Ads)\n• Audio Quality: pick Best, Medium or Low for downloads, or Ask to choose each time. Low makes files much smaller (Downloads)\n• Top Bar Buttons: Grouped or Individual Liquid Glass (iOS 26 and newer)\n• Playlist downloads try failed songs again, and tell you if part of the playlist didn't load\n• The download bar no longer covers the player controls or mini player. Swipe it away and it stays hidden until the playlist is done\n\nFixed:\n• Download button doing nothing on some accounts\n• Long playlists stopping early or missing songs\n• Podcasts and some songs missing when downloading private playlists\n• Mini player sitting too high with Display Zoom on\n• Glass disappearing from the mini player and tab bar after pulling the player up and letting go\n• Lock screen buttons also starting a YouTube Music song while a download is playing\n• Backup menu not being translated\n\nThree IPAs are published:\n• 9.51.1: for most people\n• iOS16_9.39.2: only if you're on iOS 16\n• Watch_9.51.1: has the Apple Watch app. Needs watchOS 10 and a sideloading app that supports Watch apps, like BariStore\n\nOn iOS 15, use the tweak package with YouTube Music 8.21.3.\n\nSource: YouProEXTRA",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
+      "tintColor": "#FF0000",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.51.1",
+          "date": "2027-01-01T18:51:49-05:00",
+          "localizedDescription": "9.51.1",
+          "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.2/YTMACE_0.2.2_YouTubeMusic_9.51.1.ipa",
+          "size": 106407798
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
+          "com.apple.developer.siri",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
+          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
+        }
+      },
+      "version": "9.51.1",
+      "versionDate": "2027-01-01T18:51:49-05:00",
+      "versionDescription": "9.51.1",
+      "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.2/YTMACE_0.2.2_YouTubeMusic_9.51.1.ipa",
+      "size": 106407798
     },
     {
       "name": "Neroli",
@@ -189,105 +934,6 @@
       "versionDate": "2027-01-01T17:18:26-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3e3a7f87f9774404118771860d2fb1e54e3bba96-dfec7011a1ea.ipa",
       "size": 12711109
-    },
-    {
-      "name": "ePhone",
-      "bundleIdentifier": "com.ephone.app",
-      "developerName": "ePhone-ios",
-      "subtitle": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
-      "localizedDescription": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ephone.app-3d8700d89426.png",
-      "category": "games",
-      "versions": [
-        {
-          "version": "v2.2.17-build.84",
-          "buildVersion": "84",
-          "date": "2027-01-01T16:50:23-05:00",
-          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com.ephone.app/release-094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c.ipa",
-          "size": 89309049,
-          "sha256": "094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c"
-        },
-        {
-          "version": "v2.2.16-build.83",
-          "buildVersion": "83",
-          "date": "2027-01-01T16:06:25-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.16-build.83/ePhone-2.2.16-adhoc.ipa",
-          "size": 89289092,
-          "sha256": "d023414bdeddea6280a3e8bd2d424f5776234eb9f72cb9dc4611919bd273b168"
-        },
-        {
-          "version": "v2.2.15-build.82",
-          "buildVersion": "82",
-          "date": "2027-01-01T14:23:17-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
-          "size": 89284335,
-          "sha256": "cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb"
-        },
-        {
-          "version": "v2.2.14-build.81",
-          "buildVersion": "81",
-          "date": "2027-01-01T12:44:17-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.14-build.81/ePhone-2.2.14-adhoc.ipa",
-          "size": 89280758,
-          "sha256": "96c9fc3983c216d729faf1457e819b5f0e879b4456af9e0f6a2bf1724eb5adba"
-        },
-        {
-          "version": "v2.2.13-build.80",
-          "buildVersion": "80",
-          "date": "2027-01-01T11:40:42-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.13-build.80/ePhone-2.2.13-adhoc.ipa",
-          "size": 89265157,
-          "sha256": "99e79d11b9397336aba7983a61ab9ac0dbc341b0a6fe992f68ff59a70b5493a9"
-        },
-        {
-          "version": "v2.2.12-build.79",
-          "buildVersion": "79",
-          "date": "2027-01-01T10:53:02-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.12-build.79/ePhone-2.2.12-adhoc.ipa",
-          "size": 89264986,
-          "sha256": "b1258dee1ad7dd8a80f84f7648879d14f93dca762e50a76b56e7e91a448ca094"
-        },
-        {
-          "version": "v2.2.11-build.78",
-          "buildVersion": "78",
-          "date": "2026-12-31T10:15:30-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
-          "size": 89265108,
-          "sha256": "ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6"
-        },
-        {
-          "version": "v2.2.10-build.77",
-          "buildVersion": "77",
-          "date": "2026-12-30T11:48:37-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.10-build.77/ePhone-2.2.10-adhoc.ipa",
-          "size": 63332640,
-          "sha256": "0d2450bef9696ebcb78298659a27d20602f671a71fdd7e5cd43d816638313b32"
-        },
-        {
-          "version": "v2.2.9-build.76",
-          "buildVersion": "76",
-          "date": "2026-12-29T17:10:32-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.9-build.76/ePhone-2.2.9-adhoc.ipa",
-          "size": 63192432,
-          "sha256": "2afc135c1e2c3cc768dbd5226cb3f5547d0595650a861994c0ab7c058acfbe8b"
-        },
-        {
-          "version": "v2.2.8-build.75",
-          "buildVersion": "75",
-          "date": "2026-12-29T16:11:34-05:00",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.8-build.75/ePhone-2.2.8-adhoc.ipa",
-          "size": 63190740,
-          "sha256": "22c15c999d3db9605b65b378f24e021116029664087b4ccb3393cdd2468258cb"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "v2.2.17-build.84",
-      "versionDate": "2027-01-01T16:50:23-05:00",
-      "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com.ephone.app/release-094cf9bbfb5540765ca26014fb4e3d2769c0d84b8e9574a8e737f9972bb3f05c.ipa",
-      "size": 89309049
     },
     {
       "name": "Apps2Samsung",
@@ -418,105 +1064,6 @@
       "versionDate": "2027-01-01T14:35:47-05:00",
       "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b56b781a007f2f8444ef52ae7c8010fe9ffd0e13-6505d6056256.ipa",
       "size": 291390890
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "GitHub project request: Predidit/Kazumi.",
-      "localizedDescription": "GitHub project request: Predidit/Kazumi.\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.kazumi-d3bede0e72bf.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "058c36227f8c4910a5c36492757ef75496cc1106",
-          "buildVersion": "20502",
-          "date": "2027-01-01T11:06:51-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-058c36227f8c4910a5c36492757ef75496cc1106-308f2e82ba6b.ipa",
-          "size": 31499030,
-          "sha256": "308f2e82ba6bf701a5a237d9c0aa3428e7e89759def8f1fe2fd6e9d41367b1c1"
-        },
-        {
-          "version": "f18564c556a38e06a5b98ca7115ba217b86db98b",
-          "buildVersion": "20502",
-          "date": "2027-01-01T08:03:54-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f18564c556a38e06a5b98ca7115ba217b86db98b-958fd8ed8595.ipa",
-          "size": 31534295,
-          "sha256": "958fd8ed8595d5548e76d59fe3c15771c24441f34c068e4728d071cbc6687e6e"
-        },
-        {
-          "version": "5ad81a9c21d60e3ad7034fdb866d303944b446c8",
-          "buildVersion": "20502",
-          "date": "2026-12-31T08:13:24-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5ad81a9c21d60e3ad7034fdb866d303944b446c8-24c002bf8cdd.ipa",
-          "size": 31499021,
-          "sha256": "24c002bf8cdd6def027754d7c5640396768a45c8cc864636897dbb77b78f5c68"
-        },
-        {
-          "version": "5e9db705a2b01950a4f22d8d8ae21c83bc64eb18",
-          "buildVersion": "20502",
-          "date": "2026-12-31T07:30:03-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5e9db705a2b01950a4f22d8d8ae21c83bc64eb18-9cfdfbcda26f.ipa",
-          "size": 31498904,
-          "sha256": "9cfdfbcda26fe5a31f229b286757725cb3292e82226167338a8301cc36331975"
-        },
-        {
-          "version": "f4983058f2d64d45eb07ec388dab75f16c26f248",
-          "buildVersion": "20502",
-          "date": "2026-12-31T07:16:30-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f4983058f2d64d45eb07ec388dab75f16c26f248-2a9d4d0112b7.ipa",
-          "size": 31508879,
-          "sha256": "2a9d4d0112b7a6808b2ad3a693930695d76a6eab6147aca57a38e08479b2eeb6"
-        },
-        {
-          "version": "1d82dcc8829d21fdd870b9caa304c214bec051de",
-          "buildVersion": "20502",
-          "date": "2026-12-31T07:06:44-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-1d82dcc8829d21fdd870b9caa304c214bec051de-f3ab48e5547b.ipa",
-          "size": 31508621,
-          "sha256": "f3ab48e5547ba759166cb5e0bebc60140503fb846725cc729bbf54ab231c8642"
-        },
-        {
-          "version": "3668051b9f7f198af6ff7215dba6de296fbfc4d8",
-          "buildVersion": "20502",
-          "date": "2026-12-31T06:32:57-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-3668051b9f7f198af6ff7215dba6de296fbfc4d8-0fc10b0426a9.ipa",
-          "size": 31512725,
-          "sha256": "0fc10b0426a9530826261335d3f142ecb46b0ec6c9cd2c9b282f1f59ab96387c"
-        },
-        {
-          "version": "57a0844122e8eb0d85bf8ea1544e8898e83fd88f",
-          "buildVersion": "20502",
-          "date": "2026-12-31T02:44:49-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57a0844122e8eb0d85bf8ea1544e8898e83fd88f-8567b043f71c.ipa",
-          "size": 31524573,
-          "sha256": "8567b043f71c41dd002b968031009f177a345921bfeb94a84b956acbb8f7ce26"
-        },
-        {
-          "version": "07920864ce87aee3f60b664c7c83d6c0437cc3d9",
-          "buildVersion": "20502",
-          "date": "2026-12-30T23:49:48-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-07920864ce87aee3f60b664c7c83d6c0437cc3d9-4e6f7efea8f6.ipa",
-          "size": 31517773,
-          "sha256": "4e6f7efea8f69aa6fc8c68605e9aa577b8d286ae58712d19992ade0b9c836179"
-        },
-        {
-          "version": "57b0b779b03b466465f511045f78bedb9ae21cc5",
-          "buildVersion": "20502",
-          "date": "2026-12-29T11:25:32-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57b0b779b03b466465f511045f78bedb9ae21cc5-fb2de777db96.ipa",
-          "size": 31536856,
-          "sha256": "fb2de777db964198130ef12d02b92516f288b566d5febd79c7bec255cfaf7e77"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "058c36227f8c4910a5c36492757ef75496cc1106",
-      "versionDate": "2027-01-01T11:06:51-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-058c36227f8c4910a5c36492757ef75496cc1106-308f2e82ba6b.ipa",
-      "size": 31499030
     },
     {
       "name": "Odysseus",
@@ -2044,6 +2591,65 @@
       "size": 44364018
     },
     {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast Emulator for iOS & tvOS",
+      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#FF6900",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
+          },
+          {
+            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1798762387",
+          "marketingVersion": "1.0.0+1798762387",
+          "date": "2027-01-01T00:00:00-05:00",
+          "localizedDescription": "iFly 1.0.0 (build 1798762387) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798762387/iFly-1.0.0-1798762387.ipa",
+          "size": 111831068,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2027-01-01T00:00:00-05:00",
+      "versionDescription": "iFly 1.0.0 (build 1798762387) for iOS",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798762387/iFly-1.0.0-1798762387.ipa",
+      "size": 111831068
+    },
+    {
       "name": "Mornye",
       "bundleIdentifier": "com.zarz.mornye",
       "developerName": "zarzet",
@@ -2420,49 +3026,6 @@
       "size": 102940069
     },
     {
-      "name": "hitode",
-      "bundleIdentifier": "org.hitode.launcher",
-      "developerName": "hitode-project",
-      "localizedDescription": "hitode\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.hitode.launcher-7075691abee0.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "5aa83484d809903ede8628f221d7dbe456049704",
-          "buildVersion": "0.3.6",
-          "date": "2026-12-31T23:53:23-05:00",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-d1c68eb222b0.ipa",
-          "size": 64402739,
-          "sha256": "d1c68eb222b04aa893962ef62ca036f09dee77e01786a74649852797950b7132"
-        },
-        {
-          "version": "v0.3.6",
-          "buildVersion": "0.3.6",
-          "date": "2026-12-26T16:01:13-05:00",
-          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
-          "size": 73711024,
-          "sha256": "9ead7eec8040375cb5297806bd0e94f71d3991e1bfb8282b0c515de0b4fc3031"
-        },
-        {
-          "version": "0.3.6",
-          "buildVersion": "0.3.6",
-          "date": "2026-12-26T16:01:13-05:00",
-          "localizedDescription": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
-          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
-          "size": 73711107,
-          "sha256": "7075691abee049a7dd49d7df20803855fd066e0270b7c99db8c7da4423073175"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5aa83484d809903ede8628f221d7dbe456049704",
-      "versionDate": "2026-12-31T23:53:23-05:00",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-d1c68eb222b0.ipa",
-      "size": 64402739
-    },
-    {
       "name": "Dopamine-roothide",
       "bundleIdentifier": "com.opa334.Dopamine-roothide",
       "developerName": "roothide",
@@ -2594,64 +3157,6 @@
       "versionDate": "2026-12-31T22:42:19-05:00",
       "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
       "size": 13637823
-    },
-    {
-      "name": "iCube",
-      "bundleIdentifier": "com.joemattiello.iCube",
-      "developerName": "Provenance Emu",
-      "subtitle": "GameCube & Wii Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation.\n\nFeatures:\n• Full GameCube and Wii emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\niCube is a fork of DolphiniOS, optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "#3B82F6",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/2026-11/iphone/trinitron.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-light.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/emulation.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/library-dark.jpg"
-          },
-          {
-            "imageURL": "https://icube-emu.com/screenshots/iphone/shaders.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1933",
-          "date": "2026-12-31T22:01:40-05:00",
-          "localizedDescription": "iCube nightly #1933 · unsigned iOS build",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1933.ipa",
-          "size": 146255146,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-31T22:01:40-05:00",
-      "versionDescription": "iCube nightly #1933 · unsigned iOS build",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1933.ipa",
-      "size": 146255146
     },
     {
       "name": "Mori",
@@ -3077,114 +3582,6 @@
       "versionDescription": "# [release] RyukGram v2.3.0\n\n### 🆕 New features\n\n#### Interface & theme\n\n- Romanian and Czech translations, and a fully revised Arabic one\n\n#### Feed & filters\n\n- Feature lab presets: For you home, Instagram's new full screen home, and No home switch button to remove its arrows\n- Grid feed: scroll between posts, so a tapped post opens with the ones around it\n- Explore videos can stay on their covers until you open them\n\n#### Messages\n\n- Feature lab preset: Message bar, Instagram's new glass bar for typing in chats\n- Play in background: voice messages keep playing outside Instagram\n- Upload audio: 27 of Instagram's own voice effects like Helium, Demonic and Vinyl, made on your phone with no daily limit\n- Upload audio: play and send in reverse, plus new Autotune, Woman, Man, Child, Whisper and Choir voices\n- Private nicknames: rename people or hide their picture, only you see it. Optional in RyukGram notifications, in-app banners and pushes\n- Songs in notes and the song picker can pause your music, then hand it back\n- Notifications per account: normal, no sound, quiet or off, also per type or for every account you're not using\n- Zoom profile picture also works in chats, so you can save a group's picture\n- Mentions button: counts your unread mentions in group chats, @everyone included. Tap to step through them, hold for the full list\n- Chat buttons: put each one in the header, in the + menu, or hide it, and pick which rows the + menu shows\n\n#### Stories & Instants\n\n- Story buttons: put each one on the story, in the story menu, or hide it\n\n#### Reels & player\n\n- Full screen: hides everything over a reel and stays on as you scroll, until you exit\n- Hide comment bar is now off by default, applies right away and gives the space back to the reel\n- New expanded player: play in reverse with sound, step frame by frame, speeds from 0.1x to 4x. Voice messages and audio get it too\n- Saving or sharing while a video plays in reverse gives you the reversed copy\n\n#### Profiles & people\n\n- Private notes: write a note about anyone, see it on their profile and in User hub, and find them all in one list\n- Ghost followers: show only the ones you follow, or remove someone right from their row\n- Profile analyzer lists: Select All, up to 50 people at a time\n- Watchlist: import the CSV or JSON you exported, notes included\n\n#### Gallery & editors\n\n- Add sound can take the audio from a video in Photos\n- Strip metadata, now in Media saving, removes Instagram's hidden tracking tag from everything you save or share\n\n#### Advanced & feature flags\n\n- RyukGram source: add it to RyukSign, Feather, SideStore, AltStore, LiveContainer, Sileo or Zebra right from Updates in settings\n- Pick which settings pages to export or import, separate from the files\n- Importing leaves your Device ID masking alone unless you tick it\n- Delete one account's saved data from Show data from\n- Build option for a second copy: Instagram links and shares stay with the official app\n\n### 🛠 Fixes\n\n#### Messages\n\n- User hub is back in the chat + menu\n- Holding the camera, photo or sticker button and the character limit bypass work in Instagram's new chat composer\n- Chat filters join the Primary and General row instead of adding a second one, and it no longer turns see-through with app themes\n- Chat exports no longer stop early on long chats\n- The seen button no longer covers the more button in the centered chat header\n- Full last active date and Accurate active status work with the centered chat header too, and keep the name in groups\n- Chat header no longer says \"Active 20,000 days ago\", and stays readable with a light theme in dark mode\n- Keep disappearing messages no longer repeats \"updated disappearing messages\" after every message\n- Long theme lists in the chat + menu stay on screen\n- App themes also color the strip under the new chat composer\n- Chat themes keep the new glass message bar, and icons and typed text stay readable on any bar color\n- Send view receipts in a chat and Block view receipts in settings are now one switch, so they always agree\n- Chat themes no longer cover the play button and waves of your voice messages\n- Chat themes: links stay visible, quoted replies use the theme, link cards no longer leak color, and a held message keeps its look\n- Chat themes on a dimmed wallpaper, or one opposite to your light or dark mode, keep names, notices and the message bar readable\n- Deleted messages log no longer misses messages that arrived before Instagram was reopened\n- Log opened view-once media also saves the ones you play from the inbox, and each one in a row\n- Disappearing photos and videos can still be saved, shared and expanded hours after they were sent\n- Deleted messages log saves every photo and video of an album, not only a small preview\n- Chat theme confirmation asks once, when you apply it\n- Chat themes opened from Instagram's theme picker show the chat's name right away\n- Automatic call recordings no longer come out as loud distorted noise, and both sides stay in sync\n- Upload audio: Robot, Alien, Megaphone, Radio, Underwater and Echo sound like their names, not like static\n- Pinned people in the share sheet no longer push everyone aside a moment after it opens\n\n#### Stories & Instants\n\n- Hide story rings in lists keeps rings hidden after a refresh, and no longer hides the one on profiles\n- Holding a tab no longer opens a story hidden behind the tab bar\n- Peeking a story is no longer reported to Instagram\n- Confirm sticker interaction works again when set to reactions only\n- Marking a story as seen right before closing it is sent right away again\n- Hide all promo cards hides every card between stories right away, and the Surveys and Suggested accounts switches work too\n- Instants from your gallery no longer come out with torn or blurry text when an effect or the selfie bubble is on\n- Gallery photos with an Instants effect or a gallery selfie upload much sharper, in their original colors\n\n#### Reels & player\n\n- Add comment at the bottom of opened reels no longer goes missing or ignores taps\n- Expanded view keeps the video in place while comments are open\n\n#### Profiles & filters\n\n- Your likes list no longer starts over after you remove posts\n- Filter & sort works again in followers, following and likes lists\n- Filters no longer miss posts and reels whose counts, date or paid label Instagram loads late\n- The notice for a hidden reel or post you opened stays longer, and tapping it opens Filters\n- Profile analyzer no longer brings back people you followed, unfollowed or removed, even if you leave right away or a scan is running\n- Merging a backup no longer lists people twice or unwatches them, and lists it already broke are repaired\n- Profile analyzer picks up follows, unfollows and removed followers from outside it, no new scan needed\n- Hide people from search: holding 🔍 works as soon as search opens, and hidden people no longer show as suggestions with their picture\n- People hidden only in search no longer count as having their posts hidden, and you can show them again from their profile panel\n\n#### Interface & stability\n\n- Home shortcut button no longer covers the feed tabs or jumps around next to them\n- The old Instagram logo is no longer drawn over the \"For you\" title\n- Expandable menu layout folds every related row in the chat + menu and story menu, not only the seen ones\n- Action button menus start shorter, everything else waits under Hidden\n- Turning on the Gallery puts Download to Gallery in the menus you never edited\n- Story super likes preset is gone, Instagram refuses to send them. If you had it on, reset it under Changed in Feature lab\n- A damaged Gallery database rebuilds itself instead of crashing on every save\n- Liquid glass surfaces no longer delays or removes the blur under the tab bar in reels\n- Resetting an action menu no longer turns every action on\n- Less battery use in the background: a request that never gets a reply no longer keeps Instagram awake\n- Lighter while you scroll: features you turned off no longer wake up each time Instagram saves something\n- Fixed a possible crash while many chats update at once\n- Grid feed no longer shows posts twice or opens the wrong one, and marks who you follow correctly\n- New tags in settings lead all the way to what changed, also in Declutter, Grid feed and Backup & Profiles\n- Long values in settings no longer squeeze the row's title\n- Clearing or restoring one kind of data no longer resets switches, and a reset account leaves Show data from\n- Fixed a crash right after opening or signing in on some sideloaded installs\n- Login screen no longer gets stuck over the app after signing in on a fresh install\n- Fixed a crash with app themes when the page behind an open sheet closed\n- Play unavailable audio is gone, Instagram doesn't send the sound for those songs\n- iOS 15: name and buttons show on profiles again, and the camera and launch crashes are fixed\n- iOS 15: the audio editor plays sound again, and missing icons are back\n- iOS 15 and 16.0: no more crash while scrolling the feed or stories when an ad for an app loads\n\n### ⚠️ Known issues\n\n- Unfollow confirmation is missing on profiles in Instagram 446 and later",
       "downloadURL": "https://source.ryuksign.com/ipas/1dd70b626e01866e799b.ipa",
       "size": 335732587
-    },
-    {
-      "name": "PokeMMO",
-      "bundleIdentifier": "eu.pokemmo.client",
-      "developerName": "PokeMMO",
-      "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.\n\nSource: PokeMMO",
-      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
-      "tintColor": "#73ACE2",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/c.b5d935d8.png"
-          },
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/b.3a233486.png"
-          },
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/d.4080dd9c.png"
-          },
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png"
-          },
-          {
-            "imageURL": "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "36702",
-          "date": "2026-12-31T14:44:47-05:00",
-          "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36702",
-          "size": 140884330
-        },
-        {
-          "version": "31249",
-          "date": "2025-12-24T21:25:32-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31249",
-          "size": 135387770,
-          "sha256": "ae0a09d95c8753c4f1cda9ae442aa9b425967197eb06fb4f990d463d01b30243"
-        },
-        {
-          "version": "31237",
-          "date": "2025-12-24T18:14:37-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31237",
-          "size": 135284931,
-          "sha256": "a59af7f408ca9992ca838a9eb6f639b3eb9766ff38efe323173a912b2d7348c5"
-        },
-        {
-          "version": "31230",
-          "date": "2025-12-24T16:44:41-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=31230",
-          "size": 135300124,
-          "sha256": "66088d8de0e7f9fb5009dd932d737efffad716784595ea27b74431bcfbd4a3f7"
-        },
-        {
-          "version": "30989",
-          "date": "2025-12-01T21:03:33-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30989",
-          "size": 135806750,
-          "sha256": "801dcd1e1e3fadc02c9e9e69fd78d62fd38a956c87d8d7b553d892ae80597d01"
-        },
-        {
-          "version": "30987",
-          "date": "2025-12-01T18:38:10-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30987",
-          "size": 135815727,
-          "sha256": "746f3161a487e0ec5b0797c0f103845229ac393d253d025826554bf4eb2d1fb0"
-        },
-        {
-          "version": "30920",
-          "date": "2025-11-06T21:11:25-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30920",
-          "size": 135808526,
-          "sha256": "8108de39c12649755d758d9e5b4e4cfa42b3b2c428bab3526c2bce828fc04f07"
-        },
-        {
-          "version": "30836",
-          "date": "2025-11-04T16:56:32-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30836",
-          "size": 136251574,
-          "sha256": "39de5d9f2686cc6d8801e7a3424e46c46efdbd9cf4ca0ceea4dd9b677e708b77"
-        },
-        {
-          "version": "30807",
-          "date": "2025-11-02T16:09:02-05:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30807",
-          "size": 136262738,
-          "sha256": "c01995e0c5a33787beedfb93806341d68831529e3b6464f7c043ab8928678d8e"
-        },
-        {
-          "version": "30780",
-          "date": "2025-11-02T00:23:58-04:00",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=30780",
-          "size": 135763398,
-          "sha256": "9ad0a3970f72ad15e37673bb29128d74a824d9fdfb95f77edb626b9a81302f2c"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "36702",
-      "versionDate": "2026-12-31T14:44:47-05:00",
-      "versionDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
-      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36702",
-      "size": 140884330
     },
     {
       "name": "Provenance",
@@ -4111,65 +4508,6 @@
       "versionDescription": "以此版本作别 2026，祝各位新的一年万事顺遂。\nSigning off 2026 with this release. Wishing you smooth sailing into 2027.\n\nv1.22.0\n\n新增\n\n• 本地漫画支持外挂字幕（实验），默认关闭。在「设置 → 阅读器 → 外挂漫画字幕（实验）」开启后，可从阅读器顶栏载入本章的 ACBF 字幕、切换译文，或用原文和译文跨章搜索对白。\n• 历史记录可切换为画廊，单独设置列数，也可多选漫画加入本地收藏夹（325）。\n• 漫画源可以给评论中的单张图片或 GIF 加上剧透遮罩，点击揭开后才加载图片（305）。\n• 可在阅读页顶栏的「设置」中单独关闭当前漫画源的图片自动重试。关闭后，仍可点「重试」或用顶栏刷新补图（301）。\n\n字幕制作\n\n阅读器可离线显示已有字幕，不会自动识字或翻译。项目仓库另提供 Windows 桌面制作工具，可在本地识字和校对，也可自行配置外部翻译服务。\n\n修复\n\n• 修复阅读时因连接中断或服务器迟迟不响应而长时间白屏的问题。重试时优先加载当前屏幕上的图片，并显示排队和重试进度。\n• 修复部分 Android TV 设备按一次返回会连续关闭两层弹窗的问题。查看本页对白时，按返回先回到字幕面板，再回到阅读器。\n• 竖向连续和瀑布流模式下，保存、分享和收藏优先选中屏幕中央的图片（335）。\n• 减少滚动阅读时收藏图标闪烁、页码反复出现的问题（337）。\n• 修复操作提示和归档文件名挡住滚轮或手指滑动的问题（336）。\n• 修复 Linux 桌面版在部分 Wayland/X11 环境下窗口外围出现黑色边框的问题（333）。\n• 修复漫画封面上的阅读进度、收藏和更新标签在不同字号下边缘错位的问题（343）。\n• 从首页、探索或分类切回大型本地收藏夹时，列表会恢复原来的位置。收藏没有变化时，不再整页重新加载（317）。\n• 搜索结果页确认筛选后才重新搜索。切换漫画源时使用输入框里最新的关键词，不再带入原源自动添加的语言条件。返回可恢复原来的结果和筛选状态（324）。\n• 调整搜索源顺序后，首页「漫画源」卡片与「已安装」列表的顺序保持一致（297）。\n• 修复部分漫画源无法从网页中读取链接和文字的问题。\n• 更新包下载失败时，保留最初的错误原因，方便排查。",
       "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa",
       "size": 22421966
-    },
-    {
-      "name": "iFly",
-      "bundleIdentifier": "com.joemattiello.iFly",
-      "developerName": "Provenance Emu",
-      "subtitle": "Dreamcast Emulator for iOS & tvOS",
-      "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n• Full Dreamcast emulation\n• Controller support (MFi, PlayStation, Xbox)\n• Save states and real-time saves\n• High-resolution rendering\n• Fast-forward and slow motion\n• Customizable controls\n• Game library management\n• And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.\n\nSource: Provenance Emulator",
-      "iconURL": "https://ifly-emu.com/icon-1024.png",
-      "tintColor": "#FF6900",
-      "category": "games",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/play.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/2026-11/iphone/themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/library-theme.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/search.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/settings-themes.jpg"
-          },
-          {
-            "imageURL": "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "1798740819",
-          "marketingVersion": "1.0.0+1798740819",
-          "date": "2026-12-31T00:00:00-05:00",
-          "localizedDescription": "iFly 1.0.0 (build 1798740819) for iOS",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
-          "size": 111831173,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.0",
-      "versionDate": "2026-12-31T00:00:00-05:00",
-      "versionDescription": "iFly 1.0.0 (build 1798740819) for iOS",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
-      "size": 111831173
     },
     {
       "name": "alink-apps-plus",
@@ -5754,119 +6092,6 @@
       "versionDate": "2026-12-30T01:13:01-05:00",
       "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
       "size": 25433314
-    },
-    {
-      "name": "Shirox",
-      "bundleIdentifier": "com.shirox.app",
-      "developerName": "xibrox",
-      "subtitle": "Personal anime library manager for iOS",
-      "localizedDescription": "Shirox is a free, source-available personal anime library manager for iOS 15+.\n\n• Organize your anime collection with community-built modules\n• AniList integration for library management and discovery\n• Continue Watching: pick up right where you left off\n• Picture-in-Picture and AirPlay support\n• Subtitle support\n\nSource: Shirox",
-      "iconURL": "https://raw.githubusercontent.com/xibrox/Shirox/main/Shirox/shirox-icon.icon/Assets/%E7%99%BD-shiro.png",
-      "tintColor": "#EF4444",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.0.6",
-          "buildVersion": "133",
-          "date": "2026-12-30T00:00:00-05:00",
-          "localizedDescription": "Novels: Shirox can read light novels and web novels from modules. Novel modules have their own group, and their chapters open in a new reader with six themes, text size, fonts, spacing, alignment and auto-scroll. On iPhone and iPad you can scroll or turn pages, with a page curl; on the Mac you scroll. Novels are in Continue Reading and open where you stopped. They can't be downloaded yet.\n\nPlayer: the info button is gone from the new player, because tapping the title opens Video Details.\n\nFixes: on Plus and Pro Max iPhones the old design no longer flashes when an episode opens with Force Landscape on. Descriptions of manga and novels no longer show HTML tags.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 28583255,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.5",
-          "buildVersion": "110",
-          "date": "2026-08-30T00:00:00-04:00",
-          "localizedDescription": "Casting holds a whole movie now. Chromecast and AirPlay sessions no longer drop partway through, seeking on a cast works, encrypted and fMP4 streams play to the end, and header-authenticated streams no longer land on a black screen. Skipping an episode or switching quality goes to the TV instead of the handset, and the lock screen controls follow whatever is actually playing.\n\nStreams that used to quietly never load are now detected and offer a retry instead of stalling on a spinner or a black frame. The player no longer silently refuses to open after you pick a source, and it only forces landscape when Force Landscape is on. Tap the poster on any detail screen to open it full-size with pinch zoom, and long-press a title to copy it.\n\nPlus a wide bug audit: crashes in the Home carousel and the manga reader, manga chapters that finished downloading with pages missing, a reading position lost when the app is swiped away, episodes advancing twice after a quality switch, batch downloads and next-season lookups that could hang on some modules, silent failures when deleting or liking a post, pull-to-refresh on Browse, empty episode lists, subtitles using a tab before cue settings, AniList notifications that read just Activity instead of naming who liked or replied, forum notifications that showed no text at all and now name the thread and open it on AniList, and access tokens written into the exported log file.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9460825,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.4",
-          "buildVersion": "109",
-          "date": "2026-08-29T00:00:00-04:00",
-          "localizedDescription": "Rebuild of 1.0.3 submitted for TestFlight review.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9370894,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.3",
-          "buildVersion": "108",
-          "date": "2026-07-15T00:00:00-04:00",
-          "localizedDescription": "Stability improvements and bug fixes.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9355756,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.2",
-          "buildVersion": "107",
-          "date": "2026-07-13T00:00:00-04:00",
-          "localizedDescription": "Long-press the Shirox icon on your Home Screen for instant shortcuts. Jump straight to Search, Downloads, or Library — the app opens right onto the tab you picked, whether it was already running or fully closed. The shortcut icons match the tab bar, so it's a fast way into whatever you use most.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9295044,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.5",
-          "buildVersion": "104",
-          "date": "2026-07-09T00:00:00-04:00",
-          "localizedDescription": "Download manga chapters for offline reading — grab a single chapter with one tap, or flip on selection mode to download a whole range in one batch, right from the manga's detail screen. Every chapter row shows live download progress and a checkmark when it's done, and downloaded chapters read completely offline with pages loading straight from your device. The Downloads tab has a new Manga section grouped by source and title, so you can open a saved manga and read it fully offline. Also fixed: deleting a download now cleans up every file it leaves behind, removed downloads no longer redownload themselves after a relaunch, and downloaded episodes recover on their own after the app's been backgrounded.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9289241,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.4",
-          "buildVersion": "103",
-          "date": "2026-07-08T00:00:00-04:00",
-          "localizedDescription": "The player's options are native menus now — long-press for playback speed, quality, audio track, and source. Liquid Glass covers every control and the glass buttons are reliably tappable. AniList profiles are cached with a proper loading state and a graceful fallback when rate-limited, so they open fast instead of going blank, and the profile header now sits the avatar on the banner edge with your name and follow button beside it.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9212399,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.3",
-          "buildVersion": "102",
-          "date": "2026-07-07T00:00:00-04:00",
-          "localizedDescription": "Your Library now loads instantly from an on-device cache and keeps working offline. Edits you make without a connection — status, score, and episode or chapter progress — are queued and sync to AniList and MyAnimeList automatically once you're back online. Rate-limited requests retry with backoff instead of failing, the Anime | Manga switch no longer shows the wrong list, and manga chapters always sort in the right order.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9132843,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.2",
-          "buildVersion": "101",
-          "date": "2026-07-05T00:00:00-04:00",
-          "localizedDescription": "The video player controls get the iOS 26 Liquid Glass look — frosted, translucent buttons — with a thicker, easier-to-grab progress bar. New Liquid Glass Controls toggles in Settings switch the glass off for the player and reader independently. In the manga reader, auto-scroll is now a live speed slider that goes much faster, the play/pause button is always reachable, you can pinch to zoom in vertical mode, and pages load ahead of you so scrolling never stalls.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9151395,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.1",
-          "buildVersion": "100",
-          "date": "2026-07-04T00:00:00-04:00",
-          "localizedDescription": "Manga now tracks itself. Each manga auto-matches to its AniList entry, and reading chapters updates your progress on AniList, MyAnimeList, and your on-device My Library. A new Anime | Manga switch in the Library tab shows your manga next to your anime, and you can relink a wrong match from the manga's detail screen.",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 9106413,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment"
-        ],
-        "privacy": {}
-      },
-      "version": "1.0.6",
-      "versionDate": "2026-12-30T00:00:00-05:00",
-      "versionDescription": "Novels: Shirox can read light novels and web novels from modules. Novel modules have their own group, and their chapters open in a new reader with six themes, text size, fonts, spacing, alignment and auto-scroll. On iPhone and iPad you can scroll or turn pages, with a page curl; on the Mac you scroll. Novels are in Continue Reading and open where you stopped. They can't be downloaded yet.\n\nPlayer: the info button is gone from the new player, because tapping the title opens Video Details.\n\nFixes: on Plus and Pro Max iPhones the old design no longer flashes when an episode opens with Force Landscape on. Descriptions of manga and novels no longer show HTML tags.",
-      "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-      "size": 28583255
     },
     {
       "name": "FilzaJailed27",
@@ -8755,107 +8980,6 @@
       "size": 3246958
     },
     {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Test builds (test-17d298 branch)",
-      "localizedDescription": "Test version of TwitchUnblock: new features in progress, may be unstable. Installs next to the regular app. Something wrong? Send it from the app with Report a problem: the log goes with it.\n\nSource: TwitchUnblock Repo",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
-      "tintColor": "#9146FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.157",
-          "buildVersion": "529",
-          "date": "2026-12-26T13:58:50-05:00",
-          "localizedDescription": "- Chat: swiping down to close the keyboard no longer leaves it stuck on screen\n- iPhone Duo in portrait: the video goes edge to edge and the clock no longer pushes it down\n- Settings: a search field at the top finds any setting\n- Discover: option to show the channels Twitch recommends first (Settings → General, off by default)\n- iPad and Mac: move around a zoomed video with two fingers on the trackpad, no click needed\n- Channel pages: a Retry button when Twitch doesn't answer, instead of an empty list\n- VOD chat no longer stops near the edge of a stream still being recorded\n- A channel points chest already there when you open a stream is claimed automatically\n- Fixes for My proxy during ads, relays after a network drop, live notifications, downloads and chat moderation\n- Apple TV: Following asks you to sign in again when your Twitch sign-in is no longer valid, instead of an endless error\n- Apple TV: Retry on a channel page when Twitch doesn't answer, and VOD chat that keeps going near the edge of a live recording\n- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-529/TwitchUnblock-Test-1.7.157.ipa",
-          "size": 5718836
-        },
-        {
-          "version": "1.7.155",
-          "buildVersion": "527",
-          "date": "2026-12-26T11:07:27-05:00",
-          "localizedDescription": "- Background playback set to Audio only or Pause: a Picture in Picture window you opened in the app now closes when you leave the app, and the sound goes on or pauses\n- Background playback set to Audio only or Pause: leaving the app from a full-screen video no longer opens Picture in Picture",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-527/TwitchUnblock-Test-1.7.155.ipa",
-          "size": 5678699
-        },
-        {
-          "version": "1.7.154",
-          "buildVersion": "526",
-          "date": "2026-12-26T10:32:17-05:00",
-          "localizedDescription": "- Background playback set to Audio only or Pause: leaving the app from a full-screen video no longer opens Picture in Picture",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-526/TwitchUnblock-Test-1.7.154.ipa",
-          "size": 5677688
-        },
-        {
-          "version": "1.7.153",
-          "buildVersion": "525",
-          "date": "2026-12-26T08:04:31-05:00",
-          "localizedDescription": "- Background playback set to Audio only: leaving the app no longer opens Picture in Picture, so the Dynamic Island shows the player",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-525/TwitchUnblock-Test-1.7.153.ipa",
-          "size": 5675505
-        },
-        {
-          "version": "1.7.152",
-          "buildVersion": "524",
-          "date": "2026-12-26T04:07:25-05:00",
-          "localizedDescription": "- Sideloaded installs: tapping the Dynamic Island while a video plays should now open TwitchUnblock instead of another app (being tested)",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-524/TwitchUnblock-Test-1.7.152.ipa",
-          "size": 5674829
-        },
-        {
-          "version": "1.7.151",
-          "buildVersion": "523",
-          "date": "2026-12-24T14:55:41-05:00",
-          "localizedDescription": "- Apple TV: you should no longer get signed out when the network drops while your session is being renewed\n- Arabic: corrected wording and terms across the app and the Apple TV app.\n- Channel Points: Highlight My Message and Send a Message in Sub-Only Mode, with the channel's price (the second only when the chat is subscriber-only)\n- Background playback set to Pause now really pauses: leaving the app no longer starts Picture-in-Picture on its own, and the video stops on the lock screen too (the PiP button still works)",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-523/TwitchUnblock-Test-1.7.151.ipa",
-          "size": 5672390
-        },
-        {
-          "version": "1.7.146",
-          "buildVersion": "515",
-          "date": "2026-12-23T05:52:11-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-515/TwitchUnblock-Test-1.7.146.ipa",
-          "size": 5652441
-        },
-        {
-          "version": "1.7.145",
-          "buildVersion": "514",
-          "date": "2026-12-23T05:04:01-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-514/TwitchUnblock-Test-1.7.145.ipa",
-          "size": 5633054
-        },
-        {
-          "version": "1.7.143",
-          "buildVersion": "512",
-          "date": "2026-12-22T17:16:31-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-512/TwitchUnblock-Test-1.7.143.ipa",
-          "size": 5630106
-        },
-        {
-          "version": "1.7.142",
-          "buildVersion": "511",
-          "date": "2026-12-22T16:53:17-05:00",
-          "localizedDescription": "- Other improvements and fixes",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-511/TwitchUnblock-Test-1.7.142.ipa",
-          "size": 5630099
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.157",
-      "versionDate": "2026-12-26T13:58:50-05:00",
-      "versionDescription": "- Chat: swiping down to close the keyboard no longer leaves it stuck on screen\n- iPhone Duo in portrait: the video goes edge to edge and the clock no longer pushes it down\n- Settings: a search field at the top finds any setting\n- Discover: option to show the channels Twitch recommends first (Settings → General, off by default)\n- iPad and Mac: move around a zoomed video with two fingers on the trackpad, no click needed\n- Channel pages: a Retry button when Twitch doesn't answer, instead of an empty list\n- VOD chat no longer stops near the edge of a stream still being recorded\n- A channel points chest already there when you open a stream is claimed automatically\n- Fixes for My proxy during ads, relays after a network drop, live notifications, downloads and chat moderation\n- Apple TV: Following asks you to sign in again when your Twitch sign-in is no longer valid, instead of an endless error\n- Apple TV: Retry on a channel page when Twitch doesn't answer, and VOD chat that keeps going near the edge of a live recording\n- Other improvements and fixes",
-      "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-529/TwitchUnblock-Test-1.7.157.ipa",
-      "size": 5718836
-    },
-    {
       "name": "OSS Weather",
       "bundleIdentifier": "com.akylas.weather",
       "developerName": "ossappscollective",
@@ -10373,48 +10497,6 @@
       "versionDescription": "The first public release of the unofficial native iPhone port of **Spider-Man 3** (Xbox 360). No game files are included.",
       "downloadURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
       "size": 25936757
-    },
-    {
-      "name": "YTMACE",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "itzzace0",
-      "localizedDescription": "YTMACE 0.2.1 | YouTube Music 9.51.1 | YTMACE_0.2.1_YouTubeMusic_9.51.1\n\nWhat's new:\r\n• iOS 15 and 16 support: the tweak now works on YouTube Music 8.21.3 (the last version for iOS 15) and 9.39.2 (the last for iOS 16)\r\n• iOS 16 IPA built on YouTube Music 9.39.2\r\n• Translate Lyrics: the Translate button in Lyrics works without Premium, with romanization for Korean, Japanese and other scripts (Player)\r\n\r\nFixed:\r\n• Tapping the lock screen player or Dynamic Island not opening the app when sideloaded\r\n• Now Playing showing in the Dynamic Island while the app is open with Background Play on\r\n• Speed button always showing 1x\r\n• Mini player sitting too high on some layouts\r\n\r\nTwo IPAs are published. Use the 9.51.1 one unless you're on iOS 16. On iOS 15, use the tweak package with YouTube Music 8.21.3.\n\nSource: YouProEXTRA",
-      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
-      "tintColor": "#FF0000",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "9.51.1",
-          "date": "2026-12-23T16:47:40-05:00",
-          "localizedDescription": "9.51.1",
-          "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
-          "size": 106362885
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.security.application-groups",
-          "keychain-access-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
-          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
-          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
-        }
-      },
-      "version": "9.51.1",
-      "versionDate": "2026-12-23T16:47:40-05:00",
-      "versionDescription": "9.51.1",
-      "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
-      "size": 106362885
     },
     {
       "name": "reynard-browser",
@@ -14458,72 +14540,6 @@
       "versionDate": "2026-12-09T00:49:34-05:00",
       "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
       "size": 12598584
-    },
-    {
-      "name": "Erosion",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "jailbreakdotparty",
-      "localizedDescription": "Erosion\n\nSource: ryP0",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.jbdotparty.Erosion-8bf5e0252d8a.png",
-      "category": "other",
-      "versions": [
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-12-08T01:45:34-05:00",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
-          "size": 2464766,
-          "sha256": "4120b2b4de178996dfadfe3220c6613dd5704c2c5fe88f0d10fa35695fe8e160"
-        },
-        {
-          "version": "0.3.1",
-          "buildVersion": "1",
-          "date": "2026-11-09T23:44:50-05:00",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa",
-          "size": 2415476,
-          "sha256": "8bf5e0252d8a49f9bfeabca7ed7462d23e775f5fefab9ec27ea80442919ee685"
-        },
-        {
-          "version": "0.3",
-          "buildVersion": "1",
-          "date": "2026-11-08T20:48:59-05:00",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3/Erosion_v0.3.ipa",
-          "size": 2484800,
-          "sha256": "40f379ca7a4a2a9590f7d6b75c43382ff27f2eed138b7152b748ccba3387767b"
-        },
-        {
-          "version": "0.2.1",
-          "buildVersion": "1",
-          "date": "2026-09-18T00:59:59-04:00",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.2.1/Erosion_v0.2.1.ipa",
-          "size": 5414791,
-          "sha256": "8c1276ce6125052333d04200a1bc568fd6e59087eaacb054f3e5edc854f0e18c"
-        },
-        {
-          "version": "0.2",
-          "buildVersion": "1",
-          "date": "2026-09-14T23:42:30-04:00",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.2/Erosion_v0.2.ipa",
-          "size": 5409999,
-          "sha256": "ebfc4d2ab7f7ed282c742df7d3b1903dcfd5b5f0c02936789f8a0e6a3af2cea3"
-        },
-        {
-          "version": "0.1",
-          "buildVersion": "1",
-          "date": "2026-08-24T22:03:18-04:00",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.1/Erosion_v0.1.ipa",
-          "size": 1025283,
-          "sha256": "f5714993a97a810e9cebb5c3fce24edc6adf153805b5bc62f009238c9d2c0153"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0",
-      "versionDate": "2026-12-08T01:45:34-05:00",
-      "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
-      "size": 2464766
     },
     {
       "name": "JoJoASBR-iOS",
@@ -138471,14 +138487,6 @@
       "title": "1 new app",
       "caption": "Terminus",
       "date": "2026-12-28T00:00:00-05:00",
-      "tintColor": "#8A5CF5",
-      "notify": false
-    },
-    {
-      "identifier": "new-apps-2026-12-26",
-      "title": "11 new apps",
-      "caption": "FilzaJailed27, Filza_4.0, HotCards, LocSim, Nicegram, Opener, Pillow, Pintrest, and 3 more",
-      "date": "2026-12-26T00:00:00-05:00",
       "tintColor": "#8A5CF5",
       "notify": false
     }
